@@ -1,0 +1,52 @@
+aab_id	aab_familienname	aab_vorname	aab_wohnort	aab_beruf	search_term	wikidata_id	wikidata_name	wikidata_birth	wikidata_death	wikidata_birthplace	wikidata_occupations	wikidata_description	location_match	occupation_match	occupation_score	age_1909	age_score	candidate_count	candidate_score	name_similarity	confidence_score	confidence_level	entity_type
+0	Trautmann	Robert	Arnstadt	Privatmann	Robert Trautmann	Q6109539	Robert Trautmann	1873-12-09T00:00:00Z	1953-05-26T00:00:00Z	Wien	Botaniker, Architekt	Botaniker und Architekt (1873-1953)	False	False	0.0	36.0	1.0	2	0.67	1.0	40.0	medium	person
+0	Trautmann	Robert	Arnstadt	Privatmann	Robert Trautmann	Q133371820	Q133371820						False	False	0.0		0.5	2	0.67	0.3	23.1	low	person
+1	Beckmann	Otto	Breslau	Molk.-Techniker	Otto Beckmann	Q107648848	Otto Beckmann	1870-01-01T00:00:00Z			Verleger, Buchhändler	deutsch-österreichischer Verleger	False	False	0.0	39.0	1.0	3	0.67	1.0	40.0	medium	person
+1	Beckmann	Otto	Breslau	Molk.-Techniker	Otto Beckmann	Q137053648	Q137053648						False	False	0.0		0.5	3	0.67	0.3	23.1	low	person
+1	Beckmann	Otto	Breslau	Molk.-Techniker	Otto Beckmann	Q700501	Otto Beckmann	1908-05-05T00:00:00Z	1997-02-13T00:00:00Z	Wladiwostok	Bildhauer	österreichischer Bildhauer und ein Pionier der Medien- und Computerkunst	False	False	0.0	1.0	0.0	3	0.67	1.0	20.1	low	person
+6	Seiler	Joseph	Dessau	Kommerzienrat	Joseph Seiler	Q136637490	Q136637490	1858-01-01T00:00:00Z					False	False	0.0	51.0	1.0	2	0.67	0.3	33.0	low	person
+6	Seiler	Joseph	Dessau	Kommerzienrat	Joseph Seiler	Q95282716	Joseph Seiler	1871-01-01T00:00:00Z					False	False	0.0	38.0	1.0	2	0.67	1.0	40.0	medium	person
+9	Ackermann	Franz	Dessau	Kaufmann	Franz Ackermann	Q110724573	Franz Ackermann			Walldürn	Angeklagter	Respondent einer philosophischen Dissertation an der Katholischen Universität in Mainz	False	False	0.0		0.5	3	0.67	1.0	30.1	low	person
+9	Ackermann	Franz	Dessau	Kaufmann	Franz Ackermann	Q133072028	Q133072028						False	False	0.0		0.5	3	0.67	0.3	23.1	low	person
+9	Ackermann	Franz	Dessau	Kaufmann	Franz Ackermann	Q133337583	Q133337583						False	False	0.0		0.5	3	0.67	0.3	23.1	low	person
+10	Dreßler	Karl	Dessau	Töpfermeister	Karl Dreßler	Q105968558	Karl Dressler	1841-03-08T00:00:00Z	1913-12-02T00:00:00Z	Vintířov	Richter	Richter in Böhmen, Senatspräsident des Obersten Gerichts- und Kassationshofes in Wien (1841-1913)	False	False	0.0	68.0	0.0	1	1.0	0.3	18.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q95898593	Paul Richter-Bauer				Schauspieler		False	False	0.0		0.5	20	0.0	0.8	18.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q2061902	Paul Richter	1856-08-30T00:00:00Z	1939-01-01T00:00:00Z	Dessau	Richter	Reichsanwalt und Senatspräsident beim Reichsgericht	True	False	0.0	53.0	1.0	20	0.0	1.0	60.0	medium	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q94875143	Paul Richter	1848-05-21T00:00:00Z	1950-01-01T00:00:00Z		Pädagoge, Schulleiter, Oberlehrer		False	False	0.0	61.0	0.5	20	0.0	1.0	20.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q79047	Paul Richter	1895-04-01T00:00:00Z	1961-12-30T00:00:00Z	Wien	Filmschauspieler, Bühnenschauspieler, Schauspieler	österreichischer Schauspieler	False	False	0.0	14.0	0.0	20	0.0	1.0	10.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q94763884	Paul Johann Alexander Richter	1866-01-01T00:00:00Z	1939-01-01T00:00:00Z	Insterburg	Archivleiter, Archivar, Historiker	deutscher Archivar	False	False	0.0	43.0	1.0	20	0.0	0.6	26.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q132941093	Q132941093	1855-01-01T00:00:00Z					False	False	0.0	54.0	1.0	20	0.0	0.3	23.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q21607202	Paul Gerhard Richter	1837-01-01T00:00:00Z	1913-01-01T00:00:00Z	Grünhain	Botaniker, Lehrer		False	False	0.0	72.0	0.0	20	0.0	0.6	6.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q133078806	Q133078806	1841-01-01T00:00:00Z					False	False	0.0	68.0	0.0	20	0.0	0.3	3.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q28025991	Paul Richter	1877-11-22T00:00:00Z	1958-01-20T00:00:00Z	Dresden	Politiker	österreichischer Politiker (1877–1958)	False	False	0.0	32.0	1.0	20	0.0	1.0	30.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q95245473	Paul Richter	1844-02-26T00:00:00Z			Theologe, Pastor		False	False	0.0	65.0	0.5	20	0.0	1.0	20.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q94907975	Paul Richter	1865-09-23T00:00:00Z	1933-01-01T00:00:00Z		Dermatologe, Arzt		False	False	0.0	44.0	1.0	20	0.0	1.0	30.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q4394932	Paul Richter	1875-08-28T00:00:00Z	1950-04-16T00:00:00Z	Kronstadt	Dirigent, Komponist	österreichisch-ungarischer Komponist, Dirigent, Pianist, Organist und Pädagoge sächsischer Herkunft	False	False	0.0	34.0	1.0	20	0.0	1.0	30.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q1112493	Paul Richter	1874-01-01T00:00:00Z	1972-09-28T00:00:00Z		Maler, Illustrator	deutscher Kunstmaler und Buchillustrator	False	False	0.0	35.0	1.0	20	0.0	1.0	30.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q102218931	Paul Richter						False	False	0.0		0.5	20	0.0	1.0	20.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q137313293	Q137313293	1868-01-01T00:00:00Z					False	False	0.0	41.0	1.0	20	0.0	0.3	23.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q133067915	Q133067915						False	False	0.0		0.5	20	0.0	0.3	13.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q17325635	Paul Richter	1903-12-26T00:00:00Z	1963-12-02T00:00:00Z	Berlin	Politiker	deutscher Politiker (SPD)	False	False	0.0	6.0	0.0	20	0.0	1.0	10.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q54821921	Paul Richter	1873-07-06T00:00:00Z	1945-06-04T00:00:00Z	Berlin	Dichterarzt	deutscher Arzt und Schriftsteller	False	False	0.0	36.0	1.0	20	0.0	1.0	30.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q2061898	Paul Richter	1894-07-21T00:00:00Z	1942-08-13T00:00:00Z	Kaitz	Pfarrer, Theologe	christlicher Märtyrer, Theologe	False	False	0.0	15.0	0.0	20	0.0	1.0	10.0	low	person
+12	Richter	Paul	Dessau	Kaufmann	Paul Richter	Q1148980	Paul Richter	1859-03-10T00:00:00Z	1944-04-05T00:00:00Z	Nossen	Architekt	deutscher Architekt	False	False	0.0	50.0	1.0	20	0.0	1.0	30.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q105620727	Paul Fischer	1863-07-08T00:00:00Z	1920-07-16T00:00:00Z	Gera	Jurist	deutscher Richter und Politiker	False	False	0.0	46.0	1.0	20	0.0	1.0	30.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q95216205	Paul Fischer	1871-01-01T00:00:00Z			Klassischer Philologe, Lehrer	deutscher klassischer Philologe und Lehrer	False	False	0.0	38.0	1.0	20	0.0	1.0	30.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q19959449	Paul Fischer	1898-02-14T00:00:00Z	2003-09-14T00:00:00Z	Paris	Hochschullehrer, Zoologe	französischer Zoologe	False	False	0.0	11.0	0.0	20	0.0	1.0	10.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q7150637	Paul Fischer	1881-01-01T00:00:00Z			Geräteturner, Sprinter	deutscher Leichtathlet und Kunstturner	False	False	0.0	28.0	1.0	20	0.0	1.0	30.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q339970	Paul Fischer	1882-09-06T00:00:00Z	1942-02-06T00:00:00Z		Fußballspieler	deutscher Fußballspieler	False	False	0.0	27.0	1.0	20	0.0	1.0	30.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q51078617	Paul Fischer				Messgehilfe	Messgehilfe in Deutsch-Südwestafrika	False	False	0.0		0.5	20	0.0	1.0	20.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q2059558	Paul Fischer	1894-10-17T00:00:00Z	1979-11-18T00:00:00Z	Hohenölsen	Politiker	deutscher Kommunal- und Landespolitiker (SPD, USPD, KPD, KPO), MdL	False	False	0.0	15.0	0.0	20	0.0	1.0	10.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q124940354	Paul Fischer	1888-01-26T00:00:00Z		Thüringen	Architekt	Deutscher Architekt, tätig in Halle an der Saale, Leipzig und Sensburg	False	False	0.0	21.0	0.5	20	0.0	1.0	20.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q28652167	Paul Fischer	1872-02-03T00:00:00Z	1947-07-23T00:00:00Z	Tübingen	Mitglied des Gemeinderats, Immobilienmakler, Fotograf	württembergischer Fotograf und Immobilienmakler, sowie Tübinger Gemeinderat	False	False	0.0	37.0	1.0	20	0.0	1.0	30.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q115794069	Paul Fischer	1864-01-01T00:00:00Z	1932-01-01T00:00:00Z	Stuttgart	Maler, Arzt	aus Stuttgart stammender Arzt und Maler, der um 1890 nach Mexiko emigrierte (1864-1932)	False	False	0.0	45.0	1.0	20	0.0	1.0	30.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q102175960	Paul Fischer						False	False	0.0		0.5	20	0.0	1.0	20.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q94936923	Paul Fischer	1859-09-17T00:00:00Z	1931-11-07T00:00:00Z	Zielona Góra	Redakteur, Schriftsteller	deutscher Redakteur und Schriftsteller	False	False	0.0	50.0	1.0	20	0.0	1.0	30.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q102463309	Paul Fischer						False	False	0.0		0.5	20	0.0	1.0	20.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q89178526	Paul Fischer				Forscher		False	False	0.0		0.5	20	0.0	1.0	20.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q111307694	Paul Fischer				Fußballspieler	Ehemaliger deutscher Fußballspieler	False	False	0.0		0.5	20	0.0	1.0	20.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q104544455	Paul Fischer	1902-07-05T00:00:00Z	1942-05-07T00:00:00Z	Mladá Boleslav			False	False	0.0	7.0	0.0	20	0.0	1.0	10.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q94822099	Paul Fischer	1900-01-01T00:00:00Z	1924-08-07T00:00:00Z		Kommerzienrat, Kaufmann	Kaufmann in Leipzig	False	True	1.0	9.0	0.0	20	0.0	1.0	35.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q133470563	Paul Fischer	1849-01-01T00:00:00Z		Stralsund	Gymnasiallehrer	preußischer Gymnasiallehrer	False	False	0.0	60.0	0.5	20	0.0	1.0	20.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q95312049	Paul Fischer	1848-02-19T00:00:00Z		Łobez	Oberlehrer, Pädagoge	preußischer Gymnasiallehrer und Pädagoge	False	False	0.0	61.0	0.5	20	0.0	1.0	20.0	low	person
+13	Fischer	Paul	Dessau	Kaufmann	Paul Fischer	Q104641413	Paul Fischer	1859-07-06T00:00:00Z			Politiker	deutscher Politiker (DNVP)	False	False	0.0	50.0	1.0	20	0.0	1.0	30.0	low	person

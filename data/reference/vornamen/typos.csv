@@ -1,0 +1,27 @@
+original	korrigiert	typ	ist_regex	konfidenz	quelle
+\.\.	.	typo	True	sicher	notebook_original
+ß	B	typo	True	sicher	notebook_original
+Wilhelm ll	Wilhelm II	typo	False	sicher	notebook_original
+Robert.	Robert	typo	False	sicher	notebook_original
+rob.	Robert	typo	False	sicher	notebook_original
+Wilm.	Wilh.	typo	False	sicher	notebook_original
+Wilhelm.	Wilhelm	typo	False	sicher	notebook_original
+Albert.	Albert	typo	False	sicher	notebook_original
+J ohs.	Johs.	typo	False	sicher	notebook_original
+J oh.	Joh.	typo	False	sicher	notebook_original
+wilh.	Wilh.	typo	False	sicher	notebook_original
+Freidr.	Friedr.	typo	False	sicher	notebook_original
+August.	August	typo	False	sicher	notebook_original
+Emil.	Emil	typo	False	sicher	notebook_original
+Dieter.	Dieter	typo	False	sicher	notebook_original
+Fricdr.	Friedr.	typo	False	sicher	notebook_original
+Karl.	Karl	typo	False	sicher	notebook_original
+Gebr. OskarPaul	Gebr. Oskar Paul	typo	False	sicher	notebook_original
+Herrn.	Herm.	typo	False	sicher	notebook_original
+Ernst.	Ernst	typo	False	sicher	notebook_original
+Heinrich.	Heinrich	typo	False	sicher	notebook_original
+Hans.	Hans	typo	False	sicher	notebook_original
+Richard.	Richard	typo	False	sicher	notebook_original
+Max.	Max	typo	False	sicher	notebook_original
+Feerd.	Ferd.	typo	False	sicher	notebook_original
+EmiL	Emil	typo	False	sicher	notebook_original

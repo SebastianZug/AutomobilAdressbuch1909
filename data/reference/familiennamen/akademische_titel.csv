@@ -1,0 +1,18 @@
+titel	beschreibung	regex_pattern	prioritaet
+Dr. med. dent.	Doktor der Zahnmedizin	Dr\.\s*med\.\s*dent\.	14
+Dr. med. vet.	Doktor der Veterinärmedizin	Dr\.\s*med\.\s*vet\.	13
+Dr. rer. nat.	Doktor der Naturwissenschaften	Dr\.\s*rer\.\s*nat\.	13
+Dr. rer. pol.	Doktor der Staatswissenschaften	Dr\.\s*rer\.\s*pol\.	13
+Dr. techn.	Doktor der Technik	Dr\.\s*techn\.	10
+Dr. theol.	Doktor der Theologie	Dr\.\s*theol\.	10
+Prof. Dr.	Professor Doktor	Prof\.\s*Dr\.	9
+Dr. chem.	Doktor der Chemie	Dr\.\s*chem\.	9
+Dr. phil.	Doktor der Philosophie	Dr\.\s*phil\.	9
+Dr. ing.	Doktor der Ingenieurwissenschaften	Dr\.\s*ing\.	8
+Dr. jur.	Doktor der Rechtswissenschaften	Dr\.\s*jur\.	8
+Dr. med.	Doktor der Medizin	Dr\.\s*med\.	8
+Dr. oec.	Doktor der Wirtschaftswissenschaften	Dr\.\s*oec\.	8
+Dr. vet.	Doktor der Veterinärmedizin	Dr\.\s*vet\.	8
+Dr. cam.	Doktor der Kameralwissenschaft	Dr\.\s*cam\.	8
+Prof.	Professor	Prof\.	5
+Dr.	Doktor	Dr\.	3

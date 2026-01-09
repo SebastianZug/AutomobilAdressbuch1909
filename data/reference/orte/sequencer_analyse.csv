@@ -1,0 +1,373 @@
+ort_1	ort_2	similarity	kreis	anzahl_1	anzahl_2	klassifikation	vorschlag_falsch	vorschlag_korrekt	geprueft	bestaetigt
+Leipzig- Kleinzschocher	Leipzig-Kleinzschocher	0.978	Kreishauptmannschaft Leipzig	5	1	formatierung_leerzeichen	Leipzig-Kleinzschocher	Leipzig- Kleinzschocher	False	
+Großzschocher- Windorf	Großzschocher-Windorf	0.977	Kreishauptmannschaft Leipzig	3	1	formatierung_leerzeichen	Großzschocher-Windorf	Großzschocher- Windorf	False	
+Leipzig -Sellerhausen	Leipzig-Sellerhausen	0.976	Kreishauptmannschaft Leipzig	2	11	formatierung_leerzeichen	Leipzig -Sellerhausen	Leipzig-Sellerhausen	False	
+Leipzig- Volkmarsdorf	Leipzig-Volkmarsdorf	0.976	Kreishauptmannschaft Leipzig	1	9	formatierung_leerzeichen	Leipzig- Volkmarsdorf	Leipzig-Volkmarsdorf	False	
+Königs- Wusterhausen	Königs-Wusterhausen	0.974	Provinz Brandenburg	3	13	formatierung_leerzeichen	Königs- Wusterhausen	Königs-Wusterhausen	False	
+Duisburg- Meiderich	Duisburg-Meiderich	0.973	Rheinprovinz	3	16	formatierung_leerzeichen	Duisburg- Meiderich	Duisburg-Meiderich	False	
+Leipzig - Schleußig	Leipzig -Schleußig	0.973	Kreishauptmannschaft Leipzig	1	1	formatierung_leerzeichen	Leipzig -Schleußig	Leipzig - Schleußig	False	
+Leipzig- Eutritzsch	Leipzig-Eutritzsch	0.973	Kreishauptmannschaft Leipzig	5	13	formatierung_leerzeichen	Leipzig- Eutritzsch	Leipzig-Eutritzsch	False	
+Böhlitz- Ehrenberg	Böhlitz-Ehrenberg	0.971	Kreishauptmannschaft Leipzig	3	13	formatierung_leerzeichen	Böhlitz- Ehrenberg	Böhlitz-Ehrenberg	False	
+Leipzig -Schleußig	Leipzig-Schleußig	0.971	Kreishauptmannschaft Leipzig	1	7	formatierung_leerzeichen	Leipzig -Schleußig	Leipzig-Schleußig	False	
+Leipzig- Connewitz	Leipzig-Connewitz	0.971	Kreishauptmannschaft Leipzig	2	12	formatierung_leerzeichen	Leipzig- Connewitz	Leipzig-Connewitz	False	
+Dill- Weißenstein	Dill-Weißenstein	0.97	Bezirk Pforzheim	1	4	formatierung_leerzeichen	Dill- Weißenstein	Dill-Weißenstein	False	
+Duisburg- Ruhrort	Duisburg-Ruhrort	0.97	Rheinprovinz	3	8	formatierung_leerzeichen	Duisburg- Ruhrort	Duisburg-Ruhrort	False	
+Leipzig- Lindenau	Leipzig-Lindenau	0.97	Kreishauptmannschaft Leipzig	2	37	formatierung_leerzeichen	Leipzig- Lindenau	Leipzig-Lindenau	False	
+Leipzig- Reudnitz	Leipzig-Reudnitz	0.97	Kreishauptmannschaft Leipzig	8	26	formatierung_leerzeichen	Leipzig- Reudnitz	Leipzig-Reudnitz	False	
+Groß- Wartenberg	Groß-Wartenberg	0.968	Provinz Schlesien	3	2	formatierung_leerzeichen	Groß-Wartenberg	Groß- Wartenberg	False	
+Demitz- Thumitz	Demitz-Thumitz	0.966	Kreishauptmannschaft Bautzen	1	2	formatierung_leerzeichen	Demitz- Thumitz	Demitz-Thumitz	False	
+Leipzig -Gohlis	Leipzig-Gohlis	0.966	Kreishauptmannschaft Leipzig	3	51	formatierung_leerzeichen	Leipzig -Gohlis	Leipzig-Gohlis	False	
+Alt- Rahlstedt	Alt-Rahlstedt	0.963	Schleswig-Holstein	1	2	formatierung_leerzeichen	Alt- Rahlstedt	Alt-Rahlstedt	False	
+Deutsch- Lissa	Deutsch-Lissa	0.963	Provinz Schlesien	1	4	formatierung_leerzeichen	Deutsch- Lissa	Deutsch-Lissa	False	
+Leipzig- Anger	Leipzig-Anger	0.963	Kreishauptmannschaft Leipzig	2	14	formatierung_leerzeichen	Leipzig- Anger	Leipzig-Anger	False	
+Kl.- Flottbek	Kl.-Flottbek	0.96	Schleswig-Holstein	1	3	formatierung_leerzeichen	Kl.- Flottbek	Kl.-Flottbek	False	
+M. -Gladbach	M.-Gladbach	0.957	Rheinprovinz	1	15	formatierung_leerzeichen	M. -Gladbach	M.-Gladbach	False	
+Leipzig- R.	Leipzig-R.	0.952	Kreishauptmannschaft Leipzig	1	3	formatierung_leerzeichen	Leipzig- R.	Leipzig-R.	False	
+Leipzig- R.	Lepzig- R.	0.952	Kreishauptmannschaft Leipzig	1	1	formatierung_leerzeichen	Lepzig- R.	Leipzig- R.	False	
+Neustadt, W.-Pr	Neustadt, W.-Pr.	0.968	Provinz Westpreussen	1	1	formatierung_punkt	Neustadt, W.-Pr.	Neustadt, W.-Pr	False	
+Berlin C. 2	Berlin C. 2.	0.957	Provinz Brandenburg	1	1	formatierung_punkt	Berlin C. 2.	Berlin C. 2	False	
+Nakel a. N.	Nakel. a. N.	0.957	Provinz Posen	5	1	formatierung_punkt	Nakel. a. N.	Nakel a. N.	False	
+Appenweier	Oppenweier	0.9	Bezirk Offenburg	1	1	moeglich_schreibfehler	Oppenweier	Appenweier	False	
+Bilschowitz	Bischwitz	0.9	Provinz Schlesien	1	2	moeglich_schreibfehler	Bilschowitz	Bischwitz	False	
+Bischwitz	Bleischwitz	0.9	Provinz Schlesien	2	1	moeglich_schreibfehler	Bleischwitz	Bischwitz	False	
+Cartenberg	Caternberg	0.9	Rheinprovinz	1	6	moeglich_schreibfehler	Cartenberg	Caternberg	False	
+Deggendorf	Deggeneorf	0.9	Reg.-Bezirk Niederbayern	13	1	moeglich_schreibfehler	Deggeneorf	Deggendorf	False	
+Eydtkuhncn	Eydtkuhnen	0.9	Provinz Ostpreussen	1	5	moeglich_schreibfehler	Eydtkuhncn	Eydtkuhnen	False	
+Friedberg- Fannerbach	Friedberg-Fauerbach	0.9	Provinz Oberhessen	1	1	moeglich_schreibfehler	Friedberg-Fauerbach	Friedberg- Fannerbach	False	
+Gaschwitz	Grauschwitz	0.9	Kreishauptmannschaft Leipzig	4	1	moeglich_schreibfehler	Grauschwitz	Gaschwitz	False	
+Grube Ilse	Grube llse	0.9	Provinz Brandenburg	6	2	moeglich_schreibfehler	Grube llse	Grube Ilse	False	
+Heeslingen	Hemelingen	0.9	Provinz Hannover	1	3	moeglich_schreibfehler	Heeslingen	Hemelingen	False	
+Hefigkofen	Hemigkofen	0.9	OAB. Tettnang	1	4	moeglich_schreibfehler	Hefigkofen	Hemigkofen	False	
+Heideiberg	Heidelberg	0.9	Bezirk Heidelberg	1	71	moeglich_schreibfehler	Heideiberg	Heidelberg	False	
+Heinersdorf	Heinsdorf	0.9	Provinz Brandenburg	7	1	moeglich_schreibfehler	Heinsdorf	Heinersdorf	False	
+Herbsieben	Herbsleben	0.9	L.R.A.B. Gotha	1	1	moeglich_schreibfehler	Herbsleben	Herbsieben	False	
+Holzhausen	Wolzhausen	0.9	Provinz Hessen-Nassau	4	1	moeglich_schreibfehler	Wolzhausen	Holzhausen	False	
+Ingolstadt	lngolstadt	0.9	Reg.-Bezirk Oberbayern	23	2	moeglich_schreibfehler	lngolstadt	Ingolstadt	False	
+Langebrück	Laugebrück	0.9	Kreishauptmannschaft Dresden	7	2	moeglich_schreibfehler	Laugebrück	Langebrück	False	
+Leipzig-N.	Leipzig-R.	0.9	Kreishauptmannschaft Leipzig	2	3	moeglich_schreibfehler	Leipzig-N.	Leipzig-R.	False	
+Leipzig-N.	Leipzig-S.	0.9	Kreishauptmannschaft Leipzig	2	2	moeglich_schreibfehler	Leipzig-S.	Leipzig-N.	False	
+Leipzig-R.	Leipzig-S.	0.9	Kreishauptmannschaft Leipzig	3	2	moeglich_schreibfehler	Leipzig-S.	Leipzig-R.	False	
+Leipzig-R.	Lepzig- R.	0.9	Kreishauptmannschaft Leipzig	3	1	moeglich_schreibfehler	Lepzig- R.	Leipzig-R.	False	
+Mislawitz, P. Sulau	Mislawitz, Post Sulau	0.9	Provinz Schlesien	1	1	moeglich_schreibfehler	Mislawitz, Post Sulau	Mislawitz, P. Sulau	False	
+Mommenheim	Mummenheim	0.9	Kreis Strassburg	1	2	moeglich_schreibfehler	Mommenheim	Mummenheim	False	
+Nauenfelde	Neuenfelde	0.9	Provinz Hannover	1	3	moeglich_schreibfehler	Nauenfelde	Neuenfelde	False	
+Neideraula	Niederaula	0.9	Provinz Hessen-Nassau	1	4	moeglich_schreibfehler	Neideraula	Niederaula	False	
+Auerbach i. V .	Auerbaeh i. V.	0.897	Kreishauptmanschaft Zwickau	1	1	moeglich_schreibfehler	Auerbaeh i. V.	Auerbach i. V .	False	
+Friedrichshagen	Friedrichshein	0.897	Provinz Brandenburg	11	1	moeglich_schreibfehler	Friedrichshein	Friedrichshagen	False	
+Groß-Königsdorf	Großkönigsdorf	0.897	Rheinprovinz	1	1	moeglich_schreibfehler	Großkönigsdorf	Groß-Königsdorf	False	
+Groß-Wartenberg	Großwartenberg	0.897	Provinz Schlesien	2	1	moeglich_schreibfehler	Großwartenberg	Groß-Wartenberg	False	
+Mülheim a. R.	Mülheim a. d. R.	0.897	Rheinprovinz	3	23	moeglich_schreibfehler	Mülheim a. R.	Mülheim a. d. R.	False	
+Algringen, Kreis Diedenhofen West	Gandringen, Kreis Diedenhofen West	0.896	Kreis Diedenhofen West	1	3	moeglich_schreibfehler	Algringen, Kreis Diedenhofen West	Gandringen, Kreis Diedenhofen West	False	
+Burgmühle b. Roßw.	Burgmühle b. Roßwein	0.895	Kreishauptmannschaft Leipzig	1	1	moeglich_schreibfehler	Burgmühle b. Roßwein	Burgmühle b. Roßw.	False	
+Groß-Lichterfelde	Groß-Lichterfelde-Ost	0.895	Provinz Brandenburg	57	1	moeglich_schreibfehler	Groß-Lichterfelde-Ost	Groß-Lichterfelde	False	
+Jemgum, Kr. Weener	Jemgum, Kreis Weener	0.895	Provinz Hannover	4	1	moeglich_schreibfehler	Jemgum, Kreis Weener	Jemgum, Kr. Weener	False	
+Karlsruhe- Miihlburg	Karlsruhe-Mühlburg	0.895	Bezirk Karlsruhe	1	1	moeglich_schreibfehler	Karlsruhe-Mühlburg	Karlsruhe- Miihlburg	False	
+Algringen, Kreis Diedenhofen West	Hayingen, Kreis Diedenhofen West	0.892	Kreis Diedenhofen West	1	2	moeglich_schreibfehler	Algringen, Kreis Diedenhofen West	Hayingen, Kreis Diedenhofen West	False	
+Ammendorf	Ummendorf	0.889	Provinz Sachsen	3	1	moeglich_schreibfehler	Ummendorf	Ammendorf	False	
+Aschendorf	Asendorf	0.889	Provinz Hannover	4	3	moeglich_schreibfehler	Asendorf	Aschendorf	False	
+Barmstedt	Bramstedt	0.889	Schleswig-Holstein	15	7	moeglich_schreibfehler	Bramstedt	Barmstedt	False	
+Bodenheim	Bosenheim	0.889	Provinz Rheinhessen	2	1	moeglich_schreibfehler	Bosenheim	Bodenheim	False	
+Bredenbek	Bredeneek	0.889	Schleswig-Holstein	1	1	moeglich_schreibfehler	Bredeneek	Bredenbek	False	
+Buttstadt	Buttstädt	0.889	Bezirk Apolda	1	10	moeglich_schreibfehler	Buttstadt	Buttstädt	False	
+Châtel St. Germain	Châtel-St.-Germain	0.889	Kreis Metz	1	1	moeglich_schreibfehler	Châtel-St.-Germain	Châtel St. Germain	False	
+Corweiler	Gorweiler	0.889	Rheinprovinz	1	1	moeglich_schreibfehler	Gorweiler	Corweiler	False	
+Daxweiler	Waxweiler	0.889	Rheinprovinz	2	1	moeglich_schreibfehler	Waxweiler	Daxweiler	False	
+Dillingen	Millingen	0.889	Rheinprovinz	4	2	moeglich_schreibfehler	Millingen	Dillingen	False	
+Eltze	Elze	0.889	Provinz Hannover	1	1	moeglich_schreibfehler	Elze	Eltze	False	
+Ennigerloh	Ennigloh	0.889	Provinz Westfalen	6	4	moeglich_schreibfehler	Ennigloh	Ennigerloh	False	
+Gaschwitz	Raschwitz	0.889	Kreishauptmannschaft Leipzig	4	1	moeglich_schreibfehler	Raschwitz	Gaschwitz	False	
+Hedendorf	Hederdorf	0.889	Provinz Hannover	1	1	moeglich_schreibfehler	Hederdorf	Hedendorf	False	
+Langendernbach	Langendiebach	0.889	Provinz Hessen-Nassau	1	4	moeglich_schreibfehler	Langendernbach	Langendiebach	False	
+Lobberich	Lobherich	0.889	Rheinprovinz	6	2	moeglich_schreibfehler	Lobherich	Lobberich	False	
+Mahlsdorf	Wahlsdorf	0.889	Provinz Brandenburg	1	2	moeglich_schreibfehler	Mahlsdorf	Wahlsdorf	False	
+Mallendar	Vallendar	0.889	Rheinprovinz	1	2	moeglich_schreibfehler	Mallendar	Vallendar	False	
+Markt-Oberdorf	Mkt.-Oberdorf	0.889	Reg.-Bez. Schwaben und Neuburg	8	1	moeglich_schreibfehler	Mkt.-Oberdorf	Markt-Oberdorf	False	
+Neu-Babelsberg	Neubabelsberg	0.889	Provinz Brandenburg	1	3	moeglich_schreibfehler	Neu-Babelsberg	Neubabelsberg	False	
+Niederlössnitz	Niederlößnitz	0.889	Kreishauptmannschaft Dresden	1	17	moeglich_schreibfehler	Niederlössnitz	Niederlößnitz	False	
+Bühnsdorf, Post Wakendorf I	Bühnsdorf, Poststation Wakendorf I	0.885	Schleswig-Holstein	1	1	moeglich_schreibfehler	Bühnsdorf, Poststation Wakendorf I	Bühnsdorf, Post Wakendorf I	False	
+Hellbrook, Gem. Bramfeld	Hellbrook, Gemeinde Bramfeld	0.885	Schleswig-Holstein	1	1	moeglich_schreibfehler	Hellbrook, Gemeinde Bramfeld	Hellbrook, Gem. Bramfeld	False	
+Bechau, Kr. Neiße	Bielau, Kr. Neiße	0.882	Provinz Schlesien	2	1	moeglich_schreibfehler	Bielau, Kr. Neiße	Bechau, Kr. Neiße	False	
+Lunéville (Fr.)	Lunéville (Frankr.)	0.882	Kreis Château-Salins	1	3	moeglich_schreibfehler	Lunéville (Fr.)	Lunéville (Frankr.)	False	
+Niederkunnersdorf	Niederrennersdorf	0.882	Kreishauptmannschaft Bautzen	4	1	moeglich_schreibfehler	Niederrennersdorf	Niederkunnersdorf	False	
+Crossen a. O.	Croßen a. O.	0.88	Provinz Brandenburg	11	1	moeglich_schreibfehler	Croßen a. O.	Crossen a. O.	False	
+Geringswald	Geringswalde ·	0.88	Kreishauptmannschaft Leipzig	1	1	moeglich_schreibfehler	Geringswalde ·	Geringswald	False	
+Gr.-.Fiottbek	Gr.-Flottbek	0.88	Schleswig-Holstein	1	3	moeglich_schreibfehler	Gr.-.Fiottbek	Gr.-Flottbek	False	
+Halle a. S.	Halle a. d. S.	0.88	Kreishauptmannschaft Dresden	1	1	moeglich_schreibfehler	Halle a. d. S.	Halle a. S.	False	
+Kimratshafen	Kiruratshafen	0.88	Reg.-Bez. Schwaben und Neuburg	1	1	moeglich_schreibfehler	Kiruratshafen	Kimratshafen	False	
+Langengrassau	Langengraßau	0.88	Provinz Sachsen	1	1	moeglich_schreibfehler	Langengraßau	Langengrassau	False	
+Bergerhof i. Rheinland	Bergerhof/ heinland	0.878	Rheinprovinz	1	1	moeglich_schreibfehler	Bergerhof/ heinland	Bergerhof i. Rheinland	False	
+Auerbach	Auernach	0.875	Kreishauptmanschaft Zwickau	11	1	moeglich_schreibfehler	Auernach	Auerbach	False	
+Bad Schönfließ Nm.	Schönfließ Nm.	0.875	Provinz Brandenburg	1	2	moeglich_schreibfehler	Bad Schönfließ Nm.	Schönfließ Nm.	False	
+Baumbach	Braubach	0.875	Provinz Hessen-Nassau	5	1	moeglich_schreibfehler	Braubach	Baumbach	False	
+Berzdorf	Betzdorf	0.875	Rheinprovinz	2	10	moeglich_schreibfehler	Berzdorf	Betzdorf	False	
+Biomberg	Blomberg	0.875	Lippe	1	1	moeglich_schreibfehler	Blomberg	Biomberg	False	
+Bramsche	Bramsehe	0.875	Provinz Hannover	4	1	moeglich_schreibfehler	Bramsehe	Bramsche	False	
+Brückenau (Bad)	Brückenau (Stadt)	0.875	Regierungsbezirk Unterfranken	1	1	moeglich_schreibfehler	Brückenau (Stadt)	Brückenau (Bad)	False	
+Capelien	Capellen	0.875	Rheinprovinz	1	6	moeglich_schreibfehler	Capelien	Capellen	False	
+Capellen	Kapellen	0.875	Rheinprovinz	6	1	moeglich_schreibfehler	Kapellen	Capellen	False	
+Chemnitz	Chenmitz	0.875	Kreishauptmannschaft Chemnitz	316	1	moeglich_schreibfehler	Chenmitz	Chemnitz	False	
+Crumbach	Grumbach	0.875	Rheinprovinz	1	3	moeglich_schreibfehler	Crumbach	Grumbach	False	
+Denkwitz	Jenkwitz	0.875	Kreishauptmannschaft Bautzen	1	1	moeglich_schreibfehler	Jenkwitz	Denkwitz	False	
+Fahr (Rheinland)	Wahn (Rheinland)	0.875	Rheinprovinz	1	1	moeglich_schreibfehler	Wahn (Rheinland)	Fahr (Rheinland)	False	
+Fischein	Fischeln	0.875	Rheinprovinz	2	4	moeglich_schreibfehler	Fischein	Fischeln	False	
+Freiberg	Freiburg	0.875	Kreishauptmannschaft Dresden	54	94	moeglich_schreibfehler	Freiberg	Freiburg	False	
+Friedeberg Nm.	Friedeberg Nm., II	0.875	Provinz Brandenburg	9	1	moeglich_schreibfehler	Friedeberg Nm., II	Friedeberg Nm.	False	
+Gersdorf	Görsdorf	0.875	Kreishauptmannschaft Chemnitz	3	1	moeglich_schreibfehler	Görsdorf	Gersdorf	False	
+Gersfeld	Hersfeld	0.875	Provinz Hessen-Nassau	5	23	moeglich_schreibfehler	Gersfeld	Hersfeld	False	
+Glauchau	Grauchau	0.875	Kreishauptmannschaft Chemnitz	15	1	moeglich_schreibfehler	Grauchau	Glauchau	False	
+Grefrath	Gräfrath	0.875	Rheinprovinz	4	1	moeglich_schreibfehler	Gräfrath	Grefrath	False	
+Hittfeld	Rittfeld	0.875	Provinz Hannover	4	1	moeglich_schreibfehler	Rittfeld	Hittfeld	False	
+Hochkamp	Hockkamp	0.875	Schleswig-Holstein	1	1	moeglich_schreibfehler	Hockkamp	Hochkamp	False	
+Huje bei Itzehoe	Sude bei Itzehoe	0.875	Schleswig-Holstein	1	2	moeglich_schreibfehler	Huje bei Itzehoe	Sude bei Itzehoe	False	
+Karlingen, Kreis Forbach	Lellingen, Kreis Forbach	0.875	Kreis Forbach	1	1	moeglich_schreibfehler	Lellingen, Kreis Forbach	Karlingen, Kreis Forbach	False	
+Konsladt	Konstadt	0.875	Provinz Schlesien	1	3	moeglich_schreibfehler	Konsladt	Konstadt	False	
+Lentzsch	Leutzsch	0.875	Kreishauptmannschaft Leipzig	1	5	moeglich_schreibfehler	Lentzsch	Leutzsch	False	
+Lofer in Österr.	Loser i. Österr.	0.875	Reg.-Bezirk Oberbayern	1	3	moeglich_schreibfehler	Lofer in Österr.	Loser i. Österr.	False	
+Maimburg	Mainburg	0.875	Regierungsbezirk Niederbayern	2	4	moeglich_schreibfehler	Maimburg	Mainburg	False	
+Meschede	Mesohede	0.875	Provinz Westfalen	1	1	moeglich_schreibfehler	Mesohede	Meschede	False	
+Leipzig-Neuschönefeld	Leipzig-Schönefeld	0.872	Kreishauptmannschaft Leipzig	1	1	moeglich_schreibfehler	Leipzig-Schönefeld	Leipzig-Neuschönefeld	False	
+B. Gladbach	M. -Gladbach	0.87	Rheinprovinz	3	1	moeglich_schreibfehler	M. -Gladbach	B. Gladbach	False	
+B.-Gladbach	M. -Gladbach	0.87	Rheinprovinz	7	1	moeglich_schreibfehler	M. -Gladbach	B.-Gladbach	False	
+Badersleben	Hadmersleben	0.87	Provinz Sachsen	1	1	moeglich_schreibfehler	Hadmersleben	Badersleben	False	
+Berka a. I.	Berka a. J .	0.87	Bezirk Weimar	3	1	moeglich_schreibfehler	Berka a. J .	Berka a. I.	False	
+Bischhausen	Hirschhausen	0.87	Provinz Hessen-Nassau	1	1	moeglich_schreibfehler	Hirschhausen	Bischhausen	False	
+Emmendingen	Ernmendingen	0.87	Bezirk Emmendingen	7	2	moeglich_schreibfehler	Ernmendingen	Emmendingen	False	
+Fremersdorf	Frimmersdorf	0.87	Rheinprovinz	1	1	moeglich_schreibfehler	Frimmersdorf	Fremersdorf	False	
+H. Wesserling	Wesserling	0.87	Kreis Thann	1	6	moeglich_schreibfehler	H. Wesserling	Wesserling	False	
+Hadmersleben	Hedersleben	0.87	Provinz Sachsen	1	1	moeglich_schreibfehler	Hedersleben	Hadmersleben	False	
+Heegermiihle	Heegermühle	0.87	Provinz Brandenburg	1	3	moeglich_schreibfehler	Heegermiihle	Heegermühle	False	
+Ketschendorf	Teschendorf	0.87	Provinz Brandenburg	2	1	moeglich_schreibfehler	Teschendorf	Ketschendorf	False	
+Kleinrosseln	Kleinroßeln	0.87	Kreis Forbach	3	2	moeglich_schreibfehler	Kleinroßeln	Kleinrosseln	False	
+Königsbriick	Königsbrück	0.87	Kreishauptmannschaft Bautzen	2	5	moeglich_schreibfehler	Königsbriick	Königsbrück	False	
+Elisabethfehn	Süd-Elisabethfehn	0.867	Amt Friesoythe	2	1	moeglich_schreibfehler	Süd-Elisabethfehn	Elisabethfehn	False	
+Friedrichsfelde	Friedrichswalde	0.867	Provinz Brandenburg	4	1	moeglich_schreibfehler	Friedrichswalde	Friedrichsfelde	False	
+Gr. Ottersleben	KI. Ottersleben	0.867	Provinz Sachsen	1	1	moeglich_schreibfehler	KI. Ottersleben	Gr. Ottersleben	False	
+Groß- Wartenberg	Großwartenberg	0.867	Provinz Schlesien	3	1	moeglich_schreibfehler	Großwartenberg	Groß- Wartenberg	False	
+Küstrin-Altst.	Küstrin-Altstadt	0.867	Provinz Brandenburg	7	1	moeglich_schreibfehler	Küstrin-Altstadt	Küstrin-Altst.	False	
+Küstrin-Neust.	Küstrin-Neustadt	0.867	Provinz Brandenburg	3	7	moeglich_schreibfehler	Küstrin-Neust.	Küstrin-Neustadt	False	
+Mülheim a. Rh.	Mülheim a. d. R.	0.867	Rheinprovinz	47	23	moeglich_schreibfehler	Mülheim a. d. R.	Mülheim a. Rh.	False	
+Devant-les-Ponts	Metz Devant-les-Ponts	0.865	Stadt Metz	6	1	moeglich_schreibfehler	Metz Devant-les-Ponts	Devant-les-Ponts	False	
+Einville (Frankr.)	Lunéville (Frankr.)	0.865	Kreis Château-Salins	1	3	moeglich_schreibfehler	Einville (Frankr.)	Lunéville (Frankr.)	False	
+Groß- Lic:hterfelde	Groß-Lichterfelcle	0.865	Provinz Brandenburg	1	2	moeglich_schreibfehler	Groß- Lic:hterfelde	Groß-Lichterfelcle	False	
+Heerenberg (Holland)	Heerlen (Holland)	0.865	Rheinprovinz	1	3	moeglich_schreibfehler	Heerenberg (Holland)	Heerlen (Holland)	False	
+Kipsdorf (Pöbeltal)	Kipsdorf-Pöbelthal	0.865	Kreishauptmannschaft Dresden	1	1	moeglich_schreibfehler	Kipsdorf-Pöbelthal	Kipsdorf (Pöbeltal)	False	
+Lüdinghausen, Land	Lüdinghausen, Stadt	0.865	Provinz Westfalen	3	1	moeglich_schreibfehler	Lüdinghausen, Stadt	Lüdinghausen, Land	False	
+Kupferhütte bei Bad Lauterberg i. H.	Königshütte bei Bad Lauterberg i. H.	0.861	Provinz Hannover	1	2	moeglich_schreibfehler	Kupferhütte bei Bad Lauterberg i. H.	Königshütte bei Bad Lauterberg i. H.	False	
+Adensen	Apensen	0.857	Provinz Hannover	1	1	moeglich_schreibfehler	Apensen	Adensen	False	
+Aumetz, Kreis Diedenhofen West	z. Zt. in Aumetz, Kreis Diedenhofen West	0.857	Kreis Diedenhofen West	1	1	moeglich_schreibfehler	z. Zt. in Aumetz, Kreis Diedenhofen West	Aumetz, Kreis Diedenhofen West	False	
+Bandorf	Bendorf	0.857	Rheinprovinz	1	3	moeglich_schreibfehler	Bandorf	Bendorf	False	
+Bantzen	Bautzen	0.857	Kreishauptmannschaft Bautzen	1	80	moeglich_schreibfehler	Bantzen	Bautzen	False	
+Bensen	Bevensen	0.857	Provinz Hannover	1	3	moeglich_schreibfehler	Bensen	Bevensen	False	
+Berka a. I.	Berka a.J.	0.857	Bezirk Weimar	3	1	moeglich_schreibfehler	Berka a.J.	Berka a. I.	False	
+Berum, Kr. Norden	Dornum, Kr. Norden	0.857	Provinz Hannover	1	1	moeglich_schreibfehler	Dornum, Kr. Norden	Berum, Kr. Norden	False	
+Bielschowitz	Bischwitz	0.857	Provinz Schlesien	3	2	moeglich_schreibfehler	Bischwitz	Bielschowitz	False	
+Brettin	Prettin	0.857	Provinz Sachsen	1	1	moeglich_schreibfehler	Prettin	Brettin	False	
+Brietz	Brietzke	0.857	Provinz Sachsen	1	1	moeglich_schreibfehler	Brietzke	Brietz	False	
+Burg-Friesack (Mark)	Friesack (Mark)	0.857	Provinz Brandenburg	1	3	moeglich_schreibfehler	Burg-Friesack (Mark)	Friesack (Mark)	False	
+Colditz	Golditz	0.857	Kreishauptmannschaft Leipzig	4	1	moeglich_schreibfehler	Golditz	Colditz	False	
+Cottbus	Kottbus	0.857	Provinz Brandenburg	15	20	moeglich_schreibfehler	Cottbus	Kottbus	False	
+Crefeid	Crefeld	0.857	Rheinprovinz	1	112	moeglich_schreibfehler	Crefeid	Crefeld	False	
+Crefeld	Krefeld	0.857	Rheinprovinz	112	1	moeglich_schreibfehler	Krefeld	Crefeld	False	
+Cunersdorf	Kunnersdorf	0.857	Kreishauptmannschaft Chemnitz	4	1	moeglich_schreibfehler	Kunnersdorf	Cunersdorf	False	
+Dollern	Hollern	0.857	Provinz Hannover	1	1	moeglich_schreibfehler	Hollern	Dollern	False	
+Frauenstein	Lauenstein	0.857	Kreishauptmannschaft Dresden	1	1	moeglich_schreibfehler	Lauenstein	Frauenstein	False	
+GIeinig	Gleinig	0.857	Provinz Schlesien	1	1	moeglich_schreibfehler	Gleinig	GIeinig	False	
+Gelnhausen	Grenzhausen	0.857	Provinz Hessen-Nassau	9	1	moeglich_schreibfehler	Grenzhausen	Gelnhausen	False	
+Gerchsheim	Gerchsheirn	0.857	Bezirk  Tauberbischofsheim	1	1	moeglich_schreibfehler	Gerchsheirn	Gerchsheim	False	
+Grauschwitz	Pauschwitz	0.857	Kreishauptmannschaft Leipzig	1	1	moeglich_schreibfehler	Pauschwitz	Grauschwitz	False	
+Grenßen	Greußen	0.857	Bezirk Sondershausen	1	5	moeglich_schreibfehler	Grenßen	Greußen	False	
+Groß-Beeren	Großbeeren	0.857	Provinz Brandenburg	1	1	moeglich_schreibfehler	Großbeeren	Groß-Beeren	False	
+Göliitz	Görlitz	0.857	Provinz Schlesien	2	94	moeglich_schreibfehler	Göliitz	Görlitz	False	
+Heining	Heizing	0.857	Regierungsbezirk Niederbayern	3	1	moeglich_schreibfehler	Heizing	Heining	False	
+Héricourt	Hérimoncourt	0.857	Kreis Thann	7	1	moeglich_schreibfehler	Hérimoncourt	Héricourt	False	
+Idstein	ldstein	0.857	Provinz Hessen-Nassau	6	1	moeglich_schreibfehler	ldstein	Idstein	False	
+Ilmenau	llmenau	0.857	Bezirk Weimar	9	3	moeglich_schreibfehler	llmenau	Ilmenau	False	
+Itzehoe	ltzehoe	0.857	Schleswig-Holstein	36	1	moeglich_schreibfehler	ltzehoe	Itzehoe	False	
+Jägerhof b. Altdorf	Jägerhof-Altdorf	0.857	Kreis Molsheim	2	1	moeglich_schreibfehler	Jägerhof-Altdorf	Jägerhof b. Altdorf	False	
+Kapellen	Kellen	0.857	Rheinprovinz	1	1	moeglich_schreibfehler	Kellen	Kapellen	False	
+Karlingen, Kreis Forbach	Mörchingen, Kreis Forbach	0.857	Kreis Forbach	1	4	moeglich_schreibfehler	Karlingen, Kreis Forbach	Mörchingen, Kreis Forbach	False	
+Karlingen, Kreis Forbach	Püttlingen, Kreis Forbach	0.857	Kreis Forbach	1	1	moeglich_schreibfehler	Püttlingen, Kreis Forbach	Karlingen, Kreis Forbach	False	
+Kemnath	Komnath	0.857	Regierungsbezirk Oberpfalz	3	2	moeglich_schreibfehler	Komnath	Kemnath	False	
+Koelpin	Koerlin	0.857	Provinz Pommern	1	1	moeglich_schreibfehler	Koerlin	Koelpin	False	
+Kottern	Kuttern	0.857	Reg.-Bez. Schwaben und Neuburg	1	1	moeglich_schreibfehler	Kuttern	Kottern	False	
+Leipzig- R.	Leipzig-N.	0.857	Kreishauptmannschaft Leipzig	1	2	moeglich_schreibfehler	Leipzig- R.	Leipzig-N.	False	
+Leipzig- R.	Leipzig-S.	0.857	Kreishauptmannschaft Leipzig	1	2	moeglich_schreibfehler	Leipzig- R.	Leipzig-S.	False	
+Leipzig-N.	Leipzig-Pl.	0.857	Kreishauptmannschaft Leipzig	2	1	moeglich_schreibfehler	Leipzig-Pl.	Leipzig-N.	False	
+Leipzig-N.	Leipzig.-A.	0.857	Kreishauptmannschaft Leipzig	2	1	moeglich_schreibfehler	Leipzig.-A.	Leipzig-N.	False	
+Leipzig-Pl.	Leipzig-R.	0.857	Kreishauptmannschaft Leipzig	1	3	moeglich_schreibfehler	Leipzig-Pl.	Leipzig-R.	False	
+Leipzig-Pl.	Leipzig-S.	0.857	Kreishauptmannschaft Leipzig	1	2	moeglich_schreibfehler	Leipzig-Pl.	Leipzig-S.	False	
+Leipzig-R.	Leipzig.-A.	0.857	Kreishauptmannschaft Leipzig	3	1	moeglich_schreibfehler	Leipzig.-A.	Leipzig-R.	False	
+Leipzig-S.	Leipzig.-A.	0.857	Kreishauptmannschaft Leipzig	2	1	moeglich_schreibfehler	Leipzig.-A.	Leipzig-S.	False	
+Lellingen, Kreis Forbach	Püttlingen, Kreis Forbach	0.857	Kreis Forbach	1	1	moeglich_schreibfehler	Püttlingen, Kreis Forbach	Lellingen, Kreis Forbach	False	
+Lendersdorf	Redersdorf	0.857	Rheinprovinz	1	1	moeglich_schreibfehler	Redersdorf	Lendersdorf	False	
+Liitzschena	Lützschena	0.857	Kreishauptmannschaft Leipzig	1	5	moeglich_schreibfehler	Liitzschena	Lützschena	False	
+Lößneck	Pößneck	0.857	Kreis Saalfeld	1	20	moeglich_schreibfehler	Lößneck	Pößneck	False	
+Lübben	Lübbenau	0.857	Provinz Brandenburg	15	3	moeglich_schreibfehler	Lübbenau	Lübben	False	
+Metternich	Stetternich	0.857	Rheinprovinz	4	1	moeglich_schreibfehler	Stetternich	Metternich	False	
+Mondorf	Rondorf	0.857	Rheinprovinz	1	1	moeglich_schreibfehler	Rondorf	Mondorf	False	
+Mutterstadt	Otterstadt	0.857	Regierungsbezirk Pfalz	7	1	moeglich_schreibfehler	Otterstadt	Mutterstadt	False	
+Möckern	Möekern	0.857	Kreishauptmannschaft Leipzig	8	1	moeglich_schreibfehler	Möekern	Möckern	False	
+Nieder-Schönhausen	Niederschönhauscn	0.857	Provinz Brandenburg	7	1	moeglich_schreibfehler	Niederschönhauscn	Nieder-Schönhausen	False	
+Heimersreutin, Gemeinde	Heimersreutin, Gemeinde Äschach	0.852	Reg.-Bez. Schwaben und Neuburg	1	1	moeglich_schreibfehler	Heimersreutin, Gemeinde Äschach	Heimersreutin, Gemeinde	False	
+Nieder-Ingelheim, Kreis Bingen	Niederr-Ingelheim, Kreis Bingen	0.984	Provinz Rheinhessen	2	1	wahrscheinlich_schreibfehler	Niederr-Ingelheim, Kreis Bingen	Nieder-Ingelheim, Kreis Bingen	False	
+Maxglan b. Salzburg i. Öst.	Maxglan b. Salzburg i.Öst.	0.981	Reg.-Bezirk Oberbayern	2	1	wahrscheinlich_schreibfehler	Maxglan b. Salzburg i.Öst.	Maxglan b. Salzburg i. Öst.	False	
+Burscheid, Bez. Düsseldf.	Burscheid, Bz. Düsseldf.	0.98	Rheinprovinz	1	4	wahrscheinlich_schreibfehler	Burscheid, Bez. Düsseldf.	Burscheid, Bz. Düsseldf.	False	
+Niederstein, Kr. Neurode	Niedersteine, Kr. Neurode	0.98	Provinz Schlesien	1	1	wahrscheinlich_schreibfehler	Niedersteine, Kr. Neurode	Niederstein, Kr. Neurode	False	
+Ehingen, Bez.-A. Engen	Ehingen, Bz.-A. Engen	0.977	Bezirk Engen	1	1	wahrscheinlich_schreibfehler	Ehingen, Bz.-A. Engen	Ehingen, Bez.-A. Engen	False	
+Elmpt Kreis Erkelenz	Elmpt, Kreis Erkelenz	0.976	Rheinprovinz	1	1	wahrscheinlich_schreibfehler	Elmpt, Kreis Erkelenz	Elmpt Kreis Erkelenz	False	
+Neuenburg Westpr.	Neuenburg, Westpr.	0.971	Provinz Westpreussen	1	1	wahrscheinlich_schreibfehler	Neuenburg, Westpr.	Neuenburg Westpr.	False	
+Kranichfeld W. A.	Kranichfeld W.A.	0.97	Bezirk Weimar	1	1	wahrscheinlich_schreibfehler	Kranichfeld W.A.	Kranichfeld W. A.	False	
+Kleinschachwitz	Kleinzschachwitz	0.968	Kreishauptmannschaft Dresden	1	4	wahrscheinlich_schreibfehler	Kleinschachwitz	Kleinzschachwitz	False	
+Konstadt O.-S.	Konstadt, O.-S.	0.966	Provinz Schlesien	1	1	wahrscheinlich_schreibfehler	Konstadt, O.-S.	Konstadt O.-S.	False	
+Markneukirchen	Marktneukirchen	0.966	Kreishauptmanschaft Zwickau	5	1	wahrscheinlich_schreibfehler	Marktneukirchen	Markneukirchen	False	
+Neustadt i. S.	Neustadt i. Sa.	0.966	Kreishauptmannschaft Dresden	3	1	wahrscheinlich_schreibfehler	Neustadt i. Sa.	Neustadt i. S.	False	
+Dippoldiswald	Dippoldiswalde	0.963	Kreishauptmannschaft Dresden	1	13	wahrscheinlich_schreibfehler	Dippoldiswald	Dippoldiswalde	False	
+Mülheim a. R.	Mülheim a. Rh.	0.963	Rheinprovinz	3	47	wahrscheinlich_schreibfehler	Mülheim a. R.	Mülheim a. Rh.	False	
+Bismarckhütte	Bismarkhütte	0.96	Provinz Schlesien	5	1	wahrscheinlich_schreibfehler	Bismarkhütte	Bismarckhütte	False	
+Grevesmühlen	Grevesmüihlen	0.96	Mecklenburg-Schwerin	3	1	wahrscheinlich_schreibfehler	Grevesmüihlen	Grevesmühlen	False	
+Mühlhausen ( A. Pforzhm.)	Mühlhausen(A. Pforzhm.)	0.958	Bezirk Pforzheim	1	1	wahrscheinlich_schreibfehler	Mühlhausen(A. Pforzhm.)	Mühlhausen ( A. Pforzhm.)	False	
+Berga a. E .	Berga a. E.	0.957	Bezirk Neustadt a. Orla	1	3	wahrscheinlich_schreibfehler	Berga a. E .	Berga a. E.	False	
+Bergneustadt	Berneustadt	0.957	Rheinprovinz	4	1	wahrscheinlich_schreibfehler	Berneustadt	Bergneustadt	False	
+Berka a. J .	Berka a. J.	0.957	Bezirk Weimar	1	1	wahrscheinlich_schreibfehler	Berka a. J.	Berka a. J .	False	
+Bielschowitz	Bilschowitz	0.957	Provinz Schlesien	3	1	wahrscheinlich_schreibfehler	Bilschowitz	Bielschowitz	False	
+Fredersdorf	Friedersdorf	0.957	Provinz Brandenburg	1	1	wahrscheinlich_schreibfehler	Friedersdorf	Fredersdorf	False	
+Freimersdorf	Fremersdorf	0.957	Rheinprovinz	1	1	wahrscheinlich_schreibfehler	Fremersdorf	Freimersdorf	False	
+Geringswald	Geringswalde	0.957	Kreishauptmannschaft Leipzig	1	3	wahrscheinlich_schreibfehler	Geringswald	Geringswalde	False	
+Kolmar i. P.	Kolmar i.P.	0.957	Provinz Posen	7	1	wahrscheinlich_schreibfehler	Kolmar i.P.	Kolmar i. P.	False	
+Lüdingsworth	Lüdingworth	0.957	Provinz Hannover	1	1	wahrscheinlich_schreibfehler	Lüdingworth	Lüdingsworth	False	
+Bad-Rothenfelde (Teutoburger Wald)	Bad-Rothenfelde, Teutoburger Wald	0.955	Provinz Hannover	1	1	wahrscheinlich_schreibfehler	Bad-Rothenfelde, Teutoburger Wald	Bad-Rothenfelde (Teutoburger Wald)	False	
+Heidersdorf, Kr. Neiße	Heinersdorf, Kr. Neiße	0.955	Provinz Schlesien	1	3	wahrscheinlich_schreibfehler	Heidersdorf, Kr. Neiße	Heinersdorf, Kr. Neiße	False	
+Kau, Gde. Mackenbeuren	Kau, Gde. Meckenbeuren	0.955	OAB. Tettnang	1	1	wahrscheinlich_schreibfehler	Kau, Gde. Meckenbeuren	Kau, Gde. Mackenbeuren	False	
+Audincourt	Audinecourt	0.952	Kreis Thann	5	1	wahrscheinlich_schreibfehler	Audinecourt	Audincourt	False	
+Berka a. J.	Berka a.J.	0.952	Bezirk Weimar	1	1	wahrscheinlich_schreibfehler	Berka a.J.	Berka a. J.	False	
+Ditterbach	Dittersbach	0.952	Provinz Schlesien	1	1	wahrscheinlich_schreibfehler	Dittersbach	Ditterbach	False	
+Grambschütz	Gramschütz	0.952	Provinz Schlesien	1	1	wahrscheinlich_schreibfehler	Gramschütz	Grambschütz	False	
+Hohenwehrda	Hohenwerda	0.952	Provinz Hessen-Nassau	1	1	wahrscheinlich_schreibfehler	Hohenwerda	Hohenwehrda	False	
+Holzminden	Holzrminden	0.952	Kreis Holzminden	14	3	wahrscheinlich_schreibfehler	Holzrminden	Holzminden	False	
+Karlshorst	Karlshorst­	0.952	Provinz Brandenburg	13	1	wahrscheinlich_schreibfehler	Karlshorst­	Karlshorst	False	
+Klein Nake	Klein Nakel	0.952	Provinz Westpreussen	1	1	wahrscheinlich_schreibfehler	Klein Nakel	Klein Nake	False	
+Ks. Beckum	Ksp. Beckum	0.952	Provinz Westfalen	1	1	wahrscheinlich_schreibfehler	Ksp. Beckum	Ks. Beckum	False	
+Ahrensdorf	Arensdorf	0.947	Provinz Brandenburg	1	2	wahrscheinlich_schreibfehler	Ahrensdorf	Arensdorf	False	
+Althausen	Altshausen	0.947	OAB. Saulgau	2	5	wahrscheinlich_schreibfehler	Althausen	Altshausen	False	
+Erolzheim	Erolzheim.	0.947	OAB. Biberach	1	1	wahrscheinlich_schreibfehler	Erolzheim.	Erolzheim	False	
+Grundewald	Grunewald	0.947	Provinz Brandenburg	2	80	wahrscheinlich_schreibfehler	Grundewald	Grunewald	False	
+Immenstadt	Immenstdt	0.947	Reg.-Bez. Schwaben und Neuburg	7	1	wahrscheinlich_schreibfehler	Immenstdt	Immenstadt	False	
+Klotzsche	Klotzschke	0.947	Kreishauptmannschaft Dresden	12	1	wahrscheinlich_schreibfehler	Klotzschke	Klotzsche	False	
+Kunnersdorf a. d. E.	Kunnersdorf a.d.E.	0.947	Kreishauptmannschaft Bautzen	2	1	wahrscheinlich_schreibfehler	Kunnersdorf a.d.E.	Kunnersdorf a. d. E.	False	
+Neustädel	Neustädtel	0.947	Kreishauptmanschaft Zwickau	1	2	wahrscheinlich_schreibfehler	Neustädel	Neustädtel	False	
+Groß- Lic:hterfelde	Groß-Lichterfelde	0.944	Provinz Brandenburg	1	57	wahrscheinlich_schreibfehler	Groß- Lic:hterfelde	Groß-Lichterfelde	False	
+Königshafen i. Gr.	Königshofen i. Gr.	0.944	Regierungsbezirk Unterfranken	1	2	wahrscheinlich_schreibfehler	Königshafen i. Gr.	Königshofen i. Gr.	False	
+Leipzig - Schleußig	Leipzig-Schleußig	0.944	Kreishauptmannschaft Leipzig	1	7	wahrscheinlich_schreibfehler	Leipzig - Schleußig	Leipzig-Schleußig	False	
+Altstadt-Rottweil	Altstadt·Rottweil	0.941	OAB. Rottweil	3	1	wahrscheinlich_schreibfehler	Altstadt·Rottweil	Altstadt-Rottweil	False	
+Callnber	Callnberg	0.941	Kreishauptmannschaft Chemnitz	1	1	wahrscheinlich_schreibfehler	Callnberg	Callnber	False	
+Chemnitz	Chremnitz	0.941	Kreishauptmannschaft Chemnitz	316	1	wahrscheinlich_schreibfehler	Chremnitz	Chemnitz	False	
+Dahlewitz	Dahlwitz	0.941	Provinz Brandenburg	1	1	wahrscheinlich_schreibfehler	Dahlwitz	Dahlewitz	False	
+Edekoben	Edenkoben	0.941	Regierungsbezirk Pfalz	1	4	wahrscheinlich_schreibfehler	Edekoben	Edenkoben	False	
+Eilsleben	Eisleben	0.941	Provinz Sachsen	1	22	wahrscheinlich_schreibfehler	Eilsleben	Eisleben	False	
+Géradmer	Gérardmer	0.941	Kreis Thann	1	2	wahrscheinlich_schreibfehler	Géradmer	Gérardmer	False	
+Hennstedt	Henstedt	0.941	Schleswig-Holstein	3	4	wahrscheinlich_schreibfehler	Hennstedt	Henstedt	False	
+Lambrech	Lambrecht	0.941	Regierungsbezirk Pfalz	1	4	wahrscheinlich_schreibfehler	Lambrech	Lambrecht	False	
+Leipzig- Lindenau	Leipzig. Lindenau	0.941	Kreishauptmannschaft Leipzig	2	1	wahrscheinlich_schreibfehler	Leipzig. Lindenau	Leipzig- Lindenau	False	
+Leipzig-Connewitz	Leipzig-Counewitz	0.941	Kreishauptmannschaft Leipzig	12	1	wahrscheinlich_schreibfehler	Leipzig-Counewitz	Leipzig-Connewitz	False	
+Lockstedt	Lokstedt	0.941	Schleswig-Holstein	4	2	wahrscheinlich_schreibfehler	Lokstedt	Lockstedt	False	
+Mannhaim-Neckarau	Mannheim-Neckarau	0.941	Bezirk Mannheim	2	6	wahrscheinlich_schreibfehler	Mannhaim-Neckarau	Mannheim-Neckarau	False	
+Melschede	Meschede	0.941	Provinz Westfalen	1	1	wahrscheinlich_schreibfehler	Meschede	Melschede	False	
+Niederau	Niedernau	0.941	Kreishauptmannschaft Dresden	5	1	wahrscheinlich_schreibfehler	Niedernau	Niederau	False	
+Niederschönhauscn	Niederschönhausen	0.941	Provinz Brandenburg	1	1	wahrscheinlich_schreibfehler	Niederschönhausen	Niederschönhauscn	False	
+Burscheid, Bz. Düsseldf.	Burscheid, Bz. Düsseldorf	0.939	Rheinprovinz	4	1	wahrscheinlich_schreibfehler	Burscheid, Bz. Düsseldorf	Burscheid, Bz. Düsseldf.	False	
+Carlsruhe, O.-S.	Carlsrule, O.-S.	0.938	Provinz Schlesien	2	1	wahrscheinlich_schreibfehler	Carlsrule, O.-S.	Carlsruhe, O.-S.	False	
+Fürrtenfeldbruck	Fürstenfeldbruck	0.938	Reg.-Bezirk Oberbayern	1	6	wahrscheinlich_schreibfehler	Fürrtenfeldbruck	Fürstenfeldbruck	False	
+Leipzig-Heudnitz	Leipzig-Reudnitz	0.938	Kreishauptmannschaft Leipzig	1	26	wahrscheinlich_schreibfehler	Leipzig-Heudnitz	Leipzig-Reudnitz	False	
+M. Gladbach-Land	M.-Gladbach-Land	0.938	Rheinprovinz	1	5	wahrscheinlich_schreibfehler	M. Gladbach-Land	M.-Gladbach-Land	False	
+Fischbeck b. Schönhaus.	Fischbeck bei Schönhaus.	0.936	Provinz Sachsen	1	1	wahrscheinlich_schreibfehler	Fischbeck bei Schönhaus.	Fischbeck b. Schönhaus.	False	
+Neverstaven b. Oldesloe	Neverstaven, P. Oldesloe	0.936	Schleswig-Holstein	1	1	wahrscheinlich_schreibfehler	Neverstaven, P. Oldesloe	Neverstaven b. Oldesloe	False	
+Brombeg	Bromberg	0.933	Provinz Posen	1	53	wahrscheinlich_schreibfehler	Brombeg	Bromberg	False	
+Freiburg (Eibe)	Freiburg (Elbe)	0.933	Provinz Hannover	1	1	wahrscheinlich_schreibfehler	Freiburg (Elbe)	Freiburg (Eibe)	False	
+Gemünden	Gmünden	0.933	Provinz Hessen-Nassau	1	1	wahrscheinlich_schreibfehler	Gmünden	Gemünden	False	
+Gremmelin b. Lalendorf	Gremmelin bei Lalendorf	0.933	Mecklenburg-Schwerin	1	1	wahrscheinlich_schreibfehler	Gremmelin bei Lalendorf	Gremmelin b. Lalendorf	False	
+Gräfrath (Kr. Solingen)	Gräfrath, Kr. Solingen	0.933	Rheinprovinz	1	2	wahrscheinlich_schreibfehler	Gräfrath (Kr. Solingen)	Gräfrath, Kr. Solingen	False	
+Leipzig-Lindau	Leipzig-Lindenau	0.933	Kreishauptmannschaft Leipzig	1	37	wahrscheinlich_schreibfehler	Leipzig-Lindau	Leipzig-Lindenau	False	
+Morbach	Morsbach	0.933	Rheinprovinz	1	2	wahrscheinlich_schreibfehler	Morbach	Morsbach	False	
+Neu- Ulm	Neu-Ulm	0.933	Reg.-Bez. Schwaben und Neuburg	2	8	wahrscheinlich_schreibfehler	Neu- Ulm	Neu-Ulm	False	
+Neustadt a. H.	Neustadt a. Hdt.	0.933	Regierungsbezirk Pfalz	6	19	wahrscheinlich_schreibfehler	Neustadt a. H.	Neustadt a. Hdt.	False	
+Mähr.-Ostrau (Österr.)	Mähr.-Ostrau, Österr.	0.93	Provinz Schlesien	4	5	wahrscheinlich_schreibfehler	Mähr.-Ostrau (Österr.)	Mähr.-Ostrau, Österr.	False	
+Beelitz (Mark)	Bielitz (Mark)	0.929	Provinz Brandenburg	1	1	wahrscheinlich_schreibfehler	Bielitz (Mark)	Beelitz (Mark)	False	
+Château-Salins	Chäteau-Salins	0.929	Kreis Château-Salins	4	2	wahrscheinlich_schreibfehler	Chäteau-Salins	Château-Salins	False	
+Deutsche Grube	Deutsche-Grube	0.929	Provinz Sachsen	1	1	wahrscheinlich_schreibfehler	Deutsche-Grube	Deutsche Grube	False	
+Gr. Schönebeck	Gr. Schöneneck	0.929	Provinz Brandenburg	1	1	wahrscheinlich_schreibfehler	Gr. Schöneneck	Gr. Schönebeck	False	
+Naumburg a .S.	Naumburg a. S.	0.929	Provinz Sachsen	1	39	wahrscheinlich_schreibfehler	Naumburg a .S.	Naumburg a. S.	False	
+Niederkrüchten	Niedertrüchten	0.929	Rheinprovinz	5	1	wahrscheinlich_schreibfehler	Niedertrüchten	Niederkrüchten	False	
+Leipzig-Neuschönefdd	Leipzig-Neuschönefeld	0.927	Kreishauptmannschaft Leipzig	1	1	wahrscheinlich_schreibfehler	Leipzig-Neuschönefeld	Leipzig-Neuschönefdd	False	
+Logelbach-Winzenheim	Logelbach· Winzenheim	0.927	Kreis Kolmar	1	1	wahrscheinlich_schreibfehler	Logelbach· Winzenheim	Logelbach-Winzenheim	False	
+Altona	Altona.	0.923	Schleswig-Holstein	99	1	wahrscheinlich_schreibfehler	Altona.	Altona	False	
+Beelitz	Belitz	0.923	Provinz Brandenburg	2	1	wahrscheinlich_schreibfehler	Belitz	Beelitz	False	
+Dettum	Detturm	0.923	Kreis Wolfenbüttel	2	1	wahrscheinlich_schreibfehler	Detturm	Dettum	False	
+Freudenstadt	i Freudenstadt	0.923	OAB. Freudenstadt	16	1	wahrscheinlich_schreibfehler	i Freudenstadt	Freudenstadt	False	
+Geringswalde	Geringswalde ·	0.923	Kreishauptmannschaft Leipzig	3	1	wahrscheinlich_schreibfehler	Geringswalde ·	Geringswalde	False	
+Golditz	Golitz	0.923	Kreishauptmannschaft Leipzig	1	1	wahrscheinlich_schreibfehler	Golitz	Golditz	False	
+Gr. Schwülper	Gr.-Schwülper	0.923	Provinz Hannover	1	1	wahrscheinlich_schreibfehler	Gr.-Schwülper	Gr. Schwülper	False	
+Hoffnungsthai	Hoffnungsthal	0.923	Rheinprovinz	3	4	wahrscheinlich_schreibfehler	Hoffnungsthai	Hoffnungsthal	False	
+Hüsten	Hüstern	0.923	Provinz Westfalen	3	1	wahrscheinlich_schreibfehler	Hüstern	Hüsten	False	
+Jägerhof b. Altdorf	Jägerhof bei Altdorf	0.923	Kreis Molsheim	2	1	wahrscheinlich_schreibfehler	Jägerhof bei Altdorf	Jägerhof b. Altdorf	False	
+Kettig	Kettwig	0.923	Rheinprovinz	2	9	wahrscheinlich_schreibfehler	Kettig	Kettwig	False	
+Kolmar	Kolmar,	0.923	Kreis Kolmar	129	1	wahrscheinlich_schreibfehler	Kolmar,	Kolmar	False	
+Maehlem	Mehlem	0.923	Rheinprovinz	1	1	wahrscheinlich_schreibfehler	Mehlem	Maehlem	False	
+Moulin	Moulins	0.923	Kreis Metz	1	2	wahrscheinlich_schreibfehler	Moulin	Moulins	False	
+Neuburg a. D.	Neuburg a. K.	0.923	Reg.-Bez. Schwaben und Neuburg	15	1	wahrscheinlich_schreibfehler	Neuburg a. K.	Neuburg a. D.	False	
+Burscheid, Bez. Düsseldf.	Burscheid, Bz. Düsseldorf	0.92	Rheinprovinz	1	1	wahrscheinlich_schreibfehler	Burscheid, Bz. Düsseldorf	Burscheid, Bez. Düsseldf.	False	
+Gr. Breese b. Wittenberge	Kl. Breese b. Wittenberge	0.92	Provinz Brandenburg	1	1	wahrscheinlich_schreibfehler	Kl. Breese b. Wittenberge	Gr. Breese b. Wittenberge	False	
+Neuhütte b. Straßebersb.	Neuhütte b. Straßebersbach	0.92	Provinz Hessen-Nassau	1	1	wahrscheinlich_schreibfehler	Neuhütte b. Straßebersbach	Neuhütte b. Straßebersb.	False	
+Berum, Kr. Norden	Berumbur, Kr. Norden	0.919	Provinz Hannover	1	1	wahrscheinlich_schreibfehler	Berumbur, Kr. Norden	Berum, Kr. Norden	False	
+Nadörst, Kr. Nord.	Nadörst, Kr. Norden	0.919	Provinz Hannover	1	1	wahrscheinlich_schreibfehler	Nadörst, Kr. Norden	Nadörst, Kr. Nord.	False	
+Aschersleben	Oschersleben	0.917	Provinz Sachsen	31	17	wahrscheinlich_schreibfehler	Oschersleben	Aschersleben	False	
+Berg a. Laim	Berg am Laim	0.917	Reg.-Bezirk Oberbayern	1	1	wahrscheinlich_schreibfehler	Berg am Laim	Berg a. Laim	False	
+Freimersdorf	Frimmersdorf	0.917	Rheinprovinz	1	1	wahrscheinlich_schreibfehler	Frimmersdorf	Freimersdorf	False	
+Geispolsheim	Geispolzheim	0.917	Kreis Erstein	1	1	wahrscheinlich_schreibfehler	Geispolzheim	Geispolsheim	False	
+Gremsdorf, Bz. Liegnietz	Gremsdorf, Rez. Liegnitz	0.917	Provinz Schlesien	1	1	wahrscheinlich_schreibfehler	Gremsdorf, Rez. Liegnitz	Gremsdorf, Bz. Liegnietz	False	
+Harleshausen	Herleshausen	0.917	Provinz Hessen-Nassau	2	1	wahrscheinlich_schreibfehler	Herleshausen	Harleshausen	False	
+Hiddingen b. Vißelhövede	Jeddingen b. Vißelhövede	0.917	Provinz Hannover	2	1	wahrscheinlich_schreibfehler	Jeddingen b. Vißelhövede	Hiddingen b. Vißelhövede	False	
+Kimratshafen	Kimratshofen	0.917	Reg.-Bez. Schwaben und Neuburg	1	2	wahrscheinlich_schreibfehler	Kimratshafen	Kimratshofen	False	
+Langenfelde	Langenfelde I	0.917	Schleswig-Holstein	1	1	wahrscheinlich_schreibfehler	Langenfelde I	Langenfelde	False	
+Ludwigshafen	Lugwigshafen	0.917	Regierungsbezirk Pfalz	44	1	wahrscheinlich_schreibfehler	Lugwigshafen	Ludwigshafen	False	
+Mackenbeuren	Meckenbeuren	0.917	OAB. Tettnang	1	1	wahrscheinlich_schreibfehler	Meckenbeuren	Mackenbeuren	False	
+Maison-Neuve	Maison-neuve	0.917	Kreis Metz	1	1	wahrscheinlich_schreibfehler	Maison-neuve	Maison-Neuve	False	
+Neu-Isenburg	Neu-lsenburg	0.917	Provinz Starkenburg	11	1	wahrscheinlich_schreibfehler	Neu-lsenburg	Neu-Isenburg	False	
+Groß-Lichterfelcle	Groß-Lichterfelde	0.914	Provinz Brandenburg	2	57	wahrscheinlich_schreibfehler	Groß-Lichterfelcle	Groß-Lichterfelde	False	
+Kufstein (Tirol)	Kufstein (in Tirol)	0.914	Reg.-Bezirk Oberbayern	6	1	wahrscheinlich_schreibfehler	Kufstein (in Tirol)	Kufstein (Tirol)	False	
+Leipzig- Connewitz	Leipzig-Counewitz	0.914	Kreishauptmannschaft Leipzig	2	1	wahrscheinlich_schreibfehler	Leipzig-Counewitz	Leipzig- Connewitz	False	
+Lippehne, P. Soldin	Lippehne, Soldin	0.914	Provinz Brandenburg	1	1	wahrscheinlich_schreibfehler	Lippehne, Soldin	Lippehne, P. Soldin	False	
+Nieder-Schönhausen	Niederschönhausen	0.914	Provinz Brandenburg	7	1	wahrscheinlich_schreibfehler	Niederschönhausen	Nieder-Schönhausen	False	
+B. Gladbach	B.-Gladbach	0.909	Rheinprovinz	3	7	wahrscheinlich_schreibfehler	B. Gladbach	B.-Gladbach	False	
+B.-Giadbach	B.-Gladbach	0.909	Rheinprovinz	6	7	wahrscheinlich_schreibfehler	B.-Giadbach	B.-Gladbach	False	
+B.-Gladbach	M.-Gladbach	0.909	Rheinprovinz	7	15	wahrscheinlich_schreibfehler	B.-Gladbach	M.-Gladbach	False	
+Bad Nauheim	Bad-Nauheim	0.909	Provinz Oberhessen	1	10	wahrscheinlich_schreibfehler	Bad Nauheim	Bad-Nauheim	False	
+Berka a. I.	Berka a. J.	0.909	Bezirk Weimar	3	1	wahrscheinlich_schreibfehler	Berka a. J.	Berka a. I.	False	
+Berka a. J .	Berka a.J.	0.909	Bezirk Weimar	1	1	wahrscheinlich_schreibfehler	Berka a.J.	Berka a. J .	False	
+Bremenhaven	Bremerhaven	0.909	Bremisches Amt Bremerhaven	14	10	wahrscheinlich_schreibfehler	Bremerhaven	Bremenhaven	False	
+Calbe a. M.	Calbe a. S.	0.909	Provinz Sachsen	3	8	wahrscheinlich_schreibfehler	Calbe a. M.	Calbe a. S.	False	
+Drechtersen	Drochtersen	0.909	Provinz Hannover	3	1	wahrscheinlich_schreibfehler	Drochtersen	Drechtersen	False	
+EIbingerode	Elbingerode	0.909	Provinz Hannover	1	1	wahrscheinlich_schreibfehler	Elbingerode	EIbingerode	False	
+Essen	Essen.	0.909	Rheinprovinz	128	1	wahrscheinlich_schreibfehler	Essen.	Essen	False	
+Frankenthai	Frankenthal	0.909	Regierungsbezirk Pfalz	7	16	wahrscheinlich_schreibfehler	Frankenthai	Frankenthal	False	
+Gandringen, Kreis Diedenhofen West	Hayingen, Kreis Diedenhofen West	0.909	Kreis Diedenhofen West	3	2	wahrscheinlich_schreibfehler	Hayingen, Kreis Diedenhofen West	Gandringen, Kreis Diedenhofen West	False	
+Gendertheim	Geudertheim	0.909	Kreis Strassburg	1	1	wahrscheinlich_schreibfehler	Geudertheim	Gendertheim	False	
+Hasselfeide	Hasselfelde	0.909	Kreis Blankenburg	1	2	wahrscheinlich_schreibfehler	Hasselfeide	Hasselfelde	False	
+Hohen-Schönhausen	Hohenschönhausen	0.909	Provinz Brandenburg	3	4	wahrscheinlich_schreibfehler	Hohen-Schönhausen	Hohenschönhausen	False	
+Holdenstedt	Hollenstedt	0.909	Provinz Hannover	1	1	wahrscheinlich_schreibfehler	Hollenstedt	Holdenstedt	False	
+Ichenhausen	lchenhausen	0.909	Reg.-Bez. Schwaben und Neuburg	10	1	wahrscheinlich_schreibfehler	lchenhausen	Ichenhausen	False	
+Kuchelna, Kr. Ratibor	Kuchelna, Kreis Ratibor	0.909	Provinz Schlesien	2	1	wahrscheinlich_schreibfehler	Kuchelna, Kreis Ratibor	Kuchelna, Kr. Ratibor	False	
+König i. O.	König i.O .	0.909	Provinz Starkenburg	5	1	wahrscheinlich_schreibfehler	König i.O .	König i. O.	False	
+Langeisheim	Langelsheim	0.909	Kreis Gandersheim	2	2	wahrscheinlich_schreibfehler	Langelsheim	Langeisheim	False	
+Langendreen	Langendreer	0.909	Provinz Westfalen	4	2	wahrscheinlich_schreibfehler	Langendreer	Langendreen	False	
+Leipzig- Reudnitz	Leipzig-Heudnitz	0.909	Kreishauptmannschaft Leipzig	8	1	wahrscheinlich_schreibfehler	Leipzig-Heudnitz	Leipzig- Reudnitz	False	
+Leipzig-Lindenau	Leipzig. Lindenau	0.909	Kreishauptmannschaft Leipzig	37	1	wahrscheinlich_schreibfehler	Leipzig. Lindenau	Leipzig-Lindenau	False	
+Leipzig-Plagwitz	Leipzig· Plagwitz	0.909	Kreishauptmannschaft Leipzig	25	1	wahrscheinlich_schreibfehler	Leipzig· Plagwitz	Leipzig-Plagwitz	False	
+Marienburg i. Sa.	Marienburg i. W.	0.909	Kreishauptmannschaft Dresden	1	1	wahrscheinlich_schreibfehler	Marienburg i. W.	Marienburg i. Sa.	False	
+Mitterteich	Mittroteich	0.909	Regierungsbezirk Oberpfalz	1	1	wahrscheinlich_schreibfehler	Mittroteich	Mitterteich	False	
+Montbeliard	Montbéliard	0.909	Kreis Thann	1	5	wahrscheinlich_schreibfehler	Montbeliard	Montbéliard	False	
+Mühl.	Mühlh.	0.909	Kreis Mülhausen	2	2	wahrscheinlich_schreibfehler	Mühlh.	Mühl.	False	
+Mühlh.	Mülh.	0.909	Kreis Mülhausen	2	169	wahrscheinlich_schreibfehler	Mühlh.	Mülh.	False	
+N. Moresnet	N. Moresnot	0.909	Rheinprovinz	1	1	wahrscheinlich_schreibfehler	N. Moresnot	N. Moresnet	False	
+Danzig, Langfuhr	Danzig/Langfuhr	0.903	Provinz Westpreussen	1	10	wahrscheinlich_schreibfehler	Danzig, Langfuhr	Danzig/Langfuhr	False	
+Grossbreitenbach	Großbreitenbach	0.903	Bezirk Gehren	1	3	wahrscheinlich_schreibfehler	Grossbreitenbach	Großbreitenbach	False	
+Leipzig- Lindenau	Leipzig-Lindau	0.903	Kreishauptmannschaft Leipzig	2	1	wahrscheinlich_schreibfehler	Leipzig-Lindau	Leipzig- Lindenau	False	

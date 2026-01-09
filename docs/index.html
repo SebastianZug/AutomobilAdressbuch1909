@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automobil-Adressbuch 1909 - Durchsuchbare Datenbank</title>
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/buttons/2.4.1/css/buttons.dataTables.min.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #e74c3c;
+            --background-color: #ecf0f1;
+            --card-background: #ffffff;
+            --text-color: #2c3e50;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 300;
+        }
+
+        header p {
+            margin: 0.5rem 0 0;
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .stats-bar {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: var(--card-background);
+            padding: 1.5rem 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            min-width: 150px;
+        }
+
+        .stat-card .number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+
+        .stat-card .label {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            margin-top: 0.25rem;
+        }
+
+        .table-container {
+            background: var(--card-background);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow-x: auto;
+        }
+
+        table.dataTable {
+            width: 100% !important;
+            font-size: 0.9rem;
+        }
+
+        table.dataTable thead th {
+            background: var(--primary-color);
+            color: white;
+            font-weight: 500;
+            padding: 12px 10px;
+            white-space: nowrap;
+        }
+
+        table.dataTable tbody tr:hover {
+            background-color: #f8f9fa !important;
+        }
+
+        table.dataTable tbody td {
+            padding: 10px;
+            vertical-align: middle;
+        }
+
+        .dataTables_wrapper .dataTables_filter input {
+            padding: 8px 12px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            width: 300px;
+        }
+
+        .dataTables_wrapper .dataTables_filter input:focus {
+            outline: none;
+            border-color: var(--accent-color);
+        }
+
+        .dataTables_wrapper .dataTables_length select {
+            padding: 5px 10px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .haltertyp-person {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        .haltertyp-firma {
+            background-color: #e3f2fd;
+            color: #1565c0;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        .haltertyp-unklar {
+            background-color: #fff3e0;
+            color: #ef6c00;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        .geschlecht-male {
+            color: #1565c0;
+        }
+
+        .geschlecht-female {
+            color: #c62828;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 4rem;
+            font-size: 1.2rem;
+            color: #7f8c8d;
+        }
+
+        .loading::after {
+            content: '';
+            animation: dots 1.5s steps(4, end) infinite;
+        }
+
+        @keyframes dots {
+            0%, 20% { content: ''; }
+            40% { content: '.'; }
+            60% { content: '..'; }
+            80%, 100% { content: '...'; }
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        .dt-buttons {
+            margin-bottom: 1rem;
+        }
+
+        .dt-button {
+            background: var(--primary-color) !important;
+            color: white !important;
+            border: none !important;
+            padding: 8px 16px !important;
+            border-radius: 5px !important;
+            margin-right: 5px !important;
+        }
+
+        .dt-button:hover {
+            background: var(--secondary-color) !important;
+        }
+
+        .search-filters {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .filter-group label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--secondary-color);
+        }
+
+        .filter-group input {
+            padding: 8px 12px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            min-width: 200px;
+        }
+
+        .filter-group input:focus {
+            outline: none;
+            border-color: var(--accent-color);
+        }
+
+        .clear-filters {
+            align-self: flex-end;
+            padding: 8px 16px;
+            background: #95a5a6;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+
+        .clear-filters:hover {
+            background: #7f8c8d;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .container {
+                padding: 1rem;
+            }
+
+            .stats-bar {
+                gap: 1rem;
+            }
+
+            .stat-card {
+                padding: 1rem;
+                min-width: 120px;
+            }
+
+            .dataTables_wrapper .dataTables_filter input {
+                width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Automobil-Adressbuch 1909</h1>
+        <p>Durchsuchbare Datenbank der Kraftfahrzeughalter im Deutschen Reich</p>
+    </header>
+
+    <div class="container">
+        <div class="stats-bar">
+            <div class="stat-card">
+                <div class="number" id="total-count">-</div>
+                <div class="label">Einträge gesamt</div>
+            </div>
+            <div class="stat-card">
+                <div class="number" id="person-count">-</div>
+                <div class="label">Personen</div>
+            </div>
+            <div class="stat-card">
+                <div class="number" id="firma-count">-</div>
+                <div class="label">Firmen</div>
+            </div>
+            <div class="stat-card">
+                <div class="number" id="orte-count">-</div>
+                <div class="label">Wohnorte</div>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <div class="search-filters" id="search-filters" style="display: none;">
+                <div class="filter-group">
+                    <label for="filter-name">Familienname</label>
+                    <input type="text" id="filter-name" placeholder="z.B. Müller">
+                </div>
+                <div class="filter-group">
+                    <label for="filter-vorname">Vorname</label>
+                    <input type="text" id="filter-vorname" placeholder="z.B. Wilhelm">
+                </div>
+                <div class="filter-group">
+                    <label for="filter-ort">Wohnort</label>
+                    <input type="text" id="filter-ort" placeholder="z.B. Berlin">
+                </div>
+                <div class="filter-group">
+                    <label for="filter-beruf">Beruf</label>
+                    <input type="text" id="filter-beruf" placeholder="z.B. Kaufmann">
+                </div>
+                <button class="clear-filters" id="clear-filters">Filter zurücksetzen</button>
+            </div>
+            <div id="loading" class="loading">Daten werden geladen</div>
+            <table id="dataTable" class="display" style="display: none;">
+                <thead>
+                    <tr>
+                        <th>Kennzeichen</th>
+                        <th>Haltertyp</th>
+                        <th>Name</th>
+                        <th>Vorname</th>
+                        <th>Geschlecht</th>
+                        <th>Titel</th>
+                        <th>Beruf/Stand</th>
+                        <th>Wohnort</th>
+                        <th>Kreis/Stadt</th>
+                        <th>Adresse</th>
+                        <th>Firma</th>
+                        <th>Fahrzeugtyp</th>
+                        <th>Seite</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer>
+        <p>Datenquelle: Automobil-Adressbuch 1909 |
+           <a href="https://github.com/YOUR-USERNAME/Automobile1909" target="_blank">GitHub Repository</a>
+        </p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/dataTables.buttons.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.1/js/buttons.html5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script>
+        // Parse CSV data
+        function parseCSV(csv) {
+            const lines = csv.split('\n');
+            const headers = lines[0].split('\t');
+            const data = [];
+
+            for (let i = 1; i < lines.length; i++) {
+                if (lines[i].trim() === '') continue;
+                const values = lines[i].split('\t');
+                const row = {};
+                headers.forEach((header, index) => {
+                    row[header.trim()] = values[index] ? values[index].trim() : '';
+                });
+                data.push(row);
+            }
+            return data;
+        }
+
+        // Format Haltertyp with badge
+        function formatHaltertyp(typ) {
+            if (!typ) return '';
+            const cssClass = `haltertyp-${typ.toLowerCase()}`;
+            return `<span class="${cssClass}">${typ}</span>`;
+        }
+
+        // Format Geschlecht
+        function formatGeschlecht(geschlecht) {
+            if (geschlecht === 'male') return '<span class="geschlecht-male">m</span>';
+            if (geschlecht === 'female') return '<span class="geschlecht-female">w</span>';
+            if (geschlecht === 'unknown') return '?';
+            return '-';
+        }
+
+        // Combine titles
+        function combineTitles(row) {
+            const titles = [];
+            if (row['Hoheitliche_Anrede']) titles.push(row['Hoheitliche_Anrede']);
+            if (row['Titel_Akademisch']) titles.push(row['Titel_Akademisch']);
+            if (row['Titel_Amt']) titles.push(row['Titel_Amt']);
+            if (row['Titel_Adel']) titles.push(row['Titel_Adel']);
+            return titles.join(', ');
+        }
+
+        // Load and display data
+        $(document).ready(function() {
+            fetch('data.tsv')
+                .then(response => response.text())
+                .then(csv => {
+                    const data = parseCSV(csv);
+
+                    // Calculate statistics
+                    const totalCount = data.length;
+                    const personCount = data.filter(r => r.Haltertyp === 'person').length;
+                    const firmaCount = data.filter(r => r.Haltertyp === 'firma').length;
+                    const orte = new Set(data.map(r => r.Wohnort).filter(o => o));
+
+                    $('#total-count').text(totalCount.toLocaleString('de-DE'));
+                    $('#person-count').text(personCount.toLocaleString('de-DE'));
+                    $('#firma-count').text(firmaCount.toLocaleString('de-DE'));
+                    $('#orte-count').text(orte.size.toLocaleString('de-DE'));
+
+                    // Prepare table data
+                    const tableData = data.map(row => [
+                        row['Kfz_Kennzeichen'] || '',
+                        row['Haltertyp'] || '',
+                        row['Familienname'] || '',
+                        row['Vorname'] || '',
+                        row['Geschlecht'] || '',
+                        combineTitles(row),
+                        row['Beruf_Stand'] || '',
+                        row['Wohnort'] || '',
+                        row['Kreis_Stadt'] || '',
+                        row['Adresse'] || '',
+                        row['Firma'] || '-',
+                        row['Fzg_Typ'] || '',
+                        row['Seite'] || ''
+                    ]);
+
+                    // Hide loading, show table and filters
+                    $('#loading').hide();
+                    $('#dataTable').show();
+                    $('#search-filters').show();
+
+                    // Initialize DataTable
+                    const table = $('#dataTable').DataTable({
+                        data: tableData,
+                        language: {
+                            search: "Suche:",
+                            lengthMenu: "_MENU_ Einträge anzeigen",
+                            info: "Zeige _START_ bis _END_ von _TOTAL_ Einträgen",
+                            infoEmpty: "Keine Einträge vorhanden",
+                            infoFiltered: "(gefiltert aus _MAX_ Einträgen)",
+                            paginate: {
+                                first: "Erste",
+                                last: "Letzte",
+                                next: "Nächste",
+                                previous: "Vorherige"
+                            },
+                            zeroRecords: "Keine passenden Einträge gefunden"
+                        },
+                        pageLength: 25,
+                        lengthMenu: [[10, 25, 50, 100, -1], [10, 25, 50, 100, "Alle"]],
+                        dom: 'Bfrtip',
+                        buttons: [
+                            {
+                                extend: 'csvHtml5',
+                                text: 'CSV Export',
+                                filename: 'automobil_adressbuch_1909',
+                                title: null
+                            },
+                            {
+                                extend: 'excelHtml5',
+                                text: 'Excel Export',
+                                filename: 'automobil_adressbuch_1909',
+                                title: null
+                            }
+                        ],
+                        columnDefs: [
+                            {
+                                targets: 1,
+                                render: function(data) {
+                                    return formatHaltertyp(data);
+                                }
+                            },
+                            {
+                                targets: 4,
+                                render: function(data) {
+                                    return formatGeschlecht(data);
+                                }
+                            }
+                        ],
+                        order: [[0, 'asc']]
+                    });
+
+                    // Column-specific search
+                    // Column indices: 0=Kennzeichen, 1=Haltertyp, 2=Name, 3=Vorname, 4=Geschlecht, 5=Titel, 6=Beruf, 7=Wohnort
+                    $('#filter-name').on('keyup', function() {
+                        table.column(2).search(this.value).draw();
+                    });
+
+                    $('#filter-vorname').on('keyup', function() {
+                        table.column(3).search(this.value).draw();
+                    });
+
+                    $('#filter-ort').on('keyup', function() {
+                        table.column(7).search(this.value).draw();
+                    });
+
+                    $('#filter-beruf').on('keyup', function() {
+                        table.column(6).search(this.value).draw();
+                    });
+
+                    $('#clear-filters').on('click', function() {
+                        $('#filter-name').val('');
+                        $('#filter-vorname').val('');
+                        $('#filter-ort').val('');
+                        $('#filter-beruf').val('');
+                        table.columns().search('').draw();
+                    });
+                })
+                .catch(error => {
+                    $('#loading').html('Fehler beim Laden der Daten: ' + error.message);
+                    console.error('Error loading data:', error);
+                });
+        });
+    </script>
+</body>
+</html>

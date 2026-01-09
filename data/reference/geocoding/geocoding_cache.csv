@@ -1,0 +1,102 @@
+search_term	lat	lon	modern_name	wikidata_id	country	source	country_code_used	timestamp
+Berlin	52.516666666	13.383333333	Berlin	Q64		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:32.371818
+München	48.1375	11.575	München	Q1726		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:37.254901
+Hamburg	53.55	10.0	Hamburg	Q1055		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:38.776160
+Leipzig	51.3406321	12.3747329	Leipzig	Q2079		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:40.078991
+Köln	50.942222222	6.957777777	Köln	Q365		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:41.338664
+Dresden	51.0493286	13.7381437	Dresden	Q1731		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:44.389203
+Nürnberg	49.453888888	11.0775	Nürnberg	Q2090		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:46.481318
+Stuttgart	48.7775	9.18	Stuttgart	Q1022		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:48.543285
+Frankfurt am Main	50.110555555	8.682222222	Frankfurt am Main	Q1794		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:49.850963
+Düsseldorf	51.225555555	6.776666666	Düsseldorf	Q1718		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:51.023992
+						not_found	de,pl,fr,cz,at,ch	2026-01-08T09:07:51.026250
+Hannover	52.374444444	9.738611111	Hannover	Q1715		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:51.922443
+Breslau	51.11	17.0325	Wrocław	Q1799	PL	korrekturtabelle	pl	2026-01-08T09:07:52.514187
+Chemnitz	50.833333333	12.916666666	Chemnitz	Q2795		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:53.740425
+Straßburg	48.584614	7.7507127	Strasbourg		France	korrekturtabelle	fr	2026-01-08T09:07:55.608159
+Mannheim	49.487777777	8.466111111	Mannheim	Q2119		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:07:57.626916
+Mülhausen	47.748611111	7.339166666	Mulhouse	Q79815	FR	korrekturtabelle	fr	2026-01-08T09:07:58.231666
+Braunschweig	52.269166666	10.521111111	Braunschweig	Q2773		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:00.053004
+Aachen	50.776207	6.083788	Aachen	Q1017		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:01.551831
+Bremen	53.133333333	8.733333333	Freie Hansestadt Bremen	Q1209		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:03.649170
+Magdeburg	52.1315889	11.6399609	Magdeburg	Q1733		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:09.081086
+Schöneberg	52.483055555	13.349722222	Berlin-Schöneberg	Q313189	DE	korrekturtabelle	de	2026-01-08T09:08:10.648020
+Karlsruhe	49.016666666	8.4	Karlsruhe	Q1040		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:12.681501
+Wiesbaden	50.0825	8.24	Wiesbaden	Q1721		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:13.910927
+Wilmersdorf	52.483333333	13.316666666	Berlin-Wilmersdorf	Q693628	DE	korrekturtabelle	de	2026-01-08T09:08:14.857281
+Dortmund	51.513888888	7.465277777	Dortmund	Q1295		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:16.423322
+Plauen	50.495	12.138333333	Plauen	Q3952		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:17.482910
+Frankfurt	50.110555555	8.682222222	Frankfurt am Main	Q1794		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:19.109944
+Darmstadt	49.866666666	8.65	Darmstadt	Q2973		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:20.896827
+Colmar	52.990091666	16.912186111	Chodzież	Q51434		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:21.803366
+Essen	51.450833333	7.013055555	Essen	Q2066		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:22.781561
+Metz	49.119722222	6.176944444	Metz	Q22690	FR	korrekturtabelle	fr	2026-01-08T09:08:24.328311
+Königsberg	54.716666666	20.5	Kaliningrad	Q1829	RU	korrekturtabelle	ru	2026-01-08T09:08:24.927348
+Basel	47.560555555	7.590555555	Basel	Q78		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:25.830940
+Zwickau	50.718888888	12.496111111	Zwickau	Q3778		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:26.901845
+Zittau	50.896111111	14.807222222	Zittau	Q157200		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:27.786951
+Augsburg	48.368888888	10.897777777	Augsburg	Q2749		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:28.750911
+Münster	51.9625	7.625555555	Münster	Q2742		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:30.149063
+Duisburg	51.432222222	6.761111111	Duisburg	Q2100		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:31.773601
+Pforzheim	48.8908846	8.7029532	Pforzheim	Q3046		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:32.676212
+Krefeld	51.333333333	6.566666666	Krefeld	Q2805		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:33.719137
+Kiel	54.323333333	10.139444444	Kiel	Q1707		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:34.817199
+Bochum	51.483333333	7.216666666	Bochum	Q2103		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:36.428317
+Spandau	52.5367	13.2044	Berlin-Spandau	Q569827	DE	korrekturtabelle	de	2026-01-08T09:08:37.749354
+Charlottenburg	52.516666666	13.3	Berlin-Charlottenburg	Q162049	DE	korrekturtabelle	de	2026-01-08T09:08:38.639387
+Stettin	53.424722222	14.555277777	Szczecin	Q393	PL	korrekturtabelle	pl	2026-01-08T09:08:40.383751
+Altona	53.55	9.9333	Altona	Q1630		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:41.351769
+Freiburg	47.995	7.85	Freiburg im Breisgau	Q2833		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:43.157322
+Elberfeld	51.257222	7.149167	Elberfeld	Q702259		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:44.040795
+Eisenach	50.974722222	10.324444444	Eisenach	Q7070		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:44.934579
+Posen	52.408333333	16.933611111	Poznań	Q268	PL	korrekturtabelle	pl	2026-01-08T09:08:46.679259
+Görlitz	51.152777777	14.987222222	Görlitz	Q4077	DE	korrekturtabelle	de	2026-01-08T09:08:47.609840
+Heilbronn	49.140428	9.217953	Heilbronn	Q715		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:48.845823
+Brandenburg	52.414138888	12.554083333	Brandenburg an der Havel	Q3931		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:51.420699
+Kassel	51.315777777	9.497916666	Kassel	Q2865		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:52.349409
+Mainz	49.999444444	8.273611111	Mainz	Q1720		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:53.960124
+Offenbach	50.1	8.766666666	Offenbach am Main	Q3042		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:54.937912
+Bonn	50.735277777	7.102222222	Bonn	Q586		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:55.902532
+Bielefeld	52.016666666	8.533333333	Bielefeld	Q2112		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:08:57.653531
+Grunewald	52.483333333	13.266666666	Grunewald	Q2874431		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:00.433059
+Bautzen	51.181388888	14.423888888	Bautzen	Q14835		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:02.127967
+Fürth	49.478333333	10.990277777	Fürth	Q3075		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:03.487629
+Düren	50.8031684	6.4820806	Düren	Q1884		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:04.489583
+Heidelberg	49.412222222	8.71	Heidelberg	Q2966		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:05.508184
+Hagen	51.359444444	7.475	Hagen	Q2871		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:07.648769
+Osnabrück	52.278888888	8.043055555	Osnabrück	Q2916		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:08.587784
+Gera	50.87818	12.08242	Gera	Q3750		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:10.249401
+Nancy	48.692777777	6.183611111	Nancy	Q40898		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:11.142506
+Würzburg	49.794444444	9.929444444	Würzburg	Q2999		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:12.077804
+Danzig	54.3482907	18.6540233	Gdańsk	Q1792	PL	korrekturtabelle	pl	2026-01-08T09:09:12.988278
+Mittweida	50.985555555	12.981111111	Mittweida	Q71170		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:14.810841
+Saarbrücken	49.233333333	7.0	Saarbrücken	Q1724		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:15.914652
+Bamberg	49.891666666	10.891666666	Bamberg	Q3936		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:17.053109
+Lübeck	53.869722222	10.686388888	Lübeck	Q2843		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:18.917469
+Löbau	51.094444444	14.666666666	Löbau	Q156768		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:20.152155
+Ravensburg	47.783055555	9.611388888	Ravensburg	Q6832		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:21.157040
+Gelsenkirchen	51.510277777	7.094166666	Gelsenkirchen	Q2765		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:22.060599
+Liegnitz	51.21006	16.1619	Legnica	Q106274	PL	korrekturtabelle	pl	2026-01-08T09:09:22.996738
+Dessau	51.834166666	12.246111111	Dessau	Q487070		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:24.809488
+Regensburg	49.016666666	12.083333333	Regensburg	Q2978		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:26.226397
+Elbing	54.152222222	19.408888888	Elbląg	Q104712	PL	korrekturtabelle	pl	2026-01-08T09:09:27.318369
+Gießen	50.583333333	8.666666666	Gießen	Q3874		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:28.562949
+Weimar	50.981111111	11.329444444	Weimar	Q3955		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:30.424780
+Cannstatt, Stuttgart	48.8048828	9.2146797	Cannstatt, Stuttgart		Deutschland	nominatim	de,pl,fr,cz,at,ch	2026-01-08T09:09:32.307784
+Kempten	47.72707	10.31245	Kempten (Allgäu)	Q130542858		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:34.097664
+Barmen	51.266666666	7.2	Barmen	Q153974		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:35.002706
+Groß Lichterfelde	52.4433134	13.2947223	Groß Lichterfelde		Deutschland	nominatim	de,pl,fr,cz,at,ch	2026-01-08T09:09:37.236607
+Neumünster	54.071388888	9.99	Neumünster	Q3879		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:38.564860
+Ulm	48.39841	9.99155	Ulm	Q3012		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:39.652705
+Kaiserslautern	49.444722222	7.768888888	Kaiserslautern	Q3758		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:40.532083
+Koblenz	50.359722222	7.597777777	Koblenz	Q3104		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:41.541210
+Reichenbach	50.728055555	16.651111111	Dzierżoniów	Q778251		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:43.141084
+Freiberg	50.911944444	13.342777777	Freiberg	Q14819		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:45.094186
+Wittenberg	51.8671	12.6484	Lutherstadt Wittenberg	Q6837		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:47.110349
+Wilhelmshaven	53.528611111	8.105555555	Wilhelmshaven	Q3857		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:48.043067
+Gotha	50.948888888	10.718333333	Gotha	Q6986		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:49.168673
+Apolda	51.024722222	11.513888888	Apolda	Q490689		wikidata	de,pl,fr,cz,at,ch	2026-01-08T09:09:50.282103
+Gohlis, Leipzig	51.36706	12.3766732	Gohlis, Leipzig		Deutschland	nominatim	de,pl,fr,cz,at,ch	2026-01-08T09:09:52.149194
+Bromberg	53.116666666	18.0	Bydgoszcz	Q41252	PL	korrekturtabelle	pl	2026-01-08T09:09:53.656180
+Oberschönweide							de,pl,fr,cz,at,ch	2026-01-08T09:09:55.576527
+						not_found	de,pl,fr,cz,at,ch	2026-01-08T11:39:23.540894

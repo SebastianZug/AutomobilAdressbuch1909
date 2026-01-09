@@ -1,0 +1,25 @@
+titel	kategorie	normalisiert
+Herzog	Hoher Adel	Herzog
+Herzogin	Hoher Adel	Herzogin
+Großherzog	Hoher Adel	Großherzog
+Großherzogin	Hoher Adel	Großherzogin
+Erzherzog	Hoher Adel	Erzherzog
+Fürst	Hoher Adel	Fürst
+Fürstin	Hoher Adel	Fürstin
+Prinz	Hoher Adel	Prinz
+Prinzessin	Hoher Adel	Prinzessin
+Reichsgraf	Graf	Reichsgraf
+Landgraf	Graf	Landgraf
+Burggraf	Graf	Burggraf
+Markgraf	Graf	Markgraf
+Graf	Graf	Graf
+Gräfin	Graf	Gräfin
+Freiherr	Freiherr	Freiherr
+Freifrau	Freiherr	Freifrau
+Frhr.	Freiherr	Freiherr
+Baron	Baron	Baron
+Baronin	Baron	Baronin
+Baronesse	Baron	Baronesse
+Ritter	Ritter	Ritter
+Edler	Edler	Edler
+Edle	Edler	Edle
