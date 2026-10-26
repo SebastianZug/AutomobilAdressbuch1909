@@ -2,7 +2,11 @@
 """
 Automobile1909 - Pipeline Runner
 
-Führt alle Preprocessing-Notebooks in der korrekten Reihenfolge aus.
+Führt alle Preprocessing-Schritte in der korrekten Reihenfolge aus.
+
+Schritte mit "function" rufen ein Modul aus src/ direkt auf; das Notebook
+dazu erklärt nur und wird nicht ausgeführt. Schritte ohne "function" sind
+noch nicht umgebaut und laufen weiterhin als Notebook (papermill).
 
 Verwendung:
     python run_pipeline.py              # Führt alle Schritte aus
@@ -13,6 +17,7 @@ Verwendung:
 """
 
 import argparse
+import importlib
 import subprocess
 import sys
 from pathlib import Path
@@ -21,6 +26,8 @@ from datetime import datetime
 # Projektroot ermitteln
 PROJECT_ROOT = Path(__file__).parent.resolve()
 NOTEBOOKS_DIR = PROJECT_ROOT / "notebooks"
+SRC_DIR = PROJECT_ROOT / "src"
+sys.path.insert(0, str(SRC_DIR))
 
 # Pipeline-Definition (Reihenfolge ist wichtig!)
 PIPELINE_STEPS = [
@@ -75,8 +82,9 @@ PIPELINE_STEPS = [
     },
     {
         "step": 9,
+        "function": "orte.run",
         "notebook": "A_PreprocessData/A08_preprocess_Orte.ipynb",
-        "description": "Ortsnamen bereinigen und zuordnen",
+        "description": "Ortsnamen bereinigen und im Gebiet des Kennzeichens zuordnen",
         "output": "AAB_orte_preprocessed.csv"
     },
     {
@@ -121,10 +129,15 @@ def print_header(text: str):
     print("=" * width)
 
 
+def step_label(step: dict) -> str:
+    """Funktion (src/) oder Notebook, das der Schritt ausführt."""
+    return f"src/{step['function']}()" if "function" in step else step["notebook"]
+
+
 def print_step(step: dict, status: str = ""):
     """Gibt einen Pipeline-Schritt formatiert aus."""
     status_str = f" [{status}]" if status else ""
-    print(f"  {step['step']:2}. {step['notebook']}{status_str}")
+    print(f"  {step['step']:2}. {step_label(step)}{status_str}")
     print(f"      → {step['description']}")
 
 
@@ -135,6 +148,26 @@ def list_steps():
         print_step(step)
         print(f"      Output: {step['output']}")
     print()
+
+
+def run_function(spec: str) -> bool:
+    """
+    Führt eine Pipeline-Funktion aus src/ aus, z.B. "orte.run".
+
+    Returns:
+        True bei Erfolg, False bei Fehler
+    """
+    from config_loader import load_config
+
+    module_name, func_name = spec.rsplit(".", 1)
+    try:
+        func = getattr(importlib.import_module(module_name), func_name)
+        print()
+        func(load_config(PROJECT_ROOT / "config.yaml"))
+        return True
+    except Exception as e:  # Fehler melden, Pipeline bricht danach ab
+        print(f"    FEHLER: {type(e).__name__}: {e}")
+        return False
 
 
 def run_notebook(notebook_path: Path, timeout: int = 600) -> bool:
@@ -233,20 +266,24 @@ def run_pipeline(from_step: int = 1, to_step: int = None, only_step: int = None,
     # Ausführung
     results = []
     for step in steps_to_run:
-        print(f"\n  [{step['step']}/{len(PIPELINE_STEPS)}] {step['notebook']}")
+        print(f"\n  [{step['step']}/{len(PIPELINE_STEPS)}] {step_label(step)}")
         print(f"      {step['description']}")
 
-        notebook_path = NOTEBOOKS_DIR / step["notebook"]
+        if "function" in step:
+            print("      Ausführung läuft...", end="", flush=True)
+            start_time = datetime.now()
+            success = run_function(step["function"])
+        else:
+            notebook_path = NOTEBOOKS_DIR / step["notebook"]
 
-        if not notebook_path.exists():
-            print(f"    WARNUNG: Notebook nicht gefunden: {notebook_path}")
-            results.append((step, False, "Nicht gefunden"))
-            continue
+            if not notebook_path.exists():
+                print(f"    WARNUNG: Notebook nicht gefunden: {notebook_path}")
+                results.append((step, False, "Nicht gefunden"))
+                continue
 
-        print("      Ausführung läuft...", end="", flush=True)
-        start_time = datetime.now()
-
-        success = run_notebook(notebook_path)
+            print("      Ausführung läuft...", end="", flush=True)
+            start_time = datetime.now()
+            success = run_notebook(notebook_path)
 
         duration = (datetime.now() - start_time).total_seconds()
 

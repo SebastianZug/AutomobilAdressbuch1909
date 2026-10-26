@@ -1,0 +1,72 @@
+kennzeichen	bezeichnung_buch	gv_staatsform	gv_land	gv_provinz	gv_bezirk	gv_kreise	gv_kreisart	seite_von	seite_bis	anmerkung
+A	Anhalt	Herzogtum	Anhalt					1	6	
+B	Braunschweig	Herzogtum	Braunschweig					7	18	
+C G	Sachsen-Koburg und Gotha	Herzogtum	Sachsen-Coburg-Gotha					19	23	
+H B	Bremen	Freie Hansestadt	Bremen					24	30	
+H H	Hamburg	Freie und Hansestadt	Hamburg					31	51	
+H L	Lübeck	Freie und Hansestadt	Lübeck					52	53	
+L	Lippe	Fürstentum	Lippe					54	55	
+M I	Mecklenburg-Schwerin	Großherzogtum	Mecklenburg-Schwerin					56	65	
+M II	Mecklenburg-Strelitz	Großherzogtum	Mecklenburg-Strelitz					66	67	
+O I	Herzogtum Oldenburg	Großherzogtum	Oldenburg		Oldenburg			68	75	
+O II	Fürstentum Lübeck	Großherzogtum	Oldenburg		Lübeck			75	76	oldenburgischer Landesteil, nicht die Hansestadt
+O III	Fürstentum Birkenfeld	Großherzogtum	Oldenburg		Birkenfeld			76	76	
+R A	Reuß ältere Linie	Fürstentum	Reuß älterer Linie					77	77	
+R J	Reuß jüngere Linie	Fürstentum	Reuß jüngerer Linie					78	80	
+S	Sachsen-Weimar	Großherzogtum	Sachsen					81	90	im GV als Großherzogtum Sachsen geführt
+S A	Sachsen-Altenburg	Herzogtum	Sachsen-Altenburg					91	94	
+S L	Schaumburg-Lippe	Fürstentum	Schaumburg-Lippe					95	95	
+S M	Sachsen-Meiningen	Herzogtum	Sachsen-Meiningen					96	99	
+S R	Schwarzburg-Rudolstadt	Fürstentum	Schwarzburg-Rudolstadt					100	101	PDF-Lesezeichen schreibt fälschlich SB
+S S	Schwarzburg-Sondershausen	Fürstentum	Schwarzburg-Sondershausen					102	103	
+W	Waldeck	Fürstentum	Waldeck und Pyrmont					104	105	
+I	Kgr. Sachsen, Reg.-Bezirk Bautzen	Königreich	Sachsen		Bautzen			106	125	nicht verwechseln mit I A–I Z (Preußen)
+II	Kgr. Sachsen, Reg.-Bezirk Dresden	Königreich	Sachsen		Dresden			126	163	nicht verwechseln mit II A–II Z (Bayern)
+III	Kgr. Sachsen, Reg.-Bezirk Leipzig	Königreich	Sachsen		Leipzig			163	198	nicht verwechseln mit III A–III Z (Württemberg)
+IV	Kgr. Sachsen, Reg.-Bezirk Chemnitz	Königreich	Sachsen		Chemnitz			198	216	nicht verwechseln mit IV B (Baden)
+V	Kgr. Sachsen, Reg.-Bezirk Zwickau	Königreich	Sachsen		Zwickau			216	232	nicht verwechseln mit V O/R/S (Hessen)
+I A	Landespolizeibezirk Berlin	Königreich	Preußen	Brandenburg				233	315	Berlin und Vororte; im GV Provinz Brandenburg
+I C	Provinz Ostpreußen	Königreich	Preußen	Ostpreußen				316	328	
+I D	Provinz Westpreußen	Königreich	Preußen	Westpreußen				329	342	
+I E	Provinz Brandenburg	Königreich	Preußen	Brandenburg				343	404	ohne Landespolizeibezirk Berlin
+I H	Provinz Pommern	Königreich	Preußen	Pommern				405	419	
+I K	Provinz Schlesien	Königreich	Preußen	Schlesien				420	476	
+I L	Hohenzollernsche Lande	Königreich	Preußen	Hohenzollern				477	478	
+I M	Provinz Sachsen	Königreich	Preußen	Sachsen				479	524	preußische Provinz, nicht das Königreich Sachsen
+I P	Provinz Schleswig-Holstein	Königreich	Preußen	Schleswig-Holstein				525	560	
+I S	Provinz Hannover	Königreich	Preußen	Hannover				561	615	
+I T	Provinz Hessen-Nassau	Königreich	Preußen	Hessen-Nassau				616	658	
+I X	Provinz Westfalen	Königreich	Preußen	Westfalen				659	705	
+I Y	Provinz Posen	Königreich	Preußen	Posen				706	723	
+I Z	Rheinprovinz	Königreich	Preußen	Rheinprovinz				724	850	
+II A	Stadtbezirk München	Königreich	Bayern		Oberbayern	München	Unmittelbare Stadt	851	886	
+Droschke	Stadtbezirk München, Droschken	Königreich	Bayern		Oberbayern	München	Unmittelbare Stadt	886	890	kein eigenes Kennzeichen, Unterabschnitt von II A
+II B	Reg.-Bezirk Oberbayern	Königreich	Bayern		Oberbayern			891	912	ohne Stadt München
+II C	Reg.-Bezirk Niederbayern	Königreich	Bayern		Niederbayern			913	923	
+II D	Reg.-Bezirk Pfalz	Königreich	Bayern		Pfalz			924	937	
+II E	Reg.-Bezirk Oberpfalz	Königreich	Bayern		Oberpfalz			938	943	
+II H	Reg.-Bezirk Oberfranken	Königreich	Bayern		Oberfranken			944	953	
+II N	Stadtbezirk Nürnberg	Königreich	Bayern		Mittelfranken	Nürnberg	Unmittelbare Stadt	954	965	
+II S	Reg.-Bezirk Mittelfranken	Königreich	Bayern		Mittelfranken			966	974	ohne Stadt Nürnberg
+II U	Reg.-Bezirk Unterfranken	Königreich	Bayern		Unterfranken			975	982	
+II Z	Reg.-Bezirk Schwaben und Neuburg	Königreich	Bayern		Schwaben			983	999	
+III A	Stuttgart Stadt	Königreich	Württemberg			Stuttgart	Stadt	1000	1013	
+III C	Oberämter Backnang bis Eßlingen	Königreich	Württemberg			Backnang|Besigheim|Böblingen|Brackenheim|Cannstatt|Eßlingen	Oberamt	1013	1016	
+III D	Oberämter Heilbronn bis Maulbronn	Königreich	Württemberg			Heilbronn|Leonberg|Ludwigsburg|Marbach|Maulbronn	Oberamt	1016	1021	
+III E	Oberämter Neckarsulm bis Weinsberg	Königreich	Württemberg			Neckarsulm|Stuttgart|Vaihingen|Waiblingen|Weinsberg	Oberamt	1021	1024	Stuttgart = Amtsoberamt (AOA.) Stuttgart
+III H	Oberämter Balingen bis Nagold	Königreich	Württemberg			Balingen|Calw|Freudenstadt|Herrenberg|Horb|Nagold	Oberamt	1024	1027	
+III K	Oberämter Neuenbürg bis Rottenburg	Königreich	Württemberg			Neuenbürg|Nürtingen|Oberndorf|Reutlingen|Rottenburg	Oberamt	1027	1030	
+III M	Oberämter Rottweil bis Urach	Königreich	Württemberg			Rottweil|Spaichingen|Sulz|Tübingen|Tuttlingen|Urach	Oberamt	1031	1034	
+III P	Oberämter Aalen bis Gerabronn	Königreich	Württemberg			Aalen|Crailsheim|Ellwangen|Gaildorf|Gerabronn	Oberamt	1034	1036	
+III S	Oberämter Gmünd bis Künzelsau	Königreich	Württemberg			Gmünd|Hall|Heidenheim|Künzelsau	Oberamt	1036	1039	
+III T	Oberämter Mergentheim bis Welzheim	Königreich	Württemberg			Mergentheim|Neresheim|Öhringen|Schorndorf|Welzheim	Oberamt	1039	1041	
+III X	Oberämter Biberach bis Kirchheim	Königreich	Württemberg			Biberach|Blaubeuren|Ehingen|Geislingen|Göppingen|Kirchheim	Oberamt	1041	1044	
+III Y	Oberämter Laupheim bis Riedlingen	Königreich	Württemberg			Laupheim|Leutkirch|Münsingen|Ravensburg|Riedlingen	Oberamt	1044	1048	
+III Z	Oberämter Saulgau bis Wangen	Königreich	Württemberg			Saulgau|Tettnang|Ulm|Waldsee|Wangen	Oberamt	1048	1057	
+IV B	Baden	Großherzogtum	Baden					1058	1106	Unterabschnitte nach badischen Bezirksämtern (Spalte Kreis/Stadt)
+V O	Provinz Oberhessen	Großherzogtum	Hessen		Oberhessen			1107	1111	
+V R	Provinz Rheinhessen	Großherzogtum	Hessen		Rheinhessen			1112	1117	
+V S	Provinz Starkenburg	Großherzogtum	Hessen		Starkenburg			1118	1131	
+VI A	Bezirk Unter-Elsaß	Reichsland	Elsaß-Lothringen		Unterelsaß			1132	1154	
+VI B	Bezirk Ober-Elsaß	Reichsland	Elsaß-Lothringen		Oberelsaß			1155	1185	
+VI C	Bezirk Lothringen	Reichsland	Elsaß-Lothringen		Lothringen			1186	1210	

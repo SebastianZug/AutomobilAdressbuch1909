@@ -91,12 +91,17 @@ Automobile1909/
 ├── src/                            # Python-Module
 │   ├── __init__.py
 │   ├── config_loader.py            # Config-Loader für Notebooks
+│   ├── orte.py                     # Pipeline-Schritt Orte (erklärt in A08)
 │   └── orte_sequencer.py           # Ortsnamen-Ähnlichkeitsanalyse (optional)
+├── tests/                          # pytest, z.B. tests/test_orte.py
 ├── data/
 │   ├── raw/                        # Rohdaten (unveränderlich)
+│   │   ├── 1417-7835.pdf           # Scan des Originalbuchs (Digitale Bibliothek Braunschweig)
 │   │   ├── AutomobilAdressBuch1909.csv
 │   │   ├── Einwohner1905.csv
 │   │   └── Gemeindeverzeichnis1910 mit EW.xlsx
+│   ├── reference/
+│   │   └── kennzeichen/kennzeichen_1909.csv  # Kennzeichen -> Staat/Provinz/Bezirk, Seitenbereiche
 │   ├── processed/                  # Zwischen-Ergebnisse
 │   │   ├── AAB_cleaned.csv
 │   │   ├── AAB_haltertyp_preprocessed.csv

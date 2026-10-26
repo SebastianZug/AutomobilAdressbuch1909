@@ -14,6 +14,7 @@ paths:
   reference:
     base: "data/reference"
     geocoding_cache: "data/reference/geocoding/geocoding_cache.csv"
+    kennzeichen_gebiete: "data/reference/kennzeichen/kennzeichen_1909.csv"
 
   # Prozessdaten (Zwischen-Ergebnisse)
   processed:
