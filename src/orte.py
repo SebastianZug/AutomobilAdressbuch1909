@@ -12,6 +12,7 @@ Ablauf (siehe run):
 Das erklärende Notebook ist notebooks/A_PreprocessData/A08_preprocess_Orte.ipynb.
 """
 
+import difflib
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -377,39 +378,112 @@ def _kreis_kontext(entries: list, kreis_norm: str) -> tuple:
     return None, None
 
 
-# Zusatz im Adressbuch: "Winsen a. L", "Stolp i. Pomm", "Neustadt a. Hdt", "Landsberg a/W"
-AAB_ZUSATZ = re.compile(r'^(.+?)\s+(a\.|i\.|a/)\s*([A-ZÄÖÜ][a-zäöü]*)\.?$')
+# Zusätze im Adressbuch, die vor der Suche abgetrennt werden. Reihenfolge = Priorität.
+#   "Elze, Kreis Gronau", "Bunde, Kr. Weener"  -> Kreisangabe
+#   "Limmer bei Hannover"                       -> Nachbarort
+#   "Winsen a. L", "Werne a. d. L", "Rothenburg o. Tbr", "Stolp i. Pomm"
+#   "Seelze (Hann.)", "Roßlau, Anh", "Friedeberg Nm", "Recklinghausen Süd"
+#   "Berlin C. 2.", "Zabrze N"                  -> Postbezirk, Ortsteilkürzel
+#   "Danzig/Langfuhr"                           -> Gemeinde/Ortsteil
+AAB_ZUSAETZE = [
+    ('kreis', re.compile(r'^(.+?),?\s+(?:Kreis|Kr\.)\s+(.+)$')),
+    ('bei', re.compile(r'^(.+?)\s+(?:bei|b\.)\s+(.+)$')),
+    ('praep', re.compile(r'^(.+?)\s+(a\.\s*d\.|a\.|i\.|a/|o\.|u\.)\s*(\S.*)$')),
+    ('klammer', re.compile(r'^(.+?)\s*\((.+)\)$')),
+    ('komma', re.compile(r'^(.+?),\s*(.+)$')),
+    ('kuerzel', re.compile(r'^(.+?)\s+(Nm|N\.-L|O\.-L|Süd|Nord|Ost|West)\.?$')),
+    ('postbezirk', re.compile(r'^(.+?)\s+([A-ZÄÖÜ]{1,2}\.?(?:\s*\d+\.?)?)$')),
+    ('schraegstrich', re.compile(r'^(.+?)/(.+)$')),
+]
 # Präposition im Adressbuch -> passende Präpositionen im Gemeindeverzeichnis
-PRAEPOSITIONEN = {'a.': r'(?:an der|am|an)', 'a/': r'(?:an der|am|an)', 'i.': r'(?:in der|in|im)'}
+PRAEPOSITIONEN = {
+    'a.': r'(?:an der|am|an)', 'a/': r'(?:an der|am|an)', 'a.d.': r'(?:an der)',
+    'i.': r'(?:in der|in|im)', 'o.': r'(?:ob der|ober)', 'u.': r'(?:unter)',
+}
+
+# Vorsilben-Abkürzungen im Adressbuch -> Schreibweisen im Gemeindeverzeichnis
+VORSILBEN = [
+    (r'^Dt\.?[- ]*', ['Deutsch ', 'Deutsch-']),
+    (r'^Pr\.?[- ]*', ['Preußisch ', 'Preußisch-']),
+    (r'^St\.\s*', ['Sankt ', 'Saint ', 'Saint-']),
+    (r'^Gr\.[- ]*', ['Groß ', 'Groß-']),
+    (r'^Kl\.[- ]*', ['Klein ', 'Klein-']),
+    (r'^B\.-', ['Bergisch ']),
+    (r'^M\.-', ['München-']),
+    (r'^Hann\.-', ['']),
+    (r'^Bad[- ]', ['Bad ', '']),
+]
 
 
-def aab_zusatz(ort: str) -> tuple:
-    """('Winsen a. L') -> ('Winsen', 'a.', 'L'); ohne Zusatz (None, None, None)."""
-    m = AAB_ZUSATZ.match(ort)
-    return (m.group(1).strip(), m.group(2), m.group(3)) if m else (None, None, None)
+def zusatz_trennen(ort: str) -> tuple:
+    """
+    Trennt einen Zusatz vom Ortsnamen.
+
+    Returns:
+        tuple: (basis, art, praeposition, zusatz) oder (None, None, None, None)
+        'Winsen a. L' -> ('Winsen', 'praep', 'a.', 'L')
+    """
+    for art, muster in AAB_ZUSAETZE:
+        m = muster.match(ort)
+        if m:
+            if art == 'praep':
+                praep = re.sub(r'\s+', '', m.group(2))
+                return m.group(1).strip(), art, praep, m.group(3).strip()
+            return m.group(1).strip(), art, None, m.group(2).strip()
+    return None, None, None, None
+
+
+# Typische Lesefehler der Texterkennung (OCR): falsch -> richtig
+OCR_FEHLER = [
+    (r'^l(?=[a-zäöü])', 'I'),          # 'llmenau' -> 'Ilmenau', 'lngolstadt' -> 'Ingolstadt'
+    (r'(?<=[a-zäöü])I(?=[a-zäöü]|$)', 'l'),  # 'CelIe' -> 'Celle'
+    (r'(?<= )ll', 'Il'),                # 'Grube llse' -> 'Grube Ilse'
+    (r'ii', 'ü'),                       # 'Königsbriick' -> 'Königsbrück'
+    (r'cl(?=$|[^a-zäöü])', 'd'),        # 'Grunewalcl' -> 'Grunewald'
+    (r'rn', 'm'),                       # 'Harnborn' -> 'Hamborn'
+    (r'm$', 'rn'),                      # 'Geldem' -> 'Geldern'
+    (r'thai$', 'thal'),                 # 'Hoffnungsthai' -> 'Hoffnungsthal'
+    (r'ei(?=s?heim|sdorf)', 'el'),      # 'Reicheisdorf' -> 'Reichelsdorf'
+]
+
+
+def ocr_korrekturen(name: str) -> list:
+    """Varianten mit je einer korrigierten OCR-Verwechslung."""
+    return [v for muster, ersatz in OCR_FEHLER
+            if (v := re.sub(muster, ersatz, name, count=1)) != name]
+
+
+def schreibweisen(name: str) -> list:
+    """
+    Andere Schreibweisen eines Namens (ohne den Namen selbst):
+    Vorsilben ('Dt. Eylau' -> 'Deutsch Eylau'), C/K, Oe/Ö, Ue/Ü, Ae/Ä am Wortanfang,
+    Bindestrich/Leerzeichen ('Königs-Wusterhausen' -> 'Königs Wusterhausen', 'Neu-Ruppin' -> 'Neuruppin'),
+    OCR-Fehler ('llmenau' -> 'Ilmenau').
+    """
+    ergebnis = [name] + ocr_korrekturen(name)
+    for muster, ersatz in VORSILBEN:
+        if re.match(muster, name):
+            ergebnis += [re.sub(muster, e, name, count=1).strip() for e in ersatz]
+    for n in list(ergebnis):
+        tausch = [('K', 'C'), ('C', 'K'), ('Oe', 'Ö'), ('Ö', 'Oe'), ('Ue', 'Ü'), ('Ü', 'Ue'), ('Ae', 'Ä'), ('Ä', 'Ae')]
+        ergebnis += [neu + n[len(alt):] for alt, neu in tausch if n.startswith(alt)]
+    for n in list(ergebnis):
+        if '-' in n:
+            ergebnis += [n.replace('-', ' '), re.sub(r'-(\w)', lambda m: m.group(1).lower(), n)]
+        elif ' ' in n:
+            ergebnis.append(n.replace(' ', '-'))
+    return [v for v in dict.fromkeys(ergebnis) if v and v != name]
 
 
 def namensvarianten(ort: str) -> list:
     """
-    Alternative Schreibweisen, die nur probiert werden, wenn der Name im Gebiet fehlt:
-    C/K am Wortanfang ('Köthen' -> 'Cöthen'), Oe/Ö ('Oederan' -> 'Öderan'),
-    Bindestrich nach Neu/Alt/Groß/Klein ('Neu-Ruppin' -> 'Neuruppin', 'Neu Ruppin')
-    und Name ohne Zusatz ('Winsen a. L' -> 'Winsen').
+    Kandidaten für die Suche, wenn der Name im Gebiet fehlt - in dieser Reihenfolge:
+    andere Schreibweisen, Name ohne Zusatz, dessen Schreibweisen.
     """
-    varianten = []
-    if ort[:1] == 'K':
-        varianten.append('C' + ort[1:])
-    if ort[:1] == 'C':
-        varianten.append('K' + ort[1:])
-    for alt, neu in [('Oe', 'Ö'), ('Ue', 'Ü'), ('Ae', 'Ä')]:
-        if ort.startswith(alt):
-            varianten.append(neu + ort[2:])
-    m = re.match(r'^(Neu|Alt|Groß|Klein)-(.+)$', ort)
-    if m:
-        varianten += [m.group(1) + m.group(2).lower(), f'{m.group(1)} {m.group(2)}']
-    basis, _, _ = aab_zusatz(ort)
+    basis, _, _, _ = zusatz_trennen(ort)
+    varianten = schreibweisen(ort)
     if basis:
-        varianten.append(basis)
+        varianten += [basis] + schreibweisen(basis)
     return [v for v in dict.fromkeys(varianten) if v != ort]
 
 
@@ -417,27 +491,130 @@ def zusatz_staerke(gv_name: str, ort: str) -> int:
     """
     Wie gut passt ein GV-Name zum Zusatz im Adressbuch?
     'Steinau a. O':  'Steinau an der Oder' -> 3, 'Steinau (Oder)' -> 2,
-                     'Steinau (Oberschlesien)' -> 2, 'Steinau' -> 0.
-    Ohne Zusatz im Adressbuch gilt jeder Name (1).
+                     'Steinau (Oberschlesien)' -> 2, 'Steinau' -> 1,
+                     'Steinau, Pfarrwiedemuth' -> 0 (anderer Zusatz).
+    Ohne Zusatz im Adressbuch, oder bei Kreis-/Nachbarortangabe, gilt jeder Name (1).
     """
-    basis, praep, hinweis = aab_zusatz(ort)
-    if not basis:
+    basis, art, praep, zusatz = zusatz_trennen(ort)
+    if not basis or art in ('kreis', 'bei'):
         return 1
-    rest = gv_name[len(basis):]
-    if re.match(rf'^\s+{PRAEPOSITIONEN[praep]}\s+{hinweis}', rest):
+    m = re.match(r'[A-Za-zÄÖÜäöüß]+', zusatz)
+    if not m:
+        return 1
+    # Kürzel als Buchstabenfolge: 'Nm' -> N…m (Neumark), 'Rhld' -> R…h…l…d (Rheinland)
+    kuerzel = m.group(0)[:4]
+    hinweis = kuerzel[0] + ''.join(rf'\w*{re.escape(c)}' for c in kuerzel[1:])
+    teile = re.split(r'(?= an der | am | an | in der | in | im | ob der | ober | unter | \(|, )', gv_name, maxsplit=1)
+    rest = teile[1] if len(teile) > 1 else ''
+    if not rest.strip():
+        return 1
+    if praep and re.match(rf'^\s+{PRAEPOSITIONEN[praep]}\s+{hinweis}', rest):
         return 3
-    if re.match(rf'^\s*\(\s*{hinweis}', rest):
+    if re.match(rf'^\s*(?:\(|an der|am|an|in der|in|im|ob der|unter)\s*{hinweis}', rest):
         return 2
     return 1 if re.search(rf'\b{hinweis}', rest) else 0
+
+
+def kreis_aus_zusatz(ort: str):
+    """
+    Kreis oder Nachbarort aus dem Zusatz, als Kreisangabe nutzbar, sonst None.
+    'Elze, Kreis Gronau' -> 'Gronau', 'Limmer bei Hannover' -> 'Hannover'
+    """
+    basis, art, _, zusatz = zusatz_trennen(ort)
+    return normalize_kreis(zusatz) if art in ('kreis', 'bei') else None
+
+
+def aehnlicher_name(ort: str, namen_im_gebiet: list):
+    """
+    Für Erfassungsfehler: ähnlichster Name im Gebiet ('Frankenthai' -> 'Frankenthal')
+    oder eindeutige Ergänzung eines abgeschnittenen Namens ('Ludwigsh' -> 'Ludwigshafen').
+    Gibt None zurück, wenn es keinen klaren Kandidaten gibt. Kurze Namen sind zu
+    unsicher: Ergänzung erst ab 6, Ähnlichkeit erst ab 7 Buchstaben. Forsten sind ausgeschlossen.
+    """
+    if len(ort) < 5:
+        return None
+    gleicher_anfang = [n for n in namen_im_gebiet
+                       if n[:1] == ort[:1] and n != ort and 'forst' not in n.lower()]
+    ergaenzt = {n for n in gleicher_anfang
+                if len(ort) >= 6 and n.startswith(ort) and len(n) >= len(ort) + 2
+                and ' ' not in n[len(ort):].strip()}
+    if len(ergaenzt) == 1:
+        return ergaenzt.pop()
+    if len(ort) < 7:
+        return None
+    kandidaten = difflib.get_close_matches(ort, gleicher_anfang, n=2, cutoff=0.9)
+    if len(kandidaten) == 1:
+        return kandidaten[0]
+    if len(kandidaten) == 2:
+        r1, r2 = (difflib.SequenceMatcher(None, ort, k).ratio() for k in kandidaten)
+        if r1 - r2 >= 0.05:
+            return kandidaten[0]
+    return None
+
+
+# Hinweise auf Auslandsorte im Namen -> Staat 1909
+AUSLAND_MARKER = [
+    (r'Belgien', 'Belgien'),
+    (r'\bHoll(?:\.|and)', 'Niederlande'),
+    (r'Schweiz', 'Schweiz'),
+    (r'Fran?[km]kr\.|Frankreich|\(Fr\.\)', 'Frankreich'),
+    (r'Österr|Tirol|\bi\. Bö\b|Böhmen|Mähr\.', 'Österreich-Ungarn'),
+    (r'England', 'Vereinigtes Königreich'),
+    (r'Luxemb', 'Luxemburg'),
+    (r'Rußland|Russland|Russ\. Polen', 'Russland'),
+]
+
+
+def load_ausland(path: Path) -> dict:
+    """Bekannte Auslandsorte: Name -> Staat 1909 (data/reference/orte/ausland.csv)."""
+    if not path.exists():
+        return {}
+    df = pd.read_csv(path, sep='\t')
+    return dict(zip(df['name'], df['staat_1909']))
+
+
+def ausland_staat(ort, ausland: dict) -> tuple:
+    """
+    Erkennt Auslandsorte.
+
+    Returns:
+        tuple: (staat_1909 oder None, per_markierung)
+        per_markierung = True, wenn der Name selbst das Land nennt ('Enschede (Holl.)')
+    """
+    if pd.isna(ort):
+        return None, False
+    ort = str(ort).strip()
+    for muster, staat in AUSLAND_MARKER:
+        if re.search(muster, ort):
+            return staat, True
+    basis, _, _, _ = zusatz_trennen(ort)
+    for name in (ort, basis):
+        if name in ausland:
+            return ausland[name], False
+    return None, False
 
 
 def _groesste(entries: list) -> dict:
     return max(entries, key=lambda e: e['einwohner'] if pd.notna(e['einwohner']) else 0)
 
 
-def match_gv(ort, kreis_norm: str, gebiet, gv_index: dict) -> tuple:
+def _im_gebiet_waehlen(treffer: list, ort: str, kreis_norm: str):
+    """Aus Treffern im Gebiet: bester Zusatz, dann Kreisangabe, dann größte Gemeinde."""
+    staerke = {id(e): zusatz_staerke(e['name'], ort) for e in treffer}
+    beste = max(staerke.values(), default=0)
+    treffer = [e for e in treffer if beste > 0 and staerke[id(e)] == beste]
+    if not treffer:
+        return None
+    _, entry = _kreis_kontext(treffer, kreis_aus_zusatz(ort) or kreis_norm)
+    return entry or _groesste(treffer)
+
+
+def match_gv(ort, kreis_norm: str, gebiet, gv_index: dict, namen_im_gebiet: list = None) -> tuple:
     """
     Sucht einen Ort im Gemeindeverzeichnis, bevorzugt im Hoheitsgebiet des Kennzeichens.
+
+    Args:
+        namen_im_gebiet: alle Index-Namen im Gebiet; nur nötig für die Ähnlichkeitssuche
 
     Returns:
         tuple: (match_qualitaet, gv_eintrag oder None)
@@ -450,10 +627,14 @@ def match_gv(ort, kreis_norm: str, gebiet, gv_index: dict) -> tuple:
         kreis_match / bezirk_match / kreis_teilmatch
                            im Gebiet mehrfach, per Kreisangabe gewählt
         groesste_gemeinde  im Gebiet mehrfach, größte gewählt (unsicher)
-        schreibvariante    erst über andere Schreibweise im Gebiet gefunden
+        schreibvariante    erst über andere Schreibweise oder ohne Zusatz im Gebiet gefunden
                            ('Köthen' -> 'Cöthen', 'Winsen a. L' -> 'Winsen an der Luhe')
+        aehnlich_im_gebiet ähnlicher Name im Gebiet, vermutlich Erfassungsfehler (unsicher)
+                           ('Frankenthai' -> 'Frankenthal')
         ausserhalb_gebiet  Name existiert, aber nicht im Gebiet (Wohnort außerhalb,
                            Namensvariante oder Fehler) - Wahl wie bisher reichsweit
+
+    Auslandsorte erkennt preprocess_orte zusätzlich (Stufe 'ausland', siehe ausland_staat).
     """
     if pd.isna(ort) or ort in ('-', ''):
         return 'leer', None
@@ -468,16 +649,22 @@ def match_gv(ort, kreis_norm: str, gebiet, gv_index: dict) -> tuple:
         quality, entry = _kreis_kontext(innen, kreis_norm)
         return (quality, entry) if entry else ('groesste_gemeinde', _groesste(innen))
 
-    # Im Gebiet nichts gefunden: andere Schreibweise versuchen - aber nur im Gebiet
     if gebiet is not None:
+        # Im Gebiet nichts gefunden: andere Schreibweise oder Name ohne Zusatz - nur im Gebiet
         for variante in namensvarianten(ort):
             treffer = [e for e in gv_index.get(variante, []) if im_gebiet(e, gebiet)]
-            staerke = {id(e): zusatz_staerke(e['name'], ort) for e in treffer}
-            beste = max(staerke.values(), default=0)
-            treffer = [e for e in treffer if beste > 0 and staerke[id(e)] == beste]
-            if treffer:
+            entry = _im_gebiet_waehlen(treffer, ort, kreis_norm)
+            if entry:
+                return 'schreibvariante', entry
+
+        # Letzter Versuch: ähnlicher Name im Gebiet
+        if namen_im_gebiet and not entries:
+            basis, _, _, _ = zusatz_trennen(ort)
+            name = aehnlicher_name(basis or ort, namen_im_gebiet)
+            if name:
+                treffer = [e for e in gv_index[name] if im_gebiet(e, gebiet)]
                 _, entry = _kreis_kontext(treffer, kreis_norm)
-                return 'schreibvariante', entry or _groesste(treffer)
+                return 'aehnlich_im_gebiet', entry or _groesste(treffer)
 
     if not entries:
         return 'nicht_gefunden', None
@@ -499,6 +686,7 @@ OUTPUT_COLUMNS = [
     '_Ort_Korrektur_Typ',
     'Staat_1909',
     'Provinz_1909',
+    'Ausland_1909',
     '_Gebiet_Kennzeichen',
     '_Gebiet_Seitenkorrektur',
     '_GV_Match_Qualitaet',
@@ -513,7 +701,7 @@ OUTPUT_COLUMNS = [
 
 
 def preprocess_orte(df: pd.DataFrame, df_gv: pd.DataFrame, gebiete: pd.DataFrame,
-                    schreibfehler: dict) -> pd.DataFrame:
+                    schreibfehler: dict, ausland: dict = None) -> pd.DataFrame:
     """Wendet alle drei Schritte auf den reindexierten Datensatz an."""
     df = df.copy()
 
@@ -551,17 +739,27 @@ def preprocess_orte(df: pd.DataFrame, df_gv: pd.DataFrame, gebiete: pd.DataFrame
     df['_Kreis_norm'] = df['Kreis_Stadt'].map(normalize_kreis)
     keys = ['Wohnort_korrigiert', '_Kreis_norm', '_Gebiet_Kennzeichen']
     combos = df[keys].drop_duplicates()
+    namen = {kz: [name for name, es in gv_index.items() if any(im_gebiet(e, g) for e in es)]
+             for kz, g in gebiete.iterrows() if kz in set(combos['_Gebiet_Kennzeichen'])}
     results = {}
     for ort, kreis_norm, kz in combos.itertuples(index=False):
         gebiet = gebiete.loc[kz] if kz in gebiete.index else None
-        results[(ort, kreis_norm, kz)] = match_gv(ort, kreis_norm, gebiet, gv_index)
+        staat, markiert = ausland_staat(ort, ausland or {})
+        if markiert:
+            results[(ort, kreis_norm, kz)] = ('ausland', None, staat)
+            continue
+        q, entry = match_gv(ort, kreis_norm, gebiet, gv_index, namen.get(kz))
+        if staat and q in ('nicht_gefunden', 'ausserhalb_gebiet'):
+            q, entry = 'ausland', None
+        results[(ort, kreis_norm, kz)] = (q, entry, staat if q == 'ausland' else None)
     matched = [results[k] for k in zip(*(df[c] for c in keys))]
-    df['_GV_Match_Qualitaet'] = [q for q, _ in matched]
+    df['_GV_Match_Qualitaet'] = [q for q, _, _ in matched]
+    df['Ausland_1909'] = [staat for _, _, staat in matched]
     for col, field in [('_GV_Land', 'land'), ('_GV_Provinz', 'provinz'), ('_GV_Bezirk', 'bezirk'),
                        ('_GV_Kreisname', 'kreisname'), ('_GV_Gemeindename', 'name'),
                        ('_GV_Gemeindeart', 'gemeindeart'),
                        ('_GV_Einwohner', 'einwohner')]:
-        df[col] = [e[field] if e else None for _, e in matched]
+        df[col] = [e[field] if e else None for _, e, _ in matched]
 
     # Kreis-Feld bereinigen (Verwaltungspräfixe entfernen)
     for vwbz in VERWALTUNGS_BEZEICHNUNGEN:
@@ -580,8 +778,9 @@ def run(config: dict) -> pd.DataFrame:
     df_gv = pd.read_excel(get_path(config, "raw", "gemeindeverzeichnis_1910"))
     gebiete = load_gebiete(get_path(config, "reference", "kennzeichen_gebiete"))
     schreibfehler = load_schreibfehler(root / "data/reference/orte/schreibfehler.csv")
+    ausland = load_ausland(root / "data/reference/orte/ausland.csv")
 
-    result = preprocess_orte(df, df_gv, gebiete, schreibfehler)
+    result = preprocess_orte(df, df_gv, gebiete, schreibfehler, ausland)
     result.to_csv(get_path(config, "processed", "aab_orte"), sep=sep, index=False)
 
     print(f"      Seitenkorrekturen Kennzeichen: {result['_Gebiet_Seitenkorrektur'].sum()}")

@@ -177,7 +177,8 @@ def test_zusatz_waehlt_richtigen_ort(gebiete):
     ("Steinau an der Oder", 3),
     ("Steinau (Oder)", 2),
     ("Steinau (Oberschlesien)", 2),
-    ("Steinau", 0),
+    ("Steinau", 1),
+    ("Steinau, Pfarrwiedemuth", 0),
 ])
 def test_zusatz_staerke(gv_name, staerke):
     assert orte.zusatz_staerke(gv_name, "Steinau a. O") == staerke
@@ -191,3 +192,100 @@ def test_steinau_an_der_oder(gebiete):
     ])
     q, e = orte.match_gv("Steinau a. O", "Schlesien", gebiete.loc["I K"], orte.build_gv_index(df))
     assert e["name"] == "Steinau an der Oder"
+
+
+@pytest.mark.parametrize("ort, erwartet", [
+    ("Winsen a. L", ("Winsen", "praep", "a.", "L")),
+    ("Werne a. d. L", ("Werne", "praep", "a.d.", "L")),
+    ("Elze, Kreis Gronau", ("Elze", "kreis", None, "Gronau")),
+    ("Limmer bei Hannover", ("Limmer", "bei", None, "Hannover")),
+    ("Seelze (Hann.)", ("Seelze", "klammer", None, "Hann.")),
+    ("Roßlau, Anh", ("Roßlau", "komma", None, "Anh")),
+    ("Friedeberg Nm", ("Friedeberg", "kuerzel", None, "Nm")),
+    ("Arnstadt", (None, None, None, None)),
+])
+def test_zusatz_trennen(ort, erwartet):
+    assert orte.zusatz_trennen(ort) == erwartet
+
+
+@pytest.mark.parametrize("ort, enthalten", [
+    ("Dt. Eylau", "Deutsch Eylau"),
+    ("Pr.-Holland", "Preußisch Holland"),
+    ("St. Ludwig", "Sankt Ludwig"),
+    ("Ütersen", "Uetersen"),
+    ("Königs-Wusterhausen", "Königs Wusterhausen"),
+    ("München Gladbach", "München-Gladbach"),
+    ("Bad-Reichenhall", "Bad Reichenhall"),
+    ("B.-Gladbach", "Bergisch Gladbach"),
+    ("Hann.-Münden", "Münden"),
+])
+def test_schreibweisen(ort, enthalten):
+    assert enthalten in orte.schreibweisen(ort)
+
+
+@pytest.mark.parametrize("ort, erwartet", [
+    ("Frankenthai", "Frankenthal"),
+    ("Ludwigsh", "Ludwigshafen"),
+    ("Arnstedt", None),  # zwei gleich ähnliche Kandidaten -> keine Wahl
+    ("Ising", None),     # zu kurz für Ähnlichkeit
+    ("Egern", None),     # zu kurz für Ergänzung
+])
+def test_aehnlicher_name(ort, erwartet):
+    assert orte.aehnlicher_name(ort, ["Frankenthal", "Ludwigshafen", "Arnstadt", "Arnstedde", "Issing", "Egerndach"]) == erwartet
+
+
+def test_aehnlich_ignoriert_verworfenen_gleichen_namen():
+    assert orte.aehnlicher_name("Stetten", ["Stetten", "Stettin"]) is None
+
+
+def test_nachbarort_als_kreisangabe():
+    assert orte.kreis_aus_zusatz("Limmer bei Hannover") == "Hannover"
+
+
+def test_stolp_ohne_zusatz_im_gv(gebiete):
+    df = pd.DataFrame([gv_row("Stolp", "Preußen", "Stolp", 33000, provinz="Pommern", bezirk="Köslin")])
+    q, e = orte.match_gv("Stolp i. Pomm", "Pommern", gebiete.loc["I H"], orte.build_gv_index(df))
+    assert q == "schreibvariante" and e["name"] == "Stolp"
+
+
+@pytest.mark.parametrize("ort, staat, markiert", [
+    ("Enschede (Holl.)", "Niederlande", True),
+    ("Troppau, Österr", "Österreich-Ungarn", True),
+    ("Reichenberg i. Bö", "Österreich-Ungarn", True),
+    ("Basel", "Schweiz", False),
+    ("Nancy, Kreis Château-Salins", "Frankreich", False),
+    ("Arnstadt", None, False),
+])
+def test_ausland_staat(ort, staat, markiert):
+    assert orte.ausland_staat(ort, {"Basel": "Schweiz", "Nancy": "Frankreich"}) == (staat, markiert)
+
+
+@pytest.mark.parametrize("ort, enthalten", [
+    ("llmenau", "Ilmenau"),
+    ("CelIe", "Celle"),
+    ("Königsbriick", "Königsbrück"),
+    ("Grunewalcl", "Grunewald"),
+    ("Harnborn", "Hamborn"),
+    ("Geldem", "Geldern"),
+    ("Hoffnungsthai", "Hoffnungsthal"),
+])
+def test_ocr_korrekturen(ort, enthalten):
+    assert enthalten in orte.schreibweisen(ort)
+
+
+@pytest.mark.parametrize("ort, basis", [
+    ("Berlin C. 2.", "Berlin"),
+    ("Zabrze N", "Zabrze"),
+    ("Danzig/Langfuhr", "Danzig"),
+])
+def test_postbezirk_und_ortsteil(ort, basis):
+    assert orte.zusatz_trennen(ort)[0] == basis
+
+
+@pytest.mark.parametrize("gv_name, ort, staerke", [
+    ("Königsberg in der Neumark", "Königsberg Nm", 2),
+    ("Königsberg", "Königsberg Nm", 1),
+    ("Stolp in Pommern", "Stolp i. Pomm", 3),
+])
+def test_kuerzel_als_buchstabenfolge(gv_name, ort, staerke):
+    assert orte.zusatz_staerke(gv_name, ort) == staerke
