@@ -81,5 +81,5 @@ pipeline:
       input: "aab_reindexed"
       output: "aab_berufe"
     - name: "10_aggregate_AlleDaten"
-      input: ["aab_reindexed", "aab_titel", "aab_haltertyp", "aab_vornamen", "aab_familiennamen", "aab_orte"]
+      input: ["aab_reindexed", "aab_titel", "aab_haltertyp", "aab_vornamen", "aab_familiennamen", "aab_orte", "aab_gov"]
       output: "aab_final"

@@ -71,6 +71,7 @@ def test_voll_gleich(a, b):
     ("Osterode in Ostpreußen", "osterode"),
     ("Lichtenberg (Erzgeb.)", "lichtenberg"),
     ("Bräunsdorf, Rittergut", "braeunsdorf"),
+    ("Wangen im Allgäu", "wangen"),
 ])
 def test_kurz(name, erwartet):
     assert gov.kurz(name) == erwartet
@@ -228,3 +229,42 @@ def test_gemeinde_1910_dublette_im_gov():
     gv_orte = {"friedrichsfelde": [("FF1", (52.505, 13.524)), ("FF_OSTPR", (54.3, 21.9))]}
     assert gov.gemeinde_1910(client, karlshorst, {"FF1": 1}) is None
     assert gov.gemeinde_1910(client, karlshorst, {"FF1": 1}, gv_orte=gv_orte) == "FF1"
+
+
+def test_gemeinde_1910_ueber_stadtkreis_objekt():
+    """Langfuhr hängt am Stadtkreis Danzig, das GV kennt die Stadtgemeinde Danzig."""
+    stadtkreis = obj("SK_DANZIG", ["Danzig"], [53], 54.367, 18.625)
+    langfuhr = obj("LANGFUHR", ["Langfuhr"], [54], 54.38, 18.60, teil_von=["SK_DANZIG"])
+    client = FakeClient(objekte={"SK_DANZIG": stadtkreis})
+    gv_orte = {"danzig": [("DANZIG", (54.35, 18.65))]}
+    assert gov.gemeinde_1910(client, langfuhr, {"DANZIG": 1}, gv_orte=gv_orte) == "DANZIG"
+
+
+@pytest.mark.parametrize("heute, gv", [("Schwäbisch Gmünd", "Gmünd"), ("Bad Mergentheim", "Mergentheim")])
+def test_heutiger_vorsatz(heute, gv):
+    assert gov.kurz(gv) in gov.schluessel(obj("x", [heute], [150]))
+
+
+def test_kreis_finden_gleichnamige_stadt_nach_naehe():
+    """Neustadt bei Coburg, nicht Bad Neustadt an der Saale."""
+    saale = obj("NES", ["Bad Neustadt an der Saale"], [95], 50.33, 10.22)
+    coburg = obj("NEC", ["Neustadt bei Coburg"], [95], 50.33, 11.12)
+    client = FakeClient(suche_typ={"Neustadt": [saale, coburg]})
+    gefunden = gov.kreis_finden(client, "Neustadt (Herzogtum Coburg)", "Unmittelbare Stadt",
+                                ["Neustadt (Herzogtum Coburg)"], nahe=(50.27, 10.97))
+    assert gefunden["kreis"]["id"] == "NEC"
+
+
+def test_gemeinde_im_kreis_genauer_name_vor_vorsatz():
+    gemeinden = [obj("BAD", ["Bad Brückenau"], [150]), obj("STADT", ["Brückenau"], [150])]
+    assert gov.gemeinde_im_kreis("Brückenau (Stadt)", gemeinden, None)["id"] == "STADT"
+
+
+def test_lage_pruefen_verwirft_ausreisser():
+    import pandas as pd
+    gv = pd.DataFrame({k: "x" for k in gov.KREIS_SCHLUESSEL}, index=range(4))
+    gv["lat"], gv["lon"] = [55.25, 55.26, 55.24, 31.0], [9.49, 9.50, 9.48, 30.0]
+    gv["gov_id"] = ["a", "b", "c", "JAEGERUP"]
+    erg = gov.lage_pruefen(gv)
+    assert erg["lat"].isna().tolist() == [False, False, False, True]
+    assert erg["gov_id"].iloc[3] == "JAEGERUP"

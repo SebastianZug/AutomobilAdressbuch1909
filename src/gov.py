@@ -235,7 +235,7 @@ def ohne_zusatz(name) -> str:
     'Berthelsdorf/Erzgeb.' -> 'Berthelsdorf', 'Osterode in Ostpreußen' -> 'Osterode',
     'Lichtenberg (Erzgeb.)' -> 'Lichtenberg', 'Bräunsdorf, Rittergut' -> 'Bräunsdorf'.
     """
-    return re.split(r"\s*[/(,]|\s+(?:in|an der|am|bei|vor der|ob der|i\.|a\.|b\.)\s+", str(name), maxsplit=1)[0].strip()
+    return re.split(r"\s*[/(,]|\s+(?:in|im|an der|am|bei|vor der|ob der|i\.|a\.|b\.)\s+", str(name), maxsplit=1)[0].strip()
 
 
 def kurz(name) -> str:
@@ -243,9 +243,17 @@ def kurz(name) -> str:
     return voll(ohne_zusatz(name))
 
 
-def schluessel(obj: dict) -> set:
+VORSAETZE = re.compile(r"^(?:bad|schwaebisch|ostseebad|nordseebad|seebad|solbad|lutherstadt|hansestadt) ")
+
+
+def ohne_vorsatz(name) -> str:
+    """Heutige Namen tragen oft einen Vorsatz, den es 1910 nicht gab: 'Bad Mergentheim' -> 'mergentheim'."""
+    return VORSAETZE.sub("", kurz(name))
+
+
+def schluessel(obj: dict, formen=None) -> set:
     """Alle Vergleichsformen aller Namen eines GOV-Objekts (zu jeder Zeit)."""
-    return {f(n[0]) for n in obj["namen"] for f in (voll, kurz)}
+    return {f(n[0]) for n in obj["namen"] for f in (formen or (voll, kurz, ohne_vorsatz))}
 
 
 def km(a: tuple, b: tuple) -> float:
@@ -271,10 +279,11 @@ def mittelpunkt(objekte: list):
 # Schritt 2: Kreise
 # ---------------------------------------------------------------------------
 
-def kreis_finden(client: GovClient, kreisname: str, kreisart: str, gv_gemeinden: list) -> dict:
+def kreis_finden(client: GovClient, kreisname: str, kreisart: str, gv_gemeinden: list, nahe=None) -> dict:
     """
     Sucht den GOV-Kreis zu einem GV-Kreis. Bei mehreren gleichnamigen Kandidaten
-    gewinnt der, unter dem 1910 die meisten GV-Gemeinden des Kreises liegen.
+    gewinnt der, unter dem 1910 die meisten GV-Gemeinden des Kreises liegen, bei
+    Gleichstand der nächste zum Punkt nahe (etwa der Mitte des Regierungsbezirks).
 
     Returns:
         dict mit kreis (GOV-Objekt), gemeinden (GOV-Objekte 1910), treffer (Anzahl
@@ -284,17 +293,21 @@ def kreis_finden(client: GovClient, kreisname: str, kreisart: str, gv_gemeinden:
     typen = KREIS_TYPEN + (GEMEINDE_TYPEN if stadtkreis else [])  # Berlin ist im GOV kein Kreis
     kandidaten = [o for o in client.suche_typ(ohne_zusatz(kreisname), typen)
                   if schluessel(o) & {voll(kreisname), kurz(kreisname)}]
-    # Reihenfolge: ganzer Name gleich, Kreistyp um 1910 - höchstens 10 Kandidaten prüfen
-    kandidaten.sort(key=lambda o: (voll(kreisname) not in schluessel(o), not typen_am(o) & set(typen)))
+    # Reihenfolge: ganzer Name gleich, Kreistyp um 1910 (bei Städten: Nähe) - höchstens 10 prüfen
+    def rang(o):
+        if stadtkreis and nahe:
+            return voll(kreisname) not in schluessel(o), km(position(o), nahe) if position(o) else 9999
+        return voll(kreisname) not in schluessel(o), not typen_am(o) & set(typen)
+    kandidaten.sort(key=rang)
     if kandidaten and voll(kreisname) in schluessel(kandidaten[0]):
         kandidaten = [o for o in kandidaten if voll(kreisname) in schluessel(o)]
     kandidaten = kandidaten[:10]
 
     gv_schluessel = {f(n) for n in gv_gemeinden for f in (voll, kurz)}
-    beste = _bester_kreis(client, kandidaten, gv_schluessel, stadtkreis)
-    if beste is None:
+    beste = _bester_kreis(client, kandidaten, gv_schluessel, stadtkreis, nahe)
+    if beste is None and len(set(gv_gemeinden)) > 1:
         # Manche Kreise findet die Namenssuche nicht (Torgau, Neiße) - dann über die Kreisstadt
-        beste = _bester_kreis(client, kreise_ueber_kreisstadt(client, kreisname), gv_schluessel, stadtkreis)
+        beste = _bester_kreis(client, kreise_ueber_kreisstadt(client, kreisname), gv_schluessel, stadtkreis, nahe)
         # nur übernehmen, wenn der Kreis wirklich passt (sonst etwa Lauenburg statt Fürstentum Ratzeburg)
         if beste and beste["treffer"] < 0.3 * len(set(gv_gemeinden)):
             beste = None
@@ -308,6 +321,10 @@ KREIS_SITZ = {
     "III. Verwaltungsbezirk": "Eisenach",
     "IV. Verwaltungsbezirk": "Dermbach",
     "V. Verwaltungsbezirk": "Neustadt an der Orla",
+    "Untertaunuskreis": "Bad Schwalbach",
+    "Mansfelder Gebirgskreis": "Mansfeld",
+    "Kreis des Eisenberges": "Korbach",
+    "Sankt Blasien": "St. Blasien",
 }
 
 
@@ -326,24 +343,27 @@ def _kreise_darueber(client: GovClient, obj: dict, kreise: dict, tiefe: int = 2)
     """Sammelt die nächsten Kreis-Objekte oberhalb von obj (Stand 1910), höchstens tiefe Ebenen."""
     for ref in [t[0] for t in obj["teil_von"] if gilt(t, STICHTAG_1910)]:
         for eltern in client.abfrage("getObject", itemId=ref):
-            if typen_am(eltern) & set(KREIS_TYPEN):
+            # auch spätere Kreise: manchen Kreisen von 1910 fehlen im GOV die Gemeinden (Wittlich)
+            if {t[0] for t in eltern["typen"]} & set(KREIS_TYPEN):
                 kreise[eltern["id"]] = eltern
-            elif tiefe > 1:
+            # weiter nach oben, solange es 1910 noch kein Kreis war (Stadt Neiße -> Kreis Neiße)
+            if not typen_am(eltern) & set(KREIS_TYPEN) and tiefe > 1:
                 _kreise_darueber(client, eltern, kreise, tiefe - 1)
 
 
-def _bester_kreis(client: GovClient, kandidaten: list, gv_schluessel: set, stadtkreis: bool):
-    """Kandidat, unter dem die meisten GV-Gemeinden liegen (bei Gleichstand: passender Typ)."""
+def _bester_kreis(client: GovClient, kandidaten: list, gv_schluessel: set, stadtkreis: bool, nahe=None):
+    """Kandidat, unter dem die meisten GV-Gemeinden liegen (bei Gleichstand: passender Typ, dann Nähe)."""
     beste, beste_wertung = None, None
     for kandidat in kandidaten:
         # Eine reine Gemeinde (Stadt ohne Kreisrang) hat keine Gemeinden unter sich
         ist_kreis = bool({t[0] for t in kandidat["typen"]} & set(KREIS_TYPEN))
         gemeinden = client.nachfahren(kandidat["id"], GEMEINDE_TYPEN) if ist_kreis else []
-        if typen_am(kandidat) & set(GEMEINDE_TYPEN):
+        if typen_am(kandidat) & (set(GEMEINDE_TYPEN) | STADT_TYPEN):
             gemeinden = gemeinden + [kandidat]  # kreisfreie Stadt ist selbst die Gemeinde
         treffer = sum(1 for g in gemeinden if schluessel(g) & gv_schluessel)
         typ_passt = bool(typen_am(kandidat) & STADT_TYPEN) == stadtkreis
-        wertung = (treffer, typ_passt)
+        entfernung = km(position(kandidat), nahe) if nahe and position(kandidat) else 9999
+        wertung = (treffer, typ_passt, -entfernung)
         if treffer and (beste_wertung is None or wertung > beste_wertung):
             beste, beste_wertung = {"kreis": kandidat, "gemeinden": gemeinden, "treffer": treffer}, wertung
     return beste
@@ -363,9 +383,12 @@ def _waehle(kandidaten: list, zentrum, datum: int = STICHTAG_1910):
 
 
 def gemeinde_im_kreis(gv_name: str, gemeinden: list, zentrum):
-    """GV-Gemeinde unter den GOV-Gemeinden des Kreises suchen: erst ganzer Name, dann ohne Zusatz."""
-    for f in (voll, kurz):
-        treffer = [g for g in gemeinden if f(gv_name) in schluessel(g)]
+    """
+    GV-Gemeinde unter den GOV-Gemeinden des Kreises suchen: erst ganzer Name, dann ohne Zusatz,
+    zuletzt gegen heutige Namen ohne Vorsatz ('Brückenau' vor 'Bad Brückenau').
+    """
+    for f, formen in [(voll, (voll, kurz)), (kurz, (voll, kurz)), (kurz, None)]:
+        treffer = [g for g in gemeinden if f(gv_name) in schluessel(g, formen)]
         if treffer:
             return _waehle(treffer, zentrum)
     return None
@@ -404,10 +427,17 @@ def gv_abgleichen(client: GovClient, df_gv: pd.DataFrame, gesucht: set = None, f
     for spalte in ["gov_kreis_id", "gov_kreis_treffer", "gov_id", "gov_name", "gov_methode", "lat", "lon", "wikidata"]:
         ergebnis[spalte] = None
     gruppen = list(ergebnis.groupby(KREIS_SCHLUESSEL, dropna=False).groups.items())
+    # Erst Landkreise, dann Städte: Eine Stadt ist ihr einziger Treffer, gleichnamige Städte
+    # (Neustadt) unterscheidet nur die Lage nahe den schon gefundenen Gemeinden des Bezirks
+    gruppen.sort(key=lambda g: ergebnis.at[g[1][0], "Kreisart"] in STADT_KREISARTEN)
+    bezirk = ["Staatsform", "Land", "Provinz", "Bezirk"]
     for nr, (_, zeilen) in enumerate(gruppen, 1):
         kreis = ergebnis.loc[zeilen[0]]
         namen = ergebnis.loc[zeilen, "Gemeindename"].dropna().astype(str).tolist()
-        gefunden = kreis_finden(client, kreis["Kreisname"], kreis["Kreisart"], namen)
+        nachbarn = ergebnis[(ergebnis[bezirk].fillna("") == kreis[bezirk].fillna("")).all(axis=1)
+                            & ergebnis["lat"].notna()]
+        nahe = (nachbarn["lat"].median(), nachbarn["lon"].median()) if len(nachbarn) else None
+        gefunden = kreis_finden(client, kreis["Kreisname"], kreis["Kreisart"], namen, nahe)
         if nr % 50 == 0:
             fortschritt(f"      Kreise {nr}/{len(gruppen)}, GOV-Anfragen bisher {client.anfragen}")
         if not gefunden:
@@ -427,7 +457,22 @@ def gv_abgleichen(client: GovClient, df_gv: pd.DataFrame, gesucht: set = None, f
             if obj is not None:
                 ergebnis.loc[i, ["gov_id", "gov_name", "gov_methode", "lat", "lon", "wikidata"]] = [
                     obj["id"], namen_am(obj)[0], methode, obj["lat"], obj["lon"], obj["wikidata"]]
-    return ergebnis
+    return lage_pruefen(ergebnis)
+
+
+def lage_pruefen(gv_gov: pd.DataFrame, max_km: float = 60) -> pd.DataFrame:
+    """
+    Verwirft Koordinaten, die weit vom Mittelpunkt ihres Kreises liegen. Das GOV-Objekt
+    stimmt dann meist (es gehört laut GOV zum Kreis), aber seine Position ist ein
+    Eingabefehler im GOV (Jägerup bei Hadersleben liegt dort 2.000 km entfernt).
+    """
+    mitte = gv_gov.groupby(KREIS_SCHLUESSEL, dropna=False)[["lat", "lon"]].transform(
+        lambda x: pd.to_numeric(x).median())
+    lat, lon = pd.to_numeric(gv_gov["lat"]), pd.to_numeric(gv_gov["lon"])
+    abstand = ((lat - mitte["lat"]) ** 2 + ((lon - mitte["lon"]) * (lat * math.pi / 180).map(math.cos)) ** 2) ** 0.5 * 111.2
+    weit = abstand > max_km
+    gv_gov.loc[weit, ["lat", "lon"]] = None
+    return gv_gov
 
 
 # ---------------------------------------------------------------------------
@@ -479,10 +524,11 @@ def gemeinde_1910(client: GovClient, obj: dict, bekannt: dict, tiefe: int = 3, g
 
 def gleiche_gemeinde(obj: dict, gv_orte: dict, max_km: float = 5):
     """
-    Das GOV führt manche Gemeinden doppelt (Friedrichsfelde bei Berlin). Eine GOV-Gemeinde
-    gilt als dieselbe wie eine GV-Gemeinde, wenn der Name passt und beide nah beieinander liegen.
+    Das GOV führt manche Gemeinden doppelt (Friedrichsfelde bei Berlin), Städte oft zusätzlich
+    als Stadtkreis (Danzig). Ein solches Objekt gilt als dieselbe Gemeinde wie im GV, wenn der
+    Name passt und beide nah beieinander liegen.
     """
-    if not (typen_am(obj) & set(GEMEINDE_TYPEN)) or not position(obj):
+    if not (typen_am(obj) & (set(GEMEINDE_TYPEN) | STADT_TYPEN)) or not position(obj):
         return None
     for name in schluessel(obj):
         for gov_id, punkt in gv_orte.get(name, []):
