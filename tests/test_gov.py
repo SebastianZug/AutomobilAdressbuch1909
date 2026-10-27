@@ -268,3 +268,7 @@ def test_lage_pruefen_verwirft_ausreisser():
     erg = gov.lage_pruefen(gv)
     assert erg["lat"].isna().tolist() == [False, False, False, True]
     assert erg["gov_id"].iloc[3] == "JAEGERUP"
+
+
+def test_kreis_mit_art_im_namen():
+    assert "berlin" in gov.schluessel(obj("x", ["Stadtkreis Berlin"], [53]))

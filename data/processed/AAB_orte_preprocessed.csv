@@ -5880,54 +5880,54 @@ idx	Wohnort	Wohnort_korrigiert	Kreis_Stadt	_Ortsteil	_Ort_Adaption	_Ort_Korrektu
 5878	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
 5879	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
 5880	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
-5881	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5882	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5883	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5884	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5885	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5886	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5887	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5888	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5889	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5890	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5891	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5892	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5893	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+5881	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5882	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5883	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5884	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5885	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5886	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5887	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5888	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5889	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5890	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5891	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5892	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5893	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 5894	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-5895	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5896	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+5895	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5896	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 5897	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 5898	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-5899	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5900	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5901	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+5899	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5900	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5901	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 5902	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 5903	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 5904	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-5905	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5906	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+5905	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5906	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 5907	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-5908	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5909	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+5908	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5909	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 5910	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-5911	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5912	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5913	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+5911	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5912	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5913	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 5914	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 5915	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-5916	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5917	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-5918	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+5916	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5917	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+5918	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 5919	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 5920	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 5921	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 5922	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 5923	-	-	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	leer							
 5924	-	-	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	leer							
-5925	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+5925	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 5926	-	-	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	leer							
 5927	-	-	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	leer							
-5928	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+5928	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 5929	-	-	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	leer							
 5930	-	-	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	leer							
 5931	Königsberg	Königsberg	Ostpreussen		False		Königreich Preußen	Ostpreußen		I C	False	gebiet_eindeutig	Preußen	Ostpreußen	Königsberg	Königsberg	Königsberg	Stadt	245994.0
@@ -5971,10 +5971,10 @@ idx	Wohnort	Wohnort_korrigiert	Kreis_Stadt	_Ortsteil	_Ort_Adaption	_Ort_Korrektu
 5969	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 5970	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 5971	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-5972	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+5972	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 5973	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 5974	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-5975	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+5975	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 5976	Berlin-Rixdorf	Rixdorf	Berlin-Rixdorf		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Rixdorf	Rixdorf	Stadt	237289.0
 5977	Berlin-Rixdorf	Rixdorf	Berlin-Rixdorf		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Rixdorf	Rixdorf	Stadt	237289.0
 5978	Berlin-Rixdorf	Rixdorf	Berlin-Rixdorf		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Rixdorf	Rixdorf	Stadt	237289.0
@@ -16246,7 +16246,7 @@ idx	Wohnort	Wohnort_korrigiert	Kreis_Stadt	_Ortsteil	_Ort_Adaption	_Ort_Korrektu
 16244	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 16245	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 16246	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-16247	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+16247	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 16248	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 16249	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 16250	Berlin-Rixdorf	Rixdorf	Berlin-Rixdorf		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Rixdorf	Rixdorf	Stadt	237289.0
@@ -16543,8 +16543,8 @@ idx	Wohnort	Wohnort_korrigiert	Kreis_Stadt	_Ortsteil	_Ort_Adaption	_Ort_Korrektu
 16541	Berlin	Berlin	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 16542	Berlin	Berlin	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 16543	Berlin	Berlin	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
-16544	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-16545	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+16544	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+16545	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 16546	Berlin	Berlin	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 16547	Berlin	Berlin	Berlin-Rixdorf		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 16548	Berlin	Berlin	Berlin-Rixdorf		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
@@ -18318,56 +18318,56 @@ idx	Wohnort	Wohnort_korrigiert	Kreis_Stadt	_Ortsteil	_Ort_Adaption	_Ort_Korrektu
 18316	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
 18317	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
 18318	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
-18319	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18320	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18321	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18322	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18323	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18324	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18325	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18326	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18327	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18328	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18329	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18330	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18331	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18332	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+18319	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18320	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18321	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18322	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18323	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18324	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18325	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18326	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18327	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18328	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18329	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18330	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18331	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18332	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 18333	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 18334	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 18335	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 18336	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 18337	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 18338	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-18339	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18340	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+18339	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18340	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 18341	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-18342	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18343	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+18342	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18343	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 18344	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-18345	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+18345	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 18346	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-18347	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18348	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18349	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18350	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18351	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18352	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+18347	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18348	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18349	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18350	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18351	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18352	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 18353	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 18354	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-18355	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18356	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+18355	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18356	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 18357	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-18358	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+18358	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 18359	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 18360	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 18361	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 18362	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-18363	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18364	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-18365	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+18363	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18364	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+18365	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 18366	-	-	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	leer							
 18367	-	-	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	leer							
-18368	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+18368	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 18369	-	-	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	leer							
 18370	Königsberg	Königsberg	Ostpreussen		False		Königreich Preußen	Ostpreußen		I C	False	gebiet_eindeutig	Preußen	Ostpreußen	Königsberg	Königsberg	Königsberg	Stadt	245994.0
 18371	Königsberg	Königsberg	Ostpreussen		False		Königreich Preußen	Ostpreußen		I C	False	gebiet_eindeutig	Preußen	Ostpreußen	Königsberg	Königsberg	Königsberg	Stadt	245994.0
@@ -25322,51 +25322,51 @@ idx	Wohnort	Wohnort_korrigiert	Kreis_Stadt	_Ortsteil	_Ort_Adaption	_Ort_Korrektu
 25320	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
 25321	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
 25322	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
-25323	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25324	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+25323	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25324	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 25325	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-25326	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25327	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25328	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25329	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25330	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25331	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25332	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25333	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25334	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25335	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25336	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25337	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25338	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+25326	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25327	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25328	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25329	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25330	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25331	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25332	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25333	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25334	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25335	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25336	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25337	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25338	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 25339	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-25340	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+25340	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 25341	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 25342	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-25343	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+25343	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 25344	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 25345	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-25346	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25347	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+25346	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25347	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 25348	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-25349	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25350	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25351	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+25349	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25350	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25351	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 25352	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 25353	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-25354	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+25354	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 25355	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-25356	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+25356	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 25357	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-25358	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25359	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+25358	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25359	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 25360	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 25361	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-25362	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25363	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25364	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25365	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25366	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-25367	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+25362	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25363	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25364	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25365	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25366	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+25367	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 25368	-	-	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	leer							
 25369	-	-	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	leer							
 25370	-	-	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	leer							
@@ -26314,7 +26314,7 @@ idx	Wohnort	Wohnort_korrigiert	Kreis_Stadt	_Ortsteil	_Ort_Adaption	_Ort_Korrektu
 26312	Berlin	Berlin	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 26313	Berlin	Berlin	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 26314	Berlin	Berlin	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
-26315	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+26315	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 26316	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 26317	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 26318	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
@@ -27838,7 +27838,7 @@ idx	Wohnort	Wohnort_korrigiert	Kreis_Stadt	_Ortsteil	_Ort_Adaption	_Ort_Korrektu
 27836	Friesack (Mark)	Friesack (Mark)	Brandenburg		False		Königreich Preußen	Brandenburg		I E	False	schreibvariante	Preußen	Brandenburg	Potsdam	Westhavelland	Friesack	Stadt	2827.0
 27837	Rauen	Rauen	Brandenburg		False		Königreich Preußen	Brandenburg		I E	False	exakt	Preußen	Brandenburg	Potsdam	Beeskow-Storkow	Rauen	Landgemeinde	1375.0
 27838	Wendisch-Buchholz	Wendisch-Buchholz	Brandenburg		False		Königreich Preußen	Brandenburg		I E	False	schreibvariante	Preußen	Brandenburg	Potsdam	Beeskow-Storkow	Wendisch Buchholz	Stadt	1176.0
-27839	Wilmersdorf	Wilmersdorf	Brandenburg		False		Königreich Preußen	Brandenburg		I E	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+27839	Wilmersdorf	Deutsch-Wilmersdorf	Brandenburg		True	schreibfehler	Königreich Preußen	Brandenburg		I E	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 27840	Spreenhagen	Spreenhagen	Brandenburg		False		Königreich Preußen	Brandenburg		I E	False	exakt	Preußen	Brandenburg	Potsdam	Beeskow-Storkow	Spreenhagen	Landgemeinde	1197.0
 27841	Beeskow	Beeskow	Brandenburg		False		Königreich Preußen	Brandenburg		I E	False	exakt	Preußen	Brandenburg	Potsdam	Beeskow-Storkow	Beeskow	Stadt	4920.0
 27842	Dom-Brandenburg (Havel)	Dom-Brandenburg (Havel)	Brandenburg		False		Königreich Preußen	Brandenburg		I E	False	schreibvariante	Preußen	Brandenburg	Potsdam	Westhavelland	Dom Brandenburg	Landgemeinde	850.0
@@ -32280,8 +32280,8 @@ idx	Wohnort	Wohnort_korrigiert	Kreis_Stadt	_Ortsteil	_Ort_Adaption	_Ort_Korrektu
 32278	Berlin	Berlin	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 32279	Berlin	Berlin	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 32280	Berlin	Berlin	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
-32281	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32282	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+32281	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32282	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 32283	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 32284	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 32285	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
@@ -32350,65 +32350,65 @@ idx	Wohnort	Wohnort_korrigiert	Kreis_Stadt	_Ortsteil	_Ort_Adaption	_Ort_Korrektu
 32348	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
 32349	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
 32350	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
-32351	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32352	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32353	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32354	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32355	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32356	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32357	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+32351	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32352	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32353	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32354	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32355	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32356	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32357	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 32358	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-32359	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32360	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32361	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32362	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32363	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32364	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32365	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32366	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+32359	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32360	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32361	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32362	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32363	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32364	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32365	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32366	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 32367	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-32368	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+32368	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 32369	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-32370	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32371	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32372	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32373	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32374	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+32370	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32371	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32372	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32373	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32374	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 32375	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 32376	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 32377	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-32378	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+32378	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 32379	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 32380	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 32381	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-32382	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32383	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32384	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32385	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32386	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32387	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32388	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32389	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32390	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32391	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32392	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+32382	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32383	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32384	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32385	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32386	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32387	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32388	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32389	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32390	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32391	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32392	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 32393	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 32394	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 32395	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 32396	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-32397	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32398	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32399	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+32397	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32398	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32399	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 32400	-	-	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	leer							
 32401	-	-	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	leer							
-32402	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-32403	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+32402	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+32403	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 32404	-	-	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	leer							
 32405	Berlin	Berlin	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 32406	Berlin	Berlin	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 32407	Berlin	Berlin	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 32408	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
-32409	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+32409	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 32410	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 32411	Berlin	Berlin	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 32412	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
@@ -46563,10 +46563,10 @@ idx	Wohnort	Wohnort_korrigiert	Kreis_Stadt	_Ortsteil	_Ort_Adaption	_Ort_Korrektu
 46561	Berlin	Berlin	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 46562	Berlin	Berlin	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 46563	Berlin	Berlin	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
-46564	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+46564	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 46565	Berlin	Berlin	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 46566	Berlin	Berlin	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
-46567	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+46567	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 46568	Berlin	Berlin	Berlin-Rixdorf		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 46569	Berlin	Berlin	Berlin-Rixdorf		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
 46570	Berlin	Berlin	Berlin-Rixdorf		False		Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg		Berlin	Berlin	Stadt	2071257.0
@@ -46722,56 +46722,56 @@ idx	Wohnort	Wohnort_korrigiert	Kreis_Stadt	_Ortsteil	_Ort_Adaption	_Ort_Korrektu
 46720	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
 46721	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
 46722	Charlottenburg	Charlottenburg	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	gebiet_eindeutig	Preußen	Brandenburg	Potsdam	Charlottenburg	Charlottenburg	Stadt	305978.0
-46723	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46724	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46725	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46726	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46727	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46728	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46729	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46730	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46731	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46732	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46733	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46734	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46735	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46736	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+46723	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46724	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46725	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46726	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46727	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46728	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46729	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46730	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46731	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46732	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46733	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46734	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46735	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46736	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 46737	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 46738	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 46739	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-46740	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+46740	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 46741	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 46742	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-46743	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46744	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46745	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46746	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+46743	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46744	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46745	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46746	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 46747	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 46748	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 46749	Wimersdorf	Wimersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	nicht_gefunden							
-46750	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46751	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46752	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46753	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+46750	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46751	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46752	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46753	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 46754	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-46755	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46756	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46757	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+46755	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46756	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46757	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 46758	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-46759	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+46759	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 46760	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-46761	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+46761	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 46762	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-46763	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+46763	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 46764	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 46765	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 46766	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
 46767	Berlin-Schöneberg	Schöneberg	Berlin-Schöneberg		True	stadtpraefix	Königreich Preußen	Brandenburg		I A	False	kreis_teilmatch	Preußen	Brandenburg	Potsdam	Schöneberg	Schöneberg	Stadt	172823.0
-46768	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46769	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
-46770	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+46768	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46769	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
+46770	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 46771	-	-	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	leer							
-46772	Wilmersdorf	Wilmersdorf	Berlin-Schöneberg		False		Königreich Preußen	Brandenburg		I A	False	groesste_gemeinde	Preußen	Brandenburg	Potsdam	Angermünde	Wilmersdorf	Gutsbezirk	290.0
+46772	Wilmersdorf	Deutsch-Wilmersdorf	Berlin-Schöneberg		True	schreibfehler	Königreich Preußen	Brandenburg		I A	False	exakt	Preußen	Brandenburg	Potsdam	Deutsch-Wilmersdorf	Deutsch-Wilmersdorf	Stadt	109716.0
 46773	-	-	Charlottenburg		False		Königreich Preußen	Brandenburg		I A	False	leer							
 46774	Königsberg	Königsberg	Ostpreussen		False		Königreich Preußen	Ostpreußen		I C	False	gebiet_eindeutig	Preußen	Ostpreußen	Königsberg	Königsberg	Königsberg	Stadt	245994.0
 46775	Königsberg	Königsberg	Ostpreussen		False		Königreich Preußen	Ostpreußen		I C	False	gebiet_eindeutig	Preußen	Ostpreußen	Königsberg	Königsberg	Königsberg	Stadt	245994.0

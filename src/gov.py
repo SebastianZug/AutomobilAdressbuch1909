@@ -243,11 +243,15 @@ def kurz(name) -> str:
     return voll(ohne_zusatz(name))
 
 
-VORSAETZE = re.compile(r"^(?:bad|schwaebisch|ostseebad|nordseebad|seebad|solbad|lutherstadt|hansestadt) ")
+VORSAETZE = re.compile(r"^(?:bad|schwaebisch|ostseebad|nordseebad|seebad|solbad|lutherstadt|hansestadt"
+                       r"|stadtkreis|landkreis|kreis) ")
 
 
 def ohne_vorsatz(name) -> str:
-    """Heutige Namen tragen oft einen Vorsatz, den es 1910 nicht gab: 'Bad Mergentheim' -> 'mergentheim'."""
+    """
+    Heutige Namen tragen oft einen Vorsatz, den es 1910 nicht gab: 'Bad Mergentheim' -> 'mergentheim'.
+    Kreise heißen im GOV manchmal mit ihrer Art: 'Stadtkreis Berlin' -> 'berlin'.
+    """
     return VORSAETZE.sub("", kurz(name))
 
 
@@ -434,9 +438,13 @@ def gv_abgleichen(client: GovClient, df_gv: pd.DataFrame, gesucht: set = None, f
     for nr, (_, zeilen) in enumerate(gruppen, 1):
         kreis = ergebnis.loc[zeilen[0]]
         namen = ergebnis.loc[zeilen, "Gemeindename"].dropna().astype(str).tolist()
-        nachbarn = ergebnis[(ergebnis[bezirk].fillna("") == kreis[bezirk].fillna("")).all(axis=1)
-                            & ergebnis["lat"].notna()]
-        nahe = (nachbarn["lat"].median(), nachbarn["lon"].median()) if len(nachbarn) else None
+        nahe = None
+        for ebene in (bezirk, bezirk[:3], bezirk[:2]):  # Bezirk, sonst Provinz, sonst Land (Berlin)
+            nachbarn = ergebnis[(ergebnis[ebene].fillna("") == kreis[ebene].fillna("")).all(axis=1)
+                                & ergebnis["lat"].notna()]
+            if len(nachbarn):
+                nahe = (pd.to_numeric(nachbarn["lat"]).median(), pd.to_numeric(nachbarn["lon"]).median())
+                break
         gefunden = kreis_finden(client, kreis["Kreisname"], kreis["Kreisart"], namen, nahe)
         if nr % 50 == 0:
             fortschritt(f"      Kreise {nr}/{len(gruppen)}, GOV-Anfragen bisher {client.anfragen}")
