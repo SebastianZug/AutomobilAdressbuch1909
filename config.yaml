@@ -15,6 +15,7 @@ paths:
     base: "data/reference"
     geocoding_cache: "data/reference/geocoding/geocoding_cache.csv"
     kennzeichen_gebiete: "data/reference/kennzeichen/kennzeichen_1909.csv"
+    gv1910_gov: "data/reference/gov/gv1910_gov.csv"
 
   # Prozessdaten (Zwischen-Ergebnisse)
   processed:
@@ -28,6 +29,7 @@ paths:
     aab_geschlecht: "data/processed/AAB_geschlecht_preprocessed.csv"
     aab_familiennamen: "data/processed/AAB_familiennamen_preprocessed.csv"
     aab_orte: "data/processed/AAB_orte_preprocessed.csv"
+    aab_gov: "data/processed/AAB_gov.csv"
     aab_halter_info: "data/processed/AAB_halter_info.csv"
     aab_geocoding: "data/processed/AAB_geocoding.csv"
     aab_geocoding_not_found: "data/processed/AAB_geocoding_not_found.txt"

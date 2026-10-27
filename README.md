@@ -92,6 +92,7 @@ Automobile1909/
 │   ├── __init__.py
 │   ├── config_loader.py            # Config-Loader für Notebooks
 │   ├── orte.py                     # Pipeline-Schritt Orte (erklärt in A08)
+│   ├── gov.py                      # Abgleich mit dem Geschichtlichen Ortsverzeichnis GOV (erklärt in A08b)
 │   └── orte_sequencer.py           # Ortsnamen-Ähnlichkeitsanalyse (optional)
 ├── tests/                          # pytest, z.B. tests/test_orte.py
 ├── data/
@@ -100,15 +101,18 @@ Automobile1909/
 │   │   ├── AutomobilAdressBuch1909.csv
 │   │   ├── Einwohner1905.csv
 │   │   └── Gemeindeverzeichnis1910 mit EW.xlsx
+│   ├── cache/gov/gov_cache.jsonl.gz # Antworten der GOV-SOAP-API (gepackt, im Repo; Notebooks laufen offline)
 │   ├── reference/
-│   │   └── kennzeichen/kennzeichen_1909.csv  # Kennzeichen -> Staat/Provinz/Bezirk, Seitenbereiche
+│   │   ├── kennzeichen/kennzeichen_1909.csv  # Kennzeichen -> Staat/Provinz/Bezirk, Seitenbereiche
+│   │   └── gov/gv1910_gov.csv      # Gemeindeverzeichnis 1910 -> GOV-ID, Koordinaten, Wikidata
 │   ├── processed/                  # Zwischen-Ergebnisse
 │   │   ├── AAB_cleaned.csv
 │   │   ├── AAB_haltertyp_preprocessed.csv
 │   │   ├── AAB_vornamen_preprocessed.csv
 │   │   ├── AAB_geschlecht_preprocessed.csv
 │   │   ├── AAB_familiennamen_preprocessed.csv
-│   │   └── AAB_orte_preprocessed.csv
+│   │   ├── AAB_orte_preprocessed.csv
+│   │   └── AAB_gov.csv             # Orte mit GOV-ID, Gemeinde 1910, Koordinaten, Wikidata
 │   └── final/                      # Finale Ausgabe
 │       └── AAB_final.csv
 ├── notebooks/
@@ -237,9 +241,9 @@ Einige Einträge sind Firmen ohne Personennamen.
 
 | Aufgabe | Priorität | Beschreibung |
 |---------|-----------|--------------|
-| **Geokoordinaten ergänzen** | Hoch | Koordinaten für alle Orte via OpenStreetMap Nominatim oder Wikidata |
+| **Geokoordinaten ergänzen** | erledigt | Über GOV (`src/gov.py`, Schritt 10): Koordinaten, GOV-ID und Gemeinde 1910 für alle Wohnorte |
 | **Heutige Ortsnamen** | Hoch | Mapping historischer Ortsnamen zu heutigen Namen (wichtig für PL, FR, BE) |
-| **Wikidata-IDs** | Mittel | Verknüpfung mit Wikidata für Linked Open Data |
+| **Wikidata-IDs** | teilweise | Aus den externen Verweisen im GOV, soweit dort vorhanden |
 | **Berufsklassifikation** | Mittel | Berufe in Kategorien einteilen (Handwerk, Handel, Medizin, Adel, ...) |
 | **Adelstitel extrahieren** | Niedrig | "v.", "von", "Freiherr", "Graf" etc. als eigenes Feld |
 

@@ -89,31 +89,38 @@ PIPELINE_STEPS = [
     },
     {
         "step": 10,
+        "function": "gov.run",
+        "notebook": "A_PreprocessData/A08b_gov_Orte.ipynb",
+        "description": "Orte mit dem GOV verknüpfen (Kennung, Koordinaten, Gemeinde 1910)",
+        "output": "AAB_gov.csv"
+    },
+    {
+        "step": 11,
         "notebook": "A_PreprocessData/A09_preprocess_Berufe.ipynb",
         "description": "Berufsbezeichnungen bereinigen (Schreibfehler, Varianten)",
         "output": "Berufe_Korrekturen.csv"
     },
     {
-        "step": 11,
+        "step": 12,
         "notebook": "A_PreprocessData/A10_aggregate_AlleDaten.ipynb",
         "description": "Alle Daten zusammenführen",
         "output": "AAB_final.csv"
     },
     # B_AggregateFeatures (B-Serie)
     {
-        "step": 12,
+        "step": 13,
         "notebook": "B_AggregateFeatures/B01_aggregate_Geschlecht.ipynb",
         "description": "Geschlecht aus Vornamen ableiten",
         "output": "AAB_geschlecht_aggregated.csv"
     },
     {
-        "step": 13,
+        "step": 14,
         "notebook": "B_AggregateFeatures/B02_aggregate_Geocoding.ipynb",
         "description": "Geocoding der Orte",
         "output": "AAB_geocoding_aggregated.csv"
     },
     {
-        "step": 14,
+        "step": 15,
         "notebook": "B_AggregateFeatures/B03_wikidata_halter_abgleich.ipynb",
         "description": "Wikidata-Abgleich für Halter",
         "output": "AAB_wikidata_aggregated.csv"
