@@ -113,14 +113,9 @@ PIPELINE_STEPS = [
         "description": "Geschlecht aus Vornamen ableiten",
         "output": "AAB_geschlecht_aggregated.csv"
     },
+    # B02 (Geocoding über Wikidata/Nominatim) ist stillgelegt: Koordinaten kommen aus dem GOV (Schritt 10)
     {
         "step": 14,
-        "notebook": "B_AggregateFeatures/B02_aggregate_Geocoding.ipynb",
-        "description": "Geocoding der Orte",
-        "output": "AAB_geocoding_aggregated.csv"
-    },
-    {
-        "step": 15,
         "notebook": "B_AggregateFeatures/B03_wikidata_halter_abgleich.ipynb",
         "description": "Wikidata-Abgleich für Halter",
         "output": "AAB_wikidata_aggregated.csv"

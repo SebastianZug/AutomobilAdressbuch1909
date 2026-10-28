@@ -13,7 +13,6 @@ paths:
   # Referenzdaten (Lookup-Tabellen, Caches)
   reference:
     base: "data/reference"
-    geocoding_cache: "data/reference/geocoding/geocoding_cache.csv"
     kennzeichen_gebiete: "data/reference/kennzeichen/kennzeichen_1909.csv"
     gv1910_gov: "data/reference/gov/gv1910_gov.csv"
 
@@ -31,15 +30,12 @@ paths:
     aab_orte: "data/processed/AAB_orte_preprocessed.csv"
     aab_gov: "data/processed/AAB_gov.csv"
     aab_halter_info: "data/processed/AAB_halter_info.csv"
-    aab_geocoding: "data/processed/AAB_geocoding.csv"
-    aab_geocoding_not_found: "data/processed/AAB_geocoding_not_found.txt"
 
   # Finale Ausgabe
   final:
     base: "data/final"
     aab_final: "data/final/AAB_final.csv"
     aab_final_json: "data/final/AAB_final.json"
-    karte_preview: "data/final/karte_preview.html"
 
 # CSV-Einstellungen
 csv:

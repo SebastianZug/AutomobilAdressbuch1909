@@ -241,7 +241,7 @@ Einige Einträge sind Firmen ohne Personennamen.
 
 | Aufgabe | Priorität | Beschreibung |
 |---------|-----------|--------------|
-| **Geokoordinaten ergänzen** | erledigt | Über GOV (`src/gov.py`, Schritt 10): Koordinaten, GOV-ID und Gemeinde 1910 für alle Wohnorte |
+| **Geokoordinaten ergänzen** | erledigt | Über GOV (`src/gov.py`, Schritt 10): Koordinaten, GOV-ID und Gemeinde 1910 für alle Wohnorte. Spalten `Lat`, `Lon`, `Ort_Wikidata` in AAB_final ersetzen das frühere Geocoding über Wikidata/Nominatim (B02, stillgelegt, siehe Git-Historie) |
 | **Heutige Ortsnamen** | Hoch | Mapping historischer Ortsnamen zu heutigen Namen (wichtig für PL, FR, BE) |
 | **Wikidata-IDs** | teilweise | Aus den externen Verweisen im GOV, soweit dort vorhanden |
 | **Berufsklassifikation** | Mittel | Berufe in Kategorien einteilen (Handwerk, Handel, Medizin, Adel, ...) |
