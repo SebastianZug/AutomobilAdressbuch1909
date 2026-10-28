@@ -416,13 +416,15 @@ def gemeinde_per_suche(client: GovClient, gv_name: str, zentrum, max_km: float =
 KREIS_SCHLUESSEL = ["Staatsform", "Land", "Provinz", "Bezirk", "Kreisart", "Kreisname"]
 
 
-def gv_abgleichen(client: GovClient, df_gv: pd.DataFrame, gesucht: set = None, fortschritt=print) -> pd.DataFrame:
+def gv_abgleichen(client: GovClient, df_gv: pd.DataFrame, gesucht: set = None, fortschritt=print,
+                  korrekturen: pd.DataFrame = None) -> pd.DataFrame:
     """
     Ordnet jeder Zeile des Gemeindeverzeichnisses ein GOV-Objekt zu.
 
     Args:
         gesucht: Gemeindenamen, für die bei fehlendem Treffer im Kreis frei gesucht
                  wird (z.B. nur die im Adressbuch vorkommenden); None = keine freie Suche
+        korrekturen: Tabelle gov_id, lat, lon mit Positionen, die das GOV falsch hat
 
     Returns:
         Kopie des GV mit gov_kreis_id, gov_id, gov_methode, lat, lon, wikidata
@@ -465,6 +467,8 @@ def gv_abgleichen(client: GovClient, df_gv: pd.DataFrame, gesucht: set = None, f
             if obj is not None:
                 ergebnis.loc[i, ["gov_id", "gov_name", "gov_methode", "lat", "lon", "wikidata"]] = [
                     obj["id"], namen_am(obj)[0], methode, obj["lat"], obj["lon"], obj["wikidata"]]
+    if korrekturen is not None:
+        ergebnis = positionen_korrigieren(ergebnis, korrekturen)
     return lage_pruefen(ergebnis)
 
 
@@ -481,6 +485,21 @@ def lage_pruefen(gv_gov: pd.DataFrame, max_km: float = 60) -> pd.DataFrame:
     weit = abstand > max_km
     gv_gov.loc[weit, ["lat", "lon"]] = None
     return gv_gov
+
+
+def positionen_korrigieren(tabelle: pd.DataFrame, korrekturen: pd.DataFrame,
+                           id_spalte: str = "gov_id", lat: str = "lat", lon: str = "lon") -> pd.DataFrame:
+    """
+    Ersetzt GOV-Positionen, die nachweislich falsch sind, durch die Werte aus der
+    Korrekturtabelle (data/reference/gov/positionen_korrektur.csv). Beim Stadtkreis
+    Berlin hat das GOV den Punkt über das heutige Stadtgebiet gemittelt; er liegt am Wannsee.
+    """
+    tabelle = tabelle.copy()
+    ersatz = korrekturen.set_index("gov_id")
+    betroffen = tabelle[id_spalte].isin(ersatz.index)
+    tabelle.loc[betroffen, lat] = tabelle.loc[betroffen, id_spalte].map(ersatz["lat"])
+    tabelle.loc[betroffen, lon] = tabelle.loc[betroffen, id_spalte].map(ersatz["lon"])
+    return tabelle
 
 
 # ---------------------------------------------------------------------------
@@ -698,10 +717,14 @@ def run(config: dict) -> pd.DataFrame:
     df = pd.read_csv(get_path(config, "processed", "aab_orte"), sep=sep)
     df_gv = pd.read_excel(get_path(config, "raw", "gemeindeverzeichnis_1910"))
     gebiete = load_gebiete(get_path(config, "reference", "kennzeichen_gebiete"))
+    korrekturen = pd.read_csv(get_path(config, "reference", "gov_positionen"), sep="\t")
 
     try:
-        gv_gov = gv_abgleichen(client, df_gv, gesucht=set(df["_GV_Gemeindename"].dropna()))
+        gv_gov = gv_abgleichen(client, df_gv, gesucht=set(df["_GV_Gemeindename"].dropna()),
+                               korrekturen=korrekturen)
         result = orte_verknuepfen(df, gv_gov, gebiete, client)
+        # auch Ortsteile können direkt auf ein korrigiertes Objekt fallen
+        result = positionen_korrigieren(result, korrekturen, "GOV_ID", "Lat", "Lon")
     finally:
         if client.anfragen:
             client.packen()

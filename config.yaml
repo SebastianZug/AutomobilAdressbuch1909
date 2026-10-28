@@ -15,6 +15,7 @@ paths:
     base: "data/reference"
     kennzeichen_gebiete: "data/reference/kennzeichen/kennzeichen_1909.csv"
     gv1910_gov: "data/reference/gov/gv1910_gov.csv"
+    gov_positionen: "data/reference/gov/positionen_korrektur.csv"
 
   # Prozessdaten (Zwischen-Ergebnisse)
   processed:

@@ -272,3 +272,13 @@ def test_lage_pruefen_verwirft_ausreisser():
 
 def test_kreis_mit_art_im_namen():
     assert "berlin" in gov.schluessel(obj("x", ["Stadtkreis Berlin"], [53]))
+
+
+def test_positionen_korrigieren():
+    import pandas as pd
+    gv = pd.DataFrame({"gov_id": ["object_268796", "andere", None], "lat": [52.43, 51.0, None],
+                       "lon": [13.15, 7.0, None]})
+    korrektur = pd.DataFrame({"gov_id": ["object_268796"], "lat": [52.5167], "lon": [13.3833]})
+    erg = gov.positionen_korrigieren(gv, korrektur)
+    assert erg["lat"].tolist()[:2] == [52.5167, 51.0]
+    assert erg["lon"].tolist()[:2] == [13.3833, 7.0]
