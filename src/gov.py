@@ -58,6 +58,14 @@ GEMEINDE_TYPEN = [14, 18, 51, 85, 95, 108, 109, 136, 145, 150, 163, 180, 275]
 # Zugriff auf die SOAP-Schnittstelle
 # ---------------------------------------------------------------------------
 
+STEUERZEICHEN = re.compile(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+
+
+def _xml_lesen(daten: bytes) -> ET.Element:
+    """XML parsen; Steuerzeichen, die das GOV vereinzelt in Notizen hat (Ragnit), vorher entfernen."""
+    return ET.fromstring(STEUERZEICHEN.sub(b"", daten))
+
+
 def _soap_request(operation: str, params: dict) -> ET.Element:
     body = "".join(f"<{k}>{html.escape(str(v))}</{k}>" for k, v in params.items())
     envelope = (
@@ -71,10 +79,10 @@ def _soap_request(operation: str, params: dict) -> ET.Element:
         time.sleep(PAUSE_SEKUNDEN * (1 + 5 * versuch))
         try:
             with urllib.request.urlopen(request, timeout=180) as response:
-                return ET.fromstring(response.read())
+                return _xml_lesen(response.read())
         except urllib.error.HTTPError as e:
             if e.code == 500:  # SOAP-Fehler, z.B. NoSuchObject - Wiederholen hilft nicht
-                return ET.fromstring(e.read())
+                return _xml_lesen(e.read())
             if versuch == 3:
                 raise
         except (urllib.error.URLError, TimeoutError):
@@ -427,11 +435,14 @@ def gv_abgleichen(client: GovClient, df_gv: pd.DataFrame, gesucht: set = None, f
         korrekturen: Tabelle gov_id, lat, lon mit Positionen, die das GOV falsch hat
 
     Returns:
-        Kopie des GV mit gov_kreis_id, gov_id, gov_methode, lat, lon, wikidata
+        Kopie des GV mit gov_kreis_id, gov_id, gov_methode, lat, lon, lage_id (GOV-Objekt,
+        dessen Lage gilt), wikidata
     """
     ergebnis = df_gv.copy()
-    for spalte in ["gov_kreis_id", "gov_kreis_treffer", "gov_id", "gov_name", "gov_methode", "lat", "lon", "wikidata"]:
+    for spalte in ["gov_kreis_id", "gov_kreis_treffer", "gov_id", "gov_name", "gov_methode", "lat", "lon",
+                   "lage_id", "wikidata"]:
         ergebnis[spalte] = None
+    objekte = {}
     gruppen = list(ergebnis.groupby(KREIS_SCHLUESSEL, dropna=False).groups.items())
     # Erst Landkreise, dann Städte: Eine Stadt ist ihr einziger Treffer, gleichnamige Städte
     # (Neustadt) unterscheidet nur die Lage nahe den schon gefundenen Gemeinden des Bezirks
@@ -465,8 +476,12 @@ def gv_abgleichen(client: GovClient, df_gv: pd.DataFrame, gesucht: set = None, f
             if obj is None and gesucht is not None and name in gesucht:
                 obj, methode = gemeinde_per_suche(client, name, zentrum), "suche"
             if obj is not None:
-                ergebnis.loc[i, ["gov_id", "gov_name", "gov_methode", "lat", "lon", "wikidata"]] = [
-                    obj["id"], namen_am(obj)[0], methode, obj["lat"], obj["lon"], obj["wikidata"]]
+                objekte[obj["id"]] = obj
+                ergebnis.loc[i, ["gov_id", "gov_name", "gov_methode", "lat", "lon", "lage_id", "wikidata"]] = [
+                    obj["id"], namen_am(obj)[0], methode, obj["lat"], obj["lon"],
+                    obj["id"] if position(obj) else None, obj["wikidata"]]
+    if gesucht is not None:
+        ergebnis = gemittelte_ersetzen(client, ergebnis, objekte, gesucht, fortschritt)
     if korrekturen is not None:
         ergebnis = positionen_korrigieren(ergebnis, korrekturen)
     return lage_pruefen(ergebnis)
@@ -500,6 +515,81 @@ def positionen_korrigieren(tabelle: pd.DataFrame, korrekturen: pd.DataFrame,
     tabelle.loc[betroffen, lat] = tabelle.loc[betroffen, id_spalte].map(ersatz["lat"])
     tabelle.loc[betroffen, lon] = tabelle.loc[betroffen, id_spalte].map(ersatz["lon"])
     return tabelle
+
+
+def gemittelt(lat, lon) -> bool:
+    """
+    Bei vielen Gemeinden ist die GOV-Lage der Mittelpunkt ihrer Teile, nicht der Ort selbst
+    (Ulm liegt dann bei Lonsee, Konstanz bei Überlingen). Erkennbar an mehr als 7
+    Nachkommastellen; das Runden fängt Gleitkomma-Reste wie 51.283455000000004 ab.
+    """
+    return any(len(f"{round(float(x), 10):.10f}".rstrip("0").split(".")[1]) > 7 for x in (lat, lon))
+
+
+def siedlung_finden(client: GovClient, gv_name: str, obj: dict, kreis_passt, max_km: float = 30):
+    """
+    Gleichnamige Siedlung mit eigener Lage zum gemittelten Objekt obj. Damit kein Namensvetter
+    gewinnt (Sulz bei Bad Rippoldsau statt Sulz am Neckar), muss sie im GOV mit obj verbunden
+    sein (Teil davon oder gleiches übergeordnetes Objekt) oder kreis_passt(lat, lon) erfüllen.
+    """
+    punkt, eltern = position(obj), {t[0] for t in obj["teil_von"]}
+    erlaubt = set(GEMEINDE_TYPEN) | set(SIEDLUNG_TYPEN)
+    gutsbezirk = {108}  # liegt beim Gut, nicht im Ort (Bargteheide, 'Fulda, Oberförsterei')
+
+    def passt(o):
+        teile = {t[0] for t in o["teil_von"]}
+        return obj["id"] in teile or bool(eltern & teile) or kreis_passt(*position(o))
+
+    # Lagezusätze zählen nicht ('Weißwasser/O.L.', 'Fischbach bei Nürnberg'), ein Komma-Zusatz
+    # meint aber eine eigene Einheit ('Fulda, Oberförsterei') - außer der GV-Name hat selbst einen
+    def ohne_lagezusatz(name):
+        return voll(name) if "," in str(name) else kurz(name)
+
+    for f, formen in ((voll, (voll, ohne_lagezusatz)), (kurz, (voll, kurz))):
+        if f is kurz and kurz(gv_name) == voll(gv_name):
+            break
+        treffer = [o for o in client.suche(ohne_zusatz(gv_name))
+                   if f(gv_name) in schluessel(o, formen) and o["id"] != obj["id"] and position(o)
+                   and not gemittelt(*position(o)) and {t[0] for t in o["typen"]} & erlaubt
+                   and not {t[0] for t in o["typen"]} & gutsbezirk
+                   and km(position(o), punkt) <= max_km]
+        if treffer:
+            treffer = [o for o in treffer if passt(o)]
+            return min(treffer, key=lambda o: km(position(o), punkt)) if treffer else None
+    return None
+
+
+def gemittelte_ersetzen(client: GovClient, gv_gov: pd.DataFrame, objekte: dict, gesucht: set,
+                        fortschritt=print) -> pd.DataFrame:
+    """
+    Ersetzt gemittelte Lagen der gesuchten Gemeinden durch die gleichnamige Siedlung
+    (siedlung_finden) und trägt deren GOV-ID in lage_id ein. Für die Kreisprüfung zählen nur
+    Kreismitten aus nicht gemittelten Punkten; der eigene Kreis muss unter den zwei nächsten
+    sein. Hat er keine solche Mitte (Stadtkreise), genügt der Regierungsbezirk.
+    """
+    gv_gov = gv_gov.copy()
+    hat = gv_gov["lat"].notna()
+    mittel = pd.Series(False, index=gv_gov.index)
+    mittel[hat] = [gemittelt(a, b) for a, b in zip(gv_gov.loc[hat, "lat"], gv_gov.loc[hat, "lon"])]
+    kreise = kreis_mittelpunkte(gv_gov[~mittel])
+    kreis_namen = [tuple(k) for k in kreise[KREIS_SCHLUESSEL].fillna("").itertuples(index=False)]
+    zeilen = gv_gov.index[mittel & gv_gov["Gemeindename"].isin(gesucht)]
+    for nr, i in enumerate(zeilen, 1):
+        if nr % 500 == 0:
+            fortschritt(f"      Gemittelte Lagen {nr}/{len(zeilen)}, GOV-Anfragen bisher {client.anfragen}")
+        eigener = tuple(gv_gov.loc[i, KREIS_SCHLUESSEL].fillna(""))
+
+        def kreis_passt(lat, lon, eigener=eigener):
+            abstand = (kreise["lat"] - lat) ** 2 + ((kreise["lon"] - lon) * math.cos(math.radians(lat))) ** 2
+            naechste = [kreis_namen[k] for k in abstand.nsmallest(2).index]
+            if eigener in kreis_namen:
+                return eigener in naechste
+            return naechste[0][:4] == eigener[:4]
+
+        siedlung = siedlung_finden(client, gv_gov.at[i, "Gemeindename"], objekte[gv_gov.at[i, "gov_id"]], kreis_passt)
+        if siedlung is not None:
+            gv_gov.loc[i, ["lat", "lon", "lage_id"]] = [siedlung["lat"], siedlung["lon"], siedlung["id"]]
+    return gv_gov
 
 
 # ---------------------------------------------------------------------------
@@ -629,7 +719,7 @@ OUTPUT_COLUMNS = [
     "idx", "Wohnort", "Wohnort_korrigiert", "_GV_Match_Qualitaet",
     "Gemeinde_1910", "Kreis_1910",
     "GOV_ID", "GOV_Name", "GOV_Methode", "GOV_Gemeinde_1910_ID",
-    "Lat", "Lon", "Wikidata",
+    "Lat", "Lon", "GOV_Lage_ID", "Wikidata",
 ]
 
 
@@ -656,11 +746,14 @@ def orte_verknuepfen(df: pd.DataFrame, gv_gov: pd.DataFrame, gebiete: pd.DataFra
         ortsteil             Wohnort ohne GV-Treffer, im GOV im Gebiet gefunden
                              (meist 1909 noch selbständig oder Ortsteil)
         ortsteil_mehrdeutig  wie ortsteil, aber mehrere gleichnamige Orte im Gebiet
+
+    GOV_Lage_ID: GOV-Objekt, dessen Lage in Lat/Lon steht - meist GOV_ID, bei gemittelter
+    Lage die gleichnamige Siedlung (siehe gemittelte_ersetzen)
     """
     gv_gov = gv_gov.copy()
     gefunden = gv_gov.dropna(subset=["gov_id"]).drop_duplicates(GV_SCHLUESSEL)
     spalten = {"gov_id": "GOV_ID", "gov_name": "GOV_Name", "gov_methode": "GOV_Methode",
-               "lat": "Lat", "lon": "Lon", "wikidata": "Wikidata"}
+               "lat": "Lat", "lon": "Lon", "lage_id": "GOV_Lage_ID", "wikidata": "Wikidata"}
     result = df.merge(gefunden[GV_SCHLUESSEL + list(spalten)].rename(columns=spalten),
                       left_on=AAB_GV_SCHLUESSEL, right_on=GV_SCHLUESSEL, how="left")
     result["Gemeinde_1910"] = result["_GV_Gemeindename"]
@@ -695,10 +788,13 @@ def orte_verknuepfen(df: pd.DataFrame, gv_gov: pd.DataFrame, gebiete: pd.DataFra
         if treffer is None:
             continue
         obj, gemeinde = treffer["objekt"], bekannt.get(treffer["gemeinde_1910"])
-        result.loc[zeilen, ["GOV_ID", "GOV_Name", "GOV_Methode", "Lat", "Lon", "Wikidata"]] = [
+        lage = obj
+        if gemittelt(*position(obj)):
+            lage = siedlung_finden(client, str(ort), obj, pruefer[kennzeichen]) or obj
+        result.loc[zeilen, ["GOV_ID", "GOV_Name", "GOV_Methode", "Lat", "Lon", "GOV_Lage_ID", "Wikidata"]] = [
             obj["id"], namen_am(obj, STICHTAG_1909)[0],
             "ortsteil_mehrdeutig" if treffer["mehrdeutig"] else "ortsteil",
-            obj["lat"], obj["lon"], obj["wikidata"]]
+            lage["lat"], lage["lon"], lage["id"], obj["wikidata"]]
         result.loc[zeilen, ["Gemeinde_1910", "Kreis_1910", "GOV_Gemeinde_1910_ID"]] = [
             gemeinde.Gemeindename if gemeinde else None,
             gemeinde.Kreisname if gemeinde else None,

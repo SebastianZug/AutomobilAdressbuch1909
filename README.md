@@ -107,7 +107,7 @@ Automobile1909/
 │   ├── reference/
 │   │   ├── kennzeichen/kennzeichen_1909.csv  # Kennzeichen -> Staat/Provinz/Bezirk, Seitenbereiche
 │   │   ├── gov/gv1910_gov.csv      # Gemeindeverzeichnis 1910 -> GOV-ID, Koordinaten, Wikidata
-│   │   ├── gov/positionen_korrektur.csv # falsche GOV-Positionen (Stadtkreis Berlin)
+│   │   ├── gov/positionen_korrektur.csv # falsche GOV-Positionen ohne Regel (Stadtkreis Berlin)
 │   │   └── heute/orte_heute.csv    # Ortspunkt -> heutige Gemeinde, ARS, LAU-ID, Kreis, Land, Staat
 │   ├── processed/                  # Zwischen-Ergebnisse
 │   │   ├── AAB_cleaned.csv
@@ -246,7 +246,7 @@ Einige Einträge sind Firmen ohne Personennamen.
 
 | Aufgabe | Priorität | Beschreibung |
 |---------|-----------|--------------|
-| **Geokoordinaten ergänzen** | erledigt | Über GOV (`src/gov.py`, Schritt 10): Koordinaten, GOV-ID und Gemeinde 1910 für alle Wohnorte. Spalten `Lat`, `Lon`, `Ort_Wikidata` in AAB_final ersetzen das frühere Geocoding über Wikidata/Nominatim (B02, stillgelegt, siehe Git-Historie) |
+| **Geokoordinaten ergänzen** | erledigt | Über GOV (`src/gov.py`, Schritt 10): Koordinaten, GOV-ID und Gemeinde 1910 für alle Wohnorte. Gemittelte GOV-Lagen (Ulm lag bei Lonsee) werden durch die gleichnamige Siedlung ersetzt, Einzelfälle über `positionen_korrektur.csv`. Spalten `Lat`, `Lon`, `Ort_Wikidata` in AAB_final ersetzen das frühere Geocoding über Wikidata/Nominatim (B02, stillgelegt, siehe Git-Historie) |
 | **Heutige Ortsnamen** | erledigt | Punkt-in-Fläche (`src/heute.py`, Schritt 11): Deutschland mit VG250 (BKG), übriges Europa mit LAU 2024 (Eurostat/GISCO, © EuroGeographics), Gebiet Kaliningrad mit OpenStreetMap (ODbL). Spalten `Gemeinde_heute`, `ARS_heute`, `LAU_ID`, `Kreis_heute`, `Land_heute`, `Staat_heute` |
 | **Wikidata-IDs** | teilweise | Aus den externen Verweisen im GOV, soweit dort vorhanden |
 | **Berufsklassifikation** | Mittel | Berufe in Kategorien einteilen (Handwerk, Handel, Medizin, Adel, ...) |

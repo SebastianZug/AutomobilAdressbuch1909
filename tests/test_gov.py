@@ -190,6 +190,11 @@ def test_gebiet_des_punkts_ausserhalb():
     assert gov.gebiet_des_punkts((52.54, 11.39), kreise) is None  # Altmark, weit weg
 
 
+def test_xml_mit_steuerzeichen():
+    wurzel = gov._xml_lesen("<a><b>Am \x0115.4.1874 Bildung</b></a>".encode())
+    assert wurzel.find("b").text == "Am 15.4.1874 Bildung"
+
+
 def test_cache_gepackt(tmp_path):
     pfad = tmp_path / "cache.jsonl.gz"
     client = gov.GovClient(pfad)
@@ -282,3 +287,75 @@ def test_positionen_korrigieren():
     erg = gov.positionen_korrigieren(gv, korrektur)
     assert erg["lat"].tolist()[:2] == [52.5167, 51.0]
     assert erg["lon"].tolist()[:2] == [13.3833, 7.0]
+
+
+# --- gemittelte Lagen ----------------------------------------------------------
+
+@pytest.mark.parametrize("lat, lon, erwartet", [
+    (48.51879291139241, 9.896012531645574, True),   # Ulm, über das Stadtgebiet gemittelt
+    (48.397, 9.9939, False),
+    (51.283455000000004, 13.1, False),             # Gleitkomma-Rest, nicht gemittelt
+    (51.1234567, 13.7654321, False),
+])
+def test_gemittelt(lat, lon, erwartet):
+    assert gov.gemittelt(lat, lon) == erwartet
+
+
+ULM_MITTEL = obj("ULMULMJN48XJ", ["Ulm"], [54, 150], 48.51879291139241, 9.896012531645574, teil_von=["OA_ULM"])
+
+
+def test_siedlung_finden_teil_des_gemittelten_objekts():
+    stadt = obj("ULMUL2JN48XJ", ["Ulm"], [51, 55], 48.397, 9.9939, teil_von=["ULMULMJN48XJ"])
+    client = FakeClient(suche={"Ulm": [ULM_MITTEL, stadt]})
+    # Kreisprüfung schlägt fehl (nächste Kreismitte Blaubeuren) - die Verbindung im GOV genügt
+    assert gov.siedlung_finden(client, "Ulm", ULM_MITTEL, lambda lat, lon: False)["id"] == "ULMUL2JN48XJ"
+
+
+def test_siedlung_finden_namensvetter_ohne_verbindung():
+    sulz = obj("SULULZJN48HI", ["Sulz am Neckar"], [150], 48.36518857142857, 8.620327142857143, teil_von=["OA_SULZ"])
+    vetter = obj("SULULZJN48DI", ["Sulz"], [39], 48.3726, 8.2972, teil_von=["RIPACHJN48EK"])
+    client = FakeClient(suche={"Sulz": [sulz, vetter]})
+    assert gov.siedlung_finden(client, "Sulz", sulz, lambda lat, lon: False) is None
+    assert gov.siedlung_finden(client, "Sulz", sulz, lambda lat, lon: True)["id"] == "SULULZJN48DI"
+
+
+def test_siedlung_finden_nicht_zu_weit_und_nicht_gemittelt():
+    weit = obj("WEIT", ["Ulm"], [51], 48.0, 9.9, teil_von=["ULMULMJN48XJ"])
+    auch_gemittelt = obj("MITTEL2", ["Ulm"], [51], 48.41234567891, 9.9876543219, teil_von=["ULMULMJN48XJ"])
+    client = FakeClient(suche={"Ulm": [ULM_MITTEL, weit, auch_gemittelt]})
+    assert gov.siedlung_finden(client, "Ulm", ULM_MITTEL, lambda lat, lon: True) is None
+
+
+def test_gemittelte_ersetzen():
+    import pandas as pd
+    stadt = obj("ULMUL2JN48XJ", ["Ulm"], [51, 55], 48.397, 9.9939, teil_von=["ULMULMJN48XJ"])
+    gv = pd.DataFrame({k: "x" for k in gov.KREIS_SCHLUESSEL}, index=range(3))
+    gv["Gemeindename"] = ["Ulm", "Söflingen", "Lonsee"]
+    gv["gov_id"] = ["ULMULMJN48XJ", "SOE", "LON"]
+    gv["lat"], gv["lon"] = [48.51879291139241, 48.39, 48.54], [9.896012531645574, 9.95, 9.92]
+    gv["lage_id"] = gv["gov_id"]
+    erg = gov.gemittelte_ersetzen(FakeClient(suche={"Ulm": [ULM_MITTEL, stadt]}), gv,
+                                  {"ULMULMJN48XJ": ULM_MITTEL}, gesucht={"Ulm", "Lonsee"}, fortschritt=None)
+    assert erg.loc[0, ["lat", "lon", "lage_id"]].tolist() == [48.397, 9.9939, "ULMUL2JN48XJ"]
+    assert erg.loc[2, "lage_id"] == "LON"
+
+
+def test_siedlung_finden_nicht_die_oberfoersterei():
+    fulda = obj("FULLDAJO40UN", ["Fulda"], [150], 50.55474511379311, 9.669488868965518, teil_von=["adm_136631"])
+    forst = obj("FULREIJO40TP", ["Fulda, Oberförsterei"], [39], 50.6416, 9.6447)
+    client = FakeClient(suche={"Fulda": [fulda, forst]})
+    assert gov.siedlung_finden(client, "Fulda", fulda, lambda lat, lon: True) is None
+
+
+def test_siedlung_finden_nicht_der_gutsbezirk():
+    ort = obj("object_1052977", ["Bargteheide"], [150, 18], 53.73143125, 10.2727945)
+    gut = obj("object_1156926", ["Bargteheide"], [108], 53.759, 10.335)
+    client = FakeClient(suche={"Bargteheide": [ort, gut]})
+    assert gov.siedlung_finden(client, "Bargteheide", ort, lambda lat, lon: True) is None
+
+
+def test_siedlung_finden_mit_lagezusatz():
+    mittel = obj("WEIMITTEL", ["Weißwasser"], [150], 51.54123456789, 14.66123456789, teil_von=["KREIS"])
+    ort = obj("WEISSER", ["Weißwasser/O.L."], [55], 51.5036, 14.6377, teil_von=["WEIMITTEL"])
+    client = FakeClient(suche={"Weißwasser": [mittel, ort]})
+    assert gov.siedlung_finden(client, "Weißwasser", mittel, lambda lat, lon: False)["id"] == "WEISSER"
