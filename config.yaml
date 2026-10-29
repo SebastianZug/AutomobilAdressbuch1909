@@ -16,6 +16,7 @@ paths:
     kennzeichen_gebiete: "data/reference/kennzeichen/kennzeichen_1909.csv"
     gv1910_gov: "data/reference/gov/gv1910_gov.csv"
     gov_positionen: "data/reference/gov/positionen_korrektur.csv"
+    orte_heute: "data/reference/heute/orte_heute.csv"
 
   # Prozessdaten (Zwischen-Ergebnisse)
   processed:
@@ -30,6 +31,7 @@ paths:
     aab_familiennamen: "data/processed/AAB_familiennamen_preprocessed.csv"
     aab_orte: "data/processed/AAB_orte_preprocessed.csv"
     aab_gov: "data/processed/AAB_gov.csv"
+    aab_heute: "data/processed/AAB_heute.csv"
     aab_halter_info: "data/processed/AAB_halter_info.csv"
 
   # Finale Ausgabe
@@ -74,9 +76,12 @@ pipeline:
     - name: "08_preprocess_Orte"
       input: "aab_reindexed"
       output: "aab_orte"
+    - name: "08c_heute_Orte"
+      input: "aab_gov"
+      output: "aab_heute"
     - name: "09_preprocess_Berufe"
       input: "aab_reindexed"
       output: "aab_berufe"
     - name: "10_aggregate_AlleDaten"
-      input: ["aab_reindexed", "aab_titel", "aab_haltertyp", "aab_vornamen", "aab_familiennamen", "aab_orte", "aab_gov"]
+      input: ["aab_reindexed", "aab_titel", "aab_haltertyp", "aab_vornamen", "aab_familiennamen", "aab_orte", "aab_gov", "aab_heute"]
       output: "aab_final"

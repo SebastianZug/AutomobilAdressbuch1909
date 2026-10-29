@@ -40,3 +40,6 @@ Thumbs.db
 
 # Pipenv
 # Keep Pipfile and Pipfile.lock for reproducibility
+
+# Große Grenzdaten (VG250), werden bei Bedarf geladen
+data/cache/vg250/

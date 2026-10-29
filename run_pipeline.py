@@ -96,26 +96,33 @@ PIPELINE_STEPS = [
     },
     {
         "step": 11,
+        "function": "heute.run",
+        "notebook": "A_PreprocessData/A08c_heute_Orte.ipynb",
+        "description": "Ortspunkte der heutigen Gemeinde zuordnen (VG250)",
+        "output": "AAB_heute.csv"
+    },
+    {
+        "step": 12,
         "notebook": "A_PreprocessData/A09_preprocess_Berufe.ipynb",
         "description": "Berufsbezeichnungen bereinigen (Schreibfehler, Varianten)",
         "output": "Berufe_Korrekturen.csv"
     },
     {
-        "step": 12,
+        "step": 13,
         "notebook": "A_PreprocessData/A10_aggregate_AlleDaten.ipynb",
         "description": "Alle Daten zusammenführen",
         "output": "AAB_final.csv"
     },
     # B_AggregateFeatures (B-Serie)
     {
-        "step": 13,
+        "step": 14,
         "notebook": "B_AggregateFeatures/B01_aggregate_Geschlecht.ipynb",
         "description": "Geschlecht aus Vornamen ableiten",
         "output": "AAB_geschlecht_aggregated.csv"
     },
     # B02 (Geocoding über Wikidata/Nominatim) ist stillgelegt: Koordinaten kommen aus dem GOV (Schritt 10)
     {
-        "step": 14,
+        "step": 15,
         "notebook": "B_AggregateFeatures/B03_wikidata_halter_abgleich.ipynb",
         "description": "Wikidata-Abgleich für Halter",
         "output": "AAB_wikidata_aggregated.csv"
