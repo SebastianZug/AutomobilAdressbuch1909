@@ -93,7 +93,7 @@ Automobile1909/
 │   ├── config_loader.py            # Config-Loader für Notebooks
 │   ├── orte.py                     # Pipeline-Schritt Orte (erklärt in A08)
 │   ├── gov.py                      # Abgleich mit dem Geschichtlichen Ortsverzeichnis GOV (erklärt in A08b)
-│   ├── heute.py                    # Heutige Gemeinde per Punkt-in-Fläche mit VG250 (erklärt in A08c)
+│   ├── heute.py                    # Heutige Gemeinde per Punkt-in-Fläche: VG250, GISCO LAU, OSM (erklärt in A08c)
 │   └── orte_sequencer.py           # Ortsnamen-Ähnlichkeitsanalyse (optional)
 ├── tests/                          # pytest, z.B. tests/test_orte.py
 ├── data/
@@ -103,12 +103,12 @@ Automobile1909/
 │   │   ├── Einwohner1905.csv
 │   │   └── Gemeindeverzeichnis1910 mit EW.xlsx
 │   ├── cache/gov/gov_cache.jsonl.gz # Antworten der GOV-SOAP-API (gepackt, im Repo; Notebooks laufen offline)
-│   ├── cache/vg250/                # Gemeindegrenzen des BKG (70 MB, nicht im Repo, wird bei Bedarf geladen)
+│   ├── cache/grenzen/              # Gemeindegrenzen VG250, GISCO LAU/CNTR, OSM Kaliningrad (~170 MB, nicht im Repo, werden bei Bedarf geladen)
 │   ├── reference/
 │   │   ├── kennzeichen/kennzeichen_1909.csv  # Kennzeichen -> Staat/Provinz/Bezirk, Seitenbereiche
 │   │   ├── gov/gv1910_gov.csv      # Gemeindeverzeichnis 1910 -> GOV-ID, Koordinaten, Wikidata
 │   │   ├── gov/positionen_korrektur.csv # falsche GOV-Positionen (Stadtkreis Berlin)
-│   │   └── heute/orte_heute.csv    # Ortspunkt -> heutige Gemeinde, ARS, Kreis, Land
+│   │   └── heute/orte_heute.csv    # Ortspunkt -> heutige Gemeinde, ARS, LAU-ID, Kreis, Land, Staat
 │   ├── processed/                  # Zwischen-Ergebnisse
 │   │   ├── AAB_cleaned.csv
 │   │   ├── AAB_haltertyp_preprocessed.csv
@@ -153,8 +153,7 @@ Automobile1909/
 
 - [x] Vereinheitlichung der Namensgebung der Fahrzeughalter, insb. Eliminierung von Abkürzungen
 - [ ] Vereinheitlichung der Berufsbezeichnungen
-- [x] Ergänzung der heutigen Gemeinde für Orte im heutigen Deutschland (VG250, `src/heute.py`)
-- [ ] Ergänzung der heutigen Ortsnamen für Ortslagen in Polen, Frankreich und Holland
+- [x] Ergänzung der heutigen Gemeinde für alle Orte mit Koordinaten, auch in Polen, Frankreich, Russland, Litauen, Dänemark (`src/heute.py`)
 - [x] Evaluation des Geschlechtes des Fahrzeughalters (python paket `gender_guesser`)
 - [ ] Ergänzung von Wikipedialinks sofern vorhanden
 
@@ -248,7 +247,7 @@ Einige Einträge sind Firmen ohne Personennamen.
 | Aufgabe | Priorität | Beschreibung |
 |---------|-----------|--------------|
 | **Geokoordinaten ergänzen** | erledigt | Über GOV (`src/gov.py`, Schritt 10): Koordinaten, GOV-ID und Gemeinde 1910 für alle Wohnorte. Spalten `Lat`, `Lon`, `Ort_Wikidata` in AAB_final ersetzen das frühere Geocoding über Wikidata/Nominatim (B02, stillgelegt, siehe Git-Historie) |
-| **Heutige Ortsnamen** | teilweise | Deutschland erledigt: Punkt-in-Fläche mit den Gemeindegrenzen VG250 (`src/heute.py`, Schritt 11), Spalten `Gemeinde_heute`, `ARS_heute`, `Kreis_heute`, `Land_heute`. Offen: PL, FR, RU, LT, DK (6.636 Einträge) |
+| **Heutige Ortsnamen** | erledigt | Punkt-in-Fläche (`src/heute.py`, Schritt 11): Deutschland mit VG250 (BKG), übriges Europa mit LAU 2024 (Eurostat/GISCO, © EuroGeographics), Gebiet Kaliningrad mit OpenStreetMap (ODbL). Spalten `Gemeinde_heute`, `ARS_heute`, `LAU_ID`, `Kreis_heute`, `Land_heute`, `Staat_heute` |
 | **Wikidata-IDs** | teilweise | Aus den externen Verweisen im GOV, soweit dort vorhanden |
 | **Berufsklassifikation** | Mittel | Berufe in Kategorien einteilen (Handwerk, Handel, Medizin, Adel, ...) |
 | **Adelstitel extrahieren** | Niedrig | "v.", "von", "Freiherr", "Graf" etc. als eigenes Feld |

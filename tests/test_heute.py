@@ -49,7 +49,7 @@ def test_weit_ausserhalb_kein_treffer():
     erg = heute.punkte_zuordnen(punkte((X - 4_000, Y + 5_000)), GEMEINDEN)
     assert pd.isna(erg.loc[0, "Gemeinde_heute"])
     assert pd.isna(erg.loc[0, "Staat_heute"])
-    assert erg.loc[0, "Heute_Methode"] == "ausserhalb_de"
+    assert erg.loc[0, "Heute_Methode"] == "kein_treffer"
 
 
 def test_reihenfolge_und_index_bleiben():
@@ -58,3 +58,33 @@ def test_reihenfolge_und_index_bleiben():
     erg = heute.punkte_zuordnen(p, GEMEINDEN)
     assert erg.index.tolist() == [7, 3, 5]
     assert erg["GOV_ID"].tolist() == ["g0", "g1", "g2"]
+
+
+# Europa: links neben Freiberg eine polnische LAU-Gemeinde, darunter ein Staat ohne Gemeinden
+LAU = gpd.GeoDataFrame({
+    "GISCO_ID": ["DE_14522140", "PL_0264011", "DE_14522150", "OSM_331414"],
+    "CNTR_CODE": ["DE", "PL", "DE", "RU"],
+    "LAU_NAME": ["Freiberg", "Wrocław", "Nachbarort", "городской округ Калининград"],
+}, geometry=[box(X, Y, X + 10_000, Y + 10_000), box(X - 20_000, Y, X, Y + 10_000),
+             box(X + 10_000, Y, X + 20_000, Y + 10_000), box(X - 20_000, Y + 10_000, X, Y + 20_000)], crs=25832)
+STAATEN = gpd.GeoDataFrame({"CNTR_ID": ["DE", "PL", "RU", "BY"]},
+                           geometry=[box(X, Y, X + 20_000, Y + 10_000), box(X - 20_000, Y, X, Y + 10_000),
+                                     box(X - 20_000, Y + 10_000, X, Y + 20_000),
+                                     box(X - 20_000, Y - 10_000, X + 20_000, Y)], crs=25832)
+
+
+def test_europa_gemeinde_und_lau_kennung():
+    p = punkte((X + 5_000, Y + 5_000), (X - 5_000, Y + 5_000), (X - 5_000, Y + 15_000))
+    erg = heute.punkte_zuordnen(p, GEMEINDEN, LAU, STAATEN)
+    assert erg["Gemeinde_heute"].tolist() == ["Freiberg", "Wrocław", "городской округ Калининград"]
+    assert erg["Staat_heute"].tolist() == ["DE", "PL", "RU"]
+    assert erg["LAU_ID"].tolist() == ["DE_14522140", "PL_0264011", "OSM_331414"]
+    assert erg["Heute_Quelle"].tolist() == ["VG250", "GISCO LAU 2024", "OpenStreetMap"]
+    assert pd.isna(erg.loc[1, "ARS_heute"])
+
+
+def test_nur_staat_ohne_gemeinde():
+    erg = heute.punkte_zuordnen(punkte((X - 5_000, Y - 5_000)), GEMEINDEN, LAU, STAATEN)
+    assert erg.loc[0, "Staat_heute"] == "BY"
+    assert erg.loc[0, "Heute_Methode"] == "nur_staat"
+    assert pd.isna(erg.loc[0, "Gemeinde_heute"])
