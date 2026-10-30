@@ -77,7 +77,7 @@ Otto	Otto	False
 Albert	Albert	False	
 Dieter	Dieter	False	
 K.	-	True	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Hermann	Hermann	False	
 Paul	Paul	False	
@@ -130,7 +130,7 @@ August	August	False
 Anton	Anton	False	
 Hugo	Hugo	False	
 Fr.	Friedrich	True	unsicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Julius	Julius	False	
 -	-	False	
@@ -166,8 +166,8 @@ Heinrich	Heinrich	False
 H. F. M.	H. F. M.	False	unklar
 Fr. J.	Friedrich J.	True	unklar
 William	William	False	
-Friedr.	Frie	True	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
+Friedr.	Friedrich	True	sicher
 Joh.	Johann	True	sicher
 Berta	Berta	False	
 -	-	False	
@@ -324,7 +324,7 @@ Herm.	Hermann	True	sicher
 Gustav	Gustav	False	
 Heinrich	Heinrich	False	
 Christ. Gottlob	Christian Gottlob	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Emil	Emil	False	
 Walter	Walter	False	
 Hermann	Hermann	False	
@@ -365,7 +365,7 @@ Christian Louis	Christian Louis	False
 Oswald	Oswald	False	
 Karl Paul	Karl Paul	False	
 Alfred	Alfred	False	
-Friedr. Ed.	Frie Eduard	True	wahrscheinlich
+Friedr. Ed.	Friedrich Eduard	True	wahrscheinlich
 Kurt W. O.	Kurt W. O.	False	unklar
 Ernst Jul.	Ernst Julius	True	sicher
 Friedrich Max	Friedrich Max	False	
@@ -456,7 +456,7 @@ Willy Alfred	Willy Alfred	False
 E. M.	E. M.	False	unklar
 Albert	Albert	False	
 Br. Osw.	Bruno Oswald	True	unsicher
-Friedr. Ed.	Frie Eduard	True	wahrscheinlich
+Friedr. Ed.	Friedrich Eduard	True	wahrscheinlich
 A. M.	A. M.	False	unklar
 Albert	Albert	False	
 Ed. Rud.	Eduard Rudolf	True	wahrscheinlich
@@ -507,7 +507,7 @@ A. M.	A. M.	False	unklar
 Hans Heinrich	Hans Heinrich	False	
 Wilh. Seb.	Wilhelm Sebastian	True	sicher
 -	-	False	
-Friedr. Herm.	Frie Hermann	True	sicher
+Friedr. Herm.	Friedrich Hermann	True	sicher
 Artur Konstantin	Artur Konstantin	False	
 -	-	False	
 Paul	Paul	False	
@@ -568,7 +568,7 @@ Artur	Artur	False
 -	-	False	
 Elisabeth	Elisabeth	False	
 Alfred	Alfred	False	
-Friedr. Aug.	Frie August	True	sicher
+Friedr. Aug.	Friedrich August	True	sicher
 Otto	Otto	False	
 Adalbert	Adalbert	False	
 C.	C.	False	unklar
@@ -579,7 +579,7 @@ Richard	Richard	False
 E. P.	E. P.	False	unklar
 Hans Erich	Hans Erich	False	
 Karl	Karl	False	
-Friedr. Eduard	Frie Eduard	True	
+Friedr. Eduard	Friedrich Eduard	True	sicher
 K. B.	B.	True	unklar
 E. M.	E. M.	False	unklar
 Ernst Guido	Ernst Guido	False	
@@ -643,7 +643,7 @@ Karl Max	Karl Max	False
 Georg	Georg	False	
 Hugo	Hugo	False	
 Siegfried	Siegfried	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Paul	Paul	False	
 Ernst Adolf	Ernst Adolf	False	
 Arno Emil	Arno Emil	False	
@@ -702,7 +702,7 @@ Erdm. Alb.	Erdmann Albert	True	sicher
 G.	G.	False	unklar
 -	-	False	
 Emil	Emil	False	
-Wilh. Friedr.	Wilhelm Frie	True	sicher
+Wilh. Friedr.	Wilhelm Friedrich	True	sicher
 Gustav	Gustav	False	
 M. Rich.	M. Richard	True	unklar
 Arno	Arno	False	
@@ -804,7 +804,7 @@ Ernst Eduard	Ernst Eduard	False
 Herm. Otto	Hermann Otto	True	sicher
 Werner F.	Werner F.	False	unklar
 Eduard Artur	Eduard Artur	False	
-Friedr. W.	Frie W.	True	unklar
+Friedr. W.	Friedrich W.	True	unklar
 Fr. H.	Friedrich H.	True	unklar
 A. Rich.	A. Richard	True	unklar
 Paul	Paul	False	
@@ -880,8 +880,8 @@ C. F.	C. F.	False	unklar
 R.	R.	False	unklar
 Willy	Willy	False	
 Ernst Alb.	Ernst Albert	True	sicher
-Friedr. Max	Frie Max	True	
-Friedr. Otto	Frie Otto	True	
+Friedr. Max	Friedrich Max	True	sicher
+Friedr. Otto	Friedrich Otto	True	sicher
 Karl	Karl	False	
 Alfr. Joh.	Alfred Johann	True	sicher
 Rich. Paul	Richard Paul	True	sicher
@@ -904,10 +904,10 @@ Max	Max	False
 Ernst Aug.	Ernst August	True	sicher
 Joh. Paul	Johann Paul	True	sicher
 Wilhelm	Wilhelm	False	
-Bernh. Friedr.	Bernhard Frie	True	sicher
+Bernh. Friedr.	Bernhard Friedrich	True	sicher
 Herm.	Hermann	True	sicher
 Julian Reinhold	Julian Reinhold	False	
-Fricdr. Herm.	Fric Hermann	True	sicher
+Fricdr. Herm.	Friedrich Hermann	True	sicher
 Ewald	Ewald	False	
 -	-	False	
 Alfred	Alfred	False	
@@ -1091,7 +1091,7 @@ Leopold	Leopold	False
 Adolf	Adolf	False	
 Wilhelm	Wilhelm	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Julius	Julius	False	
 Bruno	Bruno	False	
 Franz	Franz	False	
@@ -1478,7 +1478,7 @@ Fritz	Fritz	False
 -	-	False	
 Martus	Martus	False	
 Martus	Martus	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Fritz	Fritz	False	
 Fritz	Fritz	False	
 Anton	Anton	False	
@@ -1551,7 +1551,7 @@ Kuno	Kuno	False
 Christian	Christian	False	
 Karl	Karl	False	
 Paul	Paul	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Bernh.	Bernhard	True	sicher
 -	-	False	
 Walter	Walter	False	
@@ -1744,7 +1744,7 @@ Eduard	Eduard	False
 Arnold	Arnold	False	
 Peter	Peter	False	
 H. D.	H. D.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Konrad	Konrad	False	
 Hermann	Hermann	False	
@@ -1796,7 +1796,7 @@ Wilhelm	Wilhelm	False
 Jos.	Joseph	True	sicher
 Leopold	Leopold	False	
 Franz	Franz	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Wilhelm	Wilhelm	False	
 Heinr.	Heinrich	True	sicher
@@ -1814,7 +1814,7 @@ Wolbert	Wolbert	False
 Wilhelm	Wilhelm	False	
 Karl	Karl	False	
 Heinrich	Heinrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 H.	H.	False	unklar
 Oskar	Oskar	False	
@@ -1826,7 +1826,7 @@ H.	H.	False	unklar
 Wilh.	Wilhelm	True	sicher
 Karl	Karl	False	
 Heinr.	Heinrich	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 A.	A.	False	unklar
 Karl	Karl	False	
 Julius	Julius	False	
@@ -1953,7 +1953,7 @@ Karl	Karl	False
 Joseph	Joseph	False	
 Wilhelm	Wilhelm	False	
 Ernst	Ernst	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Arwed	Arwed	False	
 Herm.	Hermann	True	sicher
 W.	W.	False	unklar
@@ -2010,7 +2010,7 @@ Lorenz	Lorenz	False
 -	-	False	
 Xaver	Xaver	False	
 Adolf	Adolf	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Gustav	Gustav	False	
 Fritz	Fritz	False	
@@ -2119,10 +2119,10 @@ Egon	Egon	False
 Gerh.	Gerhard	True	sicher
 Wilh.	Wilhelm	True	sicher
 Gustav	Gustav	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Aug.	August	True	sicher
 Hugo	Hugo	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Georg	Georg	False	
 Louis	Louis	False	
 Herm.	Hermann	True	sicher
@@ -2260,7 +2260,7 @@ Adolf	Adolf	False
 Walter	Walter	False	
 Karl	Karl	False	
 Georg	Georg	False	
-Freidr.	Frei	True	
+Freidr.	Friedrich	True	sicher
 -	-	False	
 -	-	False	
 Oskar	Oskar	False	
@@ -2309,7 +2309,7 @@ Richard	Richard	False
 Gustav	Gustav	False	
 -	-	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Joh.	Johann	True	sicher
 Adolf	Adolf	False	
 -	-	False	
@@ -3049,7 +3049,7 @@ Robert	Robert	False
 Theodor	Theodor	False	
 M.	M.	False	unklar
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Johannes	Johannes	False	
 Robert	Robert	False	
 Paul	Paul	False	
@@ -3427,7 +3427,7 @@ J.	J.	False	unklar
 J.	J.	False	unklar
 Hermann	Hermann	False	
 W.	W.	False	unklar
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Georg	Georg	False	
 Artur	Artur	False	
 A.	A.	False	unklar
@@ -3435,7 +3435,7 @@ Thomas	Thomas	False
 Karl	Karl	False	
 W.	W.	False	unklar
 Joh.	Johann	True	sicher
-Adolf, Rudolf u. Julius, Gebr.	Adolf, Rudolf u. Julius, .	True	unklar
+Adolf, Rudolf u. Julius, Gebr.	Adolf, Rudolf u. Julius	True	unklar
 Georg	Georg	False	
 -	-	False	
 Wilh.	Wilhelm	True	sicher
@@ -3460,7 +3460,7 @@ Wilh.	Wilhelm	True	sicher
 -	-	False	
 Peter Anton	Peter Anton	False	
 Leop.	Leopold	True	sicher
-Frdr.	Fr	True	
+Frdr.	Friedrich	True	sicher
 H.	H.	False	unklar
 Theodor	Theodor	False	
 Theodor	Theodor	False	
@@ -3565,7 +3565,7 @@ Max	Max	False
 Georg	Georg	False	
 Leonhard	Leonhard	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Georg	Georg	False	
 Heinrich	Heinrich	False	
 Aug.	August	True	sicher
@@ -3597,7 +3597,7 @@ Karl	Karl	False
 Georg	Georg	False	
 Friedr.	Friedrich	True	sicher
 Rud.	Rudolf	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hermann	Hermann	False	
 Gustav	Gustav	False	
 Paul	Paul	False	
@@ -3614,7 +3614,7 @@ Wilhelm	Wilhelm	False
 Johann	Johann	False	
 Joh.	Johann	True	sicher
 Hans	Hans	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Johann	Johann	False	
 Hans	Hans	False	
 Paulina	Paulina	False	
@@ -3626,7 +3626,7 @@ Konrad	Konrad	False
 Wilh.	Wilhelm	True	sicher
 Jos.	Joseph	True	sicher
 J. Bapt.	J. Baptist	True	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Julius	Julius	False	
 Georg	Georg	False	
 Joh.	Johann	True	sicher
@@ -3653,7 +3653,7 @@ Johann	Johann	False
 Otto	Otto	False	
 Anton	Anton	False	
 Martin	Martin	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Jakob	Jakob	False	
 Hans	Hans	False	
 -	-	False	
@@ -3706,7 +3706,7 @@ Philipp	Philipp	False
 Fr.	Friedrich	True	unsicher
 Johann	Johann	False	
 Eduard	Eduard	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Georg	Georg	False	
 Karl	Karl	False	
 Karl	Karl	False	
@@ -3724,7 +3724,7 @@ H.	H.	False	unklar
 Rudolf	Rudolf	False	
 Johann	Johann	False	
 Hans	Hans	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Franz	Franz	False	
 Herm.	Hermann	True	sicher
 Georg	Georg	False	
@@ -3747,12 +3747,12 @@ Gg.	Georg	True	wahrscheinlich
 Ludwig	Ludwig	False	
 Adam	Adam	False	
 Heinr.	Heinrich	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hermann	Hermann	False	
 Karl	Karl	False	
 Karl	Karl	False	
 Karl	Karl	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Richard	Richard	False	
 Jakob	Jakob	False	
 Wilh.	Wilhelm	True	sicher
@@ -3809,7 +3809,7 @@ A.	A.	False	unklar
 Eugen	Eugen	False	
 Herm.	Hermann	True	sicher
 Aug.	August	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Jakob II.	Jakob II.	False	unklar
 Karl	Karl	False	
 Joseph IV.	Joseph IV.	False	unklar
@@ -3828,7 +3828,7 @@ Karl	Karl	False
 Peter	Peter	False	
 Heinrich	Heinrich	False	
 Karl Ludwig	Karl Ludwig	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Konrad	Konrad	False	
 Emil	Emil	False	
@@ -4009,7 +4009,7 @@ Rudolf	Rudolf	False
 Georg	Georg	False	
 J.	J.	False	unklar
 Emil	Emil	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Otto	Otto	False	
 C.	C.	False	unklar
 Paul	Paul	False	
@@ -4026,7 +4026,7 @@ Gebrüder	-	True
 Anton	Anton	False	
 Leonhard	Leonhard	False	
 Otto	Otto	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Adalbert	Adalbert	False	
 E.	E.	False	unklar
 Gg.	Georg	True	wahrscheinlich
@@ -4085,7 +4085,7 @@ Adolf	Adolf	False
 Joseph	Joseph	False	
 Theodor	Theodor	False	
 Joseph	Joseph	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Heinrich	Heinrich	False	
 Georg	Georg	False	
 Anton	Anton	False	
@@ -4389,7 +4389,7 @@ Otto	Otto	False
 -	-	False	
 -	-	False	
 -	-	False	
-Jules Wwe.	Jules.	True	unklar
+Jules Wwe.	Jules	True	
 Lucien Gaspard	Lucien Gaspard	False	
 Heinr.	Heinrich	True	sicher
 Henry	Henry	False	
@@ -4810,7 +4810,7 @@ Isaak gen. Jul.	Isaak gen. Julius	True	sicher
 Johann	Johann	False	
 M.	M.	False	unklar
 -	-	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 Andreas	Andreas	False	
 Joseph	Joseph	False	
 Adalbert Dietr.	Adalbert Dietrich	True	sicher
@@ -4825,7 +4825,7 @@ Rudolf	Rudolf	False
 Robert	Robert	False	
 Hinrich	Hinrich	False	
 Herm.	Hermann	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Fritz	Fritz	False	
 O.	O.	False	unklar
 -	-	False	
@@ -4837,7 +4837,7 @@ Karl	Karl	False
 -	-	False	
 Otto	Otto	False	
 Johann Joachim Friedrich	Johann Joachim Friedrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Ludwig	Ludwig	False	
 Heinrich	Heinrich	False	
 Hugo	Hugo	False	
@@ -4923,7 +4923,7 @@ S.	S.	False	unklar
 Emil	Emil	False	
 G.	G.	False	unklar
 Alfred	Alfred	False	
-Karl Friedr.	Karl Frie	True	
+Karl Friedr.	Karl Friedrich	True	sicher
 Justus	Justus	False	
 Max	Max	False	
 C.	C.	False	unklar
@@ -5066,7 +5066,7 @@ Robert	Robert	False
 Paul	Paul	False	
 Herm.	Hermann	True	sicher
 Arthur	Arthur	False	
-Friedr. Herm.	Frie Hermann	True	sicher
+Friedr. Herm.	Friedrich Hermann	True	sicher
 Karl Herm.	Karl Hermann	True	sicher
 Cäsar	Cäsar	False	
 Philipp	Philipp	False	
@@ -5086,7 +5086,7 @@ Heinrich	Heinrich	False
 Erich	Erich	False	
 Otto	Otto	False	
 -	-	False	
-Friedr. Johannes	Frie Johannes	True	
+Friedr. Johannes	Friedrich Johannes	True	sicher
 Bruno	Bruno	False	
 Rich.	Richard	True	sicher
 Emil Ewald	Emil Ewald	False	
@@ -5129,7 +5129,7 @@ L. E.	L. E.	False	unklar
 Paul	Paul	False	
 H. E.	H. E.	False	unklar
 Max	Max	False	
-Aug. Friedr. H.	August Frie H.	True	unklar
+Aug. Friedr. H.	August Friedrich H.	True	unklar
 -	-	False	
 Joh. Wilh.	Johann Wilhelm	True	sicher
 Eduard Herm.	Eduard Hermann	True	sicher
@@ -5170,7 +5170,7 @@ E.	E.	False	unklar
 Johannes	Johannes	False	
 Franz	Franz	False	
 Bernh.	Bernhard	True	sicher
-Artur Friedr.	Artur Frie	True	
+Artur Friedr.	Artur Friedrich	True	sicher
 Paul Emil Kurt	Paul Emil Kurt	False	
 E.	E.	False	unklar
 Huberta	Huberta	False	
@@ -5191,12 +5191,12 @@ Max	Max	False
 H.	H.	False	unklar
 -	-	False	
 L. Bernh.	L. Bernhard	True	unklar
-E. Friedr.	E. Frie	True	unklar
+E. Friedr.	E. Friedrich	True	unklar
 Kurt	Kurt	False	
 -	-	False	
 -	-	False	
 Karl Herm.	Karl Hermann	True	sicher
-Karl Friedr.	Karl Frie	True	
+Karl Friedr.	Karl Friedrich	True	sicher
 Emil Herm.	Emil Hermann	True	sicher
 Martin	Martin	False	
 Alfred	Alfred	False	
@@ -5250,7 +5250,7 @@ G. Reinh.	G. Reinhard	True	unklar
 O. H.	O. H.	False	unklar
 Joh. Chr. Fr.	Johann Christian Friedrich	True	unsicher
 Felix	Felix	False	
-Friedr. Heinr. Joh.	Frie Heinrich Johann	True	sicher
+Friedr. Heinr. Joh.	Friedrich Heinrich Johann	True	sicher
 Gust. O. Br.	Gustav O. Bruno	True	unklar
 Aug.	August	True	sicher
 Georg	Georg	False	
@@ -5260,7 +5260,7 @@ Ferd.	Ferdinand	True	sicher
 Max	Max	False	
 Bernh.	Bernhard	True	sicher
 Oswald	Oswald	False	
-Friedr. Gotth. Alfred	Frie Gotthold Alfred	True	sicher
+Friedr. Gotth. Alfred	Friedrich Gotthold Alfred	True	sicher
 Paul	Paul	False	
 Arthur	Arthur	False	
 Job. Georg	Jobst Georg	True	unsicher
@@ -5712,7 +5712,7 @@ Siegfried	Siegfried	False
 Jos.	Joseph	True	sicher
 Gustav	Gustav	False	
 Gertrud	Gertrud	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hermann	Hermann	False	
 Lewin	Lewin	False	
 -	-	False	
@@ -6166,7 +6166,7 @@ Paul	Paul	False
 Albert	Albert	False	
 Fritz	Fritz	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hermann	Hermann	False	
 Walter	Walter	False	
 Franz	Franz	False	
@@ -6420,7 +6420,7 @@ Otto	Otto	False
 Wenzel	Wenzel	False	
 Gottlieb	Gottlieb	False	
 Hans	Hans	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hugo	Hugo	False	
 Gustav	Gustav	False	
 Franz	Franz	False	
@@ -6751,7 +6751,7 @@ Heinrich	Heinrich	False
 Selmar	Selmar	False	
 Artur	Artur	False	
 August	August	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hermann	Hermann	False	
 -	-	False	
 Vilhelm	Vilhelm	False	
@@ -6953,7 +6953,7 @@ Georg	Georg	False
 Alfred	Alfred	False	
 Fritz	Fritz	False	
 Emil	Emil	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl	Karl	False	
 August	August	False	
 Bruno	Bruno	False	
@@ -7171,7 +7171,7 @@ Heinrich	Heinrich	False
 Joh.	Johann	True	sicher
 Rudolf	Rudolf	False	
 Adam	Adam	False	
-Rich. Friedr.	Richard Frie	True	sicher
+Rich. Friedr.	Richard Friedrich	True	sicher
 Fritz	Fritz	False	
 Heinrich Peter	Heinrich Peter	False	
 W.	W.	False	unklar
@@ -7235,7 +7235,7 @@ Harry	Harry	False
 Otto	Otto	False	
 Otto	Otto	False	
 Kurt	Kurt	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Willy	Willy	False	
 Walter	Walter	False	
 Emil	Emil	False	
@@ -7705,7 +7705,7 @@ Heinrich	Heinrich	False
 Herm.	Hermann	True	sicher
 Wilhelm	Wilhelm	False	
 Karl	Karl	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Herm.	Hermann	True	sicher
 Gustav	Gustav	False	
 Karl	Karl	False	
@@ -7846,7 +7846,7 @@ Oskar	Oskar	False
 Karl	Karl	False	
 Hugo	Hugo	False	
 Rudolf	Rudolf	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hans	Hans	False	
 Bernhard	Bernhard	False	
 H.	H.	False	unklar
@@ -7882,14 +7882,14 @@ Max	Max	False
 K.	-	True	
 -	-	False	
 Emil	Emil	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 -	-	False	
 Wilhelm	Wilhelm	False	
 Ernst	Ernst	False	
 Hermann	Hermann	False	
 Johann	Johann	False	
 Jean	Jean	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Otto jr.	Otto	True	
 Louis	Louis	False	
 Otto	Otto	False	
@@ -8139,7 +8139,7 @@ Joseph	Joseph	False
 August	August	False	
 Joseph	Joseph	False	
 Johann	Johann	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Johann	Johann	False	
 Robert	Robert	False	
 -	-	False	
@@ -8261,7 +8261,7 @@ Ed.	Eduard	True	wahrscheinlich
 Rudolf	Rudolf	False	
 Paul	Paul	False	
 Thomas	Thomas	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Philipp	Philipp	False	
 Max	Max	False	
 August	August	False	
@@ -8983,7 +8983,7 @@ Robert	Robert	False
 Rudolf	Rudolf	False	
 Friedrich Wilh.	Friedrich Wilhelm	True	sicher
 Alfred	Alfred	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Albert	Albert	False	
 Kaspar	Kaspar	False	
@@ -9265,7 +9265,7 @@ Heinrich	Heinrich	False
 Adolf	Adolf	False	
 W.	W.	False	unklar
 Julius	Julius	False	
-Friedr. Jak.	Frie Jakob	True	sicher
+Friedr. Jak.	Friedrich Jakob	True	sicher
 -	-	False	
 A. J.	A. J.	False	unklar
 Otto	Otto	False	
@@ -9273,7 +9273,7 @@ J. W.	J. W.	False	unklar
 Alfred	Alfred	False	
 Roh.	Rochus	True	wahrscheinlich
 Heinr.	Heinrich	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Gustav	Gustav	False	
 Wilhelm	Wilhelm	False	
 August	August	False	
@@ -9441,7 +9441,7 @@ Martin	Martin	False
 Bruno	Bruno	False	
 Theodor	Theodor	False	
 Paul	Paul	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Max	Max	False	
 Oskar	Oskar	False	
 Fritz	Fritz	False	
@@ -9539,7 +9539,7 @@ Hans	Hans	False
 W.	W.	False	unklar
 J.	J.	False	unklar
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 -	-	False	
 Franz	Franz	False	
@@ -9576,7 +9576,7 @@ Oskar	Oskar	False
 Hugo	Hugo	False	
 -	-	False	
 Gust.	Gustav	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Oskar	Oskar	False	
 August	August	False	
 R.	R.	False	unklar
@@ -9586,7 +9586,7 @@ Hans Wolf	Hans Wolf	False
 Gerhard	Gerhard	False	
 Walter	Walter	False	
 Ernst	Ernst	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Fritz	Fritz	False	
 Karl	Karl	False	
 Eduard	Eduard	False	
@@ -9620,7 +9620,7 @@ Joseph	Joseph	False
 Hugo	Hugo	False	
 Artur	Artur	False	
 Wilhelm	Wilhelm	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl	Karl	False	
 Hugo	Hugo	False	
 Alfons	Alfons	False	
@@ -9959,7 +9959,7 @@ Joseph	Joseph	False
 Paul	Paul	False	
 -	-	False	
 Julius	Julius	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Fritz	Fritz	False	
 -	-	False	
 -	-	False	
@@ -10374,7 +10374,7 @@ Ludwig	Ludwig	False
 Heinrich	Heinrich	False	
 Ernst	Ernst	False	
 Paul	Paul	False	
-Karl Friedr.	Karl Frie	True	
+Karl Friedr.	Karl Friedrich	True	sicher
 Eugen	Eugen	False	
 Moritz	Moritz	False	
 Karl	Karl	False	
@@ -10445,7 +10445,7 @@ Andreas	Andreas	False
 Karl	Karl	False	
 Wilhelm	Wilhelm	False	
 Heinrich	Heinrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Robert	Robert	False	
 Gustav	Gustav	False	
 -	-	False	
@@ -10669,7 +10669,7 @@ Ernst	Ernst	False
 August	August	False	
 Johannes	Johannes	False	
 Paul	Paul	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Frz.	Franz	True	sicher
 Friedrich	Friedrich	False	
 Frz.	Franz	True	sicher
@@ -10957,7 +10957,7 @@ Willi	Willi	False
 Joseph	Joseph	False	
 Ludwig	Ludwig	False	
 Louis	Louis	False	
-Wwe.	.	True	unklar
+Wwe.	-	True	
 Eugen	Eugen	False	
 E.	E.	False	unklar
 Joseph	Joseph	False	
@@ -10979,7 +10979,7 @@ Willy	Willy	False
 Adolf	Adolf	False	
 Jos.	Joseph	True	sicher
 Jos.	Joseph	True	sicher
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Walter	Walter	False	
 Max	Max	False	
 Otto	Otto	False	
@@ -11085,7 +11085,7 @@ Johannes	Johannes	False
 Philipp	Philipp	False	
 Andreas	Andreas	False	
 Johann	Johann	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Emil	Emil	False	
 Matthias	Matthias	False	
 Georg	Georg	False	
@@ -11173,12 +11173,12 @@ Johann	Johann	False
 Sigmund	Sigmund	False	
 Heinrich	Heinrich	False	
 Hans	Hans	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Karl	Karl	False	
 Joseph	Joseph	False	
 Friedrich	Friedrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Alexander	Alexander	False	
 L.	L.	False	unklar
 Georg	Georg	False	
@@ -11206,7 +11206,7 @@ Georg	Georg	False
 F.	F.	False	unklar
 Ludwig	Ludwig	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hugo	Hugo	False	
 Daniel	Daniel	False	
 Eduard	Eduard	False	
@@ -11233,7 +11233,7 @@ Hans	Hans	False
 Franz	Franz	False	
 Jakob u. Matth.	Jakob u. Matthias	True	sicher
 Richard	Richard	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Artur u. Adolf	Artur u. Adolf	False	unklar
 Bernhard	Bernhard	False	
 Hans	Hans	False	
@@ -11242,7 +11242,7 @@ Georg	Georg	False
 Lorenz	Lorenz	False	
 Theodor	Theodor	False	
 K.	-	True	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hrch.	Heinrich	True	sicher
 August	August	False	
 Valentin	Valentin	False	
@@ -11373,7 +11373,7 @@ Albert	Albert	False
 Alfred	Alfred	False	
 Julius	Julius	False	
 Georg	Georg	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 Karl	Karl	False	
 Hermann	Hermann	False	
 Nikolaus	Nikolaus	False	
@@ -11400,7 +11400,7 @@ Friedrich	Friedrich	False
 Matthäus	Matthäus	False	
 Andreas	Andreas	False	
 Matthäus	Matthäus	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Franz	Franz	False	
 Franz	Franz	False	
 Karl	Karl	False	
@@ -11601,7 +11601,7 @@ Theophil	Theophil	False
 Christian	Christian	False	
 Eugen	Eugen	False	
 F., sen.	F.	True	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Max	Max	False	
 Friedrich	Friedrich	False	
 Karl	Karl	False	
@@ -11706,14 +11706,14 @@ Eugen	Eugen	False
 Michael	Michael	False	
 Georg	Georg	False	
 Ludwig	Ludwig	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Georg	Georg	False	
 Otto	Otto	False	
 Paul	Paul	False	
 Fritz	Fritz	False	
 Gottlieb	Gottlieb	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Otto	Otto	False	
 Wilh.	Wilhelm	True	sicher
 Lorenz	Lorenz	False	
@@ -12262,7 +12262,7 @@ Adolf	Adolf	False
 -	-	False	
 Klemens	Klemens	False	
 Ludwig	Ludwig	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 Herm.	Hermann	True	sicher
 Paul	Paul	False	
 Karl	Karl	False	
@@ -12693,7 +12693,7 @@ Paul	Paul	False
 Max	Max	False	
 Georg	Georg	False	
 Hrch.	Heinrich	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Gg.	Georg	True	wahrscheinlich
 Georg	Georg	False	
@@ -12797,7 +12797,7 @@ Julius	Julius	False
 -	-	False	
 Jakob	Jakob	False	
 Aug.	August	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Christoph	Christoph	False	
 J. G.	J. G.	False	unklar
 Joh.	Johann	True	sicher
@@ -12850,7 +12850,7 @@ Martin	Martin	False
 Jakob	Jakob	False	
 Franz Karl	Franz Karl	False	
 Adam	Adam	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Christoph	Christoph	False	
 Adam	Adam	False	
 Alb.	Albert	True	sicher
@@ -12889,7 +12889,7 @@ Adolf	Adolf	False
 Georg	Georg	False	
 Konrad	Konrad	False	
 Wilhelm	Wilhelm	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Siegmund	Siegmund	False	
 Adolf	Adolf	False	
 Stephan	Stephan	False	
@@ -12905,7 +12905,7 @@ Oskar	Oskar	False
 Wilh.	Wilhelm	True	sicher
 Karl	Karl	False	
 Fritz	Fritz	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Oskar	Oskar	False	
 -	-	False	
 Max	Max	False	
@@ -12918,7 +12918,7 @@ Philipp	Philipp	False
 Ph. K. Th.	Philipp Theodor	True	unsicher
 Karl	Karl	False	
 Gg.	Georg	True	wahrscheinlich
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Jakob	Jakob	False	
 Hermann	Hermann	False	
 Karl	Karl	False	
@@ -13043,7 +13043,7 @@ Max	Max	False
 Joseph	Joseph	False	
 Johann	Johann	False	
 Max	Max	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Johann	Johann	False	
 Peter	Peter	False	
 Georg	Georg	False	
@@ -13089,7 +13089,7 @@ Xaver	Xaver	False
 Hugo	Hugo	False	
 Hermann	Hermann	False	
 Max	Max	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 -	-	False	
 Hugo	Hugo	False	
 -	-	False	
@@ -13236,10 +13236,10 @@ Johann	Johann	False
 Joseph	Joseph	False	
 Hans	Hans	False	
 Sebastian	Sebastian	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Anton	Anton	False	
 Florian	Florian	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Wilh.	Wilhelm	True	sicher
 Franz	Franz	False	
 Jos.	Joseph	True	sicher
@@ -13353,7 +13353,7 @@ Xaver	Xaver	False
 Wilh.	Wilhelm	True	sicher
 Karl Theodor	Karl Theodor	False	
 Leonhard	Leonhard	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Ludw.	Ludwig	True	sicher
 Joh.	Johann	True	sicher
 Rasso	Rasso	False	
@@ -13376,7 +13376,7 @@ Johann	Johann	False
 Hans	Hans	False	
 Michael	Michael	False	
 -	-	False	
-Adr.	A	True	
+Adr.	Adrian	True	sicher
 Georg	Georg	False	
 Thomas	Thomas	False	
 Michael	Michael	False	
@@ -13395,15 +13395,15 @@ Adolf	Adolf	False
 Konrad	Konrad	False	
 Jean	Jean	False	
 Adam	Adam	False	
-Friedr.	Frie	True	
-Konr. Friedr.	Konrad Frie	True	sicher
+Friedr.	Friedrich	True	sicher
+Konr. Friedr.	Konrad Friedrich	True	sicher
 Ludwig	Ludwig	False	
 Anton	Anton	False	
 Anton	Anton	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Anton	Anton	False	
 Theod.	Theodor	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Joseph	Joseph	False	
 Joseph	Joseph	False	
 Adolf	Adolf	False	
@@ -13413,7 +13413,7 @@ Gg.	Georg	True	wahrscheinlich
 Konrad	Konrad	False	
 Joseph	Joseph	False	
 Ludw.	Ludwig	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Gg.	Georg	True	wahrscheinlich
 Michael	Michael	False	
 -	-	False	
@@ -13792,8 +13792,8 @@ E.	E.	False	unklar
 Herm.	Hermann	True	sicher
 C.	C.	False	unklar
 -	-	False	
-Gebr.	.	True	unklar
-Gebr.	.	True	unklar
+Gebr.	-	True	
+Gebr.	-	True	
 -	-	False	
 -	-	False	
 -	-	False	
@@ -14028,7 +14028,7 @@ Julius	Julius	False
 -	-	False	
 August	August	False	
 Georg	Georg	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Detlef	Detlef	False	
 Richard	Richard	False	
 August	August	False	
@@ -14040,7 +14040,7 @@ Heinrich	Heinrich	False
 Henry	Henry	False	
 Hrch.	Heinrich	True	sicher
 Anton	Anton	False	
-Frdr.	Fr	True	
+Frdr.	Friedrich	True	sicher
 Aug.	August	True	sicher
 August	August	False	
 Fritz	Fritz	False	
@@ -14070,7 +14070,7 @@ Friedrich	Friedrich	False
 Georg	Georg	False	
 Max	Max	False	
 Friedrich	Friedrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Gustav	Gustav	False	
 Franz	Franz	False	
 Siegfried	Siegfried	False	
@@ -14144,7 +14144,7 @@ Otto	Otto	False
 Heinr.	Heinrich	True	sicher
 Robert	Robert	False	
 A.	A.	False	unklar
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 Bruno	Bruno	False	
 Edmund	Edmund	False	
 Otto	Otto	False	
@@ -14248,7 +14248,7 @@ Gerhard	Gerhard	False
 -	-	False	
 Adolf	Adolf	False	
 Heinrich	Heinrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Herm.	Hermann	True	sicher
 A.	A.	False	unklar
 Aug.	August	True	sicher
@@ -14412,7 +14412,7 @@ Ernst	Ernst	False
 Wilhelm	Wilhelm	False	
 Hermann	Hermann	False	
 L.	L.	False	unklar
-Peter Friedr.	Peter Frie	True	
+Peter Friedr.	Peter Friedrich	True	sicher
 Christ. Jul. Hermann	Christian Julius Hermann	True	sicher
 Erich	Erich	False	
 Karl	Karl	False	
@@ -14464,7 +14464,7 @@ Walter	Walter	False
 Julius	Julius	False	
 Andreas	Andreas	False	
 Heinrich	Heinrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Wilhelm	Wilhelm	False	
 Karl	Karl	False	
 Johs.	Johannes	True	sicher
@@ -14543,7 +14543,7 @@ Hermann	Hermann	False
 Johann	Johann	False	
 Karl	Karl	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 A.	A.	False	unklar
 Rob.	Robert	True	sicher
 Ludwig	Ludwig	False	
@@ -14567,7 +14567,7 @@ Georg	Georg	False
 Wilhelm	Wilhelm	False	
 -	-	False	
 Paul	Paul	False	
-Friedr. & Sohn	Frie & Sohn	True	
+Friedr. & Sohn	Friedrich & Sohn	True	sicher
 Heinrich	Heinrich	False	
 Bernhard	Bernhard	False	
 Bernhard	Bernhard	False	
@@ -14711,7 +14711,7 @@ Heinrich jr.	Heinrich	True
 Kurt	Kurt	False	
 Ph.	Philipp	True	unsicher
 Edmund	Edmund	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Heinr.	Heinrich	True	sicher
 Artur	Artur	False	
 Adolf Wilh.	Adolf Wilhelm	True	sicher
@@ -14762,7 +14762,7 @@ Karl	Karl	False
 -	-	False	
 Karl	Karl	False	
 -	-	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Rudolph	Rudolph	False	
 Emil	Emil	False	
 Friedrich	Friedrich	False	
@@ -14808,7 +14808,7 @@ Johann	Johann	False
 -	-	False	
 Paul	Paul	False	
 Hrch.	Heinrich	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Frz.	Franz	True	sicher
 Ernst	Ernst	False	
 Alex	Alex	False	
@@ -14871,7 +14871,7 @@ Theodor	Theodor	False
 Franz	Franz	False	
 Ernst	Ernst	False	
 Bernhard	Bernhard	False	
-Frdr., jr.	Fr	True	
+Frdr., jr.	Friedrich	True	sicher
 Wilhelm	Wilhelm	False	
 Anton	Anton	False	
 Alois	Alois	False	
@@ -15492,7 +15492,7 @@ Joseph	Joseph	False
 August	August	False	
 Georg	Georg	False	
 Albert	Albert	False	
-Joh. Andr.	Johann An	True	sicher
+Joh. Andr.	Johann Andreas	True	sicher
 Heinr.	Heinrich	True	sicher
 Marius	Marius	False	
 Renatus	Renatus	False	
@@ -15713,7 +15713,7 @@ Peter	Peter	False
 Siegmund	Siegmund	False	
 -	-	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 A.	A.	False	unklar
 Jak. W. F.	Jakob W. F.	True	unklar
 Willy	Willy	False	
@@ -15812,7 +15812,7 @@ Emil	Emil	False
 M.	M.	False	unklar
 Bruno	Bruno	False	
 Robert	Robert	False	
-Friedr., jr.	Frie	True	
+Friedr., jr.	Friedrich	True	sicher
 Emil	Emil	False	
 Aug.	August	True	sicher
 Johann	Johann	False	
@@ -15858,7 +15858,7 @@ Otto	Otto	False
 Leonhard	Leonhard	False	
 Paul	Paul	False	
 Heinrich	Heinrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Christian	Christian	False	
 Achilles	Achilles	False	
 Robert	Robert	False	
@@ -15965,7 +15965,7 @@ W.	W.	False	unklar
 Ignaz	Ignaz	False	
 Karl	Karl	False	
 Wilhelm	Wilhelm	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hermann	Hermann	False	
 Albert	Albert	False	
 Erwin	Erwin	False	
@@ -16011,12 +16011,12 @@ Wilh.	Wilhelm	True	sicher
 Heinrich	Heinrich	False	
 A.	A.	False	unklar
 W.	W.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Erich	Erich	False	
 Erich	Erich	False	
 Willi	Willi	False	
 Heinr.	Heinrich	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl	Karl	False	
 Otto	Otto	False	
 Erich	Erich	False	
@@ -16027,7 +16027,7 @@ Hermann	Hermann	False
 Robert	Robert	False	
 Karl	Karl	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Otto	Otto	False	
 Gebrüder	-	True	
 Heinrich	Heinrich	False	
@@ -16098,9 +16098,9 @@ Albert	Albert	False
 -	-	False	
 Gustav	Gustav	False	
 -	-	False	
-Friedr. Joh. H.	Frie Johann H.	True	unklar
+Friedr. Joh. H.	Friedrich Johann H.	True	unklar
 Friedr.	Friedrich	True	sicher
-Joh. Frdr. W.	Johann Fr W.	True	unklar
+Joh. Frdr. W.	Johann Friedrich W.	True	unklar
 Joh.	Johann	True	sicher
 Robert	Robert	False	
 Otto	Otto	False	
@@ -16113,7 +16113,7 @@ Andreas	Andreas	False
 Fr.	Friedrich	True	unsicher
 Karl	Karl	False	
 Karl	Karl	False	
-Herm. Frdr.	Hermann Fr	True	sicher
+Herm. Frdr.	Hermann Friedrich	True	sicher
 K. G. A.	G. A.	True	unklar
 A.	A.	False	unklar
 Ernst	Ernst	False	
@@ -16123,7 +16123,7 @@ Artur	Artur	False
 -	-	False	
 Wilhelm	Wilhelm	False	
 Otto	Otto	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl	Karl	False	
 Rich.	Richard	True	sicher
 Joseph	Joseph	False	
@@ -16565,7 +16565,7 @@ Ludwig	Ludwig	False
 Felix	Felix	False	
 -	-	False	
 E.	E.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 V.	V.	False	unklar
 V.	V.	False	unklar
 -	-	False	
@@ -16638,7 +16638,7 @@ K. Fr. G.	Friedrich G.	True	unklar
 Frz.	Franz	True	sicher
 Artur	Artur	False	
 Walter	Walter	False	
-Paul Friedr. Herm.	Paul Frie Hermann	True	sicher
+Paul Friedr. Herm.	Paul Friedrich Hermann	True	sicher
 Solms	Solms	False	
 Rudolf	Rudolf	False	
 Martin	Martin	False	
@@ -16690,7 +16690,7 @@ Max	Max	False
 Herm.	Hermann	True	sicher
 Ferd. Max	Ferdinand Max	True	sicher
 Emil	Emil	False	
-Friedr. Albin	Frie Albin	True	
+Friedr. Albin	Friedrich Albin	True	sicher
 Georg	Georg	False	
 Bernhard Kurt	Bernhard Kurt	False	
 Max	Max	False	
@@ -16780,7 +16780,7 @@ P. H. O.	P. H. O.	False	unklar
 Johann	Johann	False	
 H. Fr. Wilh.	H. Friedrich Wilhelm	True	unklar
 Abraham	Abraham	False	
-Frdr. Alb.	Fr Albert	True	sicher
+Frdr. Alb.	Friedrich Albert	True	sicher
 Willy  Eug.	Willy Eugen	True	sicher
 Stephan	Stephan	False	
 Max	Max	False	
@@ -16841,7 +16841,7 @@ Otto	Otto	False
 Emil Albin	Emil Albin	False	
 -	-	False	
 Alfred Oskar	Alfred Oskar	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hermann	Hermann	False	
 Karl Rich. Br.	Karl Richard Bruno	True	unsicher
 Paul	Paul	False	
@@ -16887,7 +16887,7 @@ Richard	Richard	False
 Karl	Karl	False	
 Anton	Anton	False	
 -	-	False	
-Friedr. Alfred	Frie Alfred	True	
+Friedr. Alfred	Friedrich Alfred	True	sicher
 Ernst Emil	Ernst Emil	False	
 -	-	False	
 Gustav Oskar	Gustav Oskar	False	
@@ -17173,7 +17173,7 @@ Wilh.	Wilhelm	True	sicher
 Heinrich	Heinrich	False	
 Johann	Johann	False	
 Richard	Richard	False	
-Diedr.	Die	True	
+Diedr.	Diederich	True	sicher
 E.	E.	False	unklar
 Joh. Fr.	Johann Friedrich	True	unsicher
 -	-	False	
@@ -17214,7 +17214,7 @@ Aug.	August	True	sicher
 L.	L.	False	unklar
 Georg	Georg	False	
 R.	R.	False	unklar
-Diedr.	Die	True	
+Diedr.	Diederich	True	sicher
 H. G.	H. G.	False	unklar
 Moritz	Moritz	False	
 Wilhelm	Wilhelm	False	
@@ -17235,7 +17235,7 @@ Theodor	Theodor	False
 Eduard	Eduard	False	
 Georg Walter	Georg Walter	False	
 Artur	Artur	False	
-Karl Friedr.	Karl Frie	True	
+Karl Friedr.	Karl Friedrich	True	sicher
 R.	R.	False	unklar
 Rich.	Richard	True	sicher
 Herrn.	Hermann	True	sicher
@@ -17271,7 +17271,7 @@ Hugo	Hugo	False
 Raimund Richard	Raimund Richard	False	
 Fritz	Fritz	False	
 Ludwig	Ludwig	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 Eduard	Eduard	False	
 Klemens	Klemens	False	
 Hugo	Hugo	False	
@@ -17326,7 +17326,7 @@ Karl Bernh.	Karl Bernhard	True	sicher
 Max	Max	False	
 -	-	False	
 Alex. G.	Alexander G.	True	unklar
-Friedr. Emil	Frie Emil	True	
+Friedr. Emil	Friedrich Emil	True	sicher
 Bernhard Karl	Bernhard Karl	False	
 Franz Rich.	Franz Richard	True	sicher
 Gustav	Gustav	False	
@@ -17342,9 +17342,9 @@ Artur	Artur	False
 Adolf	Adolf	False	
 Karl Heinrich Louis	Karl Heinrich Louis	False	
 Joh. Wolfgang	Johann Wolfgang	True	sicher
-Gust. Friedr. Alwin	Gustav Frie Alwin	True	sicher
+Gust. Friedr. Alwin	Gustav Friedrich Alwin	True	sicher
 C. F.	C. F.	False	unklar
-Friedr. Kurt	Frie Kurt	True	
+Friedr. Kurt	Friedrich Kurt	True	sicher
 P. O.	P. O.	False	unklar
 Alfred	Alfred	False	
 Karl	Karl	False	
@@ -17354,7 +17354,7 @@ Heinrich	Heinrich	False
 Arno	Arno	False	
 G. O.	G. O.	False	unklar
 Ewald	Ewald	False	
-Joh. Friedr. Emil	Johann Frie Emil	True	sicher
+Joh. Friedr. Emil	Johann Friedrich Emil	True	sicher
 Max Alfred	Max Alfred	False	
 Joseph	Joseph	False	
 Ulrich	Ulrich	False	
@@ -17504,13 +17504,13 @@ Nathan	Nathan	False
 E.	E.	False	unklar
 K. G. G.	G. G.	True	unklar
 Ernst	Ernst	False	
-Otto Friedr.	Otto Frie	True	
+Otto Friedr.	Otto Friedrich	True	sicher
 Emil	Emil	False	
 Leo	Leo	False	
 Bruno Adolf	Bruno Adolf	False	
 M. K.	M.	True	unklar
 Karl Otto	Karl Otto	False	
-Friedr. Armin	Frie Armin	True	
+Friedr. Armin	Friedrich Armin	True	sicher
 K. H.	H.	True	unklar
 Emil	Emil	False	
 Georg	Georg	False	
@@ -17532,7 +17532,7 @@ Artur	Artur	False
 Karl Georg	Karl Georg	False	
 Max	Max	False	
 -	-	False	
-Friedr. sen.	Frie	True	
+Friedr. sen.	Friedrich	True	sicher
 Max	Max	False	
 Rich.	Richard	True	sicher
 Paul	Paul	False	
@@ -17542,7 +17542,7 @@ Oskar	Oskar	False
 Sedrak	Sedrak	False	
 Kurt	Kurt	False	
 F. O.	F. O.	False	unklar
-Friedr. Max	Frie Max	True	
+Friedr. Max	Friedrich Max	True	sicher
 -	-	False	
 Richard	Richard	False	
 Franz Kurt	Franz Kurt	False	
@@ -17552,7 +17552,7 @@ Friedr. Herm.	Friedrich Hermann	True	sicher
 -	-	False	
 Hans	Hans	False	
 Franz	Franz	False	
-Friedr. Max	Frie Max	True	
+Friedr. Max	Friedrich Max	True	sicher
 Gust. Adolf	Gustav Adolf	True	sicher
 -	-	False	
 Georg	Georg	False	
@@ -17630,14 +17630,14 @@ Max Willy	Max Willy	False
 Robert	Robert	False	
 Rich. Herm.	Richard Hermann	True	sicher
 -	-	False	
-Martin Friedr.	Martin Frie	True	
+Martin Friedr.	Martin Friedrich	True	sicher
 Max	Max	False	
 A.	A.	False	unklar
 Walter	Walter	False	
 Georg Walter	Georg Walter	False	
 Hermann	Hermann	False	
 Artur	Artur	False	
-Friedr. Louis	Frie Louis	True	
+Friedr. Louis	Friedrich Louis	True	sicher
 Ernst Emil	Ernst Emil	False	
 Anton	Anton	False	
 Rud. Max Ed.	Rudolf Max Eduard	True	wahrscheinlich
@@ -17659,7 +17659,7 @@ Erich	Erich	False
 Artur	Artur	False	
 Ernst	Ernst	False	
 Otto	Otto	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Wilhelm	Wilhelm	False	
 Artur	Artur	False	
 Max	Max	False	
@@ -17716,7 +17716,7 @@ Ernst Wilh.	Ernst Wilhelm	True	sicher
 F. K.	F.	True	unklar
 Oskar	Oskar	False	
 Bernhard	Bernhard	False	
-Ernst Friedr.	Ernst Frie	True	
+Ernst Friedr.	Ernst Friedrich	True	sicher
 Alb.	Albert	True	sicher
 Eduard Kurt	Eduard Kurt	False	
 Paul	Paul	False	
@@ -17763,7 +17763,7 @@ Hermann	Hermann	False
 -	-	False	
 Ign.	Ignaz	True	sicher
 Eberhard	Eberhard	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Wilhelm	Wilhelm	False	
 Heinrich	Heinrich	False	
 Albert	Albert	False	
@@ -17780,10 +17780,10 @@ Karl	Karl	False
 August	August	False	
 Alfred	Alfred	False	
 Klemens	Klemens	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 H.	H.	False	unklar
 -	-	False	
-Friedr. Karl	Frie Karl	True	
+Friedr. Karl	Friedrich Karl	True	sicher
 Walter	Walter	False	
 Rudolf	Rudolf	False	
 G. H.	G. H.	False	unklar
@@ -17814,7 +17814,7 @@ Ad.	Adolf	True	wahrscheinlich
 L.	L.	False	unklar
 Julius	Julius	False	
 Walter	Walter	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 D.	D.	False	unklar
 -	-	False	
 -	-	False	
@@ -17960,8 +17960,8 @@ Adolf	Adolf	False
 -	-	False	
 Johannes	Johannes	False	
 Otto	Otto	False	
-Friedr.	Frie	True	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
+Friedr.	Friedrich	True	sicher
 Aug.	August	True	sicher
 Wilh.	Wilhelm	True	sicher
 Max	Max	False	
@@ -18004,7 +18004,7 @@ Adolf	Adolf	False
 Erich	Erich	False	
 P.	P.	False	unklar
 Ernst	Ernst	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Fritz	Fritz	False	
 R.	R.	False	unklar
 Benjamin	Benjamin	False	
@@ -18744,15 +18744,15 @@ Heinr.	Heinrich	True	sicher
 Paul	Paul	False	
 Paul	Paul	False	
 Karl	Karl	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Paul	Paul	False	
 Paul	Paul	False	
 Ernst	Ernst	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Gustav	Gustav	False	
-Gebr.	.	True	unklar
-Gebr.	.	True	unklar
-Gebr.	.	True	unklar
+Gebr.	-	True	
+Gebr.	-	True	
+Gebr.	-	True	
 Richard	Richard	False	
 Herm.	Hermann	True	sicher
 Fritz	Fritz	False	
@@ -18881,7 +18881,7 @@ Gustav	Gustav	False
 -	-	False	
 Julius	Julius	False	
 Friedrich	Friedrich	False	
-Andr. Ph.	An Philipp	True	unsicher
+Andr. Ph.	Andreas Philipp	True	unsicher
 Ernst	Ernst	False	
 Wilh.	Wilhelm	True	sicher
 Julius	Julius	False	
@@ -18980,7 +18980,7 @@ Jos.	Joseph	True	sicher
 Jos.	Joseph	True	sicher
 H.	H.	False	unklar
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Leo	Leo	False	
 J. Albert	J. Albert	False	unklar
 Hans	Hans	False	
@@ -19234,7 +19234,7 @@ Heinrich	Heinrich	False
 Franz	Franz	False	
 Joseph	Joseph	False	
 -	-	False	
-Karl Friedr.	Karl Frie	True	
+Karl Friedr.	Karl Friedrich	True	sicher
 Louis	Louis	False	
 Philipp	Philipp	False	
 Max	Max	False	
@@ -19287,7 +19287,7 @@ Hans	Hans	False
 Paul	Paul	False	
 Richard	Richard	False	
 Theodor	Theodor	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Johannes	Johannes	False	
 Wilhelm	Wilhelm	False	
 Ernst	Ernst	False	
@@ -19328,7 +19328,7 @@ Leonhard	Leonhard	False
 Ernst	Ernst	False	
 Georg	Georg	False	
 Ludwig	Ludwig	False	
-Karl Friedr.	Karl Frie	True	
+Karl Friedr.	Karl Friedrich	True	sicher
 Chr.	Christian	True	wahrscheinlich
 Johannes	Johannes	False	
 Gustav	Gustav	False	
@@ -19438,7 +19438,7 @@ Immanuel	Immanuel	False
 G. W.	G. W.	False	unklar
 Paul	Paul	False	
 Friedrich	Friedrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Heinrich	Heinrich	False	
 Wilhelm	Wilhelm	False	
 Wilhelm	Wilhelm	False	
@@ -19504,7 +19504,7 @@ Heinrich	Heinrich	False
 Martin	Martin	False	
 Gustav	Gustav	False	
 K.	-	True	
-Karl Friedr.	Karl Frie	True	
+Karl Friedr.	Karl Friedrich	True	sicher
 -	-	False	
 -	-	False	
 Joseph	Joseph	False	
@@ -19560,11 +19560,11 @@ Heinrich	Heinrich	False
 Reinh.	Reinhard	True	sicher
 Hugo	Hugo	False	
 Heinr.	Heinrich	True	sicher
-Gebr.	.	True	unklar
+Gebr.	-	True	
 G. A.	G. A.	False	unklar
 Wilh. Ad.	Wilhelm Adolf	True	wahrscheinlich
 Wilhelm	Wilhelm	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Wilh. Rich.	Wilhelm Richard	True	sicher
 Heinrich	Heinrich	False	
 Wilh.	Wilhelm	True	sicher
@@ -19581,7 +19581,7 @@ L.	L.	False	unklar
 Heinr.	Heinrich	True	sicher
 J. B.	J. B.	False	unklar
 R.	R.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Joh.	Johann	True	sicher
 Wilh.	Wilhelm	True	sicher
 gen. v. Görtz	gen. v. Görtz	False	unklar
@@ -19607,7 +19607,7 @@ Heinrich	Heinrich	False
 -	-	False	
 Wilh.	Wilhelm	True	sicher
 Johann	Johann	False	
-Friedr. Karl	Frie Karl	True	
+Friedr. Karl	Friedrich Karl	True	sicher
 Max	Max	False	
 Phil.	Philipp	True	sicher
 Andreas	Andreas	False	
@@ -19644,9 +19644,9 @@ Herm. Albert	Hermann Albert	True	sicher
 Max	Max	False	
 Karl	Karl	False	
 Heinrich	Heinrich	False	
-Gebr.	.	True	unklar
-Gebr.	.	True	unklar
-Gebr.	.	True	unklar
+Gebr.	-	True	
+Gebr.	-	True	
+Gebr.	-	True	
 Leonhard	Leonhard	False	
 Ludwig	Ludwig	False	
 -	-	False	
@@ -19735,7 +19735,7 @@ Georges	Georges	False
 Achille	Achille	False	
 Joseph	Joseph	False	
 -	-	False	
-Karl Friedr.	Karl Frie	True	
+Karl Friedr.	Karl Friedrich	True	sicher
 P.	P.	False	unklar
 Charles	Charles	False	
 -	-	False	
@@ -20030,7 +20030,7 @@ Philipp	Philipp	False
 Jakob	Jakob	False	
 Otto	Otto	False	
 Otto	Otto	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl	Karl	False	
 Reimar	Reimar	False	
 August	August	False	
@@ -20216,7 +20216,7 @@ C.	C.	False	unklar
 Ewerhard	Ewerhard	False	
 Konr.	Konrad	True	sicher
 S. J.	S. J.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 August	August	False	
 Rudolf	Rudolf	False	
 Heinr.	Heinrich	True	sicher
@@ -20265,7 +20265,7 @@ Leonhard	Leonhard	False
 -	-	False	
 Ettere	Ettere	False	
 Paul	Paul	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Friedrich	Friedrich	False	
 Adam Theod.	Adam Theodor	True	sicher
 G.	G.	False	unklar
@@ -20276,7 +20276,7 @@ Eugen	Eugen	False
 Jakob	Jakob	False	
 Eugen	Eugen	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Joseph	Joseph	False	
 Paul	Paul	False	
 August	August	False	
@@ -20423,9 +20423,9 @@ Edm.	Edmund	True	sicher
 Hugo	Hugo	False	
 Hugo	Hugo	False	
 Hugo	Hugo	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Hermann	Hermann	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Bruno	Bruno	False	
 Henry	Henry	False	
 Albert	Albert	False	
@@ -20500,7 +20500,7 @@ Oskar	Oskar	False
 Hugo	Hugo	False	
 Werner	Werner	False	
 Friedrich	Friedrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Friedrich	Friedrich	False	
 -	-	False	
 Joseph	Joseph	False	
@@ -20570,7 +20570,7 @@ Wilhelm sen.	Wilhelm	True
 Georg	Georg	False	
 Karl	Karl	False	
 Henry	Henry	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Theodor	Theodor	False	
 Anton	Anton	False	
 Hermann	Hermann	False	
@@ -20603,7 +20603,7 @@ Robert	Robert	False
 August	August	False	
 Th.	Theodor	True	unsicher
 Th.	Theodor	True	unsicher
-Gebr.	.	True	unklar
+Gebr.	-	True	
 -	-	False	
 Emil	Emil	False	
 Heinrich	Heinrich	False	
@@ -20647,7 +20647,7 @@ Johann	Johann	False
 Ludwig	Ludwig	False	
 Karl	Karl	False	
 Friedrich	Friedrich	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Ludwig	Ludwig	False	
 Johann	Johann	False	
 Wilhelm	Wilhelm	False	
@@ -20729,7 +20729,7 @@ Emil	Emil	False
 Max	Max	False	
 Max	Max	False	
 Hans	Hans	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Joseph	Joseph	False	
 Julius	Julius	False	
 Karl	Karl	False	
@@ -20833,7 +20833,7 @@ Ludwig	Ludwig	False
 Emil	Emil	False	
 L.	L.	False	unklar
 E.	E.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hugo	Hugo	False	
 Hans	Hans	False	
 Erich	Erich	False	
@@ -20861,7 +20861,7 @@ F.	F.	False	unklar
 Jos.	Joseph	True	sicher
 Mart.	Martin	True	sicher
 Rud.	Rudolf	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Felix	Felix	False	
 Joseph	Joseph	False	
 P.	P.	False	unklar
@@ -21175,7 +21175,7 @@ Paul	Paul	False
 -	-	False	
 Theodor	Theodor	False	
 Franz	Franz	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Wilhelm	Wilhelm	False	
 Wilh.	Wilhelm	True	sicher
 Karl	Karl	False	
@@ -21212,7 +21212,7 @@ Otto	Otto	False
 Max	Max	False	
 Walter	Walter	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hermann	Hermann	False	
 Fritz	Fritz	False	
 Herm.	Hermann	True	sicher
@@ -21263,7 +21263,7 @@ Kurt	Kurt	False
 Robert	Robert	False	
 Fritz	Fritz	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hans	Hans	False	
 Bruno	Bruno	False	
 Joh.	Johann	True	sicher
@@ -21388,7 +21388,7 @@ Otto	Otto	False
 J ohann	J ohann	False	
 Julius	Julius	False	
 Oswald	Oswald	False	
-Friedr. und Sohn	Frie und Sohn	True	
+Friedr. und Sohn	Friedrich und Sohn	True	sicher
 Philipp	Philipp	False	
 Wilh.	Wilhelm	True	sicher
 Hubert	Hubert	False	
@@ -21501,7 +21501,7 @@ Adolf	Adolf	False
 -	-	False	
 Joseph	Joseph	False	
 Hermann	Hermann	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Oswald	Oswald	False	
 Emil	Emil	False	
 Joseph	Joseph	False	
@@ -21597,7 +21597,7 @@ Karl	Karl	False
 Felix	Felix	False	
 Nikolaus	Nikolaus	False	
 Johann	Johann	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Aug.	August	True	sicher
 Joh. Fr. W.	Johann Friedrich W.	True	unklar
 Joseph	Joseph	False	
@@ -21678,7 +21678,7 @@ Gerhard	Gerhard	False
 Bernhard	Bernhard	False	
 Joseph	Joseph	False	
 Wilderich	Wilderich	False	
-Friedr., Ph's.-Sohn	Frie, Ph's.-Sohn	True	unklar
+Friedr., Ph's.-Sohn	Friedrich, Ph's.-Sohn	True	unklar
 Anton	Anton	False	
 Josef	Josef	False	
 Joseph	Joseph	False	
@@ -21952,7 +21952,7 @@ Ernst	Ernst	False
 Joh.	Johann	True	sicher
 Adolf	Adolf	False	
 Heinr.	Heinrich	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl	Karl	False	
 Paul Viktor	Paul Viktor	False	
 Wilh.	Wilhelm	True	sicher
@@ -22152,7 +22152,7 @@ Julius	Julius	False
 -	-	False	
 Sidney	Sidney	False	
 Paul	Paul	False	
-Karl Friedr.	Karl Frie	True	
+Karl Friedr.	Karl Friedrich	True	sicher
 Adolf	Adolf	False	
 Reinhard	Reinhard	False	
 Heinrich	Heinrich	False	
@@ -22314,13 +22314,13 @@ Joh.	Johann	True	sicher
 Karl	Karl	False	
 Christoph	Christoph	False	
 Ferdinand	Ferdinand	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Louis	Louis	False	
 Joseph	Joseph	False	
 Otto	Otto	False	
 Hermann	Hermann	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Theodor	Theodor	False	
 Ernst	Ernst	False	
 -	-	False	
@@ -22521,7 +22521,7 @@ Wilh.	Wilhelm	True	sicher
 -	-	False	
 Heinr.	Heinrich	True	sicher
 Wilh.	Wilhelm	True	sicher
-Friedr. C.	Frie C.	True	unklar
+Friedr. C.	Friedrich C.	True	unklar
 Gustav	Gustav	False	
 Karl	Karl	False	
 Albert	Albert	False	
@@ -22728,7 +22728,7 @@ E. Hrch. W.	E. Heinrich W.	True	unklar
 Jakob	Jakob	False	
 Hrch.	Heinrich	True	sicher
 Joche	Joche	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Kurt	Kurt	False	
 Wilh.	Wilhelm	True	sicher
 Joh.	Johann	True	sicher
@@ -22742,9 +22742,9 @@ Rob.	Robert	True	sicher
 -	-	False	
 Walter	Walter	False	
 -	-	False	
-Friedr.	Frie	True	
-Friedr.	Frie	True	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
+Friedr.	Friedrich	True	sicher
+Friedr.	Friedrich	True	sicher
 -	-	False	
 -	-	False	
 -	-	False	
@@ -22840,7 +22840,7 @@ Walter	Walter	False
 -	-	False	
 -	-	False	
 Justus	Justus	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Eugen	Eugen	False	
 P. J.	P. J.	False	unklar
 Louis	Louis	False	
@@ -22889,7 +22889,7 @@ Ludwig	Ludwig	False
 Karl	Karl	False	
 Karl	Karl	False	
 August	August	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Julius	Julius	False	
 Anton	Anton	False	
 Heinr.	Heinrich	True	sicher
@@ -23039,7 +23039,7 @@ Karl	Karl	False
 Albert	Albert	False	
 Rud.	Rudolf	True	sicher
 Fr. Xaver	Friedrich Xaver	True	unsicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Simon	Simon	False	
 Simon	Simon	False	
 Heinr.	Heinrich	True	sicher
@@ -23072,7 +23072,7 @@ Franz	Franz	False
 Alex	Alex	False	
 Karl	Karl	False	
 Fritz	Fritz	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Eugen	Eugen	False	
 Hans	Hans	False	
 Georg	Georg	False	
@@ -23166,7 +23166,7 @@ Chr.	Christian	True	wahrscheinlich
 Fritz	Fritz	False	
 Hans	Hans	False	
 Eugen	Eugen	False	
-Frdr.	Fr	True	
+Frdr.	Friedrich	True	sicher
 Paul	Paul	False	
 Adam	Adam	False	
 -	-	False	
@@ -23199,7 +23199,7 @@ Eugen	Eugen	False
 Leonhard	Leonhard	False	
 Georg	Georg	False	
 Ludwig	Ludwig	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Joseph	Joseph	False	
 Peter	Peter	False	
 Michael	Michael	False	
@@ -23433,7 +23433,7 @@ Georg	Georg	False
 Anton	Anton	False	
 Anton	Anton	False	
 Eduard	Eduard	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Adolf	Adolf	False	
 Karl	Karl	False	
 Julius	Julius	False	
@@ -23547,7 +23547,7 @@ Ludwig	Ludwig	False
 Hans	Hans	False	
 Hans	Hans	False	
 Gustav	Gustav	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Adalb.	Adalbert	True	sicher
 Ludwig	Ludwig	False	
 Guido	Guido	False	
@@ -23725,7 +23725,7 @@ Karl	Karl	False
 Karl	Karl	False	
 Fr.	Friedrich	True	unsicher
 Max	Max	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Friedrich	Friedrich	False	
 Richard	Richard	False	
 -	-	False	
@@ -23947,7 +23947,7 @@ Hans	Hans	False
 -	-	False	
 Karl	Karl	False	
 Richard	Richard	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 -	-	False	
 -	-	False	
@@ -24185,7 +24185,7 @@ Alex.	Alexander	True	sicher
 August	August	False	
 -	-	False	
 Hermann	Hermann	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Albert	Albert	False	
 -	-	False	
 -	-	False	
@@ -24221,7 +24221,7 @@ Paul	Paul	False
 -	-	False	
 Ernst	Ernst	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Herm.	Hermann	True	sicher
 Otto	Otto	False	
@@ -24328,7 +24328,7 @@ Herm.	Hermann	True	sicher
 Karl	Karl	False	
 Herm.	Hermann	True	sicher
 Gustav	Gustav	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Rudolf	Rudolf	False	
 -	-	False	
@@ -24345,7 +24345,7 @@ H. C.	H. C.	False	unklar
 Aug.	August	True	sicher
 Johs.	Johannes	True	sicher
 Heinrich	Heinrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl	Karl	False	
 J. L.	J. L.	False	unklar
 Hans	Hans	False	
@@ -24456,7 +24456,7 @@ Jürgen	Jürgen	False
 Otto	Otto	False	
 Herm.	Hermann	True	sicher
 Andreas	Andreas	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl	Karl	False	
 -	-	False	
 Hrch. G.	Heinrich G.	True	unklar
@@ -24510,7 +24510,7 @@ Pet. Paul	Peter Paul	True	sicher
 Lorenz	Lorenz	False	
 Jakob	Jakob	False	
 Karl	Karl	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Tobias	Tobias	False	
 Eugen	Eugen	False	
 Franz	Franz	False	
@@ -24577,7 +24577,7 @@ Karl	Karl	False
 Ignaz	Ignaz	False	
 Gottfried	Gottfried	False	
 Albert	Albert	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 M.	M.	False	unklar
 Mich.	Michael	True	sicher
 Gust.	Gustav	True	sicher
@@ -24596,16 +24596,16 @@ August	August	False
 Wilhelm	Wilhelm	False	
 Emil	Emil	False	
 Nik.	Nikolaus	True	wahrscheinlich
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Nik.	Nikolaus	True	wahrscheinlich
 F.	F.	False	unklar
 Ludw.	Ludwig	True	sicher
-Gg. Friedr.	Georg Frie	True	wahrscheinlich
+Gg. Friedr.	Georg Friedrich	True	wahrscheinlich
 Mich.	Michael	True	sicher
 Ludwig	Ludwig	False	
 M.	M.	False	unklar
 Eduard	Eduard	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Jean	Jean	False	
 Ludwig	Ludwig	False	
 Richard	Richard	False	
@@ -24621,10 +24621,10 @@ Emilch	Emilch	False
 Gg.	Georg	True	wahrscheinlich
 Guido	Guido	False	
 Joh.	Johann	True	sicher
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Herrn.	Hermann	True	sicher
 Joseph	Joseph	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Ernst	Ernst	False	
 Joh.	Johann	True	sicher
 Karl	Karl	False	
@@ -24643,7 +24643,7 @@ Eduard	Eduard	False
 Jakob	Jakob	False	
 Otto	Otto	False	
 -	-	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Peter	Peter	False	
 Karl	Karl	False	
 Leonh.	Leonhard	True	sicher
@@ -24697,7 +24697,7 @@ Otto	Otto	False
 Wilhelm	Wilhelm	False	
 Hermann	Hermann	False	
 Tbeodor	Tbeodor	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Joseph	Joseph	False	
 Heinrich jr.	Heinrich	True	
 Alfred	Alfred	False	
@@ -24928,7 +24928,7 @@ E. C. H.	E. C. H.	False	unklar
 Hans	Hans	False	
 Herm.	Hermann	True	sicher
 Herm.	Hermann	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 A.	A.	False	unklar
 Aug.	August	True	sicher
 Julius	Julius	False	
@@ -24939,11 +24939,11 @@ Edeling	Edeling	False
 Johann	Johann	False	
 M. L.	M. L.	False	unklar
 B.	B.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl	Karl	False	
 Ike	Ike	False	
 -	-	False	
-Diedr.	Die	True	
+Diedr.	Diederich	True	sicher
 -	-	False	
 -	-	False	
 Johann	Johann	False	
@@ -25001,7 +25001,7 @@ Oskar	Oskar	False
 J. T.	J. T.	False	unklar
 W. Gustav	W. Gustav	False	unklar
 Joh. Traug.	Johann Traugott	True	sicher
-Friedr. Aug.	Frie August	True	sicher
+Friedr. Aug.	Friedrich August	True	sicher
 Hermann	Hermann	False	
 K. G. jr.	G.	True	unklar
 Alfr.	Alfred	True	sicher
@@ -25094,7 +25094,7 @@ Reinhold	Reinhold	False
 Karl Otto	Karl Otto	False	
 M. E.	M. E.	False	unklar
 Richard	Richard	False	
-Aug. Friedr.	August Frie	True	sicher
+Aug. Friedr.	August Friedrich	True	sicher
 -	-	False	
 Richard	Richard	False	
 Otto	Otto	False	
@@ -25413,7 +25413,7 @@ Reinhold	Reinhold	False
 -	-	False	
 Friedrich	Friedrich	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Max	Max	False	
 -	-	False	
 Georg	Georg	False	
@@ -25596,7 +25596,7 @@ Bruno	Bruno	False
 -	-	False	
 Franz	Franz	False	
 Friedrich	Friedrich	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Rudolf	Rudolf	False	
 Franz	Franz	False	
 Rob.	Robert	True	sicher
@@ -25720,7 +25720,7 @@ Fritz	Fritz	False
 Georg	Georg	False	
 Johann	Johann	False	
 Gebhard	Gebhard	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Aug.	August	True	sicher
 Karl	Karl	False	
 Max	Max	False	
@@ -25936,7 +25936,7 @@ Arnold	Arnold	False
 Oskar	Oskar	False	
 Franz	Franz	False	
 Weiland	Weiland	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Georg	Georg	False	
 Julius	Julius	False	
 Wilhelm	Wilhelm	False	
@@ -26110,7 +26110,7 @@ Oskar	Oskar	False
 Emil	Emil	False	
 Reinh.	Reinhard	True	sicher
 Paul	Paul	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Karl	Karl	False	
 Robert	Robert	False	
 Guido	Guido	False	
@@ -26122,13 +26122,13 @@ Karl Chr. Gottlob	Karl Christian Gottlob	True	wahrscheinlich
 Max	Max	False	
 Bernhard	Bernhard	False	
 Gustav Erich	Gustav Erich	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 Albert	Albert	False	
 Arno	Arno	False	
 -	-	False	
 Georg	Georg	False	
 Rudolf	Rudolf	False	
-M. K. Friedr.	M. Frie	True	unklar
+M. K. Friedr.	M. Friedrich	True	unklar
 Oswald	Oswald	False	
 Adolf	Adolf	False	
 Heinr.	Heinrich	True	sicher
@@ -26262,7 +26262,7 @@ Paul	Paul	False
 -	-	False	
 Julius	Julius	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hermann	Hermann	False	
 Albert	Albert	False	
 Hermann	Hermann	False	
@@ -26620,7 +26620,7 @@ Kurt	Kurt	False
 Harry	Harry	False	
 Hans	Hans	False	
 Hans	Hans	False	
-Erdmann Friedr.	Erdmann Frie	True	
+Erdmann Friedr.	Erdmann Friedrich	True	sicher
 Artur	Artur	False	
 Karl	Karl	False	
 Eugen	Eugen	False	
@@ -26713,7 +26713,7 @@ Otto	Otto	False
 Albert	Albert	False	
 Hugo	Hugo	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Erich	Erich	False	
 Willy	Willy	False	
 Reinhold	Reinhold	False	
@@ -26749,14 +26749,14 @@ Otto	Otto	False
 Alfred	Alfred	False	
 Herm.	Hermann	True	sicher
 Horst	Horst	False	
-Friedr. W.	Frie W.	True	unklar
+Friedr. W.	Friedrich W.	True	unklar
 -	-	False	
 Johann Aug.	Johann August	True	sicher
 Eugen Walter	Eugen Walter	False	
 Paul	Paul	False	
 August M.R.	August M.R.	False	unklar
 Frz.	Franz	True	sicher
-Friedr. Rud.	Frie Rudolf	True	sicher
+Friedr. Rud.	Friedrich Rudolf	True	sicher
 -	-	False	
 Eugen	Eugen	False	
 -	-	False	
@@ -26794,7 +26794,7 @@ Oswald	Oswald	False
 Jul. Albin	Julius Albin	True	sicher
 Karl	Karl	False	
 Alex. Bruno	Alexander Bruno	True	sicher
-Friedr. Ed.	Frie Eduard	True	wahrscheinlich
+Friedr. Ed.	Friedrich Eduard	True	wahrscheinlich
 Willy	Willy	False	
 Hermann Theod.	Hermann Theodor	True	sicher
 Ad. K Kathar.	Adolf K Katharina	True	wahrscheinlich
@@ -26810,14 +26810,14 @@ C. A.	C. A.	False	unklar
 Herbert Eugen	Herbert Eugen	False	
 K. O.	O.	True	unklar
 Heinrich G.	Heinrich G.	False	unklar
-Friedr. Rich.	Frie Richard	True	sicher
+Friedr. Rich.	Friedrich Richard	True	sicher
 Karl Wilh.	Karl Wilhelm	True	sicher
 Arno	Arno	False	
 Rud. E. Reinh.	Rudolf E. Reinhard	True	unklar
 Herm.	Hermann	True	sicher
 Anton	Anton	False	
 Max	Max	False	
-Friedr. Ed.	Frie Eduard	True	wahrscheinlich
+Friedr. Ed.	Friedrich Eduard	True	wahrscheinlich
 Woldemar	Woldemar	False	
 -	-	False	
 Coloman	Coloman	False	
@@ -26849,7 +26849,7 @@ Gg. Alex. Mich.	Georg Alexander Michael	True	wahrscheinlich
 Hans Hugo	Hans Hugo	False	
 Robert Willy	Robert Willy	False	
 Willy	Willy	False	
-Rich. Friedr.	Richard Frie	True	sicher
+Rich. Friedr.	Richard Friedrich	True	sicher
 -	-	False	
 Paul	Paul	False	
 Georg Gustav	Georg Gustav	False	
@@ -26889,7 +26889,7 @@ A. M. A. A.	A. M. A. A.	False	unklar
 Rudolf	Rudolf	False	
 Otto Emil	Otto Emil	False	
 -	-	False	
-Friedr. Wilhelm Paul	Frie Wilhelm Paul	True	
+Friedr. Wilhelm Paul	Friedrich Wilhelm Paul	True	sicher
 Martin	Martin	False	
 -	-	False	
 Max Rich.	Max Richard	True	sicher
@@ -26902,7 +26902,7 @@ H. E.	H. E.	False	unklar
 Herm. Aug.	Hermann August	True	sicher
 O. G.	O. G.	False	unklar
 Karl Arno	Karl Arno	False	
-Aug. Friedr.	August Frie	True	sicher
+Aug. Friedr.	August Friedrich	True	sicher
 K. A.	A.	True	unklar
 Max	Max	False	
 Alex. Bruno	Alexander Bruno	True	sicher
@@ -27050,7 +27050,7 @@ August	August	False
 G.	G.	False	unklar
 -	-	False	
 Friedrich	Friedrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Rudolf	Rudolf	False	
 G.	G.	False	unklar
 Friedrich	Friedrich	False	
@@ -27120,7 +27120,7 @@ Joseph	Joseph	False
 Georg	Georg	False	
 Jul.	Julius	True	sicher
 Karl	Karl	False	
-Friedr. August	Frie August	True	
+Friedr. August	Friedrich August	True	sicher
 Joh. Traug.	Johann Traugott	True	sicher
 Hans	Hans	False	
 Arthur	Arthur	False	
@@ -27191,14 +27191,14 @@ Bernh. Fritz	Bernhard Fritz	True	sicher
 Ed.	Eduard	True	wahrscheinlich
 Karl Kurt	Karl Kurt	False	
 Paul	Paul	False	
-Ernst Friedr. Paul	Ernst Frie Paul	True	
-Johann Friedr. Moritz	Johann Frie Moritz	True	
+Ernst Friedr. Paul	Ernst Friedrich Paul	True	sicher
+Johann Friedr. Moritz	Johann Friedrich Moritz	True	sicher
 A. J. Arno	A. J. Arno	False	unklar
 G. A.	G. A.	False	unklar
 Paul	Paul	False	
 Karl	Karl	False	
 G.	G.	False	unklar
-Friedr. Gustav	Frie Gustav	True	
+Friedr. Gustav	Friedrich Gustav	True	sicher
 Louis, jr.	Louis	True	
 Otto	Otto	False	
 Cäsar	Cäsar	False	
@@ -27230,7 +27230,7 @@ Edmund	Edmund	False
 Hans Walter	Hans Walter	False	
 Paul	Paul	False	
 Karl Friedrich	Karl Friedrich	False	
-Karl Friedr.	Karl Frie	True	
+Karl Friedr.	Karl Friedrich	True	sicher
 Joseph	Joseph	False	
 Georg	Georg	False	
 Osw. Heinr.	Oswald Heinrich	True	sicher
@@ -27243,7 +27243,7 @@ Fritz	Fritz	False
 Horst	Horst	False	
 Richard	Richard	False	
 Ernest	Ernest	False	
-Friedr. Guido	Frie Guido	True	
+Friedr. Guido	Friedrich Guido	True	sicher
 Kurt	Kurt	False	
 Ferdinand	Ferdinand	False	
 -	-	False	
@@ -27303,7 +27303,7 @@ Paul	Paul	False
 Max	Max	False	
 Peter	Peter	False	
 Alfred	Alfred	False	
-Johann Heinr. Friedr.	Johann Heinrich Frie	True	sicher
+Johann Heinr. Friedr.	Johann Heinrich Friedrich	True	sicher
 -	-	False	
 Karl	Karl	False	
 Peter	Peter	False	
@@ -27359,7 +27359,7 @@ Max	Max	False
 Karl	Karl	False	
 Hugo	Hugo	False	
 Emil	Emil	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Heinrich	Heinrich	False	
 Albrecht	Albrecht	False	
 Emil	Emil	False	
@@ -27491,7 +27491,7 @@ Hermann	Hermann	False
 Emil	Emil	False	
 -	-	False	
 Wilhelmine	Wilhelmine	False	
-Joh. Friedr.	Johann Frie	True	sicher
+Joh. Friedr.	Johann Friedrich	True	sicher
 Berta	Berta	False	
 Herm. Artur	Hermann Artur	True	sicher
 Rudolf	Rudolf	False	
@@ -27532,7 +27532,7 @@ Willi	Willi	False
 Lorenz	Lorenz	False	
 Otto	Otto	False	
 Hermann	Hermann	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 H.	H.	False	unklar
 Richard	Richard	False	
 Otto	Otto	False	
@@ -27638,7 +27638,7 @@ Arno	Arno	False
 Herm.	Hermann	True	sicher
 Heinrich	Heinrich	False	
 Wilh.	Wilhelm	True	sicher
-Frdr. Wilh.	Fr Wilhelm	True	sicher
+Frdr. Wilh.	Friedrich Wilhelm	True	sicher
 Paul	Paul	False	
 -	-	False	
 Hermann	Hermann	False	
@@ -27745,9 +27745,9 @@ Oskar Moritz	Oskar Moritz	False
 Otto Aug.	Otto August	True	sicher
 Jul.	Julius	True	sicher
 -	-	False	
-Bruno Friedr. Gg.	Bruno Frie Georg	True	wahrscheinlich
+Bruno Friedr. Gg.	Bruno Friedrich Georg	True	wahrscheinlich
 Max	Max	False	
-Friedr. Hugo	Frie Hugo	True	
+Friedr. Hugo	Friedrich Hugo	True	sicher
 Gustav	Gustav	False	
 Rudolf	Rudolf	False	
 Paul	Paul	False	
@@ -27770,7 +27770,7 @@ Alois	Alois	False
 Max Heinrich	Max Heinrich	False	
 Gustav	Gustav	False	
 Erwin	Erwin	False	
-Friedr. Paul	Frie Paul	True	
+Friedr. Paul	Friedrich Paul	True	sicher
 Kurt	Kurt	False	
 Klemens	Klemens	False	
 Rich. Gg.	Richard Georg	True	wahrscheinlich
@@ -27782,7 +27782,7 @@ Kurt	Kurt	False
 -	-	False	
 -	-	False	
 -	-	False	
-Friedr. Karl	Frie Karl	True	
+Friedr. Karl	Friedrich Karl	True	sicher
 Karl Emil Rich.	Karl Emil Richard	True	sicher
 Karl	Karl	False	
 Fr. W. Ferd.	Friedrich W. Ferdinand	True	unklar
@@ -27792,7 +27792,7 @@ Max	Max	False
 Wilhelm	Wilhelm	False	
 -	-	False	
 Ernst Wilhelm.	Ernst Wilhelm	True	sicher
-Friedr. Rich.	Frie Richard	True	sicher
+Friedr. Rich.	Friedrich Richard	True	sicher
 Paul Wilhelm	Paul Wilhelm	False	
 Ernst Emil	Ernst Emil	False	
 Heinr.	Heinrich	True	sicher
@@ -27802,7 +27802,7 @@ Willy	Willy	False
 Aug.	August	True	sicher
 -	-	False	
 Paul	Paul	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Louis Artur	Louis Artur	False	
 Franz	Franz	False	
 Arno	Arno	False	
@@ -27820,7 +27820,7 @@ Otto	Otto	False
 Bruno	Bruno	False	
 Wilhelm	Wilhelm	False	
 Karl	Karl	False	
-Ed. Friedr.	Eduard Frie	True	wahrscheinlich
+Ed. Friedr.	Eduard Friedrich	True	wahrscheinlich
 Karl Franz	Karl Franz	False	
 Joh. Gottfried	Johann Gottfried	True	sicher
 Fritz	Fritz	False	
@@ -27870,7 +27870,7 @@ Bernhard	Bernhard	False
 -	-	False	
 Felix	Felix	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl	Karl	False	
 -	-	False	
 Emilie	Emilie	False	
@@ -27957,7 +27957,7 @@ Robert	Robert	False
 Wilh.	Wilhelm	True	sicher
 -	-	False	
 Ernst	Ernst	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Max	Max	False	
 Artur	Artur	False	
 Richard	Richard	False	
@@ -27979,7 +27979,7 @@ Rudolf	Rudolf	False
 Ehrhardt	Ehrhardt	False	
 Ludwig	Ludwig	False	
 Hugo	Hugo	False	
-Friedr. Alfr.	Frie Alfred	True	sicher
+Friedr. Alfr.	Friedrich Alfred	True	sicher
 Paul	Paul	False	
 Paul	Paul	False	
 Paul	Paul	False	
@@ -28190,7 +28190,7 @@ Jakobus	Jakobus	False
 Hrch. Joh.	Heinrich Johann	True	sicher
 -	-	False	
 Gerhard	Gerhard	False	
-Joh. Adr.	Johann A	True	sicher
+Joh. Adr.	Johann Adrian	True	sicher
 Ernst	Ernst	False	
 -	-	False	
 -	-	False	
@@ -28263,7 +28263,7 @@ Friedrich	Friedrich	False
 George	George	False	
 Friedrich	Friedrich	False	
 Emil	Emil	False	
-Joh. Diedr.	Johann Die	True	sicher
+Joh. Diedr.	Johann Diederich	True	sicher
 Friedrich	Friedrich	False	
 Max	Max	False	
 Karl	Karl	False	
@@ -28350,7 +28350,7 @@ Karl	Karl	False
 Heinr.	Heinrich	True	sicher
 A. C. F. O.	A. C. F. O.	False	unklar
 Heinrich	Heinrich	False	
-Joh. Frdr. Wilh.	Johann Fr Wilhelm	True	sicher
+Joh. Frdr. Wilh.	Johann Friedrich Wilhelm	True	sicher
 Max	Max	False	
 Gustav	Gustav	False	
 Waldemar	Waldemar	False	
@@ -28372,15 +28372,15 @@ Wilhelm	Wilhelm	False
 Otto	Otto	False	
 -	-	False	
 Paul	Paul	False	
-Frdr.	Fr	True	
+Frdr.	Friedrich	True	sicher
 Friedrich	Friedrich	False	
 Wilh.	Wilhelm	True	sicher
 Friedrich	Friedrich	False	
 Karl	Karl	False	
 Otto	Otto	False	
 -	-	False	
-Friedr.	Frie	True	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Max	Max	False	
 -	-	False	
@@ -28430,7 +28430,7 @@ Ludw.	Ludwig	True	sicher
 -	-	False	
 -	-	False	
 Paul	Paul	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Oskar	Oskar	False	
 Paul	Paul	False	
 Paul	Paul	False	
@@ -28440,7 +28440,7 @@ Gustav	Gustav	False
 Fritz	Fritz	False	
 Max	Max	False	
 Hermann	Hermann	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Hermann	Hermann	False	
 Franz	Franz	False	
@@ -28450,7 +28450,7 @@ Gustav	Gustav	False
 Ferdinand	Ferdinand	False	
 Max	Max	False	
 Ernst	Ernst	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Alfred	Alfred	False	
 Karl	Karl	False	
 Walter	Walter	False	
@@ -28462,7 +28462,7 @@ H.	H.	False	unklar
 H.	H.	False	unklar
 Gustav	Gustav	False	
 Wilh.	Wilhelm	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Joseph	Joseph	False	
 Erich	Erich	False	
 Robert	Robert	False	
@@ -28493,13 +28493,13 @@ Adolf	Adolf	False
 -	-	False	
 Friedrich	Friedrich	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Franz	Franz	False	
 Otto	Otto	False	
 Anton	Anton	False	
 Jean	Jean	False	
-Wwe.	.	True	unklar
+Wwe.	-	True	
 Alfred H.	Alfred H.	False	unklar
 Paul	Paul	False	
 Artur	Artur	False	
@@ -28512,7 +28512,7 @@ B.	B.	False	unklar
 Jakob	Jakob	False	
 Johann	Johann	False	
 Karl	Karl	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 -	-	False	
 Albert	Albert	False	
 Albert	Albert	False	
@@ -28633,7 +28633,7 @@ EmiL A.	Emil A.	True	unklar
 Gottl.	Gottlieb	True	sicher
 -	-	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Peter	Peter	False	
 Th.	Theodor	True	unsicher
 Eduard	Eduard	False	
@@ -28685,7 +28685,7 @@ Max	Max	False
 Joseph	Joseph	False	
 Jean	Jean	False	
 Franz	Franz	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 Fritz	Fritz	False	
 Peter	Peter	False	
 Paul	Paul	False	
@@ -28735,7 +28735,7 @@ Otto	Otto	False
 Karl	Karl	False	
 Emanuel	Emanuel	False	
 Martin	Martin	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Walter	Walter	False	
 Heinrich	Heinrich	False	
@@ -28970,7 +28970,7 @@ Julius	Julius	False
 Ernst	Ernst	False	
 Wilh.	Wilhelm	True	sicher
 Christ.	Christian	True	sicher
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Engen	Engen	False	
 Joseph	Joseph	False	
 Gustav	Gustav	False	
@@ -29013,7 +29013,7 @@ Wilh. Hubert	Wilhelm Hubert	True	sicher
 Johann	Johann	False	
 Hubert	Hubert	False	
 Ernst	Ernst	False	
-Wwe.	.	True	unklar
+Wwe.	-	True	
 Wilhelm	Wilhelm	False	
 -	-	False	
 Heinrich	Heinrich	False	
@@ -29054,7 +29054,7 @@ Franz	Franz	False
 Otto	Otto	False	
 Karl	Karl	False	
 Adolf	Adolf	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Emil Aug.	Emil August	True	sicher
 Rudolf	Rudolf	False	
 Ph.	Philipp	True	unsicher
@@ -29185,7 +29185,7 @@ Oskar	Oskar	False
 Joseph	Joseph	False	
 Lambert	Lambert	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Alex	Alex	False	
 C.	C.	False	unklar
 -	-	False	
@@ -29215,7 +29215,7 @@ Fritz jr.	Fritz	True
 Aug.	August	True	sicher
 -	-	False	
 Johannes und Daniel	Johannes und Daniel	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Wilhelm	Wilhelm	False	
 -	-	False	
 Wilhelm	Wilhelm	False	
@@ -29573,7 +29573,7 @@ Karl jr.	Karl	True
 Herm. Otto	Hermann Otto	True	sicher
 Hermann	Hermann	False	
 Eduard	Eduard	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Herm.	Hermann	True	sicher
 Heinrich	Heinrich	False	
 Karl	Karl	False	
@@ -29610,7 +29610,7 @@ Ernst	Ernst	False
 Joseph	Joseph	False	
 -	-	False	
 -	-	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Fritz	Fritz	False	
 Artur	Artur	False	
 Paul	Paul	False	
@@ -29711,9 +29711,9 @@ August	August	False
 Hans	Hans	False	
 Karl	Karl	False	
 Paul	Paul	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Paul	Paul	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hermann	Hermann	False	
 G.	G.	False	unklar
 Johann	Johann	False	
@@ -29977,7 +29977,7 @@ Karl	Karl	False
 Martin	Martin	False	
 Jakob	Jakob	False	
 Aug.	August	True	sicher
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 Wilh.	Wilhelm	True	sicher
 Hermann	Hermann	False	
 Valentin	Valentin	False	
@@ -30069,7 +30069,7 @@ Friedrich	Friedrich	False
 Karl	Karl	False	
 Ernst	Ernst	False	
 Friedrich	Friedrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Max	Max	False	
 Alfred	Alfred	False	
 Otto	Otto	False	
@@ -30154,7 +30154,7 @@ Eugen	Eugen	False
 August	August	False	
 Hrch.	Heinrich	True	sicher
 Paul	Paul	False	
-Frdr.	Fr	True	
+Frdr.	Friedrich	True	sicher
 Theodor	Theodor	False	
 -	-	False	
 Willy	Willy	False	
@@ -30335,12 +30335,12 @@ Ludw.	Ludwig	True	sicher
 -	-	False	
 Friedrich	Friedrich	False	
 Otto	Otto	False	
-Friedr.	Frie	True	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
+Friedr.	Friedrich	True	sicher
 Ferdinand	Ferdinand	False	
 Fritz	Fritz	False	
 Rudolf	Rudolf	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Johann	Johann	False	
 Robert	Robert	False	
 Joh. Heinr.	Johann Heinrich	True	sicher
@@ -30561,7 +30561,7 @@ Leopold	Leopold	False
 Joseph	Joseph	False	
 Leo	Leo	False	
 Konstantin	Konstantin	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Adolf	Adolf	False	
 August	August	False	
 Rob.	Robert	True	sicher
@@ -30840,7 +30840,7 @@ Lorenz	Lorenz	False
 Karl	Karl	False	
 Heinr.	Heinrich	True	sicher
 Georg	Georg	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Gaston	Gaston	False	
 W.	W.	False	unklar
 W.	W.	False	unklar
@@ -30916,7 +30916,7 @@ Michael	Michael	False
 -	-	False	
 Hans	Hans	False	
 L.	L.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Joseph	Joseph	False	
 Hippolyt	Hippolyt	False	
 Hippolyt	Hippolyt	False	
@@ -31196,7 +31196,7 @@ Walter	Walter	False
 Otto	Otto	False	
 Richard	Richard	False	
 Johannes Otto	Johannes Otto	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Tobias	Tobias	False	
 F. W.	F. W.	False	unklar
 -	-	False	
@@ -31206,7 +31206,7 @@ Otto	Otto	False
 Johs.	Johannes	True	sicher
 R.	R.	False	unklar
 Wilh. F.	Wilhelm F.	True	unklar
-Aug. Friedr.	August Frie	True	sicher
+Aug. Friedr.	August Friedrich	True	sicher
 Heinrich	Heinrich	False	
 -	-	False	
 Günter	Günter	False	
@@ -31412,7 +31412,7 @@ August	August	False
 Gustav	Gustav	False	
 -	-	False	
 Max	Max	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 H.	H.	False	unklar
 Herrn.	Hermann	True	sicher
 Hubert	Hubert	False	
@@ -31504,7 +31504,7 @@ Joseph	Joseph	False
 G.	G.	False	unklar
 Joseph	Joseph	False	
 F. X.	F. Xaver	True	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Jakob	Jakob	False	
 Franz	Franz	False	
 E. und Maria	E. und Maria	False	unklar
@@ -31632,7 +31632,7 @@ Kresz.	Kreszenz	True	sicher
 Johann	Johann	False	
 Peter	Peter	False	
 Viktoria	Viktoria	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Joseph	Joseph	False	
 Joseph	Joseph	False	
 Fr. Xaver	Friedrich Xaver	True	unsicher
@@ -31718,7 +31718,7 @@ Hermann	Hermann	False
 Emil	Emil	False	
 J. C.	J. C.	False	unklar
 Heinrich	Heinrich	False	
-Diedr.	Die	True	
+Diedr.	Diederich	True	sicher
 Wilhelm	Wilhelm	False	
 Jul.	Julius	True	sicher
 Egon	Egon	False	
@@ -31759,7 +31759,7 @@ Otto	Otto	False
 Leopold	Leopold	False	
 Heinrich	Heinrich	False	
 S. F. W.	S. F. W.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Alex.	Alexander	True	sicher
 -	-	False	
 Theodor	Theodor	False	
@@ -31840,7 +31840,7 @@ Karl	Karl	False
 Martin	Martin	False	
 -	-	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Louis	Louis	False	
 August	August	False	
 Karl	Karl	False	
@@ -31856,7 +31856,7 @@ Hugo	Hugo	False
 C.	C.	False	unklar
 Heinrich	Heinrich	False	
 August	August	False	
-Diedr.	Die	True	
+Diedr.	Diederich	True	sicher
 Herm.	Hermann	True	sicher
 Karl	Karl	False	
 Wilh.	Wilhelm	True	sicher
@@ -32398,7 +32398,7 @@ Robert	Robert	False
 Robert	Robert	False	
 Georg	Georg	False	
 Geh.-Rat	Rat	True	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Fritz	Fritz	False	
 Karl	Karl	False	
 Peter	Peter	False	
@@ -32671,7 +32671,7 @@ Kurt	Kurt	False
 August	August	False	
 -	-	False	
 Heinrich	Heinrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Robert	Robert	False	
 Ulrich	Ulrich	False	
 Johann	Johann	False	
@@ -32973,7 +32973,7 @@ Franz	Franz	False
 Theodor	Theodor	False	
 Gustav	Gustav	False	
 -	-	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 Alwin	Alwin	False	
 Hermann	Hermann	False	
 Fritz	Fritz	False	
@@ -33074,7 +33074,7 @@ Robert	Robert	False
 Robert	Robert	False	
 Günter	Günter	False	
 Emil	Emil	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 R.	R.	False	unklar
 Artur	Artur	False	
 Richard	Richard	False	
@@ -33345,7 +33345,7 @@ Walter	Walter	False
 -	-	False	
 Wilh.	Wilhelm	True	sicher
 Otto	Otto	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Martin	Martin	False	
 -	-	False	
 R.	R.	False	unklar
@@ -33779,7 +33779,7 @@ Gustav	Gustav	False
 Karl	Karl	False	
 Julius	Julius	False	
 Julius	Julius	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Paul	Paul	False	
 Edmund	Edmund	False	
 Ernst	Ernst	False	
@@ -33839,7 +33839,7 @@ Hermine	Hermine	False
 Andreas	Andreas	False	
 Paul	Paul	False	
 Paul	Paul	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Herrn.	Hermann	True	sicher
 Wilhelm	Wilhelm	False	
 Alfred	Alfred	False	
@@ -33858,7 +33858,7 @@ Franz	Franz	False
 Albert	Albert	False	
 Albrecht	Albrecht	False	
 H.	H.	False	unklar
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Paul	Paul	False	
 Wilhelm	Wilhelm	False	
 Albert	Albert	False	
@@ -34439,7 +34439,7 @@ Mathilde	Mathilde	False
 Anton	Anton	False	
 Joseph	Joseph	False	
 Max	Max	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 -	-	False	
 Erich	Erich	False	
 Paul	Paul	False	
@@ -34481,7 +34481,7 @@ Gustav	Gustav	False
 Karl	Karl	False	
 Gustav	Gustav	False	
 F.	F.	False	unklar
-Gebr. Oskar und Paul	. Oskar und Paul	True	unklar
+Gebr. Oskar und Paul	Oskar und Paul	True	
 Friedrich	Friedrich	False	
 Joseph	Joseph	False	
 Franz	Franz	False	
@@ -34620,7 +34620,7 @@ Karl	Karl	False
 Ludwig	Ludwig	False	
 Karl	Karl	False	
 Phil.	Philipp	True	sicher
-Gebr.	.	True	unklar
+Gebr.	-	True	
 -	-	False	
 Georg	Georg	False	
 Joseph	Joseph	False	
@@ -34629,7 +34629,7 @@ Heinr.	Heinrich	True	sicher
 Wilh.	Wilhelm	True	sicher
 Karl	Karl	False	
 Wilh.	Wilhelm	True	sicher
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Adam	Adam	False	
 Jos.	Joseph	True	sicher
 Gg.	Georg	True	wahrscheinlich
@@ -34641,10 +34641,10 @@ Andreas	Andreas	False
 Bruno	Bruno	False	
 Leonhard	Leonhard	False	
 Paul	Paul	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Peter	Peter	False	
 Wilh.	Wilhelm	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Adam	Adam	False	
 Hans	Hans	False	
 Burkh.	Burkhard	True	sicher
@@ -34679,14 +34679,14 @@ Emil	Emil	False
 Emeran	Emeran	False	
 -	-	False	
 Gottfried	Gottfried	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Ludwig	Ludwig	False	
 Dorsch	Dorsch	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Johann	Johann	False	
 Wilh.	Wilhelm	True	sicher
 Georg	Georg	False	
-Frdr.	Fr	True	
+Frdr.	Friedrich	True	sicher
 -	-	False	
 Paul	Paul	False	
 Friedr.	Friedrich	True	sicher
@@ -34768,7 +34768,7 @@ Robert	Robert	False
 Eberhard	Eberhard	False	
 Raimund	Raimund	False	
 Ludwig	Ludwig	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Helmut	Helmut	False	
 Matthias	Matthias	False	
 Otto	Otto	False	
@@ -34842,7 +34842,7 @@ Jakob	Jakob	False
 Rudolf	Rudolf	False	
 Robert	Robert	False	
 Paul	Paul	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Christian	Christian	False	
 Wilhelm	Wilhelm	False	
 Fr.	Friedrich	True	unsicher
@@ -34909,7 +34909,7 @@ Albr.	Albrecht	True	sicher
 Friedrich	Friedrich	False	
 -	-	False	
 Fritz	Fritz	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Gustav	Gustav	False	
 Wilh.	Wilhelm	True	sicher
 Moritz	Moritz	False	
@@ -35128,7 +35128,7 @@ Heinz	Heinz	False
 Karl	Karl	False	
 Herm.	Hermann	True	sicher
 Paul	Paul	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Otto	Otto	False	
 -	-	False	
 -	-	False	
@@ -35250,7 +35250,7 @@ Otto	Otto	False
 Theodor	Theodor	False	
 Heinrich	Heinrich	False	
 Theodor	Theodor	False	
-Friedr. Karl	Frie Karl	True	
+Friedr. Karl	Friedrich Karl	True	sicher
 Otto	Otto	False	
 -	-	False	
 Emil	Emil	False	
@@ -35278,7 +35278,7 @@ Max	Max	False
 Gustav	Gustav	False	
 Viktor	Viktor	False	
 Ernst	Ernst	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Franz	Franz	False	
 Herm.	Hermann	True	sicher
 Georg	Georg	False	
@@ -35316,7 +35316,7 @@ H.	H.	False	unklar
 -	-	False	
 Maximilian	Maximilian	False	
 -	-	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 K.	-	True	
 Joh. E. F.	Johann E. F.	True	unklar
 G.	G.	False	unklar
@@ -35338,7 +35338,7 @@ Otto	Otto	False
 Ernst	Ernst	False	
 Johannes	Johannes	False	
 Wilhelm	Wilhelm	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Paul	Paul	False	
 H.	H.	False	unklar
 Max	Max	False	
@@ -35576,7 +35576,7 @@ Joh.	Johann	True	sicher
 Karl	Karl	False	
 Martin	Martin	False	
 -	-	False	
-Karl Friedr. Joh.	Karl Frie Johann	True	sicher
+Karl Friedr. Joh.	Karl Friedrich Johann	True	sicher
 -	-	False	
 Otto	Otto	False	
 -	-	False	
@@ -35585,14 +35585,14 @@ Johannes	Johannes	False
 Walter	Walter	False	
 H. C.	H. C.	False	unklar
 Adalbert	Adalbert	False	
-Peter Friedr.	Peter Frie	True	
+Peter Friedr.	Peter Friedrich	True	sicher
 -	-	False	
 -	-	False	
 Robert	Robert	False	
 -	-	False	
 Heinrich	Heinrich	False	
-Friedr.	Frie	True	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
+Friedr.	Friedrich	True	sicher
 Georg	Georg	False	
 Heinrich	Heinrich	False	
 Ferd.	Ferdinand	True	sicher
@@ -35651,7 +35651,7 @@ W. A.	W. A.	False	unklar
 Alfred	Alfred	False	
 Rudolf	Rudolf	False	
 H. B. A.	H. B. A.	False	unklar
-Ernst Friedr.	Ernst Frie	True	
+Ernst Friedr.	Ernst Friedrich	True	sicher
 A. F. H. K.	A. F. H.	True	unklar
 Marcus	Marcus	False	
 Th. Paul	Theodor Paul	True	unsicher
@@ -35669,7 +35669,7 @@ K. R.	R.	True	unklar
 Max Richard	Max Richard	False	
 Bruno	Bruno	False	
 Eugen	Eugen	False	
-Friedr. Rich.	Frie Richard	True	sicher
+Friedr. Rich.	Friedrich Richard	True	sicher
 Louise	Louise	False	
 -	-	False	
 Georg Gottlieb	Georg Gottlieb	False	
@@ -35679,12 +35679,12 @@ Willibald	Willibald	False
 Anton	Anton	False	
 Arthur	Arthur	False	
 E. H.	E. H.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Alwin Bruno	Alwin Bruno	False	
 Johann Aug.	Johann August	True	sicher
 Georg Bernhard	Georg Bernhard	False	
 -	-	False	
-Friedr. H. G.	Frie H. G.	True	unklar
+Friedr. H. G.	Friedrich H. G.	True	unklar
 Karl	Karl	False	
 Friedrich	Friedrich	False	
 -	-	False	
@@ -35854,8 +35854,8 @@ Gust. Adolf	Gustav Adolf	True	sicher
 Joh. Felix	Johann Felix	True	sicher
 Alfred	Alfred	False	
 -	-	False	
-Friedr. K. Heinr.	Frie Heinrich	True	sicher
-Friedr. W.	Frie W.	True	unklar
+Friedr. K. Heinr.	Friedrich Heinrich	True	sicher
+Friedr. W.	Friedrich W.	True	unklar
 -	-	False	
 Max	Max	False	
 Kurt	Kurt	False	
@@ -35895,7 +35895,7 @@ Bernhard	Bernhard	False
 Georg Peter	Georg Peter	False	
 Wilh.	Wilhelm	True	sicher
 Max	Max	False	
-Friedr. Herm.	Frie Hermann	True	sicher
+Friedr. Herm.	Friedrich Hermann	True	sicher
 Richard	Richard	False	
 -	-	False	
 -	-	False	
@@ -36036,7 +36036,7 @@ August	August	False
 Johann	Johann	False	
 Georg	Georg	False	
 Bernhard	Bernhard	False	
-Ernst Friedr.	Ernst Frie	True	
+Ernst Friedr.	Ernst Friedrich	True	sicher
 Rudolf	Rudolf	False	
 Ernst	Ernst	False	
 Oswald	Oswald	False	
@@ -36111,7 +36111,7 @@ Paul	Paul	False
 Oswald	Oswald	False	
 Fr. E.	Friedrich E.	True	unklar
 Walter	Walter	False	
-Friedr. Herm.	Frie Hermann	True	sicher
+Friedr. Herm.	Friedrich Hermann	True	sicher
 Eugen	Eugen	False	
 -	-	False	
 Ferd.	Ferdinand	True	sicher
@@ -36138,7 +36138,7 @@ Th. Guido	Theodor Guido	True	unsicher
 Robert	Robert	False	
 Ernst	Ernst	False	
 August	August	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Wilhelm	Wilhelm	False	
 Erich	Erich	False	
 Max	Max	False	
@@ -36355,7 +36355,7 @@ Wilhelm	Wilhelm	False
 Alfred	Alfred	False	
 Xaver	Xaver	False	
 Otto Rudolf	Otto Rudolf	False	
-Friedr. Eduard	Frie Eduard	True	
+Friedr. Eduard	Friedrich Eduard	True	sicher
 Gustav Adolf	Gustav Adolf	False	
 Richard	Richard	False	
 K. O.	O.	True	unklar
@@ -36486,7 +36486,7 @@ Max	Max	False
 G.	G.	False	unklar
 Gustav Oskar	Gustav Oskar	False	
 Benno Reich.	Benno Reichard	True	unsicher
-Friedr. Emil	Frie Emil	True	
+Friedr. Emil	Friedrich Emil	True	sicher
 Oskar	Oskar	False	
 -	-	False	
 Kurt	Kurt	False	
@@ -36516,10 +36516,10 @@ Hans	Hans	False
 M. G.	M. G.	False	unklar
 Hugo	Hugo	False	
 Albert	Albert	False	
-Friedr. Alb.	Frie Albert	True	sicher
+Friedr. Alb.	Friedrich Albert	True	sicher
 E. Ernst	E. Ernst	False	unklar
 P.	P.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Max	Max	False	
 Ernst Hans	Ernst Hans	False	
 Joseph	Joseph	False	
@@ -36538,8 +36538,8 @@ Magnus	Magnus	False
 Hugo Otto	Hugo Otto	False	
 Heinrich	Heinrich	False	
 G.	G.	False	unklar
-Friedr. Otto	Frie Otto	True	
-Friedr. Max	Frie Max	True	
+Friedr. Otto	Friedrich Otto	True	sicher
+Friedr. Max	Friedrich Max	True	sicher
 Otto	Otto	False	
 Otto	Otto	False	
 Max Alwin	Max Alwin	False	
@@ -36562,10 +36562,10 @@ Willy	Willy	False
 Otto	Otto	False	
 Alb. Br.	Albert Bruno	True	unsicher
 -	-	False	
-Friedr. Louis Alex.	Frie Louis Alexander	True	sicher
+Friedr. Louis Alex.	Friedrich Louis Alexander	True	sicher
 Albin	Albin	False	
 Emil Rich.	Emil Richard	True	sicher
-Friedr. Eduard	Frie Eduard	True	
+Friedr. Eduard	Friedrich Eduard	True	sicher
 Herm. Albert	Hermann Albert	True	sicher
 Emil	Emil	False	
 Emil	Emil	False	
@@ -36730,7 +36730,7 @@ Otto	Otto	False
 Rudolf	Rudolf	False	
 L.	L.	False	unklar
 Kurt	Kurt	False	
-Karl Friedr. P.	Karl Frie P.	True	unklar
+Karl Friedr. P.	Karl Friedrich P.	True	unklar
 Otto	Otto	False	
 Julius	Julius	False	
 P. Will. F. E.	P. Wilhelm F. E.	True	unklar
@@ -36740,7 +36740,7 @@ Robert	Robert	False
 Kurt	Kurt	False	
 Karl Gustav	Karl Gustav	False	
 Richard	Richard	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 -	-	False	
 Robert	Robert	False	
 Karl	Karl	False	
@@ -36817,7 +36817,7 @@ Johann Karl Eduard	Johann Karl Eduard	False
 Kurt Otto	Kurt Otto	False	
 Herm.	Hermann	True	sicher
 Hugo	Hugo	False	
-Friedr. Wilhelm	Frie Wilhelm	True	
+Friedr. Wilhelm	Friedrich Wilhelm	True	sicher
 Hans	Hans	False	
 -	-	False	
 Adolf	Adolf	False	
@@ -36849,7 +36849,7 @@ Ewald	Ewald	False
 Reinh.	Reinhard	True	sicher
 Franz Otto	Franz Otto	False	
 Ernst	Ernst	False	
-Friedr. Aug.	Frie August	True	sicher
+Friedr. Aug.	Friedrich August	True	sicher
 Gustav	Gustav	False	
 Frz. Otto	Franz Otto	True	sicher
 Herm.	Hermann	True	sicher
@@ -36857,7 +36857,7 @@ Herm.	Hermann	True	sicher
 H. Kurt.	H. Kurt.	False	unklar
 		True	
 Oskar	Oskar	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 Herm.	Hermann	True	sicher
 Rich. Paul	Richard Paul	True	sicher
 Max	Max	False	
@@ -36882,7 +36882,7 @@ Paul	Paul	False
 Heinr. Herrn. Karl	Heinrich Hermann Karl	True	sicher
 Heinrich	Heinrich	False	
 -	-	False	
-Friedr. H.	Frie H.	True	unklar
+Friedr. H.	Friedrich H.	True	unklar
 Hermann	Hermann	False	
 Karl	Karl	False	
 Oswald	Oswald	False	
@@ -36891,7 +36891,7 @@ Hermann	Hermann	False
 Ferd. Fr. W.	Ferdinand Friedrich W.	True	unklar
 P. O.	P. O.	False	unklar
 Heinrich Ernst	Heinrich Ernst	False	
-Friedr. Albert	Frie Albert	True	
+Friedr. Albert	Friedrich Albert	True	sicher
 Karl	Karl	False	
 Artur	Artur	False	
 Guido Emil	Guido Emil	False	
@@ -36918,7 +36918,7 @@ Richard	Richard	False
 Herm. Richard	Hermann Richard	True	sicher
 Georg	Georg	False	
 -	-	False	
-Friedr. Herm.	Frie Hermann	True	sicher
+Friedr. Herm.	Friedrich Hermann	True	sicher
 A. M.	A. M.	False	unklar
 F. Eduard	F. Eduard	False	unklar
 Joh. Paul	Johann Paul	True	sicher
@@ -36964,7 +36964,7 @@ Karl Ernst	Karl Ernst	False
 Bernhard	Bernhard	False	
 Eug.	Eugen	True	sicher
 Osk. Joh. W.	Oskar Johann W.	True	unklar
-Friedr. Ed.	Frie Eduard	True	wahrscheinlich
+Friedr. Ed.	Friedrich Eduard	True	wahrscheinlich
 Otto	Otto	False	
 Ottomar H. L.	Ottomar H. L.	False	unklar
 Max	Max	False	
@@ -36991,7 +36991,7 @@ Georg	Georg	False
 Heinrich	Heinrich	False	
 Adolf	Adolf	False	
 Osw.	Oswald	True	sicher
-Frdr.	Fr	True	
+Frdr.	Friedrich	True	sicher
 Otto	Otto	False	
 Willy	Willy	False	
 Willy	Willy	False	
@@ -37000,7 +37000,7 @@ Albert	Albert	False
 Nikodemus	Nikodemus	False	
 Konrad	Konrad	False	
 Ludw.	Ludwig	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Georg	Georg	False	
 Paul	Paul	False	
 L.	L.	False	unklar
@@ -37070,7 +37070,7 @@ Anton	Anton	False
 Anton Gg.	Anton Georg	True	wahrscheinlich
 Joh. Mart.	Johann Martin	True	sicher
 Ferdinand	Ferdinand	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Paul	Paul	False	
 Hans	Hans	False	
 Friedr.	Friedrich	True	sicher
@@ -37134,14 +37134,14 @@ Max	Max	False
 Adolf	Adolf	False	
 Louis	Louis	False	
 Ernst	Ernst	False	
-Friedr. Ludw.	Frie Ludwig	True	sicher
-Friedr. Ludw.	Frie Ludwig	True	sicher
-Friedr.	Frie	True	
+Friedr. Ludw.	Friedrich Ludwig	True	sicher
+Friedr. Ludw.	Friedrich Ludwig	True	sicher
+Friedr.	Friedrich	True	sicher
 Aug.	August	True	sicher
 -	-	False	
 H.	H.	False	unklar
-Friedr. Wilh.	Frie Wilhelm	True	sicher
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 -	-	False	
 Franz	Franz	False	
 -	-	False	
@@ -37176,7 +37176,7 @@ Joseph	Joseph	False
 Alfred	Alfred	False	
 Otto	Otto	False	
 D. J.	D. J.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Oskar	Oskar	False	
 Harold	Harold	False	
 Wilh.	Wilhelm	True	sicher
@@ -37211,7 +37211,7 @@ Erwin	Erwin	False
 Georg	Georg	False	
 Emil	Emil	False	
 Paul	Paul	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Theodor	Theodor	False	
 David	David	False	
 -	-	False	
@@ -37324,7 +37324,7 @@ Willi	Willi	False
 Ernst	Ernst	False	
 Gustav	Gustav	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Wilhelm	Wilhelm	False	
 Ida	Ida	False	
 Karl	Karl	False	
@@ -37372,7 +37372,7 @@ Adolf	Adolf	False
 Karl	Karl	False	
 Herm.	Hermann	True	sicher
 Felix	Felix	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 Richard	Richard	False	
 -	-	False	
@@ -37576,7 +37576,7 @@ Konrad	Konrad	False
 Sergey	Sergey	False	
 Franz	Franz	False	
 Joh.	Johann	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 M.	M.	False	unklar
 -	-	False	
 -	-	False	
@@ -37624,7 +37624,7 @@ Joseph	Joseph	False
 Karl	Karl	False	
 Georg	Georg	False	
 Joh. Wilh.	Johann Wilhelm	True	sicher
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Leonhard	Leonhard	False	
 Jakob	Jakob	False	
 J. W.	J. W.	False	unklar
@@ -37645,7 +37645,7 @@ Willy	Willy	False
 Karl	Karl	False	
 Johann	Johann	False	
 Alois	Alois	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Heinrich	Heinrich	False	
 Ludwig	Ludwig	False	
 Emeran	Emeran	False	
@@ -37698,7 +37698,7 @@ Alois	Alois	False
 Karl	Karl	False	
 Karl	Karl	False	
 Peter	Peter	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Anton	Anton	False	
 Max	Max	False	
 Richard	Richard	False	
@@ -37742,14 +37742,14 @@ Wendelin	Wendelin	False
 Joh.	Johann	True	sicher
 Jean	Jean	False	
 Jakob	Jakob	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Wilh.	Wilhelm	True	sicher
 Jean	Jean	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Friedr.	Friedrich	True	sicher
 Jul.	Julius	True	sicher
 Ferdinand	Ferdinand	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Johannes	Johannes	False	
 Eugen	Eugen	False	
 Philipp	Philipp	False	
@@ -37768,7 +37768,7 @@ Anton	Anton	False
 Otto	Otto	False	
 Heinrich	Heinrich	False	
 Erich	Erich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl	Karl	False	
 Eduard	Eduard	False	
 Johann	Johann	False	
@@ -37782,7 +37782,7 @@ Xaver	Xaver	False
 Ignaz	Ignaz	False	
 Gottfr.	Gottfried	True	sicher
 Fritz	Fritz	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 J.	J.	False	unklar
 Jos.	Joseph	True	sicher
 Georg	Georg	False	
@@ -37791,12 +37791,12 @@ Xaver	Xaver	False
 Fritz	Fritz	False	
 Otto	Otto	False	
 Heinr.	Heinrich	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Ernst	Ernst	False	
 Hermann	Hermann	False	
 Daniel	Daniel	False	
 Georg	Georg	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Rich.	Richard	True	sicher
 Heinr.	Heinrich	True	sicher
 -	-	False	
@@ -37852,7 +37852,7 @@ H.	H.	False	unklar
 Karl	Karl	False	
 Eug.	Eugen	True	sicher
 Jos.	Joseph	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Florian	Florian	False	
 Erh.	Erhard	True	sicher
 -	-	False	
@@ -37882,7 +37882,7 @@ Otto	Otto	False
 Karl	Karl	False	
 -	-	False	
 Ludwig	Ludwig	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Felix	Felix	False	
 Karl	Karl	False	
 Heinr.	Heinrich	True	sicher
@@ -37902,7 +37902,7 @@ Franz	Franz	False
 Engelbr.	Engelbert	True	sicher
 Gottfr. Valt.	Gottfried Valentin	True	wahrscheinlich
 H.	H.	False	unklar
-Frdr.	Fr	True	
+Frdr.	Friedrich	True	sicher
 Ant.	Anton	True	sicher
 Michael	Michael	False	
 Ant. Aug.	Anton August	True	sicher
@@ -37921,12 +37921,12 @@ Valentin	Valentin	False
 Wilhelm	Wilhelm	False	
 Bruno	Bruno	False	
 Hans	Hans	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Eduard	Eduard	False	
 Hans	Hans	False	
 Alois	Alois	False	
-Friedr.	Frie	True	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
+Friedr.	Friedrich	True	sicher
 Johann	Johann	False	
 Willy	Willy	False	
 Joh. Eduard	Johann Eduard	True	sicher
@@ -37937,7 +37937,7 @@ Hans	Hans	False
 Gottlieb	Gottlieb	False	
 Adolf	Adolf	False	
 Hans und Georg	Hans und Georg	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Julius	Julius	False	
 Ernst, jr.	Ernst	True	
 Adam	Adam	False	
@@ -37976,7 +37976,7 @@ Georg	Georg	False
 Stephan	Stephan	False	
 Hans	Hans	False	
 Lorenz	Lorenz	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Georg	Georg	False	
 Bernh.	Bernhard	True	sicher
 Siegmund	Siegmund	False	
@@ -37988,7 +37988,7 @@ Joseph	Joseph	False
 -	-	False	
 Alfred	Alfred	False	
 Max	Max	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Friedrich	Friedrich	False	
 Karl	Karl	False	
 Richard	Richard	False	
@@ -38194,7 +38194,7 @@ Hermann	Hermann	False
 Karl	Karl	False	
 Paul	Paul	False	
 Karl	Karl	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Friedrich	Friedrich	False	
 Chr.	Christian	True	wahrscheinlich
 Friedrich	Friedrich	False	
@@ -38338,7 +38338,7 @@ Hermann	Hermann	False
 Robert	Robert	False	
 Heinrich	Heinrich	False	
 -	-	False	
-Friedr. Wilhelm	Frie Wilhelm	True	
+Friedr. Wilhelm	Friedrich Wilhelm	True	sicher
 Ferdinand	Ferdinand	False	
 -	-	False	
 Wilh.	Wilhelm	True	sicher
@@ -38474,7 +38474,7 @@ Gustav	Gustav	False
 Nikol.	Nikolaus	True	sicher
 Martin	Martin	False	
 Julius	Julius	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 Rudolf	Rudolf	False	
 Gottfried	Gottfried	False	
 Gottfried	Gottfried	False	
@@ -38484,7 +38484,7 @@ Karl	Karl	False
 Robert	Robert	False	
 -	-	False	
 Max	Max	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 -	-	False	
 -	-	False	
@@ -38699,7 +38699,7 @@ Johs.	Johannes	True	sicher
 Theod.	Theodor	True	sicher
 Otto	Otto	False	
 Herm.	Hermann	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 -	-	False	
 -	-	False	
@@ -38738,7 +38738,7 @@ Otto	Otto	False
 Aug.	August	True	sicher
 Karl	Karl	False	
 Berth.	Berthold	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Wilh.	Wilhelm	True	sicher
 Hugo	Hugo	False	
 Hermann	Hermann	False	
@@ -38770,7 +38770,7 @@ August	August	False
 Eugen	Eugen	False	
 -	-	False	
 Peter	Peter	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Hugo	Hugo	False	
 Emil	Emil	False	
 Emil	Emil	False	
@@ -38778,7 +38778,7 @@ Peter	Peter	False
 Otto	Otto	False	
 Robert	Robert	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 -	-	False	
 -	-	False	
@@ -38905,7 +38905,7 @@ Karl	Karl	False
 Gustav	Gustav	False	
 Franz	Franz	False	
 Joseph	Joseph	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Herm.	Hermann	True	sicher
 Heinrich	Heinrich	False	
 Franz	Franz	False	
@@ -38946,7 +38946,7 @@ Fritz	Fritz	False
 Richard	Richard	False	
 Julius	Julius	False	
 Friedrich	Friedrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Fr.	Friedrich	True	unsicher
 -	-	False	
 Franz	Franz	False	
@@ -39115,7 +39115,7 @@ Gottfried	Gottfried	False
 Christian	Christian	False	
 Johann	Johann	False	
 Karl	Karl	False	
-Frdr.	Fr	True	
+Frdr.	Friedrich	True	sicher
 Erdmann	Erdmann	False	
 Joh.	Johann	True	sicher
 -	-	False	
@@ -39154,7 +39154,7 @@ Albrecht	Albrecht	False
 Max	Max	False	
 Franz	Franz	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Max	Max	False	
 -	-	False	
 H.	H.	False	unklar
@@ -39179,7 +39179,7 @@ Paul	Paul	False
 Christ.	Christian	True	sicher
 Georg	Georg	False	
 Wilh.	Wilhelm	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 -	-	False	
 -	-	False	
 -	-	False	
@@ -39200,7 +39200,7 @@ Georg	Georg	False
 Alex.	Alexander	True	sicher
 Herm.	Hermann	True	sicher
 Emil	Emil	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Alfred	Alfred	False	
 Otto	Otto	False	
 Fritz	Fritz	False	
@@ -39278,7 +39278,7 @@ C.	C.	False	unklar
 K.	-	True	
 Klemens	Klemens	False	
 R.	R.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 L.	L.	False	unklar
 Emil	Emil	False	
 Friedrich	Friedrich	False	
@@ -39337,7 +39337,7 @@ Karl	Karl	False
 W.	W.	False	unklar
 Hermann	Hermann	False	
 Diedrich	Diedrich	False	
-Diedr.	Die	True	
+Diedr.	Diederich	True	sicher
 -	-	False	
 Joh. Herm.	Johann Hermann	True	sicher
 Hans	Hans	False	
@@ -39347,7 +39347,7 @@ A.	A.	False	unklar
 Gustav	Gustav	False	
 Gustav	Gustav	False	
 Heinrich	Heinrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Henry	Henry	False	
 Charles	Charles	False	
 Paul	Paul	False	
@@ -39363,17 +39363,17 @@ Karl	Karl	False
 -	-	False	
 H.	H.	False	unklar
 -	-	False	
-Friedr.	Frie	True	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
+Friedr.	Friedrich	True	sicher
 M.	M.	False	unklar
 Wilhelm	Wilhelm	False	
 Hans	Hans	False	
 Theod. Karl	Theodor Karl	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Rudolf	Rudolf	False	
 Ernst	Ernst	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 R.	R.	False	unklar
 Hans	Hans	False	
 Max	Max	False	
@@ -39430,7 +39430,7 @@ Ernst	Ernst	False
 Paul	Paul	False	
 Georg	Georg	False	
 Alfred	Alfred	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Paul	Paul	False	
 Max	Max	False	
 -	-	False	
@@ -39456,7 +39456,7 @@ Walter	Walter	False
 Ernst	Ernst	False	
 -	-	False	
 Margarethe	Margarethe	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Robert	Robert	False	
 Wilhelm	Wilhelm	False	
 Walter	Walter	False	
@@ -39510,7 +39510,7 @@ Otwin	Otwin	False
 Paul Konst.	Paul Konstantin	True	sicher
 Rich. M.	Richard M.	True	unklar
 Emil Oskar	Emil Oskar	False	
-Gottfr. Frdr.	Gottfried Fr	True	sicher
+Gottfr. Frdr.	Gottfried Friedrich	True	sicher
 Franz Theodor	Franz Theodor	False	
 Paul	Paul	False	
 Wilhelm	Wilhelm	False	
@@ -39530,8 +39530,8 @@ Emil	Emil	False
 G. A.	G. A.	False	unklar
 Eduard	Eduard	False	
 Max Albert	Max Albert	False	
-Karl Friedr.	Karl Frie	True	
-Karl Friedr.	Karl Frie	True	
+Karl Friedr.	Karl Friedrich	True	sicher
+Karl Friedr.	Karl Friedrich	True	sicher
 Paul Bruno	Paul Bruno	False	
 Paul	Paul	False	
 Max Jul.	Max Julius	True	sicher
@@ -39542,7 +39542,7 @@ Joh. M.	Johann M.	True	unklar
 Karl	Karl	False	
 P. A.	P. A.	False	unklar
 K. H. A.	H. A.	True	unklar
-Friedr. Hugo	Frie Hugo	True	
+Friedr. Hugo	Friedrich Hugo	True	sicher
 Fr. Emil Eug.	Friedrich Emil Eugen	True	unsicher
 Max	Max	False	
 Emil	Emil	False	
@@ -39823,12 +39823,12 @@ Moritz	Moritz	False
 Hubert	Hubert	False	
 Hubert	Hubert	False	
 Emil	Emil	False	
-Gebr.	.	True	unklar
-Gebr.	.	True	unklar
-Gebr.	.	True	unklar
-Gebr.	.	True	unklar
-Gebr.	.	True	unklar
-Gebr.	.	True	unklar
+Gebr.	-	True	
+Gebr.	-	True	
+Gebr.	-	True	
+Gebr.	-	True	
+Gebr.	-	True	
+Gebr.	-	True	
 -	-	False	
 -	-	False	
 -	-	False	
@@ -39928,7 +39928,7 @@ Martin	Martin	False
 Fritz	Fritz	False	
 Alexander	Alexander	False	
 Alfred	Alfred	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Max	Max	False	
 Alfred	Alfred	False	
 Moritz	Moritz	False	
@@ -39977,7 +39977,7 @@ Paul	Paul	False
 Wilhelm	Wilhelm	False	
 Wilhelm	Wilhelm	False	
 -	-	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Moritz	Moritz	False	
 Max	Max	False	
 -	-	False	
@@ -40099,7 +40099,7 @@ Hans Ernst	Hans Ernst	False
 E.	E.	False	unklar
 -	-	False	
 Alfred	Alfred	False	
-Aug. Friedr.	August Frie	True	sicher
+Aug. Friedr.	August Friedrich	True	sicher
 Frz. Emil	Franz Emil	True	sicher
 Artur	Artur	False	
 Georg	Georg	False	
@@ -40121,7 +40121,7 @@ Ernst Bruno	Ernst Bruno	False
 -	-	False	
 Herm.	Hermann	True	sicher
 Max Willy	Max Willy	False	
-Friedr. Franz	Frie Franz	True	
+Friedr. Franz	Friedrich Franz	True	sicher
 Gotth.	Gotthold	True	sicher
 P. E.	P. E.	False	unklar
 Bruno	Bruno	False	
@@ -40183,7 +40183,7 @@ Karl Ludwig	Karl Ludwig	False
 P. Ed. Max	P. Eduard Max	True	unklar
 Friedrich Wilh.	Friedrich Wilhelm	True	sicher
 Frz. Otto	Franz Otto	True	sicher
-Friedr. Wilhelm	Frie Wilhelm	True	
+Friedr. Wilhelm	Friedrich Wilhelm	True	sicher
 Ad. Max	Adolf Max	True	wahrscheinlich
 Fr. Albert	Friedrich Albert	True	unsicher
 Oswin	Oswin	False	
@@ -40236,7 +40236,7 @@ Hugo	Hugo	False
 Georg	Georg	False	
 Ferdinand	Ferdinand	False	
 Wilhelm	Wilhelm	False	
-Frdr. Anton	Fr Anton	True	
+Frdr. Anton	Friedrich Anton	True	sicher
 Karl	Karl	False	
 H. Ad. Leberecht	H. Adolf Leberecht	True	unklar
 Herm.	Hermann	True	sicher
@@ -40255,7 +40255,7 @@ Rich. Art.	Richard Arthur	True	sicher
 Paul	Paul	False	
 Christ. Rud.	Christian Rudolf	True	sicher
 Paul	Paul	False	
-K. Friedr.	Frie	True	
+K. Friedr.	Friedrich	True	sicher
 Gustav Adolf	Gustav Adolf	False	
 K.	-	True	
 P. E.	P. E.	False	unklar
@@ -40268,7 +40268,7 @@ Heinr.	Heinrich	True	sicher
 August	August	False	
 Adolf	Adolf	False	
 Hermann	Hermann	False	
-Friedr. Aug.	Frie August	True	sicher
+Friedr. Aug.	Friedrich August	True	sicher
 Georg	Georg	False	
 E.	E.	False	unklar
 Kurt	Kurt	False	
@@ -40294,7 +40294,7 @@ W.	W.	False	unklar
 -	-	False	
 Paul Ernst	Paul Ernst	False	
 Nathanael	Nathanael	False	
-Frdr. K.	Fr	True	
+Frdr. K.	Friedrich	True	sicher
 Eduard	Eduard	False	
 Franz	Franz	False	
 Alberto	Alberto	False	
@@ -40316,13 +40316,13 @@ Paul	Paul	False
 Johannes	Johannes	False	
 Otto Heinr.	Otto Heinrich	True	sicher
 Oskar	Oskar	False	
-Friedr. Aug.	Frie August	True	sicher
+Friedr. Aug.	Friedrich August	True	sicher
 Konstantin	Konstantin	False	
 Wilh. Rich.	Wilhelm Richard	True	sicher
 Ed.	Eduard	True	wahrscheinlich
 Otto	Otto	False	
 -	-	False	
-Friedr. Albin	Frie Albin	True	
+Friedr. Albin	Friedrich Albin	True	sicher
 Max Erdmann	Max Erdmann	False	
 Kurt	Kurt	False	
 Georg	Georg	False	
@@ -40351,7 +40351,7 @@ Paul Richard	Paul Richard	False
 Fritz	Fritz	False	
 Eberhard	Eberhard	False	
 Konrad	Konrad	False	
-Gg. Friedr.	Georg Frie	True	wahrscheinlich
+Gg. Friedr.	Georg Friedrich	True	wahrscheinlich
 -	-	False	
 -	-	False	
 Otto Max	Otto Max	False	
@@ -40518,7 +40518,7 @@ Emil	Emil	False
 Herm.	Hermann	True	sicher
 Paul	Paul	False	
 Erich	Erich	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 -	-	False	
 Hugo	Hugo	False	
 Georg	Georg	False	
@@ -40801,7 +40801,7 @@ Georg	Georg	False
 H.	H.	False	unklar
 August	August	False	
 Herm.	Hermann	True	sicher
-Gebr.	.	True	unklar
+Gebr.	-	True	
 E. Paul	E. Paul	False	unklar
 Max	Max	False	
 M.	M.	False	unklar
@@ -40812,7 +40812,7 @@ R.	R.	False	unklar
 -	-	False	
 -	-	False	
 -	-	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Adolf	Adolf	False	
 Wilhelm	Wilhelm	False	
 -	-	False	
@@ -41029,7 +41029,7 @@ Johannes Bernh.	Johannes Bernhard	True	sicher
 Fritz	Fritz	False	
 Franz	Franz	False	
 Hans	Hans	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Karl	Karl	False	
 H.	H.	False	unklar
 Max	Max	False	
@@ -41046,7 +41046,7 @@ Wilhelm	Wilhelm	False
 Jean	Jean	False	
 Joseph	Joseph	False	
 Gustav	Gustav	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 -	-	False	
 -	-	False	
 -	-	False	
@@ -41056,7 +41056,7 @@ Jakob	Jakob	False
 August	August	False	
 Karl	Karl	False	
 Peter	Peter	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Michel	Michel	False	
 Johann	Johann	False	
 Otto	Otto	False	
@@ -41216,7 +41216,7 @@ Georg	Georg	False
 Karl	Karl	False	
 Otto	Otto	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Johannes	Johannes	False	
 Alb.	Albert	True	sicher
 Jakob	Jakob	False	
@@ -41321,7 +41321,7 @@ Wilh.	Wilhelm	True	sicher
 C.	C.	False	unklar
 Herm.	Hermann	True	sicher
 H.	H.	False	unklar
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Friedrich	Friedrich	False	
 Ad.	Adolf	True	wahrscheinlich
 H.A.	H.A.	False	unklar
@@ -41465,7 +41465,7 @@ J. C.	J. C.	False	unklar
 Kurt	Kurt	False	
 Karl	Karl	False	
 Math.	Mathias	True	wahrscheinlich
-Joh. Friedr.	Johann Frie	True	sicher
+Joh. Friedr.	Johann Friedrich	True	sicher
 Osk. Frankl.	Oskar Franklin	True	wahrscheinlich
 Dietrich	Dietrich	False	
 Karl	Karl	False	
@@ -41488,7 +41488,7 @@ Hermann	Hermann	False
 -	-	False	
 Hermann	Hermann	False	
 Walter	Walter	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 Gottfried	Gottfried	False	
 Alfred	Alfred	False	
 Alex	Alex	False	
@@ -41616,7 +41616,7 @@ Jakob	Jakob	False
 F.	F.	False	unklar
 Bernhard	Bernhard	False	
 Robert	Robert	False	
-Max Friedr.	Max Frie	True	
+Max Friedr.	Max Friedrich	True	sicher
 W.	W.	False	unklar
 Ernst	Ernst	False	
 Joseph	Joseph	False	
@@ -41781,7 +41781,7 @@ Wilhelm	Wilhelm	False
 Fritz	Fritz	False	
 Adam	Adam	False	
 Hrch.	Heinrich	True	sicher
-Frdr.	Fr	True	
+Frdr.	Friedrich	True	sicher
 H.	H.	False	unklar
 Karl	Karl	False	
 Wilhelm	Wilhelm	False	
@@ -41794,7 +41794,7 @@ Erich	Erich	False
 Willy	Willy	False	
 Wilhelm	Wilhelm	False	
 Hrch.	Heinrich	True	sicher
-Frdr.	Fr	True	
+Frdr.	Friedrich	True	sicher
 Reimar	Reimar	False	
 Franz Joseph	Franz Joseph	False	
 Hrch.	Heinrich	True	sicher
@@ -41836,7 +41836,7 @@ Ludwig	Ludwig	False
 Anton	Anton	False	
 Hermann	Hermann	False	
 Heinr.	Heinrich	True	sicher
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Ferdinand	Ferdinand	False	
 Leo	Leo	False	
 Julius	Julius	False	
@@ -41956,7 +41956,7 @@ Lorenz	Lorenz	False
 René	René	False	
 R.	R.	False	unklar
 Alfred	Alfred	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 G.	G.	False	unklar
 -	-	False	
 Philipp	Philipp	False	
@@ -42358,7 +42358,7 @@ Wilhelm	Wilhelm	False
 Gust.	Gustav	True	sicher
 Hermann	Hermann	False	
 Hrch.	Heinrich	True	sicher
-Friedr. Julius	Frie Julius	True	
+Friedr. Julius	Friedrich Julius	True	sicher
 Heinrich	Heinrich	False	
 Robert	Robert	False	
 Kurt	Kurt	False	
@@ -42383,7 +42383,7 @@ Paul	Paul	False
 Joh.	Johann	True	sicher
 Karl	Karl	False	
 -	-	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Fridolin	Fridolin	False	
 Gottlieb	Gottlieb	False	
 Wilhelm	Wilhelm	False	
@@ -42463,7 +42463,7 @@ Otto	Otto	False
 Hermann	Hermann	False	
 -	-	False	
 Otto	Otto	False	
-Wilh. Friedr.	Wilhelm Frie	True	sicher
+Wilh. Friedr.	Wilhelm Friedrich	True	sicher
 Michael	Michael	False	
 Anton	Anton	False	
 Ernst	Ernst	False	
@@ -42585,11 +42585,11 @@ August	August	False
 Otto Anton	Otto Anton	False	
 Lina	Lina	False	
 -	-	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 A.	A.	False	unklar
 Jakob	Jakob	False	
 Karl	Karl	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Ludw. Philipp	Ludwig Philipp	True	sicher
 Leopold	Leopold	False	
 Martin	Martin	False	
@@ -42654,7 +42654,7 @@ Otto	Otto	False
 E.	E.	False	unklar
 Otto	Otto	False	
 Adalbert	Adalbert	False	
-Friedr. Konr.	Frie Konrad	True	sicher
+Friedr. Konr.	Friedrich Konrad	True	sicher
 -	-	False	
 Walter	Walter	False	
 Christian	Christian	False	
@@ -42760,8 +42760,8 @@ H.	H.	False	unklar
 Heinrich	Heinrich	False	
 Viktor	Viktor	False	
 Georg	Georg	False	
-Friedr.	Frie	True	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
+Friedr.	Friedrich	True	sicher
 Otto	Otto	False	
 -	-	False	
 -	-	False	
@@ -42860,7 +42860,7 @@ Adolf	Adolf	False
 Albert	Albert	False	
 L. A.	L. A.	False	unklar
 Aug.	August	True	sicher
-Friedr. Karl	Frie Karl	True	
+Friedr. Karl	Friedrich Karl	True	sicher
 Hans	Hans	False	
 Aug.	August	True	sicher
 Karl	Karl	False	
@@ -42967,9 +42967,9 @@ Rich.	Richard	True	sicher
 Max	Max	False	
 C. Heinr.	C. Heinrich	True	unklar
 Heinr.	Heinrich	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Ferdinand	Ferdinand	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Ernst	Ernst	False	
 August	August	False	
 Karl	Karl	False	
@@ -43187,7 +43187,7 @@ Georg	Georg	False
 Georg	Georg	False	
 Herm.	Hermann	True	sicher
 -	-	False	
-Friedr. C.	Frie C.	True	unklar
+Friedr. C.	Friedrich C.	True	unklar
 Ernst	Ernst	False	
 Anton	Anton	False	
 Julius	Julius	False	
@@ -43209,7 +43209,7 @@ Bernhard	Bernhard	False
 M.	M.	False	unklar
 -	-	False	
 Heinrich	Heinrich	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Wilh.	Wilhelm	True	sicher
 Richard	Richard	False	
 Fritz	Fritz	False	
@@ -43304,7 +43304,7 @@ Wilhelm	Wilhelm	False
 Friedrich	Friedrich	False	
 Hermann	Hermann	False	
 Alwine	Alwine	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Franz	Franz	False	
 Rudolf	Rudolf	False	
 Herm.	Hermann	True	sicher
@@ -43326,7 +43326,7 @@ Jean	Jean	False
 Max	Max	False	
 -	-	False	
 -	-	False	
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 -	-	False	
 -	-	False	
 Georg	Georg	False	
@@ -43535,7 +43535,7 @@ J. L.	J. L.	False	unklar
 Hrch.	Heinrich	True	sicher
 Johannes	Johannes	False	
 Robert	Robert	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl	Karl	False	
 Karl	Karl	False	
 -	-	False	
@@ -43642,7 +43642,7 @@ Hans	Hans	False
 Friedrich	Friedrich	False	
 -	-	False	
 -	-	False	
-Frdr.	Fr	True	
+Frdr.	Friedrich	True	sicher
 Johann	Johann	False	
 Eugen	Eugen	False	
 Rudolf	Rudolf	False	
@@ -44131,7 +44131,7 @@ Joseph	Joseph	False
 Joh.	Johann	True	sicher
 Hans	Hans	False	
 Alois	Alois	False	
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Michael	Michael	False	
 Fr. P.	Friedrich P.	True	unklar
 Ludw.	Ludwig	True	sicher
@@ -44253,17 +44253,17 @@ Walter	Walter	False
 Wilh.	Wilhelm	True	sicher
 Georg	Georg	False	
 Dave	Dave	False	
-Friedr. Konr.	Frie Konrad	True	sicher
+Friedr. Konr.	Friedrich Konrad	True	sicher
 K.	-	True	
 Franz	Franz	False	
 Alex.	Alexander	True	sicher
 Gg.	Georg	True	wahrscheinlich
 Thomas	Thomas	False	
 Albert	Albert	False	
-Friedr. August	Frie August	True	
-Friedr.	Frie	True	
-Friedr.	Frie	True	
-Friedr.	Frie	True	
+Friedr. August	Friedrich August	True	sicher
+Friedr.	Friedrich	True	sicher
+Friedr.	Friedrich	True	sicher
+Friedr.	Friedrich	True	sicher
 Philipp	Philipp	False	
 Paul	Paul	False	
 Hermann	Hermann	False	
@@ -44553,8 +44553,8 @@ August	August	False
 Gustav	Gustav	False	
 Ernst	Ernst	False	
 Lions	Lions	False	
-Gebr.	.	True	unklar
-Gebr.	.	True	unklar
+Gebr.	-	True	
+Gebr.	-	True	
 Jakob	Jakob	False	
 Jakob	Jakob	False	
 Jakob	Jakob	False	
@@ -44823,7 +44823,7 @@ Georg	Georg	False
 Ottö	Ottö	False	
 Robert	Robert	False	
 Alb.	Albert	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Karl Heinrich Theodor	Karl Heinrich Theodor	False	
 Theodor	Theodor	False	
 Aug.	August	True	sicher
@@ -44867,7 +44867,7 @@ H.	H.	False	unklar
 Adelheim	Adelheim	False	
 Siegfried	Siegfried	False	
 Alexander	Alexander	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Johann	Johann	False	
 C. A.	C. A.	False	unklar
 Georg	Georg	False	
@@ -44904,7 +44904,7 @@ Fritz	Fritz	False
 Paul	Paul	False	
 Wilh., jr.	Wilhelm	True	sicher
 Alfred	Alfred	False	
-Andr.	An	True	
+Andr.	Andreas	True	sicher
 Richard	Richard	False	
 Wilhelm	Wilhelm	False	
 Joh.	Johann	True	sicher
@@ -45121,7 +45121,7 @@ Adolf	Adolf	False
 Gustav	Gustav	False	
 Hermann	Hermann	False	
 Herm.	Hermann	True	sicher
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Richard	Richard	False	
 Otto	Otto	False	
 Paul	Paul	False	
@@ -45264,7 +45264,7 @@ Oskar	Oskar	False
 Karl	Karl	False	
 Alfred	Alfred	False	
 R.	R.	False	unklar
-Gebr.	.	True	unklar
+Gebr.	-	True	
 Gustav	Gustav	False	
 -	-	False	
 Vilhelm	Vilhelm	False	
@@ -45497,7 +45497,7 @@ Eugen	Eugen	False
 Jos.	Joseph	True	sicher
 Bruno	Bruno	False	
 Waldemar	Waldemar	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Paul	Paul	False	
 Anton	Anton	False	
 Johann	Johann	False	
@@ -45879,7 +45879,7 @@ Ernst Rich. F.	Ernst Richard F.	True	unklar
 Horst	Horst	False	
 Horst	Horst	False	
 Karl Herm. Oswald	Karl Hermann Oswald	True	sicher
-Friedr. Wilh.	Frie Wilhelm	True	sicher
+Friedr. Wilh.	Friedrich Wilhelm	True	sicher
 -	-	False	
 Georg	Georg	False	
 Wilhelm	Wilhelm	False	
@@ -45940,7 +45940,7 @@ Alwin	Alwin	False
 Otto	Otto	False	
 Paul	Paul	False	
 Hans	Hans	False	
-Friedr. Herm.	Frie Hermann	True	sicher
+Friedr. Herm.	Friedrich Hermann	True	sicher
 Gustav	Gustav	False	
 Herm.	Hermann	True	sicher
 Jul. Klem.	Julius Klemens	True	sicher
@@ -45997,7 +45997,7 @@ Adolf Heinrich	Adolf Heinrich	False
 G.H.	G.H.	False	unklar
 Oskar	Oskar	False	
 Oskar	Oskar	False	
-Friedr. August	Frie August	True	
+Friedr. August	Friedrich August	True	sicher
 Gustav	Gustav	False	
 Paul Jul.	Paul Julius	True	sicher
 Paul	Paul	False	
@@ -46006,7 +46006,7 @@ E.	E.	False	unklar
 Heinr. Ad.	Heinrich Adolf	True	wahrscheinlich
 Joseph	Joseph	False	
 K. Aug.	August	True	sicher
-Friedr. Emil.	Frie Emil	True	sicher
+Friedr. Emil.	Friedrich Emil	True	sicher
 R.	R.	False	unklar
 H. R.	H. R.	False	unklar
 Oskar	Oskar	False	
@@ -46016,7 +46016,7 @@ Emil Reinh.	Emil Reinhard	True	sicher
 Max.	Max	True	sicher
 G.	G.	False	unklar
 Max	Max	False	
-Friedr. Karl	Frie Karl	True	
+Friedr. Karl	Friedrich Karl	True	sicher
 G. Reinh.	G. Reinhard	True	unklar
 E. O.	E. O.	False	unklar
 Hermann	Hermann	False	
@@ -46264,7 +46264,7 @@ Christian	Christian	False
 William	William	False	
 Karl	Karl	False	
 Otto	Otto	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 H. A.	H. A.	False	unklar
 Wilhelm	Wilhelm	False	
 Joh.	Johann	True	sicher
@@ -46287,7 +46287,7 @@ Wilh.	Wilhelm	True	sicher
 Gustav	Gustav	False	
 -	-	False	
 Gust.	Gustav	True	sicher
-Diedr.	Die	True	
+Diedr.	Diederich	True	sicher
 Hermann	Hermann	False	
 Klemens	Klemens	False	
 R.	R.	False	unklar
@@ -46313,7 +46313,7 @@ Friedrich	Friedrich	False
 Franz	Franz	False	
 Hermann	Hermann	False	
 -	-	False	
-Friedr.	Frie	True	
+Friedr.	Friedrich	True	sicher
 Fritz	Fritz	False	
 Georg	Georg	False	
 Georg	Georg	False	

@@ -92,6 +92,10 @@ Automobile1909/
 │   ├── __init__.py
 │   ├── config_loader.py            # Config-Loader für Notebooks
 │   ├── fahrzeuge.py                # Eine Zeile je Fahrzeug: Bereiche und Mengen ausrollen (erklärt in A01)
+│   ├── titel.py                    # Titel aus den Namensspalten lösen (erklärt in A02)
+│   ├── haltertyp.py                # Person, Firma, Gemeinschaft oder Institution (erklärt in A02)
+│   ├── namen.py                    # Vornamen mit Konfidenz, Familiennamen (erklärt in A02)
+│   ├── geschlecht.py               # Geschlecht aus Titel, Familienstand, Beruf, Vorname (erklärt in A02)
 │   ├── orte.py                     # Pipeline-Schritt Orte (erklärt in A08)
 │   ├── gov.py                      # Abgleich mit dem Geschichtlichen Ortsverzeichnis GOV (erklärt in A08b)
 │   ├── heute.py                    # Heutige Gemeinde per Punkt-in-Fläche: VG250, GISCO LAU, OSM (erklärt in A08c)
@@ -125,10 +129,7 @@ Automobile1909/
 ├── notebooks/
 │   ├── A_PreprocessData/           # Datenbereinigung
 │   │   ├── A01_Zeile_und_Fahrzeug.ipynb
-│   │   ├── A04_preprocess_Titel.ipynb
-│   │   ├── A05_preprocess_Haltertyp.ipynb
-│   │   ├── A06_preprocess_Vornamen.ipynb
-│   │   ├── A07_preprocess_Familiennamen.ipynb
+│   │   ├── A02_Wer_war_der_Halter.ipynb
 │   │   ├── A08_preprocess_Orte.ipynb, A08b_gov_Orte.ipynb, A08c_heute_Orte.ipynb
 │   │   ├── A09_preprocess_Berufe.ipynb
 │   │   └── A10_aggregate_AlleDaten.ipynb
@@ -244,8 +245,8 @@ Einige Einträge sind Firmen ohne Personennamen.
 
 | Aufgabe | Priorität | Beschreibung |
 |---------|-----------|--------------|
-| **Geokoordinaten ergänzen** | erledigt | Über GOV (`src/gov.py`, Schritt 7): Koordinaten, GOV-ID und Gemeinde 1910 für alle Wohnorte. Gemittelte GOV-Lagen (Ulm lag bei Lonsee) werden durch die gleichnamige Siedlung ersetzt, Einzelfälle über `positionen_korrektur.csv`. Spalten `Lat`, `Lon`, `Ort_Wikidata` in AAB_final ersetzen das frühere Geocoding über Wikidata/Nominatim (B02, stillgelegt, siehe Git-Historie) |
-| **Heutige Ortsnamen** | erledigt | Punkt-in-Fläche (`src/heute.py`, Schritt 8): Deutschland mit VG250 (BKG), übriges Europa mit LAU 2024 (Eurostat/GISCO, © EuroGeographics), Gebiet Kaliningrad mit OpenStreetMap (ODbL). Spalten `Gemeinde_heute`, `ARS_heute`, `LAU_ID`, `Kreis_heute`, `Land_heute`, `Staat_heute` |
+| **Geokoordinaten ergänzen** | erledigt | Über GOV (`src/gov.py`, Schritt 6): Koordinaten, GOV-ID und Gemeinde 1910 für alle Wohnorte. Gemittelte GOV-Lagen (Ulm lag bei Lonsee) werden durch die gleichnamige Siedlung ersetzt, Einzelfälle über `positionen_korrektur.csv`. Spalten `Lat`, `Lon`, `Ort_Wikidata` in AAB_final ersetzen das frühere Geocoding über Wikidata/Nominatim (B02, stillgelegt, siehe Git-Historie) |
+| **Heutige Ortsnamen** | erledigt | Punkt-in-Fläche (`src/heute.py`, Schritt 7): Deutschland mit VG250 (BKG), übriges Europa mit LAU 2024 (Eurostat/GISCO, © EuroGeographics), Gebiet Kaliningrad mit OpenStreetMap (ODbL). Spalten `Gemeinde_heute`, `ARS_heute`, `LAU_ID`, `Kreis_heute`, `Land_heute`, `Staat_heute` |
 | **Wikidata-IDs** | teilweise | Aus den externen Verweisen im GOV, soweit dort vorhanden |
 | **Berufsklassifikation** | Mittel | Berufe in Kategorien einteilen (Handwerk, Handel, Medizin, Adel, ...) |
 | **Adelstitel extrahieren** | Niedrig | "v.", "von", "Freiherr", "Graf" etc. als eigenes Feld |
@@ -303,17 +304,16 @@ Einige Einträge sind Firmen ohne Personennamen.
 | Schritt | Umsetzung | Output |
 |---------|-----------|--------|
 | 1 | `src/fahrzeuge.py` (erklärt in A01) | AAB_reindexed.csv |
-| 2 | `A04_preprocess_Titel.ipynb` | AAB_titel_preprocessed.csv |
-| 3 | `A05_preprocess_Haltertyp.ipynb` | AAB_haltertyp_preprocessed.csv |
-| 4 | `A06_preprocess_Vornamen.ipynb` | AAB_vornamen_preprocessed.csv |
-| 5 | `A07_preprocess_Familiennamen.ipynb` | AAB_familiennamen_preprocessed.csv |
-| 6 | `src/orte.py` (erklärt in A08) | AAB_orte_preprocessed.csv |
-| 7 | `src/gov.py` (erklärt in A08b) | AAB_gov.csv |
-| 8 | `src/heute.py` (erklärt in A08c) | AAB_heute.csv |
-| 9 | `A09_preprocess_Berufe.ipynb` | Berufe_Korrekturen.csv |
-| 10 | `A10_aggregate_AlleDaten.ipynb` | AAB_final.csv |
-| 11 | `B01_aggregate_Geschlecht.ipynb` | ergänzt AAB_final.csv |
-| 12 | `B03_wikidata_halter_abgleich.ipynb` | AAB_wikidata_matches.csv |
+| 2 | `src/titel.py` (erklärt in A02) | AAB_titel_preprocessed.csv |
+| 3 | `src/haltertyp.py` (erklärt in A02) | AAB_haltertyp_preprocessed.csv |
+| 4 | `src/namen.py` (erklärt in A02) | AAB_vornamen_preprocessed.csv, AAB_familiennamen_preprocessed.csv |
+| 5 | `src/orte.py` (erklärt in A08) | AAB_orte_preprocessed.csv |
+| 6 | `src/gov.py` (erklärt in A08b) | AAB_gov.csv |
+| 7 | `src/heute.py` (erklärt in A08c) | AAB_heute.csv |
+| 8 | `A09_preprocess_Berufe.ipynb` | Berufe_Korrekturen.csv |
+| 9 | `A10_aggregate_AlleDaten.ipynb` | AAB_final.csv |
+| 10 | `src/geschlecht.py` (erklärt in A02) | ergänzt AAB_final.csv |
+| 11 | `B03_wikidata_halter_abgleich.ipynb` | AAB_wikidata_matches.csv |
 
 **Pipeline ausführen:** `pipenv run python run_pipeline.py`
 

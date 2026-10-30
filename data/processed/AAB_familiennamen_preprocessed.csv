@@ -2,11 +2,11 @@ _Familienname_Original	_Familienname
 Trautmann	Trautmann
 Beckmann	Beckmann
 Barteczko	Barteczko
-Leesen, v.	Leesen, v.
+Leesen, v.	Leesen
 -	-
 Sackewitz	Sackewitz
 Seiler	Seiler
-v. Oechelhäuser	v. Oechelhäuser
+v. Oechelhäuser	Oechelhäuser
 Liebigs	Liebigs
 Ackermann	Ackermann
 Dreßler	Dreßler
@@ -70,7 +70,7 @@ Lühr	Lühr
 Kuthe	Kuthe
 Thiele	Thiele
 Bothmann	Bothmann
-v. Bassewitz	v. Bassewitz
+v. Bassewitz	Bassewitz
 Möller	Möller
 Bleymüller	Bleymüller
 Bretzfeld, Dr.	Bretzfeld
@@ -88,7 +88,7 @@ Handwerk	Handwerk
 Stein	Stein
 Wachsmuth	Wachsmuth
 Jordan, Dr. med.	Jordan
-Bourbon-Orleans, S. K. Hoh. Prinz v.	Bourbon-Orleans, v.
+Bourbon-Orleans, S. K. Hoh. Prinz v.	Bourbon-Orleans
 Lieberknecht	Lieberknecht
 Fichtner	Fichtner
 Müller	Müller
@@ -171,7 +171,7 @@ Stucken	Stucken
 Schneider	Schneider
 Susmann, geh. Kleve	Susmann, geh. Kleve
 -	-
-Hein, v.	Hein, v.
+Hein, v.	Hein
 Harms	Harms
 Calmon	Calmon
 Schwarz	Schwarz
@@ -200,7 +200,7 @@ Dürre, Dr. phil.	Dürre
 Coleman	Coleman
 Hefti	Hefti
 Greive	Greive
-Blomberg, Frhr. v.	Blomberg, Frhr. v.
+Blomberg, Frhr. v.	Blomberg
 Luetgebrune	Luetgebrune
 Gehring	Gehring
 Poppe	Poppe
@@ -208,7 +208,7 @@ Terkamp	Terkamp
 Corvey, Dr. med.	Corvey
 Vick	Vick
 Greve	Greve
-Vogelsang, v. H.	Vogelsang, v. H.
+Vogelsang, v. H.	Vogelsang H.
 Bollhöfner	Bollhöfner
 Heine	Heine
 Preyer	Preyer
@@ -216,7 +216,7 @@ Schiffmann	Schiffmann
 Brüggemeyer	Brüggemeyer
 Schnitzler	Schnitzler
 Herzog	-
-Grote, Graf. v.	Grote, . v.
+Grote, Graf. v.	Grote
 Nath	Nath
 Hohberg	Hohberg
 Stock	Stock
@@ -235,7 +235,7 @@ Anschütz, Dr. med.	Anschütz
 Walther	Walther
 Staunau	Staunau
 Jäger	Jäger
-Hammerstein, Freiherr v.	Hammerstein, v.
+Hammerstein, Freiherr v.	Hammerstein
 Böckmann	Böckmann
 Penz	Penz
 Greve	Greve
@@ -253,7 +253,7 @@ Besecke	Besecke
 Besecke	Besecke
 Besecke	Besecke
 Besecke	Besecke
-Schmeling, v.	Schmeling, v.
+Schmeling, v.	Schmeling
 Addicks	Addicks
 Meyer	Meyer
 Lübbers	Lübbers
@@ -416,7 +416,7 @@ Stark	Stark
 Köppel	Köppel
 Fuchs	Fuchs
 Bretschneider	Bretschneider
-Arnim, v.	Arnim, v.
+Arnim, v.	Arnim
 Günther	Günther
 Würker	Würker
 Baier	Baier
@@ -566,7 +566,7 @@ Diewitz, Dr. med.	Diewitz
 Fangmann	Fangmann
 Meyer	Meyer
 -	-
-Terestschenko, v.	Terestschenko, v.
+Terestschenko, v.	Terestschenko
 Jacob	Jacob
 Müller	Müller
 Schmidt	Schmidt
@@ -696,18 +696,18 @@ Brauer	Brauer
 Kanis	Kanis
 Schmaltz	Schmaltz
 Dübelt	Dübelt
-Harbou, v.	Harbou, v.
+Harbou, v.	Harbou
 Lauckner	Lauckner
 Siegel	Siegel
 Nietzschmann	Nietzschmann
-Marsbach, v.	Marsbach, v.
+Marsbach, v.	Marsbach
 Schulze	Schulze
 Müller	Müller
 Meyer	Meyer
 Geißler	Geißler
 Kind	Kind
 Berthold, Dr. med.	Berthold
-Hübel, Dr. v.	Hübel, v.
+Hübel, Dr. v.	Hübel
 Fischer	Fischer
 Lohmann, Dr. med.	Lohmann
 Freytag, Dr. med.	Freytag
@@ -721,7 +721,7 @@ Blasig	Blasig
 Crüwell	Crüwell
 Uhlig	Uhlig
 Staackmann	Staackmann
-Kraus, v. Prof. Dr.	Kraus, v.
+Kraus, v. Prof. Dr.	Kraus
 Mohr, Dr. med.	Mohr
 Burkhardt	Burkhardt
 -	-
@@ -929,12 +929,12 @@ Faßbender	Faßbender
 Rasp	Rasp
 Tempelhof, Dr. med.	Tempelhof
 Kistler	Kistler
-Ciriacy-Wantrup, v.	Ciriacy-Wantrup, v.
+Ciriacy-Wantrup, v.	Ciriacy-Wantrup
 Nacke	Nacke
 Nacke	Nacke
 Köhler	Köhler
 Hesse	Hesse
-Rochow, v.	Rochow, v.
+Rochow, v.	Rochow
 Albeshausen	Albeshausen
 Hannig	Hannig
 Thomas	Thomas
@@ -960,7 +960,7 @@ Großkopf	Großkopf
 Gräff	Gräff
 Auerbach	Auerbach
 -	-
-Luckner, Graf v.	Luckner, v.
+Luckner, Graf v.	Luckner
 -	-
 Nacke	Nacke
 -	-
@@ -999,7 +999,7 @@ Hampel	Hampel
 Hartig	Hartig
 Nendel	Nendel
 Kulisch	Kulisch
-Siemens, v.	Siemens, v.
+Siemens, v.	Siemens
 Pank	Pank
 Rernhard	Rernhard
 Simlinger	Simlinger
@@ -1040,7 +1040,7 @@ Goltsch	Goltsch
 -	-
 Kohlitz	Kohlitz
 Rochow	Rochow
-Klützow, v.	Klützow, v.
+Klützow, v.	Klützow
 Wilhelm	Wilhelm
 Friedrich	Friedrich
 Passow	Passow
@@ -1085,9 +1085,9 @@ Großmann, Dr.	Großmann
 Wulff	Wulff
 Canus	Canus
 Pöschke	Pöschke
-Saldern-Ahlimb., Graf v.	Saldern-Ahlimb., v.
+Saldern-Ahlimb., Graf v.	Saldern-Ahlimb.
 Böhmer	Böhmer
-Saldern-Ahlimb, Graf v.	Saldern-Ahlimb, v.
+Saldern-Ahlimb, Graf v.	Saldern-Ahlimb
 Müller	Müller
 Jurban	Jurban
 Christel	Christel
@@ -1136,7 +1136,7 @@ Worlitz	Worlitz
 Kniepf	Kniepf
 Klammer	Klammer
 Riedel	Riedel
-Pückler, Graf v.	Pückler, v.
+Pückler, Graf v.	Pückler
 Daehn	Daehn
 Martin	Martin
 Hermann	Hermann
@@ -1162,7 +1162,7 @@ Winter	Winter
 Fischer	Fischer
 Graul	Graul
 Brenner, Dr.	Brenner
-Köppen, v.	Köppen, v.
+Köppen, v.	Köppen
 Gerasch	Gerasch
 Kern	Kern
 Ladewig	Ladewig
@@ -1204,7 +1204,7 @@ Meye	Meye
 -	-
 Holzhausen, Dr. med.	Holzhausen
 Schimmelpfennig	Schimmelpfennig
-Arnim, Graf v.	Arnim, v.
+Arnim, Graf v.	Arnim
 Strobel	Strobel
 Freyhoff	Freyhoff
 Ammon	Ammon
@@ -1217,7 +1217,7 @@ Vogler	Vogler
 Rodt	Rodt
 Gilka	Gilka
 Zimmermann	Zimmermann
-Schwabach, v., Dr.	Schwabach, v.
+Schwabach, v., Dr.	Schwabach
 Habel	Habel
 Peters	Peters
 Schenk	Schenk
@@ -1230,8 +1230,8 @@ Scharke	Scharke
 Harteneck	Harteneck
 Freitag	Freitag
 Harteneck	Harteneck
-Preußen, Prinz v.	Preußen, v.
-Preußen, Prinz v.	Preußen, v.
+Preußen, Prinz v.	Preußen
+Preußen, Prinz v.	Preußen
 Klemke	Klemke
 Gerste	Gerste
 Neudewitz	Neudewitz
@@ -1321,7 +1321,7 @@ Herrmann	Herrmann
 Prieger	Prieger
 Gartmann	Gartmann
 Hamspohn	Hamspohn
-Radowitz, v.	Radowitz, v.
+Radowitz, v.	Radowitz
 -	-
 Mosler	Mosler
 Schlubeck	Schlubeck
@@ -1337,7 +1337,7 @@ Becker	Becker
 Draeger	Draeger
 Ohrtmann	Ohrtmann
 Hübner	Hübner
-Wuthenow, v.	Wuthenow, v.
+Wuthenow, v.	Wuthenow
 Hellmann	Hellmann
 Maaß	Maaß
 Zuchold	Zuchold
@@ -1362,7 +1362,7 @@ Pannier	Pannier
 Selchow	Selchow
 Witte	Witte
 Bludan, Dr.	Bludan
-Lochow, v.	Lochow, v.
+Lochow, v.	Lochow
 Hönicke	Hönicke
 Winter	Winter
 Rost	Rost
@@ -1381,7 +1381,7 @@ Fischer	Fischer
 Koehler	Koehler
 Gresenz, Dr.	Gresenz
 Glaeser	Glaeser
-v. Normann	v. Normann
+v. Normann	Normann
 Ziemer	Ziemer
 Hellmich, Dr.	Hellmich
 Thurau	Thurau
@@ -1413,7 +1413,7 @@ Grimm, Dr.	Grimm
 Ferchland, Dr.	Ferchland
 Fuhrich	Fuhrich
 Würtz	Würtz
-Donimierski, v.	Donimierski, v.
+Donimierski, v.	Donimierski
 Felbaum	Felbaum
 Angermann	Angermann
 Hinz	Hinz
@@ -1433,7 +1433,7 @@ Stähr	Stähr
 Maschke	Maschke
 Schulze	Schulze
 Quandt	Quandt
-v. Siemens	v. Siemens
+v. Siemens	Siemens
 Franke	Franke
 Gommert	Gommert
 Beermann, Dr.	Beermann
@@ -1488,7 +1488,7 @@ Pianka	Pianka
 Kling	Kling
 Kling	Kling
 -	-
-Paschke, v.	Paschke, v.
+Paschke, v.	Paschke
 Seemann	Seemann
 Roth	Roth
 Kownatzki	Kownatzki
@@ -1496,7 +1496,7 @@ Heinrich	Heinrich
 Seiler	Seiler
 Fröse	Fröse
 Neumann	Neumann
-Mackensen, v.	Mackensen, v.
+Mackensen, v.	Mackensen
 König	König
 -	-
 Balkwitz	Balkwitz
@@ -1539,7 +1539,7 @@ Lutz	Lutz
 Hodam & Reßler	Hodam & Reßler
 Jalkowski, Dr.	Jalkowski
 Bannach	Bannach
-v. Hertzberg	v. Hertzberg
+v. Hertzberg	Hertzberg
 Peters	Peters
 Steinbach	Steinbach
 Kunterding	Kunterding
@@ -1556,7 +1556,7 @@ Schwartz	Schwartz
 Haack	Haack
 Domsalski	Domsalski
 Weiß, Dr.	Weiß
-Hagen, Graf v.	Hagen, v.
+Hagen, Graf v.	Hagen
 Kerner	Kerner
 Blum	Blum
 Viehstaedt	Viehstaedt
@@ -1567,7 +1567,7 @@ Markowski	Markowski
 Sarre, Dr.	Sarre
 Dürkop	Dürkop
 Nimtz	Nimtz
-Blumenthal, v.	Blumenthal, v.
+Blumenthal, v.	Blumenthal
 Strützel	Strützel
 Krause	Krause
 Demmin	Demmin
@@ -1588,7 +1588,7 @@ Rabe	Rabe
 Voigt	Voigt
 Thiem	Thiem
 Lehmann	Lehmann
-Chamaré, v., Graf	Chamaré, v.
+Chamaré, v., Graf	Chamaré
 Ilgner	Ilgner
 Faulde	Faulde
 Veit	Veit
@@ -1598,7 +1598,7 @@ Winkler	Winkler
 Christofzik	Christofzik
 Frosch	Frosch
 Steinberg	Steinberg
-Schickfus, v.	Schickfus, v.
+Schickfus, v.	Schickfus
 Brehmer	Brehmer
 Bollhöfer	Bollhöfer
 Klopper	Klopper
@@ -1688,7 +1688,7 @@ König	König
 Virchow	Virchow
 Obst	Obst
 Hildebrand	Hildebrand
-Kameke, v.	Kameke, v.
+Kameke, v.	Kameke
 Claassen	Claassen
 Lau	Lau
 Stübs	Stübs
@@ -1710,7 +1710,7 @@ Schröder	Schröder
 Schaar	Schaar
 Vandrei	Vandrei
 Albrecht	Albrecht
-v. Braunschweig	v. Braunschweig
+v. Braunschweig	Braunschweig
 Troike	Troike
 Gerloff	Gerloff
 Pluentsch	Pluentsch
@@ -1921,11 +1921,11 @@ Gottlieb	Gottlieb
 Gottlieb	Gottlieb
 Budde	Budde
 Batz	Batz
-Waldhausen, v.	Waldhausen, v.
+Waldhausen, v.	Waldhausen
 Heuer, Dr. med.	Heuer
 Schimmelpfeng	Schimmelpfeng
 Limburg, Dr. med.	Limburg
-Stein, Freiherr v.	Stein, v.
+Stein, Freiherr v.	Stein
 Voigt, Dr. med.	Voigt
 Stamm	Stamm
 Traut	Traut
@@ -1975,7 +1975,7 @@ Küster, Dr.	Küster
 Meyer	Meyer
 Vester	Vester
 Harth	Harth
-Treskow, v.	Treskow, v.
+Treskow, v.	Treskow
 Meng	Meng
 Goebel	Goebel
 Born	Born
@@ -1983,7 +1983,7 @@ Fleischer	Fleischer
 Sehr	Sehr
 Thelemann, Frau Hauptmann	Thelemann, Frau Hauptmann
 Becker	Becker
-Knoop, v. Frhr.	Knoop, v. Frhr.
+Knoop, v. Frhr.	Knoop
 Seufert	Seufert
 Fritsch	Fritsch
 Goebel	Goebel
@@ -2152,7 +2152,7 @@ Ahrens, Dr. med.	Ahrens
 Langhoff	Langhoff
 Rahne	Rahne
 Zander, Dr. med.	Zander
-Mehden, v. d.	Mehden, v. d.
+Mehden, v. d.	Mehden d.
 Dietrich	Dietrich
 Meyer	Meyer
 Cabolet, Dr.	Cabolet
@@ -2261,7 +2261,7 @@ Krische	Krische
 Hagendorff	Hagendorff
 Hüffner	Hüffner
 Riemenschneider	Riemenschneider
-Holstein, v.	Holstein, v.
+Holstein, v.	Holstein
 Ralfs	Ralfs
 Völker	Völker
 Ehlers	Ehlers
@@ -2275,7 +2275,7 @@ Scherner	Scherner
 Wendroth	Wendroth
 Wickhorst	Wickhorst
 Voß	Voß
-Platen, Graf v.	Platen, v.
+Platen, Graf v.	Platen
 Schmahl	Schmahl
 Kuntzen	Kuntzen
 Honig	Honig
@@ -2329,7 +2329,7 @@ Wurmb, Dr. med.	Wurmb
 Böysen	Böysen
 Beyer	Beyer
 Lafrenz	Lafrenz
-v. Fischer-Benzon, Dr.	v. Fischer-Benzon
+v. Fischer-Benzon, Dr.	Fischer-Benzon
 Clausen	Clausen
 Dreyer	Dreyer
 Damm	Damm
@@ -2457,7 +2457,7 @@ Petersen	Petersen
 Manarin	Manarin
 Schröder	Schröder
 Halberstadt	Halberstadt
-Holwede, v.	Holwede, v.
+Holwede, v.	Holwede
 Rosendahl	Rosendahl
 Husen	Husen
 Erichsen	Erichsen
@@ -2488,7 +2488,7 @@ Jensch	Jensch
 Boysen	Boysen
 Hamann	Hamann
 Lange	Lange
-v. Leesen	v. Leesen
+v. Leesen	Leesen
 Rühmann	Rühmann
 Pgetz	Pgetz
 Zenner	Zenner
@@ -2512,13 +2512,13 @@ Marlow	Marlow
 Langenheim	Langenheim
 Schütze	Schütze
 Eichmann	Eichmann
-Guilleaume, v.	Guilleaume, v.
-Guilleaume, v.	Guilleaume, v.
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
+Guilleaume, v.	Guilleaume
+Guilleaume, v.	Guilleaume
 Majewski	Majewski
 Schlösser	Schlösser
-Guilleaume, v.	Guilleaume, v.
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
+Guilleaume, v.	Guilleaume
 Nuoffer	Nuoffer
 Kaumanns	Kaumanns
 Klein	Klein
@@ -2536,13 +2536,13 @@ Maier	Maier
 Krein	Krein
 Velten	Velten
 Giffels	Giffels
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
 Biergans	Biergans
 Zypen, van der	Zypen der
 -	-
 -	-
 -	-
-Oppenheim, Frhr. v.	Oppenheim, Frhr. v.
+Oppenheim, Frhr. v.	Oppenheim
 -	-
 -	-
 -	-
@@ -2604,7 +2604,7 @@ Hagenkotter	Hagenkotter
 Baeskow, Dr. med.	Baeskow
 Trappmann	Trappmann
 Hausberg	Hausberg
-Boch, v.	Boch, v.
+Boch, v.	Boch
 Bilz	Bilz
 Schneider	Schneider
 Büch	Büch
@@ -2619,7 +2619,7 @@ Oehler	Oehler
 Reichig	Reichig
 Braun	Braun
 Stiewing	Stiewing
-Vopelius, v.	Vopelius, v.
+Vopelius, v.	Vopelius
 Louis	Louis
 Röchling	Röchling
 Frank, Dr.	Frank
@@ -2652,7 +2652,7 @@ Lemmerz	Lemmerz
 -	-
 Faust	Faust
 Favreau, Dr. jur.	Favreau
-Pallandt, v.	Pallandt, v.
+Pallandt, v.	Pallandt
 Schiffbauer	Schiffbauer
 Friedrichs	Friedrichs
 Kaiser	Kaiser
@@ -2711,7 +2711,7 @@ Gerats	Gerats
 Janßen	Janßen
 Hüveler	Hüveler
 Nibbels	Nibbels
-Schilgen, v.	Schilgen, v.
+Schilgen, v.	Schilgen
 Heil	Heil
 Hüpperling	Hüpperling
 -	-
@@ -2726,7 +2726,7 @@ Klapdohr	Klapdohr
 Hammermann	Hammermann
 Hengstenberg	Hengstenberg
 -	-
-Schäfer Gebr.	Schäfer .
+Schäfer Gebr.	Schäfer
 Römer	Römer
 Dennemark	Dennemark
 Eigen, Dr. med.	Eigen
@@ -2813,7 +2813,7 @@ Finhold	Finhold
 Grondal	Grondal
 Barion, Dr.	Barion
 Schäfer	Schäfer
-Mallinkrodt, v.	Mallinkrodt, v.
+Mallinkrodt, v.	Mallinkrodt
 Sontag, Dr.	Sontag
 Venn, Dr.	Venn
 Prause	Prause
@@ -2851,7 +2851,7 @@ Altenhofen	Altenhofen
 -	-
 Rieth	Rieth
 Simons	Simons
-Rautenstrauch, v.	Rautenstrauch, v.
+Rautenstrauch, v.	Rautenstrauch
 Langen	Langen
 Voogdt	Voogdt
 Kersting	Kersting
@@ -2895,7 +2895,7 @@ Frech & Lutz	Frech & Lutz
 Frech & Lutz	Frech & Lutz
 Schäfer	Schäfer
 Weil	Weil
-Lettow-Vorbeck, v.	Lettow-Vorbeck, v.
+Lettow-Vorbeck, v.	Lettow-Vorbeck
 Bender	Bender
 Goldmann	Goldmann
 Göbel	Göbel
@@ -2913,7 +2913,7 @@ Schäben	Schäben
 Klein	Klein
 Geist	Geist
 -	-
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
 -	-
 Kentler	Kentler
 Hansen	Hansen
@@ -2928,7 +2928,7 @@ Bock	Bock
 Schnitter	Schnitter
 Streffer	Streffer
 -	-
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
 Körnig	Körnig
 -	-
 Lewerkus	Lewerkus
@@ -2950,7 +2950,7 @@ Wollseifer	Wollseifer
 Burger	Burger
 Froitzheim	Froitzheim
 Lindemann	Lindemann
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
 Dorff	Dorff
 Taconis	Taconis
 Wüst	Wüst
@@ -3020,7 +3020,7 @@ Baur	Baur
 Knödgen	Knödgen
 Schultheis	Schultheis
 Derichs	Derichs
-Schorlemer-Lieser, Frhr. v.	Schorlemer-Lieser, Frhr. v.
+Schorlemer-Lieser, Frhr. v.	Schorlemer-Lieser
 Marx	Marx
 Schröder	Schröder
 Heidsick, Prof. Dr.	Heidsick
@@ -3072,11 +3072,11 @@ Ukrow	Ukrow
 Springsfeld, Dr.	Springsfeld
 Hansen	Hansen
 Brüggemann	Brüggemann
-Hammacher, v.	Hammacher, v.
+Hammacher, v.	Hammacher
 Cormann	Cormann
 Sträter	Sträter
 Pastor	Pastor
-v. Luttitz	v. Luttitz
+v. Luttitz	Luttitz
 Scheeren	Scheeren
 Wenders	Wenders
 Schüll	Schüll
@@ -3149,7 +3149,7 @@ Willing	Willing
 Mischke	Mischke
 -	-
 Günter	Günter
-Kleinbrahm Gebr.	Kleinbrahm .
+Kleinbrahm Gebr.	Kleinbrahm
 Nedelmann	Nedelmann
 Thyssen	Thyssen
 Thyssen	Thyssen
@@ -3201,8 +3201,8 @@ Cetto, Dr. med.	Cetto
 Flacke	Flacke
 Fischer-Jung	Fischer-Jung
 Bartmann, Dr.	Bartmann
-Boch-Galhau, v.	Boch-Galhau, v.
-Boch-Galhau, v.	Boch-Galhau, v.
+Boch-Galhau, v.	Boch-Galhau
+Boch-Galhau, v.	Boch-Galhau
 Martin	Martin
 Eichhorn	Eichhorn
 Robinius	Robinius
@@ -3256,7 +3256,7 @@ Ricken	Ricken
 Langen	Langen
 Charles	Charles
 Bollig	Bollig
-Oppenheim, v.	Oppenheim, v.
+Oppenheim, v.	Oppenheim
 Schmitz	Schmitz
 Tilgenkamp	Tilgenkamp
 Schwingeler	Schwingeler
@@ -3279,7 +3279,7 @@ Solbach, Dr.	Solbach
 Meyer, Dr.	Meyer
 Jäcker	Jäcker
 Molineus	Molineus
-Krämer Gebr.	Krämer .
+Krämer Gebr.	Krämer
 Frings	Frings
 Zann	Zann
 Dresen	Dresen
@@ -3337,8 +3337,8 @@ Koneberg	Koneberg
 Miller, Dr.	Miller
 Käfferlein	Käfferlein
 Wassermann	Wassermann
-Seutter, v.	Seutter, v.
-Seutter, v.	Seutter, v.
+Seutter, v.	Seutter
+Seutter, v.	Seutter
 Bayer	Bayer
 Gruber, Dr.	Gruber
 Rädler	Rädler
@@ -3360,7 +3360,7 @@ Fries, Dr.	Fries
 Fries, Dr.	Fries
 Schüter	Schüter
 Weinzierl	Weinzierl
-Herrmannm, Frhr. v.	Herrmannm, Frhr. v.
+Herrmannm, Frhr. v.	Herrmannm
 Wucher	Wucher
 Keinath	Keinath
 Geiger	Geiger
@@ -3401,7 +3401,7 @@ Maurer	Maurer
 Kohler	Kohler
 Mell	Mell
 Schindler	Schindler
-Süßkind, Frhr. v.	Süßkind, Frhr. v.
+Süßkind, Frhr. v.	Süßkind
 Straßburger	Straßburger
 Bröll, Dr.	Bröll
 Bauer	Bauer
@@ -3429,7 +3429,7 @@ Maurer	Maurer
 Winterstein, Dr. med.	Winterstein
 Eberth	Eberth
 Batzner	Batzner
-Schönborn, Graf v.	Schönborn, v.
+Schönborn, Graf v.	Schönborn
 Römmelt	Römmelt
 Kaiser	Kaiser
 Kreß, Dr.	Kreß
@@ -3493,7 +3493,7 @@ Mittermaier	Mittermaier
 Englert	Englert
 Gehler	Gehler
 Schlägel, Dr.	Schlägel
-Stetten, v.	Stetten, v.
+Stetten, v.	Stetten
 Birkenmayer, Dr.	Birkenmayer
 Birkenmayer, Dr.	Birkenmayer
 Madel	Madel
@@ -3820,7 +3820,7 @@ Sulzer	Sulzer
 Brückmann, Dr.	Brückmann
 Krapp	Krapp
 Ott	Ott
-Loyd, v. d., Dr.	Loyd, v. d.
+Loyd, v. d., Dr.	Loyd d.
 Zimmermann, Dr.	Zimmermann
 Möder	Möder
 Burk	Burk
@@ -3870,7 +3870,7 @@ Nägele	Nägele
 -	-
 -	-
 Eisenmann	Eisenmann
-Mittnacht, Frhr. v.	Mittnacht, Frhr. v.
+Mittnacht, Frhr. v.	Mittnacht
 Hirth	Hirth
 Breithaupt	Breithaupt
 Bosch	Bosch
@@ -3955,7 +3955,7 @@ Stempfl	Stempfl
 Mühlbauer	Mühlbauer
 Buchner	Buchner
 Frey	Frey
-Braunmühl, v.	Braunmühl, v.
+Braunmühl, v.	Braunmühl
 Schmidbauer	Schmidbauer
 Gierster	Gierster
 Hofbauer	Hofbauer
@@ -4003,7 +4003,7 @@ Weber	Weber
 Niedermaier	Niedermaier
 Thalkofer	Thalkofer
 Dettenhofer	Dettenhofer
-Preysing, Graf v.	Preysing, v.
+Preysing, Graf v.	Preysing
 Lengfellner, Dr.	Lengfellner
 Sanladerer	Sanladerer
 Knapp	Knapp
@@ -4089,7 +4089,7 @@ Appel	Appel
 Schmidt	Schmidt
 Riehm	Riehm
 Nassoy	Nassoy
-Jaunez, v.	Jaunez, v.
+Jaunez, v.	Jaunez
 Haas	Haas
 Heinrichs	Heinrichs
 Sehl	Sehl
@@ -4120,7 +4120,7 @@ Henry	Henry
 Colson-Bour	Colson-Bour
 Luyken	Luyken
 -	-
-Witzleben, v.	Witzleben, v.
+Witzleben, v.	Witzleben
 Pielawa	Pielawa
 Schmelck	Schmelck
 Jest	Jest
@@ -4207,7 +4207,7 @@ Hurst	Hurst
 Paramore	Paramore
 Müller, Dr.	Müller
 Bourcart	Bourcart
-Rzewuski, v.	Rzewuski, v.
+Rzewuski, v.	Rzewuski
 Kiechle	Kiechle
 Dreyfus	Dreyfus
 Humbert	Humbert
@@ -4257,7 +4257,7 @@ Lang	Lang
 Favre	Favre
 Baumüller	Baumüller
 Picard	Picard
-Mosch, v.	Mosch, v.
+Mosch, v.	Mosch
 Wolf	Wolf
 Netter	Netter
 Trimbach, Dr.	Trimbach
@@ -4271,7 +4271,7 @@ Derivaux	Derivaux
 Weißenstein, Dr.	Weißenstein
 Idoux	Idoux
 Lorber	Lorber
-Scheid, geb. Lücke	Scheid, geb. Lücke
+Scheid, geb. Lücke	Scheid Lücke
 -	-
 Buckel	Buckel
 -	-
@@ -4319,8 +4319,8 @@ Immer	Immer
 Riß	Riß
 Bernhard	Bernhard
 -	-
-Schlumberger, v.	Schlumberger, v.
-Schlumberger, v.	Schlumberger, v.
+Schlumberger, v.	Schlumberger
+Schlumberger, v.	Schlumberger
 Gimpel	Gimpel
 Hauschel	Hauschel
 Schumacher	Schumacher
@@ -4397,7 +4397,7 @@ Omeyer	Omeyer
 -	-
 Pinot	Pinot
 -	-
-Gorrißen, v.	Gorrißen, v.
+Gorrißen, v.	Gorrißen
 -	-
 Boillat	Boillat
 -	-
@@ -4472,7 +4472,7 @@ Munier	Munier
 Munier	Munier
 Behlau, Dr.	Behlau
 Böhle	Böhle
-Haniel, v., Dr.	Haniel, v.
+Haniel, v., Dr.	Haniel
 Bellieni	Bellieni
 Ebener	Ebener
 Schütz	Schütz
@@ -4593,9 +4593,9 @@ Hau	Hau
 Feistmann	Feistmann
 Dietrich	Dietrich
 Schmerbach	Schmerbach
-Claret de Viescourt, v.	Claret Viescourt, v.
+Claret de Viescourt, v.	Claret Viescourt
 Ehret, Dr.	Ehret
-Pourtalès, v., geb. v. Bussière	Pourtalès, v., geb. v. Bussière
+Pourtalès, v., geb. v. Bussière	Pourtalès Bussière
 Albrecht	Albrecht
 Schaumann	Schaumann
 Faullimmel, Dr.	Faullimmel
@@ -4644,12 +4644,12 @@ Spinner	Spinner
 Weber, Dr.	Weber
 Hacquard	Hacquard
 Muffat, Dr.	Muffat
-Jaunetz, Dr. v.	Jaunetz, v.
+Jaunetz, Dr. v.	Jaunetz
 Conrad	Conrad
 Grosch	Grosch
 Weiser	Weiser
 Ehrmann	Ehrmann
-Grunelius, v.	Grunelius, v.
+Grunelius, v.	Grunelius
 Tröndle	Tröndle
 Tröndle	Tröndle
 Anglade	Anglade
@@ -4672,7 +4672,7 @@ Lerch	Lerch
 Gelfius	Gelfius
 Roßmann	Roßmann
 Schöller	Schöller
-Strandtmann, Baron v.	Strandtmann, v.
+Strandtmann, Baron v.	Strandtmann
 Dorsch	Dorsch
 Knell, Dr.	Knell
 Krüger	Krüger
@@ -4703,14 +4703,14 @@ Weber	Weber
 Rosenthal	Rosenthal
 Bergsträßer, Dr. med.	Bergsträßer
 Kolmer	Kolmer
-Mock, Wwe.	Mock.
+Mock, Wwe.	Mock
 Jaup, Dr.	Jaup
 Fischer	Fischer
 Prinz	-
 Kleinböhl	Kleinböhl
 Opel, Dr.	Opel
 Kolb	Kolb
-Chelstowska, Baronin v.	Chelstowska, v.
+Chelstowska, Baronin v.	Chelstowska
 Böttiger	Böttiger
 Lämmermann	Lämmermann
 Diehl	Diehl
@@ -4737,7 +4737,7 @@ Schade	Schade
 Dittmar	Dittmar
 Tangemann	Tangemann
 Heise	Heise
-Löbbecke, geb. Löbbecke	Löbbecke, geb. Löbbecke
+Löbbecke, geb. Löbbecke	Löbbecke Löbbecke
 Schäfer	Schäfer
 Homeyer	Homeyer
 Haring, Dr. med.	Haring
@@ -4795,7 +4795,7 @@ Gericke, Dr.	Gericke
 -	-
 Lichtenberg	Lichtenberg
 -	-
-v. Campe	v. Campe
+v. Campe	Campe
 Besser	Besser
 Fuchs	Fuchs
 Möhle	Möhle
@@ -4810,7 +4810,7 @@ Blumenthal	Blumenthal
 Meyer	Meyer
 Schragenheim	Schragenheim
 -	-
-Müller, v.	Müller, v.
+Müller, v.	Müller
 Rickmers	Rickmers
 Malorny	Malorny
 Bergmann	Bergmann
@@ -4877,7 +4877,7 @@ Löffler	Löffler
 Weill	Weill
 Vering	Vering
 Holtz	Holtz
-Eisenmann geb. Rodka	Eisenmann geb. Rodka
+Eisenmann geb. Rodka	Eisenmann Rodka
 Wagner, Dr.	Wagner
 Feldberg	Feldberg
 Warschow	Warschow
@@ -4899,7 +4899,7 @@ Kieser	Kieser
 Schwenkel	Schwenkel
 Willhöft	Willhöft
 Schütt	Schütt
-Schmede, geb. Glaser	Schmede, geb. Glaser
+Schmede, geb. Glaser	Schmede Glaser
 Heckel	Heckel
 Kellinghusen	Kellinghusen
 -	-
@@ -4956,9 +4956,9 @@ Paulsen	Paulsen
 Hammer	Hammer
 Podens	Podens
 Höppner	Höppner
-Haase, v.	Haase, v.
+Haase, v.	Haase
 Lenz	Lenz
-Müller, v.	Müller, v.
+Müller, v.	Müller
 Rubien	Rubien
 Gernhardt	Gernhardt
 Brüning	Brüning
@@ -4978,7 +4978,7 @@ Köster	Köster
 Fischer	Fischer
 Janßen	Janßen
 Mülschen	Mülschen
-v. Nethen	v. Nethen
+v. Nethen	Nethen
 Jacobs	Jacobs
 Kok	Kok
 Nordmann	Nordmann
@@ -4995,7 +4995,7 @@ Wilters	Wilters
 Brötje	Brötje
 Ohmstede	Ohmstede
 Riesebieter	Riesebieter
-Seggern, v.	Seggern, v.
+Seggern, v.	Seggern
 Hinrichs	Hinrichs
 Hellmrichs	Hellmrichs
 Frahm	Frahm
@@ -5078,7 +5078,7 @@ Hasenbrink	Hasenbrink
 Holfert	Holfert
 Wagner	Wagner
 Ginskey	Ginskey
-Mücke, v.	Mücke, v.
+Mücke, v.	Mücke
 Noack	Noack
 Hübner	Hübner
 Hermann	Hermann
@@ -5344,7 +5344,7 @@ Mietke	Mietke
 Rösch	Rösch
 Adler	Adler
 Bursche	Bursche
-Hirschmann geb. Tamm	Hirschmann geb. Tamm
+Hirschmann geb. Tamm	Hirschmann Tamm
 Schönert	Schönert
 Wappler	Wappler
 Engelmann	Engelmann
@@ -5387,7 +5387,7 @@ Lagershausen	Lagershausen
 Sachsen-Meining., lhre Königl. Hoheit die Frau Erbprinzessin von, Preußen, Prinzessin von	Sachsen-Meining., lhre Königl. Hoheit die Frau Erbprinzessin, Preußen
 Vogel	Vogel
 Peterlein	Peterlein
-Vaerst, v.,  Dr.	Vaerst, v.
+Vaerst, v.,  Dr.	Vaerst
 Lejeune-Jung	Lejeune-Jung
 Höfer	Höfer
 Rauschert	Rauschert
@@ -5409,7 +5409,7 @@ Ahronheim, Dr.	Ahronheim
 Dressel	Dressel
 Rauschert	Rauschert
 Friedrich	Friedrich
-Kapherr, v.	Kapherr, v.
+Kapherr, v.	Kapherr
 Bethusy-Huc, Graf	Bethusy-Huc
 Jahn	Jahn
 Matz	Matz
@@ -5522,7 +5522,7 @@ Bunning	Bunning
 -	-
 Wöhler	Wöhler
 Schulz	Schulz
-Martins, v., Dr.	Martins, v.
+Martins, v., Dr.	Martins
 Kopetzki	Kopetzki
 Dönhoff, Graf	Dönhoff
 -	-
@@ -5538,7 +5538,7 @@ Vollrath	Vollrath
 -	-
 Kopp	Kopp
 Gleiser	Gleiser
-Frankenberg, Graf v.	Frankenberg, v.
+Frankenberg, Graf v.	Frankenberg
 -	-
 Tabbert	Tabbert
 Sachs	Sachs
@@ -5635,7 +5635,7 @@ Koch	Koch
 Daedrich	Daedrich
 Lutsche	Lutsche
 Pohlmann	Pohlmann
-Stärcke, geb. Perleberg	Stärcke, geb. Perleberg
+Stärcke, geb. Perleberg	Stärcke Perleberg
 Zimmermann	Zimmermann
 Brandeis	Brandeis
 Pflugrath	Pflugrath
@@ -5649,7 +5649,7 @@ Exner	Exner
 -	-
 -	-
 Landecker	Landecker
-Leyden, v., Exzellenz	Leyden, v., Exzellenz
+Leyden, v., Exzellenz	Leyden, Exzellenz
 Goldschmidt	Goldschmidt
 Gesser	Gesser
 -	-
@@ -5732,7 +5732,7 @@ Wassow	Wassow
 -	-
 Schmidt	Schmidt
 Nicolassen	Nicolassen
-Mendelssohn-Bartholdy, v.	Mendelssohn-Bartholdy, v.
+Mendelssohn-Bartholdy, v.	Mendelssohn-Bartholdy
 Plunz	Plunz
 -	-
 Dommenz	Dommenz
@@ -5767,7 +5767,7 @@ Samuel	Samuel
 -	-
 -	-
 Ruben, Dr.	Ruben
-Lipperheide, Freifrau v.	Lipperheide, v.
+Lipperheide, Freifrau v.	Lipperheide
 -	-
 Faßbender	Faßbender
 Schlesinger	Schlesinger
@@ -5779,7 +5779,7 @@ Jüttner	Jüttner
 Dobberwitz	Dobberwitz
 Ullmann	Ullmann
 Rademacher	Rademacher
-Nathusius, Baronin v.	Nathusius, v.
+Nathusius, Baronin v.	Nathusius
 Gerbsch	Gerbsch
 Champier	Champier
 Hauptmann	Hauptmann
@@ -5790,7 +5790,7 @@ Langebartels	Langebartels
 Saulmann, Dr.	Saulmann
 Lange	Lange
 -	-
-Kleist, Freiherr v.	Kleist, v.
+Kleist, Freiherr v.	Kleist
 Jansen, Dr.	Jansen
 Steinthal	Steinthal
 Ahrens	Ahrens
@@ -5846,7 +5846,7 @@ Eichwede jr., Dr.	Eichwede
 Faßbender	Faßbender
 Wertheim	Wertheim
 Bludschuß	Bludschuß
-Gagern, Freiherr v.	Gagern, v.
+Gagern, Freiherr v.	Gagern
 Steinitz	Steinitz
 -	-
 Weber	Weber
@@ -5867,7 +5867,7 @@ Mann	Mann
 -	-
 -	-
 Posnanski	Posnanski
-Hellmann, v.	Hellmann, v.
+Hellmann, v.	Hellmann
 Wilczeck	Wilczeck
 Graaff	Graaff
 Östereicher	Östereicher
@@ -5879,8 +5879,8 @@ Woworsky	Woworsky
 -	-
 Loeb	Loeb
 Mattheus	Mattheus
-v. Padberg	v. Padberg
-Dulong, v.	Dulong, v.
+v. Padberg	Padberg
+Dulong, v.	Dulong
 Janschkow	Janschkow
 Beckmann	Beckmann
 Bergmann	Bergmann
@@ -5895,7 +5895,7 @@ Stoedtner	Stoedtner
 Aron	Aron
 Herzfeld	Herzfeld
 Schmidt	Schmidt
-Tarno, Graf v.	Tarno, v.
+Tarno, Graf v.	Tarno
 Pleßner	Pleßner
 Waask	Waask
 -	-
@@ -5915,7 +5915,7 @@ de Block	Block
 Feige	Feige
 Szymanski	Szymanski
 Barth	Barth
-Buchholz, v.	Buchholz, v.
+Buchholz, v.	Buchholz
 Biedenfeld, Baronin von	Biedenfeld
 Meywald	Meywald
 Friedrich	Friedrich
@@ -5975,7 +5975,7 @@ Kraemer	Kraemer
 Hoffmüller	Hoffmüller
 Gregory	Gregory
 Menzel	Menzel
-Bliße, geb. Krüger	Bliße, geb. Krüger
+Bliße, geb. Krüger	Bliße Krüger
 Spenemann	Spenemann
 Rohrbeck	Rohrbeck
 Seerig	Seerig
@@ -6092,7 +6092,7 @@ Kramer	Kramer
 Müller, jr.	Müller
 -	-
 Thurm	Thurm
-Kieselwetter, v.	Kieselwetter, v.
+Kieselwetter, v.	Kieselwetter
 -	-
 -	-
 Langfelder	Langfelder
@@ -6185,7 +6185,7 @@ Oehring	Oehring
 Heinke	Heinke
 Diederich	Diederich
 Jakobsen	Jakobsen
-Steinwehr, v.	Steinwehr, v.
+Steinwehr, v.	Steinwehr
 Gaidies	Gaidies
 Zimmermann	Zimmermann
 Focke	Focke
@@ -6303,11 +6303,11 @@ Duve	Duve
 Glöckner	Glöckner
 Trute	Trute
 Germer	Germer
-Lutzenberger, v.	Lutzenberger, v.
+Lutzenberger, v.	Lutzenberger
 -	-
 Hennig	Hennig
 Eckstein	Eckstein
-Münchhausen, Freifrau v.	Münchhausen, v.
+Münchhausen, Freifrau v.	Münchhausen
 Kemp	Kemp
 Fritze	Fritze
 Ziegler	Ziegler
@@ -6385,7 +6385,7 @@ Manig	Manig
 Hecker	Hecker
 Felgner	Felgner
 Tischer	Tischer
-Hinckeldey, v.	Hinckeldey, v.
+Hinckeldey, v.	Hinckeldey
 Hoppe	Hoppe
 Schwarz	Schwarz
 Brembach	Brembach
@@ -6513,13 +6513,13 @@ Leiding	Leiding
 Pernsel, Dr.	Pernsel
 Fuchs	Fuchs
 Musche	Musche
-Borries, Dr.v.	Borries, v.
+Borries, Dr.v.	Borries
 Juster	Juster
 Fließ	Fließ
 Fließ	Fließ
 -	-
 Kopp	Kopp
-Ploetz, v.	Ploetz, v.
+Ploetz, v.	Ploetz
 Hessing	Hessing
 Karutz	Karutz
 Karutz	Karutz
@@ -6541,13 +6541,13 @@ Böhmelt	Böhmelt
 Potrawa	Potrawa
 Gießer	Gießer
 Lange	Lange
-Rath, v.	Rath, v.
+Rath, v.	Rath
 -	-
 Graßer	Graßer
 Olbrich	Olbrich
 Funke	Funke
-v. Watzdorf	v. Watzdorf
-v. Durant, Baron	v. Durant
+v. Watzdorf	Watzdorf
+v. Durant, Baron	Durant
 Pillny	Pillny
 Zwierzina, Dr.	Zwierzina
 Wunsch	Wunsch
@@ -6556,7 +6556,7 @@ Herrmann	Herrmann
 Kugelberg	Kugelberg
 Goldmann	Goldmann
 Koch	Koch
-Francken-Sierstorpff, Graf v.	Francken-Sierstorpff, v.
+Francken-Sierstorpff, Graf v.	Francken-Sierstorpff
 Glagler	Glagler
 -	-
 Iwan	Iwan
@@ -6573,9 +6573,9 @@ Sperling	Sperling
 Fitzek	Fitzek
 Eberle	Eberle
 Großmann	Großmann
-Keil, Edler v. Eichenthurn	Keil, v. Eichenthurn
+Keil, Edler v. Eichenthurn	Keil Eichenthurn
 Hohlbaum	Hohlbaum
-Studnitz, v.	Studnitz, v.
+Studnitz, v.	Studnitz
 Holuscha	Holuscha
 Schulik	Schulik
 Walter	Walter
@@ -6593,7 +6593,7 @@ Tangel	Tangel
 John	John
 Schöne	Schöne
 Brunn	Brunn
-Martin, v.	Martin, v.
+Martin, v.	Martin
 Fiedler	Fiedler
 Kummel	Kummel
 Kühn	Kühn
@@ -6715,7 +6715,7 @@ Glatzel	Glatzel
 Schwager	Schwager
 Wiglenda	Wiglenda
 Wegener	Wegener
-Lichnowsky, Fürst v.	Lichnowsky, v.
+Lichnowsky, Fürst v.	Lichnowsky
 Herbst	Herbst
 Schwedler	Schwedler
 Meirowsky	Meirowsky
@@ -6780,8 +6780,8 @@ Homann	Homann
 Kluge	Kluge
 Rhodius	Rhodius
 Schmidt	Schmidt
-Henze, geb. Voigt	Henze, geb. Voigt
-Wallenberg-Pachaly, v.	Wallenberg-Pachaly, v.
+Henze, geb. Voigt	Henze Voigt
+Wallenberg-Pachaly, v.	Wallenberg-Pachaly
 Müller	Müller
 Kayser	Kayser
 Dorfmüller	Dorfmüller
@@ -6803,7 +6803,7 @@ Illmann	Illmann
 Schadow	Schadow
 Lindner	Lindner
 Riedel, Dr.	Riedel
-Martin, v.	Martin, v.
+Martin, v.	Martin
 Schliwa	Schliwa
 Gröger	Gröger
 Fischer	Fischer
@@ -6825,7 +6825,7 @@ Rusch	Rusch
 Jetschin, Dr.	Jetschin
 Steigüber	Steigüber
 Hirschel	Hirschel
-Lieres, v.	Lieres, v.
+Lieres, v.	Lieres
 Döring	Döring
 -	-
 Mehlan	Mehlan
@@ -6925,7 +6925,7 @@ Scholz	Scholz
 Soffner	Soffner
 Rublack	Rublack
 Cohnreich, Dr. med.	Cohnreich
-Tiele-Winkler, Graf v.	Tiele-Winkler, v.
+Tiele-Winkler, Graf v.	Tiele-Winkler
 Helbig	Helbig
 Krause	Krause
 Krage	Krage
@@ -6940,7 +6940,7 @@ Hentschel	Hentschel
 Senftleben	Senftleben
 Guercke	Guercke
 Niessing	Niessing
-Hoyos, Graf v.	Hoyos, v.
+Hoyos, Graf v.	Hoyos
 Steinmann	Steinmann
 Dederding	Dederding
 Lange	Lange
@@ -6970,8 +6970,8 @@ Petrick, Dr.	Petrick
 Joachim, Dr. med.	Joachim
 Schwarz	Schwarz
 Zastrow	Zastrow
-v. Sprenger	v. Sprenger
-Kruska, v.	Kruska, v.
+v. Sprenger	Sprenger
+Kruska, v.	Kruska
 Bitterlich	Bitterlich
 Glüer	Glüer
 Schimpke	Schimpke
@@ -7098,7 +7098,7 @@ Stroetmann	Stroetmann
 Hellweg	Hellweg
 -	-
 Ruthmann	Ruthmann
-von der Recke, von der Horst, Frhr.	der Recke der Horst, Frhr.
+von der Recke, von der Horst, Frhr.	der Recke der Horst
 Meimberg	Meimberg
 Pohlenz	Pohlenz
 -	-
@@ -7142,7 +7142,7 @@ Löber	Löber
 Kühn	Kühn
 -	-
 -	-
-Biedenfeld, Baron v.	Biedenfeld, v.
+Biedenfeld, Baron v.	Biedenfeld
 Landsiedel	Landsiedel
 Haaf	Haaf
 Spahn, Dr. med.	Spahn
@@ -7157,7 +7157,7 @@ Wahl	Wahl
 Philipps	Philipps
 Thürnau	Thürnau
 Mainz, Dr.	Mainz
-Kleydorff, v.	Kleydorff, v.
+Kleydorff, v.	Kleydorff
 Eisinger	Eisinger
 -	-
 Schnell	Schnell
@@ -7187,7 +7187,7 @@ Conté	Conté
 -	-
 -	-
 Heßdörfer, Dr.	Heßdörfer
-Neufville, v.	Neufville, v.
+Neufville, v.	Neufville
 Petschull, Dr.	Petschull
 Quincke, Prof.	Quincke
 -	-
@@ -7221,7 +7221,7 @@ Häusler	Häusler
 Kreß	Kreß
 Heinrich	Heinrich
 Nieter	Nieter
-Friesen, Freiherr v.	Friesen, v.
+Friesen, Freiherr v.	Friesen
 Kuhn	Kuhn
 Schlaudraff	Schlaudraff
 Ranzenberger, Dr.	Ranzenberger
@@ -7242,7 +7242,7 @@ Ruppert	Ruppert
 Friedrich	Friedrich
 Heiter	Heiter
 David-Devis	David-Devis
-Lucius, v., Baronin	Lucius, v.
+Lucius, v., Baronin	Lucius
 Happes	Happes
 Vollmer	Vollmer
 Wagner	Wagner
@@ -7262,13 +7262,13 @@ Herwig	Herwig
 Henney	Henney
 Marx	Marx
 Maus	Maus
-Ketteler, Freifrau v.	Ketteler, v.
-Ketteler, Freifrau v.	Ketteler, v.
+Ketteler, Freifrau v.	Ketteler
+Ketteler, Freifrau v.	Ketteler
 Bender	Bender
-Oldenburg, Hoh. Prinz v.	Oldenburg, Hoh. v.
+Oldenburg, Hoh. Prinz v.	Oldenburg, Hoh.
 Niegemann	Niegemann
-Meister, v.	Meister, v.
-Friesen, Freiherr v.	Friesen, v.
+Meister, v.	Meister
+Friesen, Freiherr v.	Friesen
 Stempel	Stempel
 Nournay	Nournay
 Ladenburg	Ladenburg
@@ -7289,13 +7289,13 @@ Besthorn	Besthorn
 Kohlbacher	Kohlbacher
 Adler	Adler
 Glöckler	Glöckler
-Mumm, v.	Mumm, v.
+Mumm, v.	Mumm
 -	-
 Dupont	Dupont
 Schwacke	Schwacke
 Wiegand	Wiegand
 Teichmann	Teichmann
-Löbbecke, v.	Löbbecke, v.
+Löbbecke, v.	Löbbecke
 -	-
 Horn	Horn
 Bargherr	Bargherr
@@ -7450,7 +7450,7 @@ Seydlitz	Seydlitz
 Paulus	Paulus
 Bogdanowicz	Bogdanowicz
 Wittenberg	Wittenberg
-v. Trampczynski	v. Trampczynski
+v. Trampczynski	Trampczynski
 Philippsthal	Philippsthal
 Radciejewski	Radciejewski
 Schulz	Schulz
@@ -7514,8 +7514,8 @@ Meyer	Meyer
 Walter	Walter
 Heckel	Heckel
 Dyckerhoff, Dr.	Dyckerhoff
-Rath, v.	Rath, v.
-Domarous, v.	Domarous, v.
+Rath, v.	Rath
+Domarous, v.	Domarous
 Salzmann	Salzmann
 Kröck	Kröck
 Hatzfeld, Dr.	Hatzfeld
@@ -7542,7 +7542,7 @@ Theiß	Theiß
 Scholl	Scholl
 Schäfer	Schäfer
 -	-
-Goldschmidt-Rotschild, v.	Goldschmidt-Rotschild, v.
+Goldschmidt-Rotschild, v.	Goldschmidt-Rotschild
 Naumann	Naumann
 Scherer	Scherer
 Hecker	Hecker
@@ -7563,7 +7563,7 @@ Engelhardt	Engelhardt
 Schepeler	Schepeler
 Oppenheim	Oppenheim
 -	-
-Passavant, v.	Passavant, v.
+Passavant, v.	Passavant
 Andreae	Andreae
 -	-
 Ableitner	Ableitner
@@ -7739,7 +7739,7 @@ Ostkamp	Ostkamp
 Woestpeter	Woestpeter
 Vezin, Dr. med.	Vezin
 Bruns	Bruns
-Bolselager, v.	Bolselager, v.
+Bolselager, v.	Bolselager
 Jaspert	Jaspert
 Bach	Bach
 Stutznäcker	Stutznäcker
@@ -7793,7 +7793,7 @@ Meißner, Dr.	Meißner
 Bialy	Bialy
 Richter	Richter
 Dreher	Dreher
-Cramm, Frhr. v.	Cramm, Frhr. v.
+Cramm, Frhr. v.	Cramm
 Swensitzky	Swensitzky
 Baumert	Baumert
 Rosenthal	Rosenthal
@@ -7802,7 +7802,7 @@ Behm, Dr.	Behm
 Mangelsdorff, Dr.	Mangelsdorff
 Krantz	Krantz
 Dabziewicz	Dabziewicz
-v. Rzewuski	v. Rzewuski
+v. Rzewuski	Rzewuski
 Bieber	Bieber
 Schatzschneider	Schatzschneider
 Klaffke	Klaffke
@@ -7909,7 +7909,7 @@ Conrad	Conrad
 Schniewind	Schniewind
 Schömbs	Schömbs
 Schömbs	Schömbs
-Burgsdorff, v.	Burgsdorff, v.
+Burgsdorff, v.	Burgsdorff
 Hevendehl	Hevendehl
 Hermanns	Hermanns
 Lücke	Lücke
@@ -7941,7 +7941,7 @@ Wehling	Wehling
 Wehling	Wehling
 Kiegel	Kiegel
 Hoyer	Hoyer
-Gahlen, v.	Gahlen, v.
+Gahlen, v.	Gahlen
 Carp	Carp
 Dreist	Dreist
 Melchers	Melchers
@@ -8067,7 +8067,7 @@ Wastian	Wastian
 Lernbecker	Lernbecker
 Balleis	Balleis
 Reif	Reif
-Gumpenberg-Pöttmeß, Frhr. v.	Gumpenberg-Pöttmeß, Frhr. v.
+Gumpenberg-Pöttmeß, Frhr. v.	Gumpenberg-Pöttmeß
 Herkommer	Herkommer
 Blöchinger	Blöchinger
 Gebhard	Gebhard
@@ -8088,7 +8088,7 @@ Schwablmeier	Schwablmeier
 Kormann	Kormann
 Straub	Straub
 -	-
-Schweinitz, v.	Schweinitz, v.
+Schweinitz, v.	Schweinitz
 -	-
 -	-
 Ellmann	Ellmann
@@ -8145,8 +8145,8 @@ Rammel	Rammel
 -	-
 -	-
 Herre	Herre
-Bourbon, Kgl. Hoheit Prinz v.	Bourbon, Kgl. Hoheit v.
-Bourbon, Kgl. Hoheit Prinz v.	Bourbon, Kgl. Hoheit v.
+Bourbon, Kgl. Hoheit Prinz v.	Bourbon, Kgl. Hoheit
+Bourbon, Kgl. Hoheit Prinz v.	Bourbon, Kgl. Hoheit
 -	-
 Dürr	Dürr
 Zotz	Zotz
@@ -8154,7 +8154,7 @@ Thalhauser	Thalhauser
 -	-
 -	-
 -	-
-Feilitzsch, Frhr. v.	Feilitzsch, Frhr. v.
+Feilitzsch, Frhr. v.	Feilitzsch
 Knorr	Knorr
 Angermaier	Angermaier
 Bullinger	Bullinger
@@ -8168,7 +8168,7 @@ Steinharter	Steinharter
 -	-
 Asam	Asam
 Heerhaber	Heerhaber
-Bopp v. Oberstadt, Graf	Bopp v. Oberstadt
+Bopp v. Oberstadt, Graf	Bopp Oberstadt
 Pölt	Pölt
 Schmidt	Schmidt
 Czermak	Czermak
@@ -8208,11 +8208,11 @@ Kinzinger	Kinzinger
 Beisele, Dr.	Beisele
 Neumeister	Neumeister
 Dittmar	Dittmar
-Prittwitz-Gaffron, Freifrau v.	Prittwitz-Gaffron, v.
+Prittwitz-Gaffron, Freifrau v.	Prittwitz-Gaffron
 Härlin, Dr.	Härlin
-Zobel-Giebelstadt, Baron v.	Zobel-Giebelstadt, v.
+Zobel-Giebelstadt, Baron v.	Zobel-Giebelstadt
 Stechl	Stechl
-Grünsteyn, Frhr. von Ritter zu	Grünsteyn, Frhr.
+Grünsteyn, Frhr. von Ritter zu	Grünsteyn Ritter
 Schuster	Schuster
 -	-
 Frischeisen	Frischeisen
@@ -8255,7 +8255,7 @@ Holzinger	Holzinger
 Plabst	Plabst
 Roth	Roth
 Baehr	Baehr
-Heinleth, v., Dr.	Heinleth, v.
+Heinleth, v., Dr.	Heinleth
 Schmidt	Schmidt
 Reischle	Reischle
 Rosse, Graf la	Rosse
@@ -8278,7 +8278,7 @@ Eder	Eder
 Ittlinger	Ittlinger
 Hauber, Dr.	Hauber
 Königbauer	Königbauer
-Riederer, Frhr. v.	Riederer, Frhr. v.
+Riederer, Frhr. v.	Riederer
 Straßner	Straßner
 Wirthl	Wirthl
 Ruhstorfer	Ruhstorfer
@@ -8324,11 +8324,11 @@ Aumüller	Aumüller
 Aufleger	Aufleger
 Steidle	Steidle
 Kellerer	Kellerer
-Monts, Graf v.	Monts, v.
+Monts, Graf v.	Monts
 Vogel, Dr.	Vogel
 Brenneis	Brenneis
 Radlmann	Radlmann
-Büsing-Orville, Frhr. v.	Büsing-Orville, Frhr. v.
+Büsing-Orville, Frhr. v.	Büsing-Orville
 Scheierl	Scheierl
 Eberl	Eberl
 Birkmeier	Birkmeier
@@ -8380,12 +8380,12 @@ Bender, Dr.	Bender
 Felber	Felber
 Graf	-
 Deiglmayr	Deiglmayr
-Simolin, Frhr. v.	Simolin, Frhr. v.
+Simolin, Frhr. v.	Simolin
 -	-
 -	-
 Palmberger	Palmberger
 Götz	Götz
-Geldern-Egmond, Graf v.	Geldern-Egmond, v.
+Geldern-Egmond, Graf v.	Geldern-Egmond
 Bopp	Bopp
 Ottenstein	Ottenstein
 Fiedler von Isarborn	Fiedler Isarborn
@@ -8393,7 +8393,7 @@ Schneider	Schneider
 Bomonti	Bomonti
 Riccius	Riccius
 Schönborn-Wiesen­theid, Erbgraf von, Dr.	Schönborn-Wiesen­theid, Erbgraf
-Sehlözer, v.	Sehlözer, v.
+Sehlözer, v.	Sehlözer
 Schönecker	Schönecker
 Schulz	Schulz
 Geisler	Geisler
@@ -8408,7 +8408,7 @@ Neger, Dr.	Neger
 Issmayer	Issmayer
 Schwörer	Schwörer
 -	-
-Moy, Graf v.	Moy, v.
+Moy, Graf v.	Moy
 Bieber	Bieber
 Mohr	Mohr
 Schmederer	Schmederer
@@ -8421,7 +8421,7 @@ Arnold	Arnold
 Hees, van	Hees
 Beiner	Beiner
 Tronicke	Tronicke
-Schrenk-Notzing, Frhr. v., Dr. med.	Schrenk-Notzing, Frhr. v.
+Schrenk-Notzing, Frhr. v., Dr. med.	Schrenk-Notzing
 Huber	Huber
 Heymel, von	Heymel
 -	-
@@ -8448,7 +8448,7 @@ Endreß	Endreß
 Centmayel	Centmayel
 Mayer	Mayer
 Stuböck	Stuböck
-Mathes, Ritter v.	Mathes, v.
+Mathes, Ritter v.	Mathes
 Schulz	Schulz
 Aicher	Aicher
 Wieninger	Wieninger
@@ -8513,13 +8513,13 @@ Böhm	Böhm
 -	-
 Kurz	Kurz
 Harrach, Graf	Harrach
-Linden, v.	Linden, v.
+Linden, v.	Linden
 Frank	Frank
 Frank	Frank
-Jägermayer, Ritter v.	Jägermayer, v.
+Jägermayer, Ritter v.	Jägermayer
 Geisenhof	Geisenhof
 Krieg	Krieg
-Seidl, v.	Seidl, v.
+Seidl, v.	Seidl
 Ladenburg	Ladenburg
 Prelle	Prelle
 Neumann	Neumann
@@ -8529,8 +8529,8 @@ Elduayen	Elduayen
 Seilern, Graf	Seilern
 Stark	Stark
 -	-
-Schrenk-Notzing, Freifrau v.	Schrenk-Notzing, v.
-Bylandt, Graf v.	Bylandt, v.
+Schrenk-Notzing, Freifrau v.	Schrenk-Notzing
+Bylandt, Graf v.	Bylandt
 Himmelsbach	Himmelsbach
 Hoffmann, Dr.	Hoffmann
 Treibs	Treibs
@@ -8553,7 +8553,7 @@ Schrempp	Schrempp
 Butsch	Butsch
 Gössel	Gössel
 Kögel	Kögel
-Ischetschott, v.	Ischetschott, v.
+Ischetschott, v.	Ischetschott
 Lichtenstein	Lichtenstein
 Mappes	Mappes
 Dirks	Dirks
@@ -8565,7 +8565,7 @@ Seldeneck, Baron von	Seldeneck
 Schoemperlen	Schoemperlen
 Matieu	Matieu
 -	-
-Chrustschoff, v.	Chrustschoff, v.
+Chrustschoff, v.	Chrustschoff
 Sturm	Sturm
 Knauber	Knauber
 Knecht	Knecht
@@ -8717,7 +8717,7 @@ Reich	Reich
 Deutschle	Deutschle
 Strobel	Strobel
 App	App
-v. Wunster	v. Wunster
+v. Wunster	Wunster
 Schäfer	Schäfer
 Vögele	Vögele
 -	-
@@ -8828,7 +8828,7 @@ Laufer, Dr.	Laufer
 Ernst, Dr.	Ernst
 Ettlinger	Ettlinger
 Horn	Horn
-Rambaldi, Graf v.	Rambaldi, v.
+Rambaldi, Graf v.	Rambaldi
 Henser	Henser
 -	-
 -	-
@@ -8896,7 +8896,7 @@ Bayer	Bayer
 Gruhn, Dr.	Gruhn
 Geber	Geber
 Fletterich	Fletterich
-Feder, v.	Feder, v.
+Feder, v.	Feder
 Bach	Bach
 Pahl	Pahl
 Damm	Damm
@@ -8919,7 +8919,7 @@ Feser, Dr. med.	Feser
 Schneck	Schneck
 Reck	Reck
 Buck	Buck
-Don Raensler v. d. Burgstall, Dr.	Don Raensler v. d. Burgstall
+Don Raensler v. d. Burgstall, Dr.	Don Raensler d. Burgstall
 Effinger, Dr. med.	Effinger
 -	-
 Baur	Baur
@@ -8999,7 +8999,7 @@ Weiß	Weiß
 Preiser	Preiser
 Vogel, Dr.	Vogel
 Trautwein	Trautwein
-Venningen, Freiherr v.	Venningen, v.
+Venningen, Freiherr v.	Venningen
 Hauser	Hauser
 Grauff	Grauff
 Kretz	Kretz
@@ -9027,7 +9027,7 @@ Fürstenberg, Se. Durchl. der Fürst zu	Fürstenberg, Se. Durchl. der
 Schumacher, Dr. med.	Schumacher
 Ruhl	Ruhl
 Schlickenrieder	Schlickenrieder
-Tietzen, Dr. v.	Tietzen, v.
+Tietzen, Dr. v.	Tietzen
 Reichelt	Reichelt
 Lochmann, Dr.	Lochmann
 Baumgartner	Baumgartner
@@ -9038,7 +9038,7 @@ Geiger	Geiger
 Armbruster	Armbruster
 Gartner	Gartner
 Essig, Dr.	Essig
-Lewinski, v.	Lewinski, v.
+Lewinski, v.	Lewinski
 Gudewill	Gudewill
 Feßenfeld	Feßenfeld
 Dempfle	Dempfle
@@ -9179,14 +9179,14 @@ Schlonker	Schlonker
 Harpprecht, Dr. med.	Harpprecht
 Dinkelaker	Dinkelaker
 Feldmann	Feldmann
-Willmann, v., Dr. med.	Willmann, v.
+Willmann, v., Dr. med.	Willmann
 Armbruster	Armbruster
-Willmann, v., Dr. med.	Willmann, v.
+Willmann, v., Dr. med.	Willmann
 Flatt	Flatt
 Egelhof	Egelhof
 Heinrichsen	Heinrichsen
 Vieweg	Vieweg
-Neyperg, Graf v.	Neyperg, v.
+Neyperg, Graf v.	Neyperg
 -	-
 -	-
 Habermaas, Dr. med.	Habermaas
@@ -9305,7 +9305,7 @@ Levy, Dr.	Levy
 Höchstenbach, Dr.	Höchstenbach
 Elfen	Elfen
 Hoepke	Hoepke
-Erlanger,  Frhr. v.	Erlanger, Frhr. v.
+Erlanger,  Frhr. v.	Erlanger
 Promnitz	Promnitz
 -	-
 Huber	Huber
@@ -9361,7 +9361,7 @@ Lehmann	Lehmann
 Seehaus	Seehaus
 Poock	Poock
 -	-
-Arnim, Graf v.	Arnim, v.
+Arnim, Graf v.	Arnim
 Bodammer	Bodammer
 Lange	Lange
 William	William
@@ -9375,7 +9375,7 @@ Karin	Karin
 Noack	Noack
 Zepernick	Zepernick
 -	-
-Vienskowski, v.	Vienskowski, v.
+Vienskowski, v.	Vienskowski
 Deickert	Deickert
 Endler	Endler
 Dall & Roetz	Dall & Roetz
@@ -9413,7 +9413,7 @@ Michaelis, Dr.	Michaelis
 Heilbrun	Heilbrun
 Schulze	Schulze
 Piethe	Piethe
-Ammon, v.	Ammon, v.
+Ammon, v.	Ammon
 Arndt	Arndt
 Olböter	Olböter
 Korte	Korte
@@ -9450,15 +9450,15 @@ Schüler	Schüler
 Knobloch	Knobloch
 Kahl	Kahl
 Brosig	Brosig
-Althan, v.	Althan, v.
+Althan, v.	Althan
 Karsunke	Karsunke
 Spielvogcl	Spielvogcl
 Sanatorium Ulbrichshöh	Sanatorium Ulbrichshöh
 Kuschel	Kuschel
 Reche	Reche
 Hampel	Hampel
-Coester, v.	Coester, v.
-Coester, v.	Coester, v.
+Coester, v.	Coester
+Coester, v.	Coester
 Sacher, Dr.	Sacher
 Villock	Villock
 Kempa	Kempa
@@ -9491,7 +9491,7 @@ Rath	Rath
 Schuppelius	Schuppelius
 Glager	Glager
 -	-
-Sallwürk, v.	Sallwürk, v.
+Sallwürk, v.	Sallwürk
 Riedel	Riedel
 Herlau	Herlau
 Homann	Homann
@@ -9523,12 +9523,12 @@ Deichsel	Deichsel
 Salzwedel, Dr.	Salzwedel
 Staniszewski	Staniszewski
 Hirsch	Hirsch
-Schaffgotsch, Graf v.	Schaffgotsch, v.
-v. Damnitz	v. Damnitz
+Schaffgotsch, Graf v.	Schaffgotsch
+v. Damnitz	Damnitz
 Laudefeld	Laudefeld
 Fuchs	Fuchs
 Krallauer, Dr.	Krallauer
-Wallenberg-Pachaly, v.	Wallenberg-Pachaly, v.
+Wallenberg-Pachaly, v.	Wallenberg-Pachaly
 Fischer	Fischer
 Wunder	Wunder
 Kluge	Kluge
@@ -9539,9 +9539,9 @@ Segeth	Segeth
 Hoogestraat	Hoogestraat
 Wieczorek	Wieczorek
 Gartsch, Dr.	Gartsch
-Reinersdorff-Paczenski, v.	Reinersdorff-Paczenski, v.
+Reinersdorff-Paczenski, v.	Reinersdorff-Paczenski
 Mätze	Mätze
-Blacha, v.	Blacha, v.
+Blacha, v.	Blacha
 Kräcker	Kräcker
 Kahls	Kahls
 -	-
@@ -9554,7 +9554,7 @@ Heckel	Heckel
 Hiller	Hiller
 Schroer	Schroer
 Zogel	Zogel
-Fürstenberg, Reichsfreiherr v.	Fürstenberg, Reichsfreiherr v.
+Fürstenberg, Reichsfreiherr v.	Fürstenberg, Reichsfreiherr
 Czech	Czech
 Skwara	Skwara
 Nothmann	Nothmann
@@ -9582,7 +9582,7 @@ Wittwer	Wittwer
 Tauchert	Tauchert
 Leo, Dr. med.	Leo
 Lommel	Lommel
-Arnim, v.	Arnim, v.
+Arnim, v.	Arnim
 Brückner	Brückner
 Fünfstück	Fünfstück
 Hänchen	Hänchen
@@ -9628,7 +9628,7 @@ Wagner	Wagner
 Gencke	Gencke
 Hallatsch	Hallatsch
 Kolkowski	Kolkowski
-Koraszcwski, v.	Koraszcwski, v.
+Koraszcwski, v.	Koraszcwski
 Maul	Maul
 -	-
 Proske	Proske
@@ -9661,7 +9661,7 @@ Puschmann	Puschmann
 Zastera, Dr.	Zastera
 Rösler	Rösler
 Schubert, Dr. med.	Schubert
-Hoyos, Graf v.	Hoyos, v.
+Hoyos, Graf v.	Hoyos
 Otto	Otto
 Hoffmeister	Hoffmeister
 Haupt	Haupt
@@ -9682,13 +9682,13 @@ Knauer	Knauer
 Karger	Karger
 Schoenrad	Schoenrad
 Donnersmark, Graf Henckel von	Donnersmark, Henckel
-Reitzenstein, v.	Reitzenstein, v.
-Kramsta, v.	Kramsta, v.
+Reitzenstein, v.	Reitzenstein
+Kramsta, v.	Kramsta
 Kutsche	Kutsche
 Mindner	Mindner
 Heim, Dr. med.	Heim
 Engel	Engel
-Richthofen, Frhr. v.	Richthofen, Frhr. v.
+Richthofen, Frhr. v.	Richthofen
 Rohde	Rohde
 Vieck	Vieck
 Sermage, Graf	Sermage
@@ -9790,7 +9790,7 @@ Fischer	Fischer
 Linke	Linke
 Richter	Richter
 Hensel	Hensel
-Nachrich, v.	Nachrich, v.
+Nachrich, v.	Nachrich
 Wohlfahrt	Wohlfahrt
 Tilk	Tilk
 Elsner	Elsner
@@ -9818,14 +9818,14 @@ Klein	Klein
 Swiderski	Swiderski
 Postoll	Postoll
 Anders	Anders
-Bocohy, Dr. v.	Bocohy, v.
+Bocohy, Dr. v.	Bocohy
 Seidel	Seidel
 Bley, Dr.	Bley
 -	-
 Gärtner	Gärtner
 Michel	Michel
 Ogorek	Ogorek
-Matuschka, Graf v.	Matuschka, v.
+Matuschka, Graf v.	Matuschka
 Pendzialek	Pendzialek
 König	König
 Korbstein	Korbstein
@@ -9848,7 +9848,7 @@ Arnfeld, Dr.	Arnfeld
 Weißenberg	Weißenberg
 Stiller	Stiller
 Hohenlohe-Ingelfingen, Prinz zu	Hohenlohe-Ingelfingen
-Ruffer, v.	Ruffer, v.
+Ruffer, v.	Ruffer
 Michallek	Michallek
 Angreß	Angreß
 Nogly	Nogly
@@ -9961,16 +9961,16 @@ Stampka	Stampka
 Ludwig	Ludwig
 Jaensch	Jaensch
 Goll	Goll
-Magnus, v., Frhr.	Magnus, v., Frhr.
-Magnus, v., Frhr.	Magnus, v., Frhr.
-Magnus, v., Frhr.	Magnus, v., Frhr.
-Cederstolpe, v.	Cederstolpe, v.
+Magnus, v., Frhr.	Magnus
+Magnus, v., Frhr.	Magnus
+Magnus, v., Frhr.	Magnus
+Cederstolpe, v.	Cederstolpe
 Meißner	Meißner
 Schröder	Schröder
 Wenger	Wenger
 Pückler, Graf	Pückler
 Hoffmann	Hoffmann
-Gruschwitz, geb. Ardill	Gruschwitz, geb. Ardill
+Gruschwitz, geb. Ardill	Gruschwitz Ardill
 Jurk	Jurk
 Strack	Strack
 Seiler	Seiler
@@ -9992,8 +9992,8 @@ Schmidt	Schmidt
 Meyer, Dr. med.	Meyer
 Mücke	Mücke
 Damisch	Damisch
-Hochberg, Reichsgraf v.	Hochberg, v.
-Hochberg, Reichsgraf v.	Hochberg, v.
+Hochberg, Reichsgraf v.	Hochberg
+Hochberg, Reichsgraf v.	Hochberg
 Köppner	Köppner
 Hitziger	Hitziger
 Ziller	Ziller
@@ -10003,7 +10003,7 @@ Fiebig	Fiebig
 Scheler	Scheler
 Pomme	Pomme
 Beer	Beer
-Helldorf, v.	Helldorf, v.
+Helldorf, v.	Helldorf
 Geisler	Geisler
 Pintsch	Pintsch
 Pfeffer	Pfeffer
@@ -10012,7 +10012,7 @@ Schönfelder	Schönfelder
 Beckmann & Co.	Beckmann & Co.
 Ernst	Ernst
 Laufer	Laufer
-Loebbeke, v.	Loebbeke, v.
+Loebbeke, v.	Loebbeke
 Thorwarth	Thorwarth
 Tscherner	Tscherner
 Alberti	Alberti
@@ -10031,7 +10031,7 @@ Schulz	Schulz
 Wortmann	Wortmann
 Hanfschild	Hanfschild
 Toepffer, Dr.	Toepffer
-Schwerin, v.	Schwerin, v.
+Schwerin, v.	Schwerin
 Brandt	Brandt
 Berg	Berg
 Dossow	Dossow
@@ -10100,7 +10100,7 @@ Biedermann	Biedermann
 Zander	Zander
 Otto	Otto
 Stübner	Stübner
-v. d. Schulenburg, Graf	v. d. Schulenburg
+v. d. Schulenburg, Graf	d. Schulenburg
 Riedel	Riedel
 Hofmann	Hofmann
 Ullrich	Ullrich
@@ -10153,7 +10153,7 @@ Eising	Eising
 Knebel	Knebel
 Gehrke	Gehrke
 Mosig	Mosig
-Gotdon, v.	Gotdon, v.
+Gotdon, v.	Gotdon
 Weikert	Weikert
 Rogalla	Rogalla
 Bettin	Bettin
@@ -10250,11 +10250,11 @@ Ahn, Dr.	Ahn
 Rolff	Rolff
 -	-
 Priesters	Priesters
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
 Klöckner	Klöckner
 Wahlen	Wahlen
 Raupach	Raupach
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
 Hardt	Hardt
 Kempke	Kempke
 Seidenberg	Seidenberg
@@ -10268,7 +10268,7 @@ Schütte	Schütte
 Odenthal	Odenthal
 Rolff	Rolff
 Bales	Bales
-Mirbach, Frhr. v.	Mirbach, Frhr. v.
+Mirbach, Frhr. v.	Mirbach
 Meisterfeld	Meisterfeld
 Eske	Eske
 Überschaer	Überschaer
@@ -10584,7 +10584,7 @@ Vinken	Vinken
 Mergen	Mergen
 de Thenx	Thenx
 Pfahl	Pfahl
-v. Ehrenwall, Dr.	v. Ehrenwall
+v. Ehrenwall, Dr.	Ehrenwall
 Hofschulte	Hofschulte
 Zender	Zender
 Krüger	Krüger
@@ -10611,7 +10611,7 @@ Erben	Erben
 Feist	Feist
 Schröder, Dr.	Schröder
 Schubach	Schubach
-Dürkheim, Graf v.	Dürkheim, v.
+Dürkheim, Graf v.	Dürkheim
 -	-
 Rausch	Rausch
 Limberg	Limberg
@@ -10623,7 +10623,7 @@ Balthasar	Balthasar
 Rheinländer	Rheinländer
 Krüger	Krüger
 Kupfer	Kupfer
-Hoff, v.	Hoff, v.
+Hoff, v.	Hoff
 Gerber	Gerber
 Welsch II., Dr.	Welsch II.
 Besemüller	Besemüller
@@ -10689,7 +10689,7 @@ Ruck	Ruck
 Grotemeyer	Grotemeyer
 Determeyer	Determeyer
 Schulte	Schulte
-Recklinghausen, v., Dr. med.	Recklinghausen, v.
+Recklinghausen, v., Dr. med.	Recklinghausen
 Nöh	Nöh
 Altevogt	Altevogt
 Bellingrot	Bellingrot
@@ -10734,7 +10734,7 @@ Brukwitzki	Brukwitzki
 Zielinski	Zielinski
 Szulczewski	Szulczewski
 Schweriner	Schweriner
-v. Lüttwitz, Frhr.	v. Lüttwitz, Frhr.
+v. Lüttwitz, Frhr.	Lüttwitz
 Tomaszewski	Tomaszewski
 Lidtke	Lidtke
 Nalaskowski	Nalaskowski
@@ -10759,7 +10759,7 @@ Wenzel	Wenzel
 -	-
 Ossig	Ossig
 Braun	Braun
-Manstein, v.	Manstein, v.
+Manstein, v.	Manstein
 Lewandowski	Lewandowski
 Kurapldat	Kurapldat
 Kawecki	Kawecki
@@ -10771,7 +10771,7 @@ Chudas	Chudas
 Schloß	Schloß
 Knur	Knur
 Vecqueray	Vecqueray
-Mosel, v. d.	Mosel, v. d.
+Mosel, v. d.	Mosel d.
 Court	Court
 Rütgers	Rütgers
 Claus	Claus
@@ -10787,7 +10787,7 @@ Boymanns	Boymanns
 Heck	Heck
 Stotzen	Stotzen
 Beckmann	Beckmann
-Korff, Frhr. v.	Korff, Frhr. v.
+Korff, Frhr. v.	Korff
 Girards	Girards
 Sohn	Sohn
 Becker	Becker
@@ -10818,7 +10818,7 @@ Lischke	Lischke
 Jaruszewski	Jaruszewski
 Rzaniak	Rzaniak
 Bludan	Bludan
-v. Lekow	v. Lekow
+v. Lekow	Lekow
 -	-
 Kuznitzky	Kuznitzky
 Oklitz	Oklitz
@@ -10846,15 +10846,15 @@ Grill	Grill
 Wichert	Wichert
 Peschel	Peschel
 Lottermoser	Lottermoser
-Raczynski, v.	Raczynski, v.
-Bethmann-Hollweg, v.	Bethmann-Hollweg, v.
+Raczynski, v.	Raczynski
+Bethmann-Hollweg, v.	Bethmann-Hollweg
 Hauptmann	Hauptmann
 Bathe	Bathe
 Krüger	Krüger
 Seltner	Seltner
 Kramp	Kramp
 Jacki	Jacki
-Szczaniecki, v.	Szczaniecki, v.
+Szczaniecki, v.	Szczaniecki
 Schrinner	Schrinner
 Kleinschmidt	Kleinschmidt
 Berlinicke	Berlinicke
@@ -10865,8 +10865,8 @@ Jasiak	Jasiak
 Biedermann	Biedermann
 Heinze	Heinze
 Butzek	Butzek
-Goldschmidt-Rotschild, v.	Goldschmidt-Rotschild, v.
-Goldschmidt-Rotschild, v.	Goldschmidt-Rotschild, v.
+Goldschmidt-Rotschild, v.	Goldschmidt-Rotschild
+Goldschmidt-Rotschild, v.	Goldschmidt-Rotschild
 Becker	Becker
 Stobiecki	Stobiecki
 Koczorowski	Koczorowski
@@ -10905,7 +10905,7 @@ Maurer, Dr.	Maurer
 Hofscheuer	Hofscheuer
 Horst	Horst
 Vinken	Vinken
-Rey, v.	Rey, v.
+Rey, v.	Rey
 Kirdorf	Kirdorf
 Dehougne	Dehougne
 Schagen	Schagen
@@ -11010,8 +11010,8 @@ Schnetz	Schnetz
 Schretter	Schretter
 Schlägel, Dr.	Schlägel
 Nill	Nill
-Reck, Frhr. v.	Reck, Frhr. v.
-Reck, Frhr. v.	Reck, Frhr. v.
+Reck, Frhr. v.	Reck
+Reck, Frhr. v.	Reck
 Müller	Müller
 Probst	Probst
 Senser	Senser
@@ -11082,7 +11082,7 @@ Osterried	Osterried
 Rudolph	Rudolph
 Wiedemann	Wiedemann
 Birkert	Birkert
-Schenk v. Stauffenberg, Graf	Schenk v. Stauffenberg
+Schenk v. Stauffenberg, Graf	Schenk Stauffenberg
 Thum	Thum
 Müller	Müller
 Renner	Renner
@@ -11094,7 +11094,7 @@ Duschenes	Duschenes
 Pflomm	Pflomm
 Schneider	Schneider
 Kratzer	Kratzer
-Rad, v., Dr.	Rad, v.
+Rad, v., Dr.	Rad
 -	-
 -	-
 Weber	Weber
@@ -11142,8 +11142,8 @@ Münzenmaier	Münzenmaier
 Moosbrugger	Moosbrugger
 Strobel	Strobel
 Auchter	Auchter
-Kaulla, v.	Kaulla, v.
-Kaulla, v.	Kaulla, v.
+Kaulla, v.	Kaulla
+Kaulla, v.	Kaulla
 Vögele	Vögele
 Silber	Silber
 Pfeiffer	Pfeiffer
@@ -11179,7 +11179,7 @@ Halbritter	Halbritter
 Werner, Dr.	Werner
 Frieß	Frieß
 Christ	Christ
-Faber-Castell, Graf v.	Faber-Castell, v.
+Faber-Castell, Graf v.	Faber-Castell
 Merklein	Merklein
 Betscher	Betscher
 Cabolet	Cabolet
@@ -11209,7 +11209,7 @@ Rosenthal	Rosenthal
 Dürr	Dürr
 Schum	Schum
 Horn	Horn
-Jahn, v.	Jahn, v.
+Jahn, v.	Jahn
 -	-
 Rehm	Rehm
 Stöhr	Stöhr
@@ -11266,14 +11266,14 @@ Kleefeld	Kleefeld
 Mez & Söhne	Mez & Söhne
 Selz	Selz
 Rißler, Dr.	Rißler
-Gleichenstein, Baronin v.	Gleichenstein, v.
+Gleichenstein, Baronin v.	Gleichenstein
 Determann, Dr.	Determann
 Bader	Bader
 Bader	Bader
 Scheib, Dr. med.	Scheib
 Gruber, Dr.	Gruber
 Metzingen, Freiherr von	Metzingen
-Schauenburg, Frhr. v.	Schauenburg, Frhr. v.
+Schauenburg, Frhr. v.	Schauenburg
 Schöndube	Schöndube
 Bissinger	Bissinger
 Schermer, Dr.	Schermer
@@ -11336,7 +11336,7 @@ Madlener	Madlener
 Boerr	Boerr
 Schaal	Schaal
 Schmidt-Polex	Schmidt-Polex
-Auer v. Herrenkirchen	Auer v. Herrenkirchen
+Auer v. Herrenkirchen	Auer Herrenkirchen
 Fischl	Fischl
 -	-
 -	-
@@ -11353,7 +11353,7 @@ Weinhard	Weinhard
 Baur	Baur
 Großelfinger	Großelfinger
 Ilg	Ilg
-Weiden, Frhr. v.	Weiden, Frhr. v.
+Weiden, Frhr. v.	Weiden
 Albrecht	Albrecht
 Bendel	Bendel
 Bendel	Bendel
@@ -11487,13 +11487,13 @@ Steimer	Steimer
 Fritsch	Fritsch
 Gramlich	Gramlich
 Trefz	Trefz
-Nagell, Freifrau v.	Nagell, v.
+Nagell, Freifrau v.	Nagell
 -	-
 Hüfner	Hüfner
 Müller	Müller
 Kohlbecker	Kohlbecker
 Letulé	Letulé
-Cloßmann, v.	Cloßmann, v.
+Cloßmann, v.	Cloßmann
 Belewsky, Graf	Belewsky
 Werzinger	Werzinger
 Schmidt	Schmidt
@@ -11615,7 +11615,7 @@ Jetter	Jetter
 Gern	Gern
 Weber	Weber
 Ziegler	Ziegler
-Süßkind, Frhr. v.	Süßkind, Frhr. v.
+Süßkind, Frhr. v.	Süßkind
 Gaiser	Gaiser
 -	-
 -	-
@@ -11734,7 +11734,7 @@ Volz	Volz
 Göhrum, Dr. med.	Göhrum
 Flinsch	Flinsch
 Harning	Harning
-Maur, v.	Maur, v.
+Maur, v.	Maur
 Wolf	Wolf
 Seitz	Seitz
 Frank	Frank
@@ -11816,8 +11816,8 @@ Wagner	Wagner
 Seidle	Seidle
 Zaiß	Zaiß
 Zaiß	Zaiß
-Sonntag, v.	Sonntag, v.
-Neyperg, Gräfin v.	Neyperg, v.
+Sonntag, v.	Sonntag
+Neyperg, Gräfin v.	Neyperg
 Kuch	Kuch
 Enderle	Enderle
 Jurny	Jurny
@@ -11841,12 +11841,12 @@ Keilhau	Keilhau
 Goedecker	Goedecker
 Drescher	Drescher
 Rathgeber	Rathgeber
-Meister, v.	Meister, v.
+Meister, v.	Meister
 Müller	Müller
 Dunlop	Dunlop
 Cron	Cron
 Lotz	Lotz
-Goutta, v.	Goutta, v.
+Goutta, v.	Goutta
 Albert, Dr.	Albert
 Priester	Priester
 Lehnard	Lehnard
@@ -11855,7 +11855,7 @@ Becher	Becher
 Schäfer	Schäfer
 Werner	Werner
 Balzer	Balzer
-Wussow, v.	Wussow, v.
+Wussow, v.	Wussow
 Frank	Frank
 Finger	Finger
 Becker	Becker
@@ -11870,8 +11870,8 @@ Rußland, Großfürst von	Rußland, Großfürst
 Bommersheim	Bommersheim
 Croix, de la	Croix
 Croix, de la	Croix
-Oldenburg, Hoh. Prinz v.	Oldenburg, Hoh. v.
-Brüning, v.	Brüning, v.
+Oldenburg, Hoh. Prinz v.	Oldenburg, Hoh.
+Brüning, v.	Brüning
 Miele	Miele
 Baist	Baist
 Schäfer	Schäfer
@@ -11885,12 +11885,12 @@ Schwarz	Schwarz
 -	-
 Haas	Haas
 Lönholdt	Lönholdt
-Mumm v. Schwarzenstein	Mumm v. Schwarzenstein
+Mumm v. Schwarzenstein	Mumm Schwarzenstein
 Schepeler	Schepeler
 Schopflocher	Schopflocher
 -	-
 Knöll	Knöll
-Rath, v.	Rath, v.
+Rath, v.	Rath
 Fulda	Fulda
 Hirsch	Hirsch
 -	-
@@ -11905,7 +11905,7 @@ Scheib	Scheib
 Gaus	Gaus
 Kiehl	Kiehl
 Hoffmann	Hoffmann
-Grunelius, v.	Grunelius, v.
+Grunelius, v.	Grunelius
 Pitz	Pitz
 Osterheld	Osterheld
 Teike	Teike
@@ -11933,9 +11933,9 @@ Lindemann	Lindemann
 Walter	Walter
 Brüsewitz, Dr.	Brüsewitz
 Horneffer, Dr.	Horneffer
-Bockelberg, v.	Bockelberg, v.
+Bockelberg, v.	Bockelberg
 Elsner	Elsner
-Kaphengst, v.	Kaphengst, v.
+Kaphengst, v.	Kaphengst
 Müglich, Dr.	Müglich
 Kern	Kern
 Dostert, Dr.	Dostert
@@ -12027,7 +12027,7 @@ Kuhlmey	Kuhlmey
 -	-
 Langguth	Langguth
 Langguth	Langguth
-Deylen, v.	Deylen, v.
+Deylen, v.	Deylen
 Feltjen	Feltjen
 Honig	Honig
 Matthies	Matthies
@@ -12071,7 +12071,7 @@ Hoopmann	Hoopmann
 -	-
 -	-
 Kluxen	Kluxen
-Kempski-Racoszyn, v.	Kempski-Racoszyn, v.
+Kempski-Racoszyn, v.	Kempski-Racoszyn
 Krapp	Krapp
 Eylers	Eylers
 Fischer	Fischer
@@ -12133,7 +12133,7 @@ Uhlmann, Dr.	Uhlmann
 Hönscheid	Hönscheid
 Liedmann	Liedmann
 Brod	Brod
-Recklinghausen, v.	Recklinghausen, v.
+Recklinghausen, v.	Recklinghausen
 Maas	Maas
 Schneider	Schneider
 Krause	Krause
@@ -12213,7 +12213,7 @@ Möller	Möller
 Eberhardt	Eberhardt
 Attila	Attila
 Söhngen	Söhngen
-Gienanth, v.	Gienanth, v.
+Gienanth, v.	Gienanth
 Nützel, Dr.	Nützel
 Schäfer	Schäfer
 -	-
@@ -12242,7 +12242,7 @@ Besseler	Besseler
 Schepp	Schepp
 Letschert	Letschert
 Stein, jr.	Stein
-Oheimb, v.	Oheimb, v.
+Oheimb, v.	Oheimb
 Thuy	Thuy
 Beck	Beck
 Verheyen	Verheyen
@@ -12265,12 +12265,12 @@ Hahn	Hahn
 Gerlach	Gerlach
 Drescher	Drescher
 Fock	Fock
-Grunelius, v.	Grunelius, v.
+Grunelius, v.	Grunelius
 Abeles	Abeles
-Grunelius, v.	Grunelius, v.
+Grunelius, v.	Grunelius
 -	-
 -	-
-Goldschmidt-Rothschild, v.	Goldschmidt-Rothschild, v.
+Goldschmidt-Rothschild, v.	Goldschmidt-Rothschild
 Obernzenner	Obernzenner
 -	-
 Schuster	Schuster
@@ -12294,11 +12294,11 @@ Miquel, Dr.	Miquel
 -	-
 -	-
 Kuhmichel	Kuhmichel
-Weinberg, v.	Weinberg, v.
+Weinberg, v.	Weinberg
 Weidner, Dr.	Weidner
 Klepper	Klepper
 Fliegel	Fliegel
-Meister, v., Dr.	Meister, v.
+Meister, v., Dr.	Meister
 Albert	Albert
 Balling	Balling
 Heuß	Heuß
@@ -12309,7 +12309,7 @@ Göring, Dr.	Göring
 Amberg	Amberg
 Katz	Katz
 Bretthauer	Bretthauer
-Stumm, Freifrau v.	Stumm, v.
+Stumm, Freifrau v.	Stumm
 Huppertz	Huppertz
 Kircher	Kircher
 Schmelzer	Schmelzer
@@ -12318,12 +12318,12 @@ Jung, Dr. med.	Jung
 Leybold	Leybold
 Schütz	Schütz
 Brillerty, Dr. med.	Brillerty
-Bischoffshausen, v.	Bischoffshausen, v.
+Bischoffshausen, v.	Bischoffshausen
 Schultz	Schultz
 Berghöfer	Berghöfer
 Auler, Dr.	Auler
 Erny	Erny
-Rieß, v.	Rieß, v.
+Rieß, v.	Rieß
 Schneider	Schneider
 Raven	Raven
 -	-
@@ -12366,7 +12366,7 @@ Gans	Gans
 -	-
 Weber, Dr. jur.	Weber
 Kahsen	Kahsen
-Passavant, v.	Passavant, v.
+Passavant, v.	Passavant
 Heerdt	Heerdt
 -	-
 -	-
@@ -12420,7 +12420,7 @@ Hildebrandt	Hildebrandt
 Meinecke	Meinecke
 Bosse	Bosse
 Dienst, Dr. med.	Dienst
-Hammerstein, Frhr. v.	Hammerstein, Frhr. v.
+Hammerstein, Frhr. v.	Hammerstein
 Bodenhaupt	Bodenhaupt
 Schulz	Schulz
 Röhrhop	Röhrhop
@@ -12453,7 +12453,7 @@ Hülster	Hülster
 Bokelmann	Bokelmann
 Roselieb	Roselieb
 Reuter	Reuter
-Heyde, v. der	Heyde, v. der
+Heyde, v. der	Heyde der
 Rühe	Rühe
 Wiehemeyer	Wiehemeyer
 Wieman	Wieman
@@ -12535,11 +12535,11 @@ Seeger	Seeger
 -	-
 Kronsweide	Kronsweide
 Helbig	Helbig
-Moltke, Graf v.	Moltke, v.
+Moltke, Graf v.	Moltke
 Albers	Albers
 Schröder	Schröder
-Hülsen, v. d.	Hülsen, v. d.
-v. Hülst	v. Hülst
+Hülsen, v. d.	Hülsen d.
+v. Hülst	Hülst
 Bahns	Bahns
 Wilken	Wilken
 Hove, van	Hove
@@ -12672,7 +12672,7 @@ Lieber	Lieber
 Suder	Suder
 Väth, Dr. med.	Väth
 Roland	Roland
-Löw von und zu Steinfurth, Frhr.	Löw Steinfurth, Frhr.
+Löw von und zu Steinfurth, Frhr.	Löw Steinfurth
 Völker	Völker
 Mandl	Mandl
 Grün	Grün
@@ -12724,7 +12724,7 @@ Wunderlich	Wunderlich
 Dennhöfer	Dennhöfer
 Ittner	Ittner
 Römer	Römer
-Teuffel, Frhr. v.	Teuffel, Frhr. v.
+Teuffel, Frhr. v.	Teuffel
 Weckerlein	Weckerlein
 Müller	Müller
 Soldan	Soldan
@@ -12842,13 +12842,13 @@ Jäger	Jäger
 Bruder	Bruder
 Ende	Ende
 Künzel	Künzel
-Conta, v.	Conta, v.
+Conta, v.	Conta
 Ploß	Ploß
 -	-
 -	-
 Mühlhaus	Mühlhaus
 Schricker	Schricker
-Ortenburg, Graf v.	Ortenburg, v.
+Ortenburg, Graf v.	Ortenburg
 Kropf	Kropf
 Pöhlmann	Pöhlmann
 Gebhardt	Gebhardt
@@ -12864,7 +12864,7 @@ Louis	Louis
 Göß	Göß
 Klaußner	Klaußner
 Maier	Maier
-Schwarz, v.	Schwarz, v.
+Schwarz, v.	Schwarz
 Rupp	Rupp
 Teichner, Dr.	Teichner
 Lacher	Lacher
@@ -12942,9 +12942,9 @@ Römer	Römer
 Oberdorfer	Oberdorfer
 Froschhammer	Froschhammer
 Deplaz	Deplaz
-Thurn u. Taxis, Fürst v.	Thurn u. Taxis, v.
+Thurn u. Taxis, Fürst v.	Thurn u. Taxis
 Wolf	Wolf
-Thurn u. Taxis, Fürst v.	Thurn u. Taxis, v.
+Thurn u. Taxis, Fürst v.	Thurn u. Taxis
 Zacharias	Zacharias
 Veil	Veil
 Süß-Schülein	Süß-Schülein
@@ -12989,8 +12989,8 @@ Bauer	Bauer
 Bartsch	Bartsch
 Nahr	Nahr
 Brougier	Brougier
-Gleichen-Rußwurm, Frhr. v.	Gleichen-Rußwurm, Frhr. v.
-Cramer-Klett, Frhr. v.	Cramer-Klett, Frhr. v.
+Gleichen-Rußwurm, Frhr. v.	Gleichen-Rußwurm
+Cramer-Klett, Frhr. v.	Cramer-Klett
 Lauer	Lauer
 Froschmeier	Froschmeier
 Felber	Felber
@@ -13098,7 +13098,7 @@ Presber	Presber
 Seiberth	Seiberth
 -	-
 Ober	Ober
-Wächter, v.	Wächter, v.
+Wächter, v.	Wächter
 Reitz	Reitz
 Lauer	Lauer
 Honacker	Honacker
@@ -13113,7 +13113,7 @@ Weber	Weber
 Linck	Linck
 Stein, Dr. med.	Stein
 Ritter	-
-Wächter, v.	Wächter, v.
+Wächter, v.	Wächter
 Heil	Heil
 Möbus	Möbus
 Hahn, Dr.	Hahn
@@ -13178,13 +13178,13 @@ Müller, Dr.	Müller
 Geiger	Geiger
 Rattenhuber	Rattenhuber
 Bucher	Bucher
-Michael, v.	Michael, v.
+Michael, v.	Michael
 Dambacher	Dambacher
 Baumgartner	Baumgartner
 Zeh	Zeh
 Straßer	Straßer
-Poschinger, v.	Poschinger, v.
-Krempelhuber, v.	Krempelhuber, v.
+Poschinger, v.	Poschinger
+Krempelhuber, v.	Krempelhuber
 Bartl	Bartl
 Dinges	Dinges
 Schuhbauer	Schuhbauer
@@ -13193,7 +13193,7 @@ Bogenrieder	Bogenrieder
 Mitterwallner	Mitterwallner
 -	-
 Almer	Almer
-Geyso, Frhr. v.	Geyso, Frhr. v.
+Geyso, Frhr. v.	Geyso
 Fraaz, Dr.	Fraaz
 Kronwitter	Kronwitter
 Lehr, Dr.	Lehr
@@ -13212,7 +13212,7 @@ Limbrunner	Limbrunner
 Sichart	Sichart
 Aicher	Aicher
 Kellner	Kellner
-Preysing, Gräfin v.	Preysing, v.
+Preysing, Gräfin v.	Preysing
 Gmelch	Gmelch
 Diemand	Diemand
 Zehentner	Zehentner
@@ -13252,7 +13252,7 @@ Sensburg	Sensburg
 Groll	Groll
 Votz	Votz
 Erggelet, Baronin	Erggelet
-Malberg, Frhr. v.	Malberg, Frhr. v.
+Malberg, Frhr. v.	Malberg
 Gey	Gey
 Aumüller	Aumüller
 Lederer, Dr.	Lederer
@@ -13262,7 +13262,7 @@ Vogel, Dr.	Vogel
 Heidenberger	Heidenberger
 Ludewig	Ludewig
 Bücherl	Bücherl
-Büsing-Orville, Frhr. v.	Büsing-Orville, Frhr. v.
+Büsing-Orville, Frhr. v.	Büsing-Orville
 Müller	Müller
 Schwarz	Schwarz
 Peckert, Dr.	Peckert
@@ -13300,7 +13300,7 @@ Gautsch	Gautsch
 Tomaselli	Tomaselli
 Seibold	Seibold
 Cherrière	Cherrière
-Fraunberg, Frhr. v.	Fraunberg, Frhr. v.
+Fraunberg, Frhr. v.	Fraunberg
 Fohr	Fohr
 Rackl	Rackl
 Gaßner	Gaßner
@@ -13359,13 +13359,13 @@ Suiter	Suiter
 Wolf	Wolf
 Mader	Mader
 Stolz	Stolz
-Haller, Baron v.	Haller, v.
+Haller, Baron v.	Haller
 Miller	Miller
 Frühauf	Frühauf
 Merk	Merk
 Rosner	Rosner
 Wöllmer	Wöllmer
-Poschinger, v.	Poschinger, v.
+Poschinger, v.	Poschinger
 Stoppel	Stoppel
 Langenmayr	Langenmayr
 Gattermann	Gattermann
@@ -13388,7 +13388,7 @@ Schütz	Schütz
 Praun	Praun
 Born	Born
 Jahl	Jahl
-Landwehr, Ritter v.	Landwehr, v.
+Landwehr, Ritter v.	Landwehr
 Schindler	Schindler
 Stark	Stark
 Bayerlein	Bayerlein
@@ -13412,7 +13412,7 @@ Preisinger	Preisinger
 Neuner	Neuner
 Frank	Frank
 Gerlach	Gerlach
-Lerchenfeld, Frhr. v.	Lerchenfeld, Frhr. v.
+Lerchenfeld, Frhr. v.	Lerchenfeld
 Grasmück	Grasmück
 Neundörfer	Neundörfer
 Popp	Popp
@@ -13426,8 +13426,8 @@ Chenevière	Chenevière
 Dollfus	Dollfus
 Blum	Blum
 Dietz	Dietz
-Kruse, v.	Kruse, v.
-Kruse, v.	Kruse, v.
+Kruse, v.	Kruse
+Kruse, v.	Kruse
 Wenning	Wenning
 Wehrung, Dr.	Wehrung
 Hammann, Dr. med.	Hammann
@@ -13517,11 +13517,11 @@ Schütz	Schütz
 Henriet	Henriet
 Henriet	Henriet
 Levy	Levy
-Maassen, v.	Maassen, v.
+Maassen, v.	Maassen
 Kraft	Kraft
 Marx-Schöser	Marx-Schöser
 Cunze	Cunze
-Grafenstein, v.	Grafenstein, v.
+Grafenstein, v.	Grafenstein
 Schaeffer, Dr.	Schaeffer
 Joder	Joder
 -	-
@@ -13584,7 +13584,7 @@ Noel	Noel
 Schmesser	Schmesser
 Bloch, Dr.	Bloch
 Krüger, Dr.	Krüger
-Haneke, v.	Haneke, v.
+Haneke, v.	Haneke
 Chevalier & fils	Chevalier & fils
 Cristmann	Cristmann
 Rohne	Rohne
@@ -13760,12 +13760,12 @@ Großmann	Großmann
 Schmidt, Dr.	Schmidt
 Zillessen, Dr.	Zillessen
 Faber	Faber
-Osten, v. d.	Osten, v. d.
+Osten, v. d.	Osten d.
 Baumann	Baumann
 Orenstein	Orenstein
 Uhlig	Uhlig
 Tepling, Dr. med.	Tepling
-Knebel-Doeberitz, v.	Knebel-Doeberitz, v.
+Knebel-Doeberitz, v.	Knebel-Doeberitz
 Matschoß	Matschoß
 Papst	Papst
 Siemens	Siemens
@@ -13794,7 +13794,7 @@ Ebert	Ebert
 Bardeleben	Bardeleben
 Stoewer	Stoewer
 Stoewer	Stoewer
-v. Hagen	v. Hagen
+v. Hagen	Hagen
 Zietlow	Zietlow
 Ludewig	Ludewig
 Schultz	Schultz
@@ -13834,7 +13834,7 @@ Bockemüller	Bockemüller
 Bukowski	Bukowski
 Kunze	Kunze
 Koch	Koch
-Davier, v.	Davier, v.
+Davier, v.	Davier
 Smalian	Smalian
 Hasse	Hasse
 Dreßler	Dreßler
@@ -13962,7 +13962,7 @@ Bösch	Bösch
 Kramer	Kramer
 Prinzhorn	Prinzhorn
 Köhler	Köhler
-Soosten, v.	Soosten, v.
+Soosten, v.	Soosten
 Wuth	Wuth
 Köhler	Köhler
 Heecks	Heecks
@@ -14056,7 +14056,7 @@ Engelmann	Engelmann
 Kuhlmann	Kuhlmann
 Stoltenberg	Stoltenberg
 Krancke, Dr.	Krancke
-Berstel, v.	Berstel, v.
+Berstel, v.	Berstel
 Bokelberg	Bokelberg
 Fiek	Fiek
 Plath	Plath
@@ -14065,14 +14065,14 @@ Düwell	Düwell
 Saarmann, Dr. med.	Saarmann
 Kaltenstein	Kaltenstein
 Tödter	Tödter
-Rönn, v.	Rönn, v.
+Rönn, v.	Rönn
 Spreen	Spreen
 Hillemann	Hillemann
 Reuter, de	Reuter
 Gensch	Gensch
 Kamping	Kamping
 Huntemann	Huntemann
-Lintel, v.	Lintel, v.
+Lintel, v.	Lintel
 Jaffé	Jaffé
 Stürenberg	Stürenberg
 Raberg	Raberg
@@ -14109,7 +14109,7 @@ Grunwald	Grunwald
 Ahrens	Ahrens
 Matusch	Matusch
 -	-
-Hinckeldey, v.	Hinckeldey, v.
+Hinckeldey, v.	Hinckeldey
 Skobel	Skobel
 Paulig	Paulig
 Wetzel	Wetzel
@@ -14165,8 +14165,8 @@ Müller	Müller
 Dippe-Bettmar	Dippe-Bettmar
 Köhler	Köhler
 Croll	Croll
-Langermann, v.	Langermann, v.
-Arnim, v.	Arnim, v.
+Langermann, v.	Langermann
+Arnim, v.	Arnim
 Müller	Müller
 Friese	Friese
 Schossig	Schossig
@@ -14180,7 +14180,7 @@ Trepte, Dr. med.	Trepte
 Honemann	Honemann
 Koller	Koller
 Meyer	Meyer
-Hodenberg, Frhr. v.	Hodenberg, Frhr. v.
+Hodenberg, Frhr. v.	Hodenberg
 Warnecke	Warnecke
 Korden	Korden
 Voges	Voges
@@ -14352,7 +14352,7 @@ Hagelstein	Hagelstein
 Duve	Duve
 Langhaus	Langhaus
 Hermet	Hermet
-v. Eichen	v. Eichen
+v. Eichen	Eichen
 Gorsky	Gorsky
 Marten	Marten
 Luther	Luther
@@ -14361,7 +14361,7 @@ Mind	Mind
 Lund	Lund
 Hansen	Hansen
 Frandsen	Frandsen
-v. Brockenhuus-Schack	v. Brockenhuus-Schack
+v. Brockenhuus-Schack	Brockenhuus-Schack
 Gronholz	Gronholz
 Deichmann	Deichmann
 Paustian	Paustian
@@ -14684,11 +14684,11 @@ Kolping	Kolping
 Unger	Unger
 Friedmann	Friedmann
 Graf	-
-Wülfing, v.	Wülfing, v.
+Wülfing, v.	Wülfing
 Henkels	Henkels
 Esser	Esser
 Dresen	Dresen
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
 Brock	Brock
 -	-
 Bersch	Bersch
@@ -14709,7 +14709,7 @@ Hoch	Hoch
 Wissing	Wissing
 Weyers	Weyers
 Schlutius, Dr.	Schlutius
-Krüchten, v.	Krüchten, v.
+Krüchten, v.	Krüchten
 Jans	Jans
 Leendertz	Leendertz
 Westermann	Westermann
@@ -14795,7 +14795,7 @@ Becker	Becker
 Weingand	Weingand
 Weingand	Weingand
 Schlüter	Schlüter
-Günther, v.	Günther, v.
+Günther, v.	Günther
 Könemann	Könemann
 Erdmann	Erdmann
 Lindgens Erben	Lindgens Erben
@@ -14907,9 +14907,9 @@ Dörenkamp	Dörenkamp
 Eigen, Dr. med.	Eigen
 Bohm	Bohm
 Funke	Funke
-Gahlen, v.	Gahlen, v.
+Gahlen, v.	Gahlen
 -	-
-Oepen, v.	Oepen, v.
+Oepen, v.	Oepen
 Weber	Weber
 Müller	Müller
 -	-
@@ -14984,13 +14984,13 @@ Mahl	Mahl
 Müller	Müller
 Stengl	Stengl
 Leist	Leist
-Scheinvogel, v.	Scheinvogel, v.
+Scheinvogel, v.	Scheinvogel
 -	-
 Haller	Haller
 Jud	Jud
 Schwarz	Schwarz
 Anderl	Anderl
-Hirsch, Frhr. v., Dr.	Hirsch, Frhr. v.
+Hirsch, Frhr. v., Dr.	Hirsch
 Scheidemandel	Scheidemandel
 Gröber	Gröber
 Freundlich	Freundlich
@@ -15006,12 +15006,12 @@ Fuchs	Fuchs
 Löwengart	Löwengart
 -	-
 Böhm	Böhm
-Feilitzsch, Frhr. v.	Feilitzsch, Frhr. v.
+Feilitzsch, Frhr. v.	Feilitzsch
 Bieringer	Bieringer
 Humplmayr	Humplmayr
 Ragaller	Ragaller
 -	-
-Staff gen. Reitzenstein, Baron v.	Staff gen. Reitzenstein, v.
+Staff gen. Reitzenstein, Baron v.	Staff gen. Reitzenstein
 Schmid, Dr.	Schmid
 Sahner	Sahner
 Kustermann	Kustermann
@@ -15023,7 +15023,7 @@ Hintner	Hintner
 Egger	Egger
 Sachs	Sachs
 Humplmeier	Humplmeier
-Steffens-Frauenweiler, Frhr. Dr. v.	Steffens-Frauenweiler, Frhr. v.
+Steffens-Frauenweiler, Frhr. Dr. v.	Steffens-Frauenweiler
 Kattwinkel, Dr. med.	Kattwinkel
 Deßloch	Deßloch
 Scholl, Dr. phil.	Scholl
@@ -15035,7 +15035,7 @@ Kiefer	Kiefer
 -	-
 -	-
 Schlagintweit, Dr.	Schlagintweit
-Haniel v. Hainhausen	Haniel v. Hainhausen
+Haniel v. Hainhausen	Haniel Hainhausen
 Haas, Dr., gen. Hartmann	Haas, , gen. Hartmann
 Schad	Schad
 Schad	Schad
@@ -15051,7 +15051,7 @@ Frese	Frese
 Rating	Rating
 Sülzenfuß	Sülzenfuß
 Kampmann	Kampmann
-Koesteritz, v.	Koesteritz, v.
+Koesteritz, v.	Koesteritz
 Hülsermann	Hülsermann
 -	-
 -	-
@@ -15096,9 +15096,9 @@ Koch, Dr. med.	Koch
 Rautenstrauch	Rautenstrauch
 Zettelmeyer	Zettelmeyer
 Kröcher	Kröcher
-Boch, v.	Boch, v.
-Boch-Galhau, Dr. v.	Boch-Galhau, v.
-Raynand geb. Boch, v.	Raynand geb. Boch, v.
+Boch, v.	Boch
+Boch-Galhau, Dr. v.	Boch-Galhau
+Raynand geb. Boch, v.	Raynand Boch
 Sebastian, Dr.	Sebastian
 Kleckel	Kleckel
 Herz	Herz
@@ -15117,7 +15117,7 @@ Ehrhardt & Schmer	Ehrhardt & Schmer
 Lingenbrink	Lingenbrink
 Eckardt	Eckardt
 Pabst, Dr.	Pabst
-Vopelius, v.	Vopelius, v.
+Vopelius, v.	Vopelius
 Schneider	Schneider
 Pappenheim, Graf z.	Pappenheim, z.
 Boes	Boes
@@ -15145,7 +15145,7 @@ Martin	Martin
 Wirth	Wirth
 Schwarzfischer	Schwarzfischer
 Schenk	Schenk
-v. Schilling	v. Schilling
+v. Schilling	Schilling
 Kunzer	Kunzer
 Haugg	Haugg
 Hecker	Hecker
@@ -15160,7 +15160,7 @@ Schindler	Schindler
 Lutter	Lutter
 Baunscheidt	Baunscheidt
 Hoch	Hoch
-Zastrow, v.	Zastrow, v.
+Zastrow, v.	Zastrow
 Schleicher	Schleicher
 Grosch	Grosch
 Kornman	Kornman
@@ -15204,7 +15204,7 @@ Sulzbach	Sulzbach
 Leihauf	Leihauf
 -	-
 Metzger	Metzger
-Montgelas, Graf v.	Montgelas, v.
+Montgelas, Graf v.	Montgelas
 Edelmann, Dr.	Edelmann
 Bartholomae	Bartholomae
 Soyter	Soyter
@@ -15223,7 +15223,7 @@ Bauer	Bauer
 Brogier	Brogier
 Schleicher	Schleicher
 -	-
-Bayern, Prinz v.	Bayern, v.
+Bayern, Prinz v.	Bayern
 Alberty	Alberty
 -	-
 -	-
@@ -15234,14 +15234,14 @@ Nabholz	Nabholz
 Rosipal	Rosipal
 Bausewein	Bausewein
 Hansjakob	Hansjakob
-Crailsheim, Frhr. v.	Crailsheim, Frhr. v.
+Crailsheim, Frhr. v.	Crailsheim
 Hobein, Dr.	Hobein
 Busch	Busch
-Moßner, v.	Moßner, v.
+Moßner, v.	Moßner
 Wolff	Wolff
 Goebel	Goebel
 Barabasch	Barabasch
-Limburg-Stirum, Graf v.	Limburg-Stirum, v.
+Limburg-Stirum, Graf v.	Limburg-Stirum
 Wolfskehl	Wolfskehl
 Bernhard	Bernhard
 Klein	Klein
@@ -15395,7 +15395,7 @@ Tugler	Tugler
 -	-
 Jung	Jung
 Baldenweck	Baldenweck
-Mosch, v.	Mosch, v.
+Mosch, v.	Mosch
 Heyde, von der	Heyde der
 Wernery	Wernery
 Schweizer	Schweizer
@@ -15410,7 +15410,7 @@ Bea	Bea
 Bea	Bea
 Reinbold	Reinbold
 Kleinmann	Kleinmann
-Schwob, geb. Simon	Schwob, geb. Simon
+Schwob, geb. Simon	Schwob Simon
 Kern, Dr. med.	Kern
 Schwenek	Schwenek
 Diezt, Dr.	Diezt
@@ -15418,7 +15418,7 @@ Bloch	Bloch
 Mißlin	Mißlin
 Sautier	Sautier
 Klein	Klein
-Schlumberger, v.	Schlumberger, v.
+Schlumberger, v.	Schlumberger
 Widerkehr	Widerkehr
 Schlumberger	Schlumberger
 Schlumberger	Schlumberger
@@ -15469,7 +15469,7 @@ Diercks, Dr.	Diercks
 Warnery	Warnery
 Brauer	Brauer
 Janes, Dr.	Janes
-Ginsheim, Frhr. v.	Ginsheim, Frhr. v.
+Ginsheim, Frhr. v.	Ginsheim
 Gerrer	Gerrer
 Winter, Dr.	Winter
 Wunnenburger	Wunnenburger
@@ -15515,7 +15515,7 @@ Pflüger	Pflüger
 Stoffleth	Stoffleth
 Hofer-Roth	Hofer-Roth
 Herosé	Herosé
-Fabrice, Freiherr v.	Fabrice, v.
+Fabrice, Freiherr v.	Fabrice
 Fuchs	Fuchs
 -	-
 Buhl	Buhl
@@ -15641,7 +15641,7 @@ Schindele	Schindele
 Stein	Stein
 Badda	Badda
 Keller	Keller
-Zorn v. Bulach, Baron	Zorn v. Bulach
+Zorn v. Bulach, Baron	Zorn Bulach
 Fontaine	Fontaine
 Weill	Weill
 Moschenroß, Dr.	Moschenroß
@@ -15748,7 +15748,7 @@ Sames	Sames
 Benz	Benz
 Wagner	Wagner
 Waldschmidt	Waldschmidt
-v. Hammacher	v. Hammacher
+v. Hammacher	Hammacher
 Berg	Berg
 Kraft	Kraft
 Magel	Magel
@@ -15763,7 +15763,7 @@ Kienzle	Kienzle
 Schlapp	Schlapp
 Jakoby	Jakoby
 Folz	Folz
-Reichenau, v.	Reichenau, v.
+Reichenau, v.	Reichenau
 Daßler	Daßler
 Jakoby VIII	Jakoby VIII
 Simon	Simon
@@ -15899,7 +15899,7 @@ Gieck	Gieck
 Heusch	Heusch
 Hübsch	Hübsch
 Doell	Doell
-Türkheim, v.	Türkheim, v.
+Türkheim, v.	Türkheim
 Jaeger	Jaeger
 -	-
 Matter	Matter
@@ -15973,7 +15973,7 @@ Gütermann	Gütermann
 Plähn, Dr.	Plähn
 Gerbig	Gerbig
 Lehmeyer	Lehmeyer
-Ow-Wachendorf, Frhr. v.	Ow-Wachendorf, Frhr. v.
+Ow-Wachendorf, Frhr. v.	Ow-Wachendorf
 Strecker	Strecker
 Kettner	Kettner
 Klotz	Klotz
@@ -16027,7 +16027,7 @@ Schubert	Schubert
 Richter	Richter
 Tangemann	Tangemann
 -	-
-Treuenfeld, v.	Treuenfeld, v.
+Treuenfeld, v.	Treuenfeld
 Fischer	Fischer
 Jürgens	Jürgens
 Niemitz	Niemitz
@@ -16130,7 +16130,7 @@ Jaksche	Jaksche
 Sievers	Sievers
 -	-
 -	-
-Destinon, v.	Destinon, v.
+Destinon, v.	Destinon
 Kröhnke	Kröhnke
 Lichtenfeld	Lichtenfeld
 Stade	Stade
@@ -16156,7 +16156,7 @@ Huster	Huster
 Storzner	Storzner
 Riecken	Riecken
 Busse	Busse
-Vogelsang, v.	Vogelsang, v.
+Vogelsang, v.	Vogelsang
 Schmidt	Schmidt
 Töbeck	Töbeck
 Thode	Thode
@@ -16189,14 +16189,14 @@ Meiners	Meiners
 Räthjen	Räthjen
 Schlieper	Schlieper
 Janßen	Janßen
-Thünen, v.	Thünen, v.
+Thünen, v.	Thünen
 Gossel, Dr. med.	Gossel
 Gossel, Dr.	Gossel
 Lahusen	Lahusen
 Holzenkämpfer	Holzenkämpfer
 Apian-Bennewitz	Apian-Bennewitz
 Müller	Müller
-Hammel, v.	Hammel, v.
+Hammel, v.	Hammel
 Niemann	Niemann
 Werner	Werner
 Thiele, Dr. med.	Thiele
@@ -16230,7 +16230,7 @@ Gerhardt	Gerhardt
 Haase	Haase
 Buckwitz	Buckwitz
 Larsen	Larsen
-Parzsiczky, v.	Parzsiczky, v.
+Parzsiczky, v.	Parzsiczky
 Schlemm	Schlemm
 Thiel	Thiel
 Berger	Berger
@@ -16241,7 +16241,7 @@ Schulz	Schulz
 Völlmer	Völlmer
 Ring	Ring
 Sgonina	Sgonina
-Rössing, Frhr. v.	Rössing, Frhr. v.
+Rössing, Frhr. v.	Rössing
 Hagemann	Hagemann
 Krauser	Krauser
 Schnaak	Schnaak
@@ -16314,7 +16314,7 @@ Wertheim	Wertheim
 Wickmann	Wickmann
 Hohenlohe-Öhringen, Fürst	Hohenlohe-Öhringen
 Wertheim	Wertheim
-Loebbecke, v.	Loebbecke, v.
+Loebbecke, v.	Loebbecke
 -	-
 Beutel	Beutel
 -	-
@@ -16370,7 +16370,7 @@ Dommenz	Dommenz
 Lehmann	Lehmann
 Reinhold	Reinhold
 Dargatz	Dargatz
-Frankenberg, Gräfin v.	Frankenberg, v.
+Frankenberg, Gräfin v.	Frankenberg
 Haude	Haude
 -	-
 -	-
@@ -16386,7 +16386,7 @@ Savignano	Savignano
 Geffers	Geffers
 Schimmelbusch	Schimmelbusch
 Grünstein	Grünstein
-Hartogensis, Dr. Freiherr v.	Hartogensis, v.
+Hartogensis, Dr. Freiherr v.	Hartogensis
 Goldschmidt	Goldschmidt
 Platz	Platz
 Jandorf	Jandorf
@@ -16435,7 +16435,7 @@ Deußen	Deußen
 Teschendorff	Teschendorff
 Arend	Arend
 Hirsch	Hirsch
-Arco, Graf v.	Arco, v.
+Arco, Graf v.	Arco
 Mallmann	Mallmann
 Wernicke	Wernicke
 Müller	Müller
@@ -16450,7 +16450,7 @@ Müller	Müller
 Mitzlaff	Mitzlaff
 -	-
 -	-
-Siemens, v.	Siemens, v.
+Siemens, v.	Siemens
 Goldschmidt	Goldschmidt
 Wegner	Wegner
 Czarnikow	Czarnikow
@@ -16474,7 +16474,7 @@ Beyer	Beyer
 Opitz	Opitz
 Simon	Simon
 -	-
-Mecklenburg, Herzog v.	Mecklenburg, v.
+Mecklenburg, Herzog v.	Mecklenburg
 Glombitza	Glombitza
 Glombitza	Glombitza
 Tietz	Tietz
@@ -16485,7 +16485,7 @@ Stock	Stock
 Büx	Büx
 -	-
 -	-
-Berkheim, Graf v.	Berkheim, v.
+Berkheim, Graf v.	Berkheim
 Stock	Stock
 Helfft	Helfft
 Busch	Busch
@@ -16513,7 +16513,7 @@ Hagen	Hagen
 Wendt	Wendt
 Segall	Segall
 Kappel	Kappel
-Hohberg und Buchwald, Baron v.	Hohberg und Buchwald, v.
+Hohberg und Buchwald, Baron v.	Hohberg und Buchwald
 -	-
 Wiesmann, Dr.	Wiesmann
 Tietz	Tietz
@@ -16580,7 +16580,7 @@ Eisler	Eisler
 Konerding	Konerding
 Sobotta	Sobotta
 Leichentritt	Leichentritt
-Mutzenbecher, Frhr. v.	Mutzenbecher, Frhr. v.
+Mutzenbecher, Frhr. v.	Mutzenbecher
 Lustig	Lustig
 Rotter, Professor Dr.	Rotter, Professor
 -	-
@@ -16683,7 +16683,7 @@ Jäger	Jäger
 Steger	Steger
 Boeßneck	Boeßneck
 Römer	Römer
-Einsiedel, v.	Einsiedel, v.
+Einsiedel, v.	Einsiedel
 Hering, Dr. med.	Hering
 Weber	Weber
 Swoboda	Swoboda
@@ -16706,7 +16706,7 @@ Flohr	Flohr
 Scheibel	Scheibel
 Turowski	Turowski
 Schröder	Schröder
-Michalkowsky, v.	Michalkowsky, v.
+Michalkowsky, v.	Michalkowsky
 Wilke	Wilke
 Liebisch	Liebisch
 Pächtner	Pächtner
@@ -16715,14 +16715,14 @@ Wilke	Wilke
 Buchhorn	Buchhorn
 Weigert	Weigert
 Enes	Enes
-Schleinitz, Frhr. v.	Schleinitz, Frhr. v.
+Schleinitz, Frhr. v.	Schleinitz
 -	-
 Rudolph	Rudolph
 Schauerhammer	Schauerhammer
 Scharffenstein	Scharffenstein
 -	-
 -	-
-Bleichröder, Baron v.	Bleichröder, v.
+Bleichröder, Baron v.	Bleichröder
 Mitscherlich	Mitscherlich
 Inter	Inter
 Schwerdt	Schwerdt
@@ -16788,7 +16788,7 @@ Thranitz	Thranitz
 Waha	Waha
 Escher	Escher
 Tippmann	Tippmann
-Döbler, geb. Unger	Döbler, geb. Unger
+Döbler, geb. Unger	Döbler Unger
 Lieberknecht	Lieberknecht
 Steinert	Steinert
 -	-
@@ -16801,7 +16801,7 @@ Thranitz	Thranitz
 Hübler	Hübler
 Siebel	Siebel
 Steinert	Steinert
-Schönburg-Waldenburg, Fürst v.	Schönburg-Waldenburg, v.
+Schönburg-Waldenburg, Fürst v.	Schönburg-Waldenburg
 Fickert	Fickert
 Spindler	Spindler
 Hauschild	Hauschild
@@ -16879,7 +16879,7 @@ Einhorn	Einhorn
 Kaiser	Kaiser
 Schulze	Schulze
 Fischer	Fischer
-Zieler und Klipphausen, Frhr. v.	Zieler und Klipphausen, Frhr. v.
+Zieler und Klipphausen, Frhr. v.	Zieler und Klipphausen
 Bachmann	Bachmann
 Roth	Roth
 Köchel	Köchel
@@ -17033,7 +17033,7 @@ Schulze	Schulze
 Jué	Jué
 Rohn	Rohn
 Stephan	Stephan
-Kaibacher, v.	Kaibacher, v.
+Kaibacher, v.	Kaibacher
 Edlich, Dr. med.	Edlich
 Hartung	Hartung
 Naumann	Naumann
@@ -17059,7 +17059,7 @@ Kohlstaedt	Kohlstaedt
 Naumann	Naumann
 Hörder	Hörder
 Liebau	Liebau
-Graeger geb. Reimer	Graeger geb. Reimer
+Graeger geb. Reimer	Graeger Reimer
 Schnabel, jr.	Schnabel
 Züchner	Züchner
 Israel	Israel
@@ -17072,7 +17072,7 @@ Diemler	Diemler
 Meyer	Meyer
 Faber	Faber
 Balzer	Balzer
-Mansberg, v.	Mansberg, v.
+Mansberg, v.	Mansberg
 Riemenschneider	Riemenschneider
 Reese	Reese
 Holub	Holub
@@ -17109,11 +17109,11 @@ Röhr	Röhr
 Back	Back
 Helms	Helms
 Niebuhr	Niebuhr
-Schröder, Baron v.	Schröder, v.
+Schröder, Baron v.	Schröder
 -	-
 -	-
 Junge	Junge
-Ohlen, v.	Ohlen, v.
+Ohlen, v.	Ohlen
 Behn	Behn
 Becker	Becker
 Mehren	Mehren
@@ -17178,8 +17178,8 @@ Strodthoff	Strodthoff
 Hillje	Hillje
 Buß, Dr. med.	Buß
 Meiners	Meiners
-Koscielsky, v.	Koscielsky, v.
-Tiele-Winckler, Frhr. v.	Tiele-Winckler, Frhr. v.
+Koscielsky, v.	Koscielsky
+Tiele-Winckler, Frhr. v.	Tiele-Winckler
 -	-
 Koester	Koester
 Rehwoldt	Rehwoldt
@@ -17220,7 +17220,7 @@ Davids	Davids
 Müller	Müller
 Sperrlich	Sperrlich
 d'Huvélé	d'Huvélé
-Lienen, v.	Lienen, v.
+Lienen, v.	Lienen
 Renken	Renken
 Kirchhoff	Kirchhoff
 Diekmann	Diekmann
@@ -17321,7 +17321,7 @@ Weis	Weis
 Bräuer	Bräuer
 Busse, Dr. med	Busse, med
 Opper	Opper
-Perglas, v., Freiherr	Perglas, v.
+Perglas, v., Freiherr	Perglas
 Gerber	Gerber
 Nitzsche	Nitzsche
 -	-
@@ -17349,7 +17349,7 @@ Berthold, Dr. med.	Berthold
 Fritzsch	Fritzsch
 Meyer	Meyer
 Bemmann	Bemmann
-Zimmermann, v.	Zimmermann, v.
+Zimmermann, v.	Zimmermann
 Panhans	Panhans
 Karg	Karg
 Braunsdorf	Braunsdorf
@@ -17359,7 +17359,7 @@ Haunstein	Haunstein
 Reinstadler	Reinstadler
 Naumann, Dr. med.	Naumann
 Meyrer, Dr. med.	Meyrer
-Zimmermann, v.	Zimmermann, v.
+Zimmermann, v.	Zimmermann
 Rößner	Rößner
 Huhn	Huhn
 -	-
@@ -17424,8 +17424,8 @@ Percy	Percy
 Seifert	Seifert
 Göhre, Dr. phil.	Göhre
 Dieterich, Dr. phil.	Dieterich
-Knorring, Baron v.	Knorring, v.
-Olszewski, v.	Olszewski, v.
+Knorring, Baron v.	Knorring
+Olszewski, v.	Olszewski
 Lässig	Lässig
 Angermann	Angermann
 Rüping	Rüping
@@ -17480,7 +17480,7 @@ Schloß	Schloß
 Lenk, Dr. med.	Lenk
 Kühnel	Kühnel
 Berndt	Berndt
-Medern, Graf v.	Medern, v.
+Medern, Graf v.	Medern
 Friedrich	Friedrich
 Granlund	Granlund
 Bartsch	Bartsch
@@ -17502,7 +17502,7 @@ Kleinau	Kleinau
 Altmann	Altmann
 Oppenheimer	Oppenheimer
 Nacke	Nacke
-Axelson, v.	Axelson, v.
+Axelson, v.	Axelson
 Herrmann	Herrmann
 Hunger	Hunger
 Meurer, Dr. med.	Meurer
@@ -17543,7 +17543,7 @@ Ter-Sacharianz	Ter-Sacharianz
 Goldammer	Goldammer
 Schnurbusch	Schnurbusch
 Kramer	Kramer
-Luttitz, v.	Luttitz, v.
+Luttitz, v.	Luttitz
 Dreyhaupt	Dreyhaupt
 Seidel	Seidel
 Frey	Frey
@@ -17579,7 +17579,7 @@ Haase	Haase
 Knoll	Knoll
 Richter	Richter
 Ramm	Ramm
-v. de Pforte	v. Pforte
+v. de Pforte	Pforte
 Kretzschmar	Kretzschmar
 Kriwanek	Kriwanek
 Ritter	-
@@ -17609,7 +17609,7 @@ Lippisch	Lippisch
 Hirt	Hirt
 Lehmann	Lehmann
 Demant	Demant
-Künigl-Ehrenburg, Graf v.	Künigl-Ehrenburg, v.
+Künigl-Ehrenburg, Graf v.	Künigl-Ehrenburg
 -	-
 -	-
 Stecher	Stecher
@@ -17682,7 +17682,7 @@ Riebe	Riebe
 Paul	Paul
 Hänig	Hänig
 Möschke	Möschke
-Terestschenko, v.	Terestschenko, v.
+Terestschenko, v.	Terestschenko
 Petermann	Petermann
 Vollrath	Vollrath
 Karl	Karl
@@ -17804,16 +17804,16 @@ Goldstein	Goldstein
 Brockmöller	Brockmöller
 Feldtmann	Feldtmann
 Ascher	Ascher
-Lentzen, geb. Maschmann	Lentzen, geb. Maschmann
+Lentzen, geb. Maschmann	Lentzen Maschmann
 -	-
 -	-
 Möller	Möller
-Eicken, v.	Eicken, v.
+Eicken, v.	Eicken
 Ratzeburg	Ratzeburg
 Deltschaft	Deltschaft
-Egloff, v.	Egloff, v.
+Egloff, v.	Egloff
 Busch	Busch
-Meden, v. d.	Meden, v. d.
+Meden, v. d.	Meden d.
 Jasser	Jasser
 Traun	Traun
 -	-
@@ -17841,7 +17841,7 @@ Buchtenkirch	Buchtenkirch
 Gerdau	Gerdau
 Rotermundt	Rotermundt
 Klint	Klint
-v. Pentz	v. Pentz
+v. Pentz	Pentz
 -	-
 -	-
 Dreyer	Dreyer
@@ -17855,7 +17855,7 @@ Lüth	Lüth
 Facklam	Facklam
 Kluge	Kluge
 Reck	Reck
-Tiele-Winckler, v.	Tiele-Winckler, v.
+Tiele-Winckler, v.	Tiele-Winckler
 Volquartz	Volquartz
 Westphal	Westphal
 Sievert	Sievert
@@ -17869,27 +17869,27 @@ Klöcking	Klöcking
 Grüschow	Grüschow
 Drewing	Drewing
 Lüth	Lüth
-Schalburg, v.	Schalburg, v.
+Schalburg, v.	Schalburg
 Anschütz, Dr. med.	Anschütz
 Schmock	Schmock
-Voß, Graf v.	Voß, v.
+Voß, Graf v.	Voß
 Niemann	Niemann
 Gahlbeck	Gahlbeck
 Haese. Dr. med.	Haese.
 Ludwig	Ludwig
-Levetzow, v.	Levetzow, v.
+Levetzow, v.	Levetzow
 Abrie	Abrie
 Rubien	Rubien
 -	-
 Möller	Möller
 Stein	Stein
-Leers, v.	Leers, v.
+Leers, v.	Leers
 Brockmöller	Brockmöller
 Reich	Reich
 Brüning	Brüning
 Fahsel	Fahsel
 Siggelkow	Siggelkow
-Hauff, Frhr. v.	Hauff, Frhr. v.
+Hauff, Frhr. v.	Hauff
 -	-
 Porthun	Porthun
 Martens	Martens
@@ -17902,7 +17902,7 @@ Terp	Terp
 Krause	Krause
 Beckert, Dr. med.	Beckert
 Jyrch	Jyrch
-Czyzeck v. Schmidaich	Czyzeck v. Schmidaich
+Czyzeck v. Schmidaich	Czyzeck Schmidaich
 Hallenberger, Dr. med.	Hallenberger
 Hoffmann	Hoffmann
 Bierbaum, Dr.	Bierbaum
@@ -17945,7 +17945,7 @@ Wehle	Wehle
 Müller	Müller
 -	-
 Steffani	Steffani
-Loeben, v.	Loeben, v.
+Loeben, v.	Loeben
 Bierig	Bierig
 Heukeshoven, Dr.	Heukeshoven
 Weidner	Weidner
@@ -18011,7 +18011,7 @@ Stahlschmidt	Stahlschmidt
 Baumann	Baumann
 Große	Große
 Deinhardt	Deinhardt
-v. Kmosko	v. Kmosko
+v. Kmosko	Kmosko
 Linke	Linke
 Große	Große
 Gorski	Gorski
@@ -18166,7 +18166,7 @@ Thyzel	Thyzel
 Jahn	Jahn
 Streitberger, Dr. med.	Streitberger
 Eckardt	Eckardt
-Brandis, v.	Brandis, v.
+Brandis, v.	Brandis
 Feßel	Feßel
 Schütze	Schütze
 Treffurt	Treffurt
@@ -18175,7 +18175,7 @@ Schneider	Schneider
 Zapf	Zapf
 Gundermann	Gundermann
 Stapff, Dr. med.	Stapff
-Conta, v.	Conta, v.
+Conta, v.	Conta
 Schreieck	Schreieck
 Hartzig	Hartzig
 Sorge	Sorge
@@ -18241,7 +18241,7 @@ Grünfeld	Grünfeld
 -	-
 Hintze	Hintze
 Trischkat	Trischkat
-Mendelssohn-Bartholdy, v.	Mendelssohn-Bartholdy, v.
+Mendelssohn-Bartholdy, v.	Mendelssohn-Bartholdy
 Koppel	Koppel
 Nehse	Nehse
 Fontana	Fontana
@@ -18252,7 +18252,7 @@ Bennigsohn	Bennigsohn
 Kliefoth	Kliefoth
 -	-
 Stullgys	Stullgys
-Bleichröder, v., Baron	Bleichröder, v.
+Bleichröder, v., Baron	Bleichröder
 Jonkherr van Vredenbruch	Jonkherr Vredenbruch
 -	-
 Schellhaß	Schellhaß
@@ -18279,7 +18279,7 @@ Freitag	Freitag
 -	-
 Eschenbach	Eschenbach
 Dietz	Dietz
-Büxenstein, v.	Büxenstein, v.
+Büxenstein, v.	Büxenstein
 Sachs	Sachs
 Uhlig	Uhlig
 Oliaß	Oliaß
@@ -18301,7 +18301,7 @@ Knoch	Knoch
 Türle	Türle
 Sattler	Sattler
 Eckey	Eckey
-Sierstorff, Graf v.	Sierstorff, v.
+Sierstorff, Graf v.	Sierstorff
 Plaschna	Plaschna
 Muggli	Muggli
 -	-
@@ -18341,7 +18341,7 @@ Limburg	Limburg
 Speyer, Dr.	Speyer
 Rohde	Rohde
 Vollmer	Vollmer
-Minden, v.	Minden, v.
+Minden, v.	Minden
 Buchwald	Buchwald
 Rudolf	Rudolf
 Giehoff	Giehoff
@@ -18372,7 +18372,7 @@ Buchloh	Buchloh
 Theile	Theile
 Krefft	Krefft
 Kaatzer	Kaatzer
-Kleist, Baron v.	Kleist, v.
+Kleist, Baron v.	Kleist
 Friedmann, Professor Dr.	Friedmann, Professor
 Barkowski	Barkowski
 Groß	Groß
@@ -18403,9 +18403,9 @@ Kucharczewski	Kucharczewski
 Roszner	Roszner
 Meyer	Meyer
 Schmidt	Schmidt
-Freiberg, Freiherr v.	Freiberg, v.
+Freiberg, Freiherr v.	Freiberg
 Marlier	Marlier
-Varendorff, Dr. med. v.	Varendorff, v.
+Varendorff, Dr. med. v.	Varendorff
 Stock	Stock
 Ruppelt	Ruppelt
 Hagendorf	Hagendorf
@@ -18490,7 +18490,7 @@ Greifenhagen	Greifenhagen
 Katzenellenbogen	Katzenellenbogen
 Oppenheim	Oppenheim
 Koller	Koller
-Mendelssohn, v.	Mendelssohn, v.
+Mendelssohn, v.	Mendelssohn
 -	-
 Hertzog	Hertzog
 Hertzog	Hertzog
@@ -18590,7 +18590,7 @@ Koschwitz	Koschwitz
 -	-
 Reichel	Reichel
 Röhll	Röhll
-Mendelssohn-Bartholdy, v.	Mendelssohn-Bartholdy, v.
+Mendelssohn-Bartholdy, v.	Mendelssohn-Bartholdy
 Hübscher	Hübscher
 Schrey	Schrey
 -	-
@@ -18605,7 +18605,7 @@ Gerloff	Gerloff
 Klauß	Klauß
 Engelhard	Engelhard
 Rogge	Rogge
-Arnim, Graf v.	Arnim, v.
+Arnim, Graf v.	Arnim
 Kühne	Kühne
 Kramer	Kramer
 Spitta	Spitta
@@ -18630,7 +18630,7 @@ Kruschel	Kruschel
 Schlag, Dr.	Schlag
 Riese	Riese
 Nowack	Nowack
-Wartenberg, v.	Wartenberg, v.
+Wartenberg, v.	Wartenberg
 Wolf	Wolf
 Reimnitz	Reimnitz
 Goepfert	Goepfert
@@ -18761,7 +18761,7 @@ Zemlin	Zemlin
 Schmidt	Schmidt
 Jaeckel	Jaeckel
 Streichhan	Streichhan
-Rozynski, v.	Rozynski, v.
+Rozynski, v.	Rozynski
 Thiele	Thiele
 Stolze	Stolze
 Hamann	Hamann
@@ -18917,8 +18917,8 @@ Marchal-Diehl	Marchal-Diehl
 Spieß	Spieß
 Claus	Claus
 Becker	Becker
-Schlumberger, v.	Schlumberger, v.
-Schlumberger, v.	Schlumberger, v.
+Schlumberger, v.	Schlumberger
+Schlumberger, v.	Schlumberger
 Catala	Catala
 Müller	Müller
 Kremer	Kremer
@@ -19013,7 +19013,7 @@ Breimaier	Breimaier
 Winghardt	Winghardt
 Hiestand	Hiestand
 Maucher	Maucher
-Quadt-Wykradt-Isny, Fürst v.	Quadt-Wykradt-Isny, v.
+Quadt-Wykradt-Isny, Fürst v.	Quadt-Wykradt-Isny
 Maier	Maier
 -	-
 Weite	Weite
@@ -19085,7 +19085,7 @@ Kiekopf	Kiekopf
 Gerster	Gerster
 Haug	Haug
 Hartung, Dr.	Hartung
-Schenk v. Stauffenberg, Freiherr	Schenk v. Stauffenberg
+Schenk v. Stauffenberg, Freiherr	Schenk Stauffenberg
 Werkmann	Werkmann
 -	-
 Scherfig	Scherfig
@@ -19121,7 +19121,7 @@ Gentzburger	Gentzburger
 Kretzschmar	Kretzschmar
 Scheidecker	Scheidecker
 Flesch	Flesch
-Holnstein, Graf v.	Holnstein, v.
+Holnstein, Graf v.	Holnstein
 Fuchs	Fuchs
 Fuzelier	Fuzelier
 Gillotin	Gillotin
@@ -19184,7 +19184,7 @@ Trautmann	Trautmann
 Klein	Klein
 Peterschmitt	Peterschmitt
 Bartholomaeus	Bartholomaeus
-Pourtalès, Graf v.	Pourtalès, v.
+Pourtalès, Graf v.	Pourtalès
 Ott	Ott
 Haberer	Haberer
 Züblin	Züblin
@@ -19315,9 +19315,9 @@ Sußmann	Sußmann
 Grünzweig	Grünzweig
 Vollmoeller, Dr. phil.	Vollmoeller
 Müller	Müller
-Jobst, v., Dr.	Jobst, v.
+Jobst, v., Dr.	Jobst
 Boeckh, Dr. med.	Boeckh
-Reitzenstein, Freifrau v.	Reitzenstein, v.
+Reitzenstein, Freifrau v.	Reitzenstein
 Kapp, von Gültstein	Kapp Gültstein
 Schiller	Schiller
 Benger	Benger
@@ -19406,7 +19406,7 @@ Hochstetter	Hochstetter
 Schilp	Schilp
 Xander	Xander
 Kaiser	Kaiser
-Schertel, v., Dr. med.	Schertel, v.
+Schertel, v., Dr. med.	Schertel
 Dittmar	Dittmar
 Mayer	Mayer
 Riedt	Riedt
@@ -19584,7 +19584,7 @@ Busse	Busse
 Kregmann	Kregmann
 Schmücker	Schmücker
 Möller	Möller
-Schlitz, Graf v.	Schlitz, v.
+Schlitz, Graf v.	Schlitz
 Scheer	Scheer
 Ziegler	Ziegler
 Zeschky	Zeschky
@@ -19667,7 +19667,7 @@ Mohr	Mohr
 Bernthsen	Bernthsen
 Scharff	Scharff
 Peter	Peter
-Koczian, v.	Koczian, v.
+Koczian, v.	Koczian
 Siemons	Siemons
 Rudolph	Rudolph
 Hipp	Hipp
@@ -19716,7 +19716,7 @@ Schaaf	Schaaf
 Jost	Jost
 Behrend, Dr.	Behrend
 Schade	Schade
-Kap-herr, Frhr. v.	Kap-herr, Frhr. v.
+Kap-herr, Frhr. v.	Kap-herr
 Donder, De	Donder
 Bena	Bena
 Charon	Charon
@@ -19928,7 +19928,7 @@ Wildenstein	Wildenstein
 Gestermann	Gestermann
 Rieber	Rieber
 -	-
-Samson, v.	Samson, v.
+Samson, v.	Samson
 Oser	Oser
 Staechelin	Staechelin
 Biehly	Biehly
@@ -20079,7 +20079,7 @@ Luttwig, Dr.	Luttwig
 Regnier, Dr.	Regnier
 Chevalier	Chevalier
 Béron	Béron
-Skal, v.	Skal, v.
+Skal, v.	Skal
 Wendel, de	Wendel
 -	-
 Couturier	Couturier
@@ -20102,7 +20102,7 @@ Koehring	Koehring
 Klein	Klein
 Mondlange	Mondlange
 Jäckle	Jäckle
-Vilatte, v., Graf dOutremont	Vilatte, v., dOutremont
+Vilatte, v., Graf dOutremont	Vilatte, dOutremont
 Laurent	Laurent
 Schaeffer, Dr.	Schaeffer
 Kieffer	Kieffer
@@ -20231,7 +20231,7 @@ Schauff	Schauff
 Röckerath	Röckerath
 Becker	Becker
 Kleinpaß	Kleinpaß
-Oppenheim, Frhr. v.	Oppenheim, Frhr. v.
+Oppenheim, Frhr. v.	Oppenheim
 -	-
 Leser	Leser
 -	-
@@ -20240,7 +20240,7 @@ Kentler	Kentler
 -	-
 -	-
 Winter	Winter
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
 Besser	Besser
 Miersch	Miersch
 Hoppe	Hoppe
@@ -20268,10 +20268,10 @@ Settels	Settels
 Paas	Paas
 Riethmaier, jr.	Riethmaier
 Bick	Bick
-Brüning, v., Dr.	Brüning, v.
-Weinberg, v.	Weinberg, v.
+Brüning, v., Dr.	Brüning
+Weinberg, v.	Weinberg
 Bosümer	Bosümer
-Löw, v.	Löw, v.
+Löw, v.	Löw
 Lwoff, Fürst	Lwoff
 Höß	Höß
 Lwoff, Fürst	Lwoff
@@ -20303,7 +20303,7 @@ Magl	Magl
 -	-
 Engel	Engel
 Pauly	Pauly
-Marx, v.	Marx, v.
+Marx, v.	Marx
 Klauer	Klauer
 Kilb, Dr. med.	Kilb
 Schepeler	Schepeler
@@ -20321,7 +20321,7 @@ Meister	Meister
 Lippert	Lippert
 Kohnspeyer	Kohnspeyer
 -	-
-Schey, Baron v.	Schey, v.
+Schey, Baron v.	Schey
 Diener	Diener
 -	-
 Schickling	Schickling
@@ -20342,18 +20342,18 @@ Römhild	Römhild
 Kruck	Kruck
 Rasche	Rasche
 Nahler	Nahler
-Grunelius, v.	Grunelius, v.
+Grunelius, v.	Grunelius
 Pracht	Pracht
 Brandes	Brandes
 Staudinger	Staudinger
 Kaletsch	Kaletsch
 Böttger	Böttger
 Heinemann, Dr. med.	Heinemann
-Maltitz, v.	Maltitz, v.
+Maltitz, v.	Maltitz
 Althans	Althans
 Hormann	Hormann
 Luft	Luft
-Goldammer, v.	Goldammer, v.
+Goldammer, v.	Goldammer
 Knetsch	Knetsch
 Sonntag, Dr.	Sonntag
 Kalb	Kalb
@@ -20444,7 +20444,7 @@ Rautenbach	Rautenbach
 Franz	Franz
 Giesen	Giesen
 Dellmuth	Dellmuth
-Böttinger, v., Dr.	Böttinger, v.
+Böttinger, v., Dr.	Böttinger
 Königs	Königs
 Sartorius	Sartorius
 Ochel	Ochel
@@ -20619,7 +20619,7 @@ Scherf	Scherf
 Haupenthal & Klein	Haupenthal & Klein
 Zimmermann	Zimmermann
 Schumacher	Schumacher
-Boch, v.	Boch, v.
+Boch, v.	Boch
 Fromme, Dr.	Fromme
 Hesse, Dr.	Hesse
 Marx	Marx
@@ -20674,7 +20674,7 @@ Krimmler	Krimmler
 Koch	Koch
 Burggraef, Dr.	Burggraef
 Richter	Richter
-Dalwigk, Frhr. v.	Dalwigk, Frhr. v.
+Dalwigk, Frhr. v.	Dalwigk
 Hüser	Hüser
 Neuß	Neuß
 Goldberg	Goldberg
@@ -20714,7 +20714,7 @@ Manner	Manner
 Habbig	Habbig
 -	-
 Habbig	Habbig
-Canstatt, Freiherr Schilling v.	Canstatt, Schilling v.
+Canstatt, Freiherr Schilling v.	Canstatt, Schilling
 Bayer	Bayer
 Langen	Langen
 -	-
@@ -20726,8 +20726,8 @@ Loosen	Loosen
 -	-
 Stöckicht	Stöckicht
 Martin, Dr.	Martin
-Guilleaume, v.	Guilleaume, v.
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
+Guilleaume, v.	Guilleaume
 Langen, Dr.	Langen
 Komp	Komp
 Minten	Minten
@@ -20744,7 +20744,7 @@ Kosenbach	Kosenbach
 Nier	Nier
 Ameiser	Ameiser
 Hoffmann	Hoffmann
-Koscielski, v.	Koscielski, v.
+Koscielski, v.	Koscielski
 Sturm	Sturm
 Horn	Horn
 Niedermeier	Niedermeier
@@ -20756,7 +20756,7 @@ Deiglmayer, Dr.	Deiglmayer
 Wüst	Wüst
 Hubner	Hubner
 Laichinger	Laichinger
-Freiberg, Frhr. v.	Freiberg, Frhr. v.
+Freiberg, Frhr. v.	Freiberg
 Modlmayr	Modlmayr
 Karl	Karl
 Kunz	Kunz
@@ -20781,10 +20781,10 @@ Gotteswinter	Gotteswinter
 -	-
 -	-
 Kollinger	Kollinger
-Fröhlich, v.	Fröhlich, v.
+Fröhlich, v.	Fröhlich
 Maschmeyer	Maschmeyer
 Kgl. Hoheit,  Frau Herzogin in Bay.	Kgl. Hoheit, Frau in Bay.
-Bayer, v.	Bayer, v.
+Bayer, v.	Bayer
 Pschorr	Pschorr
 Zardetti	Zardetti
 Spitzauer	Spitzauer
@@ -20802,7 +20802,7 @@ Gegenfurtner	Gegenfurtner
 Reinhold	Reinhold
 Kallhard, Dr. med.	Kallhard
 Merk	Merk
-Montgelas, Graf v.	Montgelas, v.
+Montgelas, Graf v.	Montgelas
 Lehrburger	Lehrburger
 Crzellitzer	Crzellitzer
 -	-
@@ -20813,7 +20813,7 @@ Rheinhard	Rheinhard
 Mayer	Mayer
 Öttingen-Öttingen u. Öt­tingen-Spielberg, Fürst zu	Öttingen-Öttingen u. Öt­tingen-Spielberg
 Werner	Werner
-Simolin, Frhr. v.	Simolin, Frhr. v.
+Simolin, Frhr. v.	Simolin
 -	-
 -	-
 -	-
@@ -20826,7 +20826,7 @@ Bock von Wülffingen	Bock Wülffingen
 Bock von Wülffingen	Bock Wülffingen
 Schwann	Schwann
 Sicherer, Dr.	Sicherer
-Fugger, Graf v.	Fugger, v.
+Fugger, Graf v.	Fugger
 Hegenauer	Hegenauer
 Schmid	Schmid
 Späth	Späth
@@ -20867,7 +20867,7 @@ Maurer	Maurer
 Freidhofer	Freidhofer
 Schindler	Schindler
 Brausnitz	Brausnitz
-Mayrhofer, Frhr. v.	Mayrhofer, Frhr. v.
+Mayrhofer, Frhr. v.	Mayrhofer
 Hammel	Hammel
 Haberl	Haberl
 Pfättisch	Pfättisch
@@ -21011,13 +21011,13 @@ Konrad	Konrad
 -	-
 Freitag, Dr.	Freitag
 Engerer, Dr. cam.	Engerer
-Poschinger, Ritter v.	Poschinger, v.
+Poschinger, Ritter v.	Poschinger
 -	-
 Unsöld	Unsöld
 Horn	Horn
 Andres	Andres
 Fidler	Fidler
-Voerst, v.	Voerst, v.
+Voerst, v.	Voerst
 Schultze	Schultze
 Törring-Jettenbach, Graf zu	Törring-Jettenbach
 -	-
@@ -21053,7 +21053,7 @@ Marx	Marx
 Deininger	Deininger
 Duisberg	Duisberg
 Senshurg	Senshurg
-Milhau, Gräfin v.	Milhau, v.
+Milhau, Gräfin v.	Milhau
 Michel	Michel
 Andretta	Andretta
 Pschorr	Pschorr
@@ -21189,7 +21189,7 @@ Loock, Dr. med.	Loock
 Hagen, Graf vom	Hagen
 Stiele	Stiele
 Frick, Dr.	Frick
-Pieschel, v.	Pieschel, v.
+Pieschel, v.	Pieschel
 Blume	Blume
 Kuntze	Kuntze
 Berking	Berking
@@ -21249,7 +21249,7 @@ Lehmann	Lehmann
 Wolf	Wolf
 Schultze-Naumburg	Schultze-Naumburg
 Holzgrefe	Holzgrefe
-Freyberg, v.	Freyberg, v.
+Freyberg, v.	Freyberg
 Lampe, Dr. med.	Lampe
 Beuche	Beuche
 Hoffmann	Hoffmann
@@ -21327,14 +21327,14 @@ Verlten, Dr.	Verlten
 Brühann, Dr. med.	Brühann
 Härtling	Härtling
 Hartwig	Hartwig
-v. Guaita	v. Guaita
+v. Guaita	Guaita
 Krostewitz	Krostewitz
 Heyer	Heyer
 Rabbethge	Rabbethge
 Göldner	Göldner
 Bräuning	Bräuning
 Schütz	Schütz
-Mosch, v.	Mosch, v.
+Mosch, v.	Mosch
 Böcking	Böcking
 Bachern	Bachern
 Wichterich	Wichterich
@@ -21567,7 +21567,7 @@ Schütz	Schütz
 Hummell	Hummell
 Becker	Becker
 Barth	Barth
-Osterroth, v.	Osterroth, v.
+Osterroth, v.	Osterroth
 Fieseler	Fieseler
 Küster	Küster
 Spellerberg	Spellerberg
@@ -21575,7 +21575,7 @@ Löhr & Becker	Löhr & Becker
 Meyer	Meyer
 Sayn-Wittgenstein, Fürst	Sayn-Wittgenstein
 Kretzer, Dr.	Kretzer
-Dürkheim, Graf v.	Dürkheim, v.
+Dürkheim, Graf v.	Dürkheim
 -	-
 Müller, Dr.	Müller
 Müller, Dr.	Müller
@@ -21677,7 +21677,7 @@ Sommerkamp	Sommerkamp
 Steinkemper	Steinkemper
 Hüser	Hüser
 Schulte, Dr.	Schulte
-Ketteler, Frhr. v.	Ketteler, Frhr. v.
+Ketteler, Frhr. v.	Ketteler
 Böcker	Böcker
 Knape	Knape
 Kotthoff	Kotthoff
@@ -21708,17 +21708,17 @@ Kreis	Kreis
 Zagermann	Zagermann
 Krüger	Krüger
 Czarnecki	Czarnecki
-v. Mieczkowski	v. Mieczkowski
+v. Mieczkowski	Mieczkowski
 Hinke	Hinke
 Sawall	Sawall
 Graevenitz	Graevenitz
 Gebhardt	Gebhardt
 Jahr	Jahr
-v. Szczaniecki	v. Szczaniecki
+v. Szczaniecki	Szczaniecki
 Radke	Radke
 Wicherski	Wicherski
 Arndt	Arndt
-v. Lacki	v. Lacki
+v. Lacki	Lacki
 Link	Link
 Wunnicke	Wunnicke
 Hirschfeld	Hirschfeld
@@ -21726,7 +21726,7 @@ Kunith	Kunith
 Weidner	Weidner
 Becher	Becher
 Niessing	Niessing
-Lucke, v.	Lucke, v.
+Lucke, v.	Lucke
 -	-
 Lewin	Lewin
 Giera	Giera
@@ -21786,22 +21786,22 @@ Kaminski	Kaminski
 Mix	Mix
 Kwilecki, Graf	Kwilecki
 Rothe	Rothe
-Reichenbach, Graf v.	Reichenbach, v.
+Reichenbach, Graf v.	Reichenbach
 Hoffmann	Hoffmann
-Chlapowo-Chlapowski, v., Dr.	Chlapowo-Chlapowski, v.
+Chlapowo-Chlapowski, v., Dr.	Chlapowo-Chlapowski
 Lund	Lund
 Schütte	Schütte
 Gizewski	Gizewski
 Büchner	Büchner
 Jäckel, Dr.	Jäckel
-Gasiorowski, v.	Gasiorowski, v.
-v. Taczanowski	v. Taczanowski
+Gasiorowski, v.	Gasiorowski
+v. Taczanowski	Taczanowski
 Sommerfeld	Sommerfeld
 Rathke	Rathke
 Feldhahn	Feldhahn
 Hampel	Hampel
 Dombrowsld	Dombrowsld
-v. Bake	v. Bake
+v. Bake	Bake
 Weiß	Weiß
 Deppe	Deppe
 Schulz	Schulz
@@ -21817,12 +21817,12 @@ Dietrich	Dietrich
 Dietz, Dr.	Dietz
 Höltke	Höltke
 Binkowski	Binkowski
-Rzewuski, v., Dr.	Rzewuski, v.
+Rzewuski, v., Dr.	Rzewuski
 Mielzynski	Mielzynski
 Brzezinski	Brzezinski
 Behm, Dr.	Behm
 Wichert	Wichert
-Patkowski, v.	Patkowski, v.
+Patkowski, v.	Patkowski
 Hauptmann	Hauptmann
 Siegert, Dr.	Siegert
 Lindenberg	Lindenberg
@@ -21840,7 +21840,7 @@ Pohlmann	Pohlmann
 Wozny	Wozny
 Liebig	Liebig
 Andersch	Andersch
-v. Stiegler	v. Stiegler
+v. Stiegler	Stiegler
 Luczkowski, Dr.	Luczkowski
 Jaworski	Jaworski
 de Roberti-Jeßen, Dr.	Roberti-Jeßen
@@ -21880,7 +21880,7 @@ Scheibler	Scheibler
 Daamen	Daamen
 Jorgas	Jorgas
 Laaf, Dr.	Laaf
-Hammacher, v.	Hammacher, v.
+Hammacher, v.	Hammacher
 Bohr	Bohr
 Garbe	Garbe
 Beaukamp, Dr.	Beaukamp
@@ -21984,7 +21984,7 @@ Wiesen	Wiesen
 Gehrke	Gehrke
 Kribben	Kribben
 Stölzer	Stölzer
-Wehde, v., Dr.	Wehde, v.
+Wehde, v., Dr.	Wehde
 Bauer, Dr. med.	Bauer
 Wollerich	Wollerich
 Graefe	Graefe
@@ -22017,7 +22017,7 @@ Möhring	Möhring
 Gerlach	Gerlach
 -	-
 Löwenherz	Löwenherz
-Branconi, v.	Branconi, v.
+Branconi, v.	Branconi
 Meyer	Meyer
 -	-
 Lüsebring	Lüsebring
@@ -22056,7 +22056,7 @@ Matthies	Matthies
 Schütte	Schütte
 Hollmann	Hollmann
 Pierks	Pierks
-Bernstorff, Graf v.	Bernstorff, v.
+Bernstorff, Graf v.	Bernstorff
 Börup	Börup
 Erben	Erben
 Broochs	Broochs
@@ -22111,7 +22111,7 @@ Brech	Brech
 Lüsteneder	Lüsteneder
 Schmidt	Schmidt
 Breitbarth	Breitbarth
-Stumm, Freiherr v.	Stumm, v.
+Stumm, Freiherr v.	Stumm
 Bercher	Bercher
 Weber	Weber
 Kiggen	Kiggen
@@ -22134,7 +22134,7 @@ Baucke	Baucke
 Erle, jr	Erle
 Peter	Peter
 Wern	Wern
-Marx, v.	Marx, v.
+Marx, v.	Marx
 Rausch	Rausch
 Rohde	Rohde
 Möhring, Dr.	Möhring
@@ -22160,7 +22160,7 @@ Delliehausen	Delliehausen
 Lenz	Lenz
 Wiemer	Wiemer
 -	-
-Weinberg, v.	Weinberg, v.
+Weinberg, v.	Weinberg
 Grünewald, Dr. med.	Grünewald
 -	-
 -	-
@@ -22301,7 +22301,7 @@ Löhnberg	Löhnberg
 Jens	Jens
 Tietje	Tietje
 Köster	Köster
-Massenbach, Frhr. v.	Massenbach, Frhr. v.
+Massenbach, Frhr. v.	Massenbach
 Rott	Rott
 Zernitz, Dr. med.	Zernitz
 Kracke	Kracke
@@ -22382,7 +22382,7 @@ Kauert	Kauert
 Kerger	Kerger
 Finke	Finke
 Haase	Haase
-Nathusius, v.	Nathusius, v.
+Nathusius, v.	Nathusius
 Tauchnitz	Tauchnitz
 Goien	Goien
 Weber	Weber
@@ -22404,7 +22404,7 @@ Diekmann	Diekmann
 Kohlschmidt	Kohlschmidt
 Lehmann	Lehmann
 Maybaum	Maybaum
-Reck, v.	Reck, v.
+Reck, v.	Reck
 Greiser	Greiser
 Holle	Holle
 Suthoff	Suthoff
@@ -22458,12 +22458,12 @@ Stahn	Stahn
 Schmedes	Schmedes
 Wilkens	Wilkens
 Walter	Walter
-Löwenstein, v.	Löwenstein, v.
+Löwenstein, v.	Löwenstein
 Onken	Onken
 Schulze	Schulze
 Bardewyk	Bardewyk
 Weber	Weber
-Wedel, v., Graf	Wedel, v.
+Wedel, v., Graf	Wedel
 Leemhuis	Leemhuis
 Jilden, Dr.	Jilden
 Neumann	Neumann
@@ -22507,7 +22507,7 @@ Bielefeld, Dr.	Bielefeld
 Heine	Heine
 -	-
 Kirk	Kirk
-Cölln, v.	Cölln, v.
+Cölln, v.	Cölln
 Bartels, Dr. med.	Bartels
 Wilms	Wilms
 Rohse	Rohse
@@ -22528,7 +22528,7 @@ Kappmeyer	Kappmeyer
 Carlowitz	Carlowitz
 Elbers, Dr.	Elbers
 -	-
-Woelwarth, v.	Woelwarth, v.
+Woelwarth, v.	Woelwarth
 Knolle	Knolle
 Froböse	Froböse
 Schirmer	Schirmer
@@ -22618,11 +22618,11 @@ Gerlach	Gerlach
 Häusler	Häusler
 Häusler	Häusler
 Borgnis	Borgnis
-Passavant, v.	Passavant, v.
+Passavant, v.	Passavant
 Sulzbach, Dr.	Sulzbach
 -	-
 Wronker & Co.	Wronker & Co.
-Marx, v.	Marx, v.
+Marx, v.	Marx
 Fromme	Fromme
 Bühler	Bühler
 -	-
@@ -22631,11 +22631,11 @@ Beck	Beck
 Wolf	Wolf
 -	-
 Bonn	Bonn
-Grunelius, v.	Grunelius, v.
+Grunelius, v.	Grunelius
 Elsenheimer	Elsenheimer
 -	-
 Plöcker	Plöcker
-Marx, v.	Marx, v.
+Marx, v.	Marx
 -	-
 Erken	Erken
 -	-
@@ -22646,7 +22646,7 @@ Leich	Leich
 Caro	Caro
 Caro	Caro
 Otto II.	Otto II.
-Maltitz, v.	Maltitz, v.
+Maltitz, v.	Maltitz
 Vogt	Vogt
 Ipsen, Dr. med.	Ipsen
 Mantz	Mantz
@@ -22681,7 +22681,7 @@ Salie, Dr. med.	Salie
 Detscher	Detscher
 Ratonde	Ratonde
 Marsch, Dr.	Marsch
-Stumm, v. Frhr.	Stumm, v. Frhr.
+Stumm, v. Frhr.	Stumm
 Keßler	Keßler
 Weymar	Weymar
 Clemen	Clemen
@@ -22691,24 +22691,24 @@ Thele	Thele
 Ries	Ries
 Deppe, Dr.	Deppe
 Schellenberg, Dr. med.	Schellenberg
-Schilling v. Canstadt, Baronin	Schilling v. Canstadt
+Schilling v. Canstadt, Baronin	Schilling Canstadt
 Wilfroth	Wilfroth
 Dietz	Dietz
 Goebel	Goebel
-Löw, Freiherr v.	Löw, v.
+Löw, Freiherr v.	Löw
 Koeckel	Koeckel
 Hovie	Hovie
 Forsthoff	Forsthoff
 Saßmann	Saßmann
 Hupfeld	Hupfeld
 Kröll	Kröll
-Lucius, v.	Lucius, v.
+Lucius, v.	Lucius
 Ruppert	Ruppert
 Hardmuth	Hardmuth
 Poensgen	Poensgen
 Neuberg, Dr.	Neuberg
-Knoop, v.	Knoop, v.
-Knoop, v.	Knoop, v.
+Knoop, v.	Knoop
+Knoop, v.	Knoop
 -	-
 Bayer	Bayer
 Eifert	Eifert
@@ -22933,7 +22933,7 @@ Stahl	Stahl
 Kastrup	Kastrup
 -	-
 Schulz	Schulz
-Rieppel, Dr. v.	Rieppel, v.
+Rieppel, Dr. v.	Rieppel
 Linberger, Dr.	Linberger
 Dukas	Dukas
 Kirschten	Kirschten
@@ -22956,7 +22956,7 @@ Schmidt	Schmidt
 Schmidt	Schmidt
 Bubmann	Bubmann
 Meyer	Meyer
-v. Wagner	v. Wagner
+v. Wagner	Wagner
 Zapf	Zapf
 Stauch	Stauch
 Schmidt	Schmidt
@@ -22991,11 +22991,11 @@ Wolf, Dr.	Wolf
 Preuß	Preuß
 Reichel	Reichel
 Walther	Walther
-Faber-Castell, Graf v.	Faber-Castell, v.
+Faber-Castell, Graf v.	Faber-Castell
 Münch	Münch
 Täger	Täger
 Güllich	Güllich
-Schwerin, v., Dr. jur.	Schwerin, v.
+Schwerin, v., Dr. jur.	Schwerin
 Schaffner	Schaffner
 Leitner	Leitner
 Hering	Hering
@@ -23003,7 +23003,7 @@ Salfner	Salfner
 Lades	Lades
 Müller	Müller
 Lechner	Lechner
-Stieber, v.	Stieber, v.
+Stieber, v.	Stieber
 Müller	Müller
 Adler	Adler
 Kolb	Kolb
@@ -23036,10 +23036,10 @@ Friedlein	Friedlein
 Oberdorfer	Oberdorfer
 Binder	Binder
 Steger	Steger
-Thurn u. Taxis, Fürst v.	Thurn u. Taxis, v.
+Thurn u. Taxis, Fürst v.	Thurn u. Taxis
 Steiner	Steiner
 Köglmeier	Köglmeier
-Klaudy, Ritter v.	Klaudy, v.
+Klaudy, Ritter v.	Klaudy
 Oberdorfer	Oberdorfer
 Oberdorfer	Oberdorfer
 Sommer	Sommer
@@ -23056,7 +23056,7 @@ Ketterl, Dr.	Ketterl
 Luckner	Luckner
 Löffler, Dr.	Löffler
 Deyerling	Deyerling
-Heintze, Baron v.	Heintze, v.
+Heintze, Baron v.	Heintze
 Blanderer	Blanderer
 Preuß, Dr.	Preuß
 Preuß, Dr.	Preuß
@@ -23090,7 +23090,7 @@ Frölich	Frölich
 Wohlrab	Wohlrab
 Frühhaber	Frühhaber
 Schmidt	Schmidt
-Redwitz, Frhr. v.	Redwitz, Frhr. v.
+Redwitz, Frhr. v.	Redwitz
 Ullmann	Ullmann
 Bernd	Bernd
 Oehlhorn	Oehlhorn
@@ -23245,7 +23245,7 @@ Rammelsberger	Rammelsberger
 Schwepfinger	Schwepfinger
 Aigner	Aigner
 Aigengruber	Aigengruber
-Heinleth, v., Dr.	Heinleth, v.
+Heinleth, v., Dr.	Heinleth
 Oberascher	Oberascher
 Haßlauer	Haßlauer
 Kiener	Kiener
@@ -23261,7 +23261,7 @@ Eggl	Eggl
 Arnold	Arnold
 Obermeier	Obermeier
 Engert, Dr.	Engert
-Monts, Graf v.	Monts, v.
+Monts, Graf v.	Monts
 Eitermoser	Eitermoser
 Joas	Joas
 Weber	Weber
@@ -23324,12 +23324,12 @@ Bauer	Bauer
 Reisberger	Reisberger
 Weidinger	Weidinger
 Czermak	Czermak
-Hertling, Frhr. v.	Hertling, Frhr. v.
+Hertling, Frhr. v.	Hertling
 Pfleger	Pfleger
 -	-
 Guggenberger	Guggenberger
 Stöckbacher	Stöckbacher
-Leuchtenberg, Herzog v.	Leuchtenberg, v.
+Leuchtenberg, Herzog v.	Leuchtenberg
 -	-
 Reichl	Reichl
 Adam, Dr.	Adam
@@ -23339,13 +23339,13 @@ Grundner	Grundner
 Streeb, Dr.	Streeb
 Wegmann	Wegmann
 Loew	Loew
-Hirschberg, Frhr. v.	Hirschberg, Frhr. v.
+Hirschberg, Frhr. v.	Hirschberg
 Merk	Merk
 Schuster	Schuster
 Förtsch	Förtsch
 Mayer	Mayer
 Hausladen, Dr.	Hausladen
-Aretin, v.	Aretin, v.
+Aretin, v.	Aretin
 Echter	Echter
 Pustet	Pustet
 -	-
@@ -23383,7 +23383,7 @@ Gareis	Gareis
 Kliegel	Kliegel
 Müller	Müller
 Fiedler, Dr.	Fiedler
-Staszewski, v.	Staszewski, v.
+Staszewski, v.	Staszewski
 Habich	Habich
 Pfaff	Pfaff
 Eller	Eller
@@ -23417,7 +23417,7 @@ Sauer	Sauer
 Medert	Medert
 Fast	Fast
 Hirdt	Hirdt
-Bippern, v.	Bippern, v.
+Bippern, v.	Bippern
 Biller	Biller
 Gerlach	Gerlach
 Heusch	Heusch
@@ -23473,14 +23473,14 @@ Braumandl	Braumandl
 Venus	Venus
 Stöbe	Stöbe
 Paul	Paul
-Braunmühl, v.	Braunmühl, v.
+Braunmühl, v.	Braunmühl
 Paar	Paar
 Erbertseder	Erbertseder
 Demmel	Demmel
 Hell	Hell
 Hofbauer	Hofbauer
 Ambros	Ambros
-Preysing, Graf v.	Preysing, v.
+Preysing, Graf v.	Preysing
 Heinzinger	Heinzinger
 Butz	Butz
 Lutzenburger	Lutzenburger
@@ -23506,8 +23506,8 @@ Karl	Karl
 Frauenhofer	Frauenhofer
 Mitterer	Mitterer
 Fischer	Fischer
-Poschinger, Ritter v.	Poschinger, v.
-Poschinger, Ritter v.	Poschinger, v.
+Poschinger, Ritter v.	Poschinger
+Poschinger, Ritter v.	Poschinger
 Ludsteck	Ludsteck
 Ortler	Ortler
 Bergbauer	Bergbauer
@@ -23557,8 +23557,8 @@ Stiegler	Stiegler
 Buchner	Buchner
 Wöß	Wöß
 Lederer, Dr.	Lederer
-Preuschen, Frhr. v.	Preuschen, Frhr. v.
-Imhof, Frhr. v.	Imhof, Frhr. v.
+Preuschen, Frhr. v.	Preuschen
+Imhof, Frhr. v.	Imhof
 Kolb	Kolb
 Mooslechner	Mooslechner
 Suitner	Suitner
@@ -23632,7 +23632,7 @@ Butterhof	Butterhof
 Thiem	Thiem
 Rockenschuh	Rockenschuh
 Anhalt jr.	Anhalt
-Heimburg, v.	Heimburg, v.
+Heimburg, v.	Heimburg
 Grobe	Grobe
 Trabert	Trabert
 Hollstein	Hollstein
@@ -23653,7 +23653,7 @@ Reichelt	Reichelt
 Brand	Brand
 Zansch	Zansch
 Haasenritter	Haasenritter
-Bohuszewicz, v.	Bohuszewicz, v.
+Bohuszewicz, v.	Bohuszewicz
 Höft	Höft
 Oppenheim	Oppenheim
 Sommer	Sommer
@@ -23769,30 +23769,30 @@ Sauber	Sauber
 -	-
 Neumann	Neumann
 Lehmann	Lehmann
-Pohl. Frhr. v.	Pohl. Frhr. v.
+Pohl. Frhr. v.	Pohl.
 Rohlf	Rohlf
 Hirt jr.	Hirt
 Schulte, Dr. med.	Schulte
 Hasenclever	Hasenclever
 Hajen, Dr. med.	Hajen
-Bredow, Graf v.	Bredow, v.
+Bredow, Graf v.	Bredow
 Möller, Dr. med.	Möller
 Piening	Piening
 Gorries	Gorries
-Hansen, v., Dr.	Hansen, v.
+Hansen, v., Dr.	Hansen
 Krohn	Krohn
 Lohse	Lohse
 Hauschildt	Hauschildt
 Lindemann	Lindemann
 -	-
 Sievers	Sievers
-v. Leesen	v. Leesen
+v. Leesen	Leesen
 Siemen	Siemen
 Mannhardt	Mannhardt
 Busch	Busch
 Bruhn	Bruhn
 Braun	Braun
-v. Horsten	v. Horsten
+v. Horsten	Horsten
 Behrens	Behrens
 Jacobsen	Jacobsen
 Brunkhorst	Brunkhorst
@@ -23948,7 +23948,7 @@ Mohrmann, Dr.	Mohrmann
 Stoll	Stoll
 Uecker	Uecker
 Kollat	Kollat
-Enckevort, v.	Enckevort, v.
+Enckevort, v.	Enckevort
 Decker	Decker
 Krenz	Krenz
 Trieglaff	Trieglaff
@@ -23959,7 +23959,7 @@ Schröder	Schröder
 Antz	Antz
 Groth	Groth
 Eske	Eske
-Bismark-Osten, Graf v.	Bismark-Osten, v.
+Bismark-Osten, Graf v.	Bismark-Osten
 Lichtenstein	Lichtenstein
 Müller	Müller
 Voß	Voß
@@ -23995,7 +23995,7 @@ Kretschmer	Kretschmer
 Hintringer	Hintringer
 Voß	Voß
 Schubert	Schubert
-Wenzke, v. Dr.	Wenzke, v.
+Wenzke, v. Dr.	Wenzke
 Junge	Junge
 Thielow	Thielow
 Fries	Fries
@@ -24027,7 +24027,7 @@ Bischof	Bischof
 Hammer	Hammer
 Butz	Butz
 Richter	Richter
-Klitzing, v.	Klitzing, v.
+Klitzing, v.	Klitzing
 -	-
 Bobolz, jr.	Bobolz
 Stock	Stock
@@ -24036,7 +24036,7 @@ Weinhold	Weinhold
 Rücker	Rücker
 Fiebig	Fiebig
 Kirsch	Kirsch
-Mandelsloh, v.	Mandelsloh, v.
+Mandelsloh, v.	Mandelsloh
 Rösner	Rösner
 Marggraf	Marggraf
 Scholz	Scholz
@@ -24078,7 +24078,7 @@ Fölster	Fölster
 Schröder	Schröder
 Söntgen	Söntgen
 Bjerring	Bjerring
-v. Abercron	v. Abercron
+v. Abercron	Abercron
 Seidenschnur	Seidenschnur
 Christiansen	Christiansen
 Knudsen	Knudsen
@@ -24169,7 +24169,7 @@ Möller	Möller
 Neumann	Neumann
 Keske	Keske
 Strützel	Strützel
-Versen, v.	Versen, v.
+Versen, v.	Versen
 Krüger	Krüger
 Hensel	Hensel
 Kittner	Kittner
@@ -24200,7 +24200,7 @@ Siegel, Dr.	Siegel
 Illau	Illau
 Steinke	Steinke
 Förster	Förster
-Zitzewitz, v.	Zitzewitz, v.
+Zitzewitz, v.	Zitzewitz
 Vollradt, Dr.	Vollradt
 Telg	Telg
 Stöbke	Stöbke
@@ -24213,7 +24213,7 @@ Salomon	Salomon
 Mendelsohn, Dr.	Mendelsohn
 Spörel	Spörel
 Kranitzki	Kranitzki
-Brüning, v. Dr.	Brüning, v.
+Brüning, v. Dr.	Brüning
 Rathsack	Rathsack
 Funk	Funk
 Offergeld, cand. jur.	Offergeld, cand. jur.
@@ -24222,14 +24222,14 @@ Behrend	Behrend
 Weise	Weise
 Geißler	Geißler
 Heydemann	Heydemann
-Hagenmeister, v.	Hagenmeister, v.
+Hagenmeister, v.	Hagenmeister
 Hennings	Hennings
 Wittstock	Wittstock
 Manke, Dr.	Manke
 Dresow	Dresow
 Stoller	Stoller
 Peters	Peters
-Bonin, v.	Bonin, v.
+Bonin, v.	Bonin
 Zeeck	Zeeck
 Heidenreich	Heidenreich
 Küppers	Küppers
@@ -24244,13 +24244,13 @@ Riedel	Riedel
 Menz	Menz
 Guttentag	Guttentag
 Keil	Keil
-Schwarzenfeld, Kraker v.	Schwarzenfeld, Kraker v.
+Schwarzenfeld, Kraker v.	Schwarzenfeld, Kraker
 Gößl	Gößl
 Zadeck	Zadeck
 Rückner	Rückner
 Kassel	Kassel
 Wolf	Wolf
-Zobeltitz, v.	Zobeltitz, v.
+Zobeltitz, v.	Zobeltitz
 Christoph	Christoph
 Lungershausen	Lungershausen
 Haselbaeh	Haselbaeh
@@ -24274,7 +24274,7 @@ Wunder	Wunder
 Wiedemann, Dr.	Wiedemann
 Curland, Prinz von	Curland
 Curland, Prinz von	Curland
-Diergardt, Frhr. v.	Diergardt, Frhr. v.
+Diergardt, Frhr. v.	Diergardt
 Süßenbach	Süßenbach
 Skolau	Skolau
 Krems	Krems
@@ -24287,9 +24287,9 @@ Drobczyk	Drobczyk
 Keiper	Keiper
 George	George
 Malplat	Malplat
-Bethusy-Huc, Graf v.	Bethusy-Huc, v.
+Bethusy-Huc, Graf v.	Bethusy-Huc
 Teiche	Teiche
-v. Tümpling	v. Tümpling
+v. Tümpling	Tümpling
 Kurzidim	Kurzidim
 Schröder	Schröder
 Haehnelt	Haehnelt
@@ -24366,7 +24366,7 @@ Kophamel	Kophamel
 Juhl	Juhl
 Stier	Stier
 Wörpel, Dr.	Wörpel
-v. Reventlow, Graf	v. Reventlow
+v. Reventlow, Graf	Reventlow
 Petersen	Petersen
 Andresen	Andresen
 Lensch	Lensch
@@ -24384,7 +24384,7 @@ Lassen	Lassen
 Hansen	Hansen
 Gleiß, Dr.	Gleiß
 Pietsch	Pietsch
-Zamory, v.	Zamory, v.
+Zamory, v.	Zamory
 Nielsen	Nielsen
 Westergaard	Westergaard
 Duus	Duus
@@ -24519,7 +24519,7 @@ Filgis	Filgis
 Berchtold, Dr.	Berchtold
 Möller	Möller
 Kleiner	Kleiner
-Glött, Graf Fugger v.	Glött, Fugger v.
+Glött, Graf Fugger v.	Glött, Fugger
 Randl	Randl
 Lauber, Dr.	Lauber
 Bauer	Bauer
@@ -24578,7 +24578,7 @@ Mahler	Mahler
 Benz	Benz
 Konrad	Konrad
 Kohlhaupt	Kohlhaupt
-Montgelas, Graf v.	Montgelas, v.
+Montgelas, Graf v.	Montgelas
 Furtner	Furtner
 Baumgart	Baumgart
 Knorr	Knorr
@@ -24665,7 +24665,7 @@ Bergmann	Bergmann
 Rein	Rein
 Stempfle	Stempfle
 -	-
-Reck, Frhr. v.	Reck, Frhr. v.
+Reck, Frhr. v.	Reck
 Herrligkoffer, Dr.	Herrligkoffer
 Mühlenbein, Dr.	Mühlenbein
 Meder	Meder
@@ -24678,7 +24678,7 @@ Abel	Abel
 Meyer	Meyer
 Brüderlein	Brüderlein
 -	-
-Geymüller, Baron v.	Geymüller, v.
+Geymüller, Baron v.	Geymüller
 Armbruster	Armbruster
 Auffm-Ordt	Auffm-Ordt
 -	-
@@ -24723,7 +24723,7 @@ Dietrich	Dietrich
 Holzer	Holzer
 Weber, Dr.	Weber
 Kuhn	Kuhn
-Böcklin v. Böcklinsau, Frhr.	Böcklin v. Böcklinsau, Frhr.
+Böcklin v. Böcklinsau, Frhr.	Böcklin Böcklinsau
 Rettig	Rettig
 Walter	Walter
 Schottelius, Dr.	Schottelius
@@ -24743,8 +24743,8 @@ Feßenfeld	Feßenfeld
 Geis	Geis
 Leitz	Leitz
 Mallebrein	Mallebrein
-Kageneck, Graf v.	Kageneck, v.
-Sachsen-Weimar, Prinz v.	Sachsen-Weimar, v.
+Kageneck, Graf v.	Kageneck
+Sachsen-Weimar, Prinz v.	Sachsen-Weimar
 Reis	Reis
 Mühlmann	Mühlmann
 Aguntius	Aguntius
@@ -24896,7 +24896,7 @@ Brockwitz	Brockwitz
 Vehling, Dr. med	Vehling, med
 -	-
 Lavy	Lavy
-Götzen, Graf v.	Götzen, v.
+Götzen, Graf v.	Götzen
 Siedle	Siedle
 Dethlefsen	Dethlefsen
 Ruete	Ruete
@@ -25034,7 +25034,7 @@ Mücklich	Mücklich
 -	-
 Rodenstock	Rodenstock
 Dietel	Dietel
-Schreibershofen, v.	Schreibershofen, v.
+Schreibershofen, v.	Schreibershofen
 Voitel	Voitel
 Sehneider	Sehneider
 -	-
@@ -25083,7 +25083,7 @@ Richter	Richter
 Friedemann	Friedemann
 Erler	Erler
 Dietze	Dietze
-Axelson, v.	Axelson, v.
+Axelson, v.	Axelson
 -	-
 -	-
 Gebauer	Gebauer
@@ -25151,7 +25151,7 @@ Valentin	Valentin
 Spencer	Spencer
 -	-
 -	-
-Mendelssolm-Bartloldy, v.	Mendelssolm-Bartloldy, v.
+Mendelssolm-Bartloldy, v.	Mendelssolm-Bartloldy
 Ulbrich	Ulbrich
 -	-
 -	-
@@ -25178,7 +25178,7 @@ Nathansky	Nathansky
 Ries	Ries
 Kabbel	Kabbel
 Müller	Müller
-Bredow, v.	Bredow, v.
+Bredow, v.	Bredow
 -	-
 -	-
 -	-
@@ -25216,7 +25216,7 @@ Frenzel	Frenzel
 Rahn	Rahn
 Dzienudda	Dzienudda
 Berlin	Berlin
-Hollitscher, v.	Hollitscher, v.
+Hollitscher, v.	Hollitscher
 Engeler	Engeler
 Mankiewitz	Mankiewitz
 Laeske	Laeske
@@ -25283,7 +25283,7 @@ Weltmann	Weltmann
 Riedel	Riedel
 Badorreck	Badorreck
 Szezinsky	Szezinsky
-Grävenitz, Baronin v.	Grävenitz, v.
+Grävenitz, Baronin v.	Grävenitz
 Neumann	Neumann
 Badowsky	Badowsky
 Spangenberg	Spangenberg
@@ -25299,7 +25299,7 @@ Dommermuth	Dommermuth
 Gestrich	Gestrich
 -	-
 -	-
-Siemens, v.	Siemens, v.
+Siemens, v.	Siemens
 Spiller	Spiller
 -	-
 Schier	Schier
@@ -25321,7 +25321,7 @@ Staehr	Staehr
 -	-
 -	-
 Cassierer	Cassierer
-Stepheni, v.	Stepheni, v.
+Stepheni, v.	Stepheni
 -	-
 -	-
 Beringer	Beringer
@@ -25396,7 +25396,7 @@ Naujocks	Naujocks
 Czimmeck	Czimmeck
 Heumann	Heumann
 Kaufmann, Professor	Kaufmann, Professor
-Zelewski, v.	Zelewski, v.
+Zelewski, v.	Zelewski
 Mendthal	Mendthal
 Bartels	Bartels
 Lipp	Lipp
@@ -25426,7 +25426,7 @@ Rambke	Rambke
 Gelenk	Gelenk
 Bruhms	Bruhms
 Schütz	Schütz
-Ruthendorf-Przewski, v., Dr.	Ruthendorf-Przewski, v.
+Ruthendorf-Przewski, v., Dr.	Ruthendorf-Przewski
 Krieg	Krieg
 Schütze	Schütze
 Behnfeldt	Behnfeldt
@@ -25543,7 +25543,7 @@ Boldt	Boldt
 Schlee	Schlee
 Olejniczak	Olejniczak
 Strauch	Strauch
-Friedländer, v.	Friedländer, v.
+Friedländer, v.	Friedländer
 Weiß	Weiß
 Wessely	Wessely
 Uhr	Uhr
@@ -25617,8 +25617,8 @@ Bräunig	Bräunig
 Schmidt	Schmidt
 Othegraven	Othegraven
 Augustin	Augustin
-Delling, v.	Delling, v.
-Delling, v.	Delling, v.
+Delling, v.	Delling
+Delling, v.	Delling
 Rogasch	Rogasch
 Grünig, Dr. med.	Grünig
 Dix	Dix
@@ -25647,7 +25647,7 @@ Schumann	Schumann
 Mudrack	Mudrack
 Rißmann	Rißmann
 Dahms	Dahms
-Mühlen, v.	Mühlen, v.
+Mühlen, v.	Mühlen
 Dobslaw	Dobslaw
 Lassahn, Dr.	Lassahn
 Georgi	Georgi
@@ -25657,7 +25657,7 @@ Neuhof	Neuhof
 Kalle, Dr. med.	Kalle
 Krupp	Krupp
 Grätz	Grätz
-v. Laszewski	v. Laszewski
+v. Laszewski	Laszewski
 Deblitz, Dr.	Deblitz
 Zühlke	Zühlke
 Okoniewski	Okoniewski
@@ -25684,7 +25684,7 @@ Thomas	Thomas
 Kuhnert	Kuhnert
 Huhn	Huhn
 Rogosch	Rogosch
-Progrell, v.	Progrell, v.
+Progrell, v.	Progrell
 Zimmermann	Zimmermann
 -	-
 Bielow	Bielow
@@ -25811,10 +25811,10 @@ Kähler	Kähler
 Sanniter	Sanniter
 Berner	Berner
 Zarnowski	Zarnowski
-Momber, geb. Bleß	Momber, geb. Bleß
+Momber, geb. Bleß	Momber Bleß
 Schneider	Schneider
 Zerrmann	Zerrmann
-Bauer, geb. Ziebauer	Bauer, geb. Ziebauer
+Bauer, geb. Ziebauer	Bauer Ziebauer
 Ebner	Ebner
 Fortenbacher	Fortenbacher
 Laborde	Laborde
@@ -25869,11 +25869,11 @@ Hammerschmidt	Hammerschmidt
 Fortifikation	Fortifikation
 Röhr	Röhr
 Wroblewski	Wroblewski
-Wysotzki, v.	Wysotzki, v.
+Wysotzki, v.	Wysotzki
 Nowicki	Nowicki
 Iwanski	Iwanski
 Ludwicki	Ludwicki
-Paris, v.	Paris, v.
+Paris, v.	Paris
 Gensch	Gensch
 Voeste	Voeste
 Lummer	Lummer
@@ -26000,7 +26000,7 @@ Schlothauer	Schlothauer
 -	-
 Rüters	Rüters
 -	-
-Berenberg-Goßler, v.	Berenberg-Goßler, v.
+Berenberg-Goßler, v.	Berenberg-Goßler
 Wichers	Wichers
 Schmeißer	Schmeißer
 Enke	Enke
@@ -26040,7 +26040,7 @@ Göttsch	Göttsch
 Beitz	Beitz
 Junge	Junge
 Zinnow, jr.	Zinnow
-Hammerstein, Freifrau v.	Hammerstein, v.
+Hammerstein, Freifrau v.	Hammerstein
 Scheibe	Scheibe
 Malz	Malz
 Dix	Dix
@@ -26073,7 +26073,7 @@ Bensen	Bensen
 Danekas	Danekas
 Haase	Haase
 Mey	Mey
-Memerty, v.	Memerty, v.
+Memerty, v.	Memerty
 Schlick	Schlick
 Erdmann	Erdmann
 Schulenburg	Schulenburg
@@ -26090,7 +26090,7 @@ Franz	Franz
 Martin, Dr. med.	Martin
 Oertly	Oertly
 Voigt, Dr. med.	Voigt
-Wangenheim, Baron v.	Wangenheim, v.
+Wangenheim, Baron v.	Wangenheim
 Seichter	Seichter
 Klapprodt	Klapprodt
 Deinhardt	Deinhardt
@@ -26167,9 +26167,9 @@ Bergmann	Bergmann
 Dietsch	Dietsch
 Stecher	Stecher
 Wagawa	Wagawa
-Senfft v. Pilsach	Senfft v. Pilsach
+Senfft v. Pilsach	Senfft Pilsach
 Grieshammer, Dr. med.	Grieshammer
-Briesen, v.	Briesen, v.
+Briesen, v.	Briesen
 Böhm	Böhm
 -	-
 Schreiber	Schreiber
@@ -26259,7 +26259,7 @@ Lingler	Lingler
 Dames	Dames
 Burdow	Burdow
 Bethke	Bethke
-Schlotheim, Frhr. v.	Schlotheim, Frhr. v.
+Schlotheim, Frhr. v.	Schlotheim
 Müller	Müller
 Runge	Runge
 Kirchhoff	Kirchhoff
@@ -26283,10 +26283,10 @@ Lilie	Lilie
 Abramowitsch	Abramowitsch
 Krause, Professor Dr.	Krause, Professor
 Frenkel	Frenkel
-Koppelow, v.	Koppelow, v.
+Koppelow, v.	Koppelow
 Rammin	Rammin
 -	-
-Böcklin-Böcklinsau, Baron v.	Böcklin-Böcklinsau, v.
+Böcklin-Böcklinsau, Baron v.	Böcklin-Böcklinsau
 -	-
 Hirschmann	Hirschmann
 Herden	Herden
@@ -26357,7 +26357,7 @@ Israel	Israel
 Israel	Israel
 Döring	Döring
 -	-
-Bleichröder, Baron v.	Bleichröder, v.
+Bleichröder, Baron v.	Bleichröder
 Volkmar	Volkmar
 -	-
 Jandorf	Jandorf
@@ -26392,7 +26392,7 @@ Hilbig	Hilbig
 Bertram	Bertram
 Krayn	Krayn
 -	-
-Holten, v.	Holten, v.
+Holten, v.	Holten
 Seiler	Seiler
 -	-
 Möller	Möller
@@ -26434,7 +26434,7 @@ Pergande	Pergande
 Schultze	Schultze
 Funke	Funke
 -	-
-Schubert, v., Exzellenz	Schubert, v., Exzellenz
+Schubert, v., Exzellenz	Schubert, Exzellenz
 Haupt	Haupt
 Schäffer	Schäffer
 Mankiewitz	Mankiewitz
@@ -26470,7 +26470,7 @@ Vogel	Vogel
 Schultze, Dr.	Schultze
 Buchali	Buchali
 -	-
-Mendelssohn-Bartholdy, v.	Mendelssohn-Bartholdy, v.
+Mendelssohn-Bartholdy, v.	Mendelssohn-Bartholdy
 -	-
 -	-
 -	-
@@ -26533,10 +26533,10 @@ Knauer	Knauer
 Cords	Cords
 -	-
 Lammfromm	Lammfromm
-Martins, Dr. v.	Martins, v.
+Martins, Dr. v.	Martins
 Priemel	Priemel
 -	-
-Hohenzollern, Prinz v.	Hohenzollern, v.
+Hohenzollern, Prinz v.	Hohenzollern
 Olias	Olias
 -	-
 Haberland	Haberland
@@ -26739,7 +26739,7 @@ Schanze	Schanze
 Schwetasch	Schwetasch
 Lindner	Lindner
 Reimann	Reimann
-Langen, v.	Langen, v.
+Langen, v.	Langen
 Meyer	Meyer
 Schulze	Schulze
 Rößner	Rößner
@@ -26981,7 +26981,7 @@ Jürgens	Jürgens
 Hansen	Hansen
 Kleine, Dr. med.	Kleine
 Scharff, Dr.	Scharff
-Lobbecke, v.	Lobbecke, v.
+Lobbecke, v.	Lobbecke
 Helmer	Helmer
 Krüger	Krüger
 Haars, Dr.	Haars
@@ -27240,7 +27240,7 @@ Heßel	Heßel
 Traub	Traub
 Gelbke, Dr. med.	Gelbke
 -	-
-Wunsch, Freiherr v.	Wunsch, v.
+Wunsch, Freiherr v.	Wunsch
 Gloeck	Gloeck
 Schmitt	Schmitt
 Albrecht	Albrecht
@@ -27281,7 +27281,7 @@ Büssing	Büssing
 Bartels	Bartels
 Goebel	Goebel
 Erbrecht	Erbrecht
-v. Porembsky	v. Porembsky
+v. Porembsky	Porembsky
 Molitor	Molitor
 Traun	Traun
 Heincke	Heincke
@@ -27481,7 +27481,7 @@ Burckhardt, Dr. med.	Burckhardt
 -	-
 Ullrich, Dr. med.	Ullrich
 Feser, Dr.	Feser
-Armin, v.	Armin, v.
+Armin, v.	Armin
 -	-
 Tritzschler	Tritzschler
 Funke	Funke
@@ -27525,7 +27525,7 @@ Klodziejski	Klodziejski
 Meyer	Meyer
 Witt	Witt
 Paul	Paul
-Höppner, geb. Vogel	Höppner, geb. Vogel
+Höppner, geb. Vogel	Höppner Vogel
 -	-
 Rosenthal, Dr. med.	Rosenthal
 Meinecke	Meinecke
@@ -27577,7 +27577,7 @@ Büttner	Büttner
 Möller	Möller
 Fock	Fock
 Kayser	Kayser
-Schenk, geb. Peiß	Schenk, geb. Peiß
+Schenk, geb. Peiß	Schenk Peiß
 Strumpf	Strumpf
 Harnack	Harnack
 Wickel	Wickel
@@ -27604,7 +27604,7 @@ Grote, Graf von	Grote
 Schumacher	Schumacher
 Polthier	Polthier
 Voigt	Voigt
-Hintzenstern, v.	Hintzenstern, v.
+Hintzenstern, v.	Hintzenstern
 Schröder	Schröder
 Rohrbeck	Rohrbeck
 Meinungen	Meinungen
@@ -27627,10 +27627,10 @@ Ahrens	Ahrens
 Schubert	Schubert
 Wichels	Wichels
 Schmidt	Schmidt
-Plessen, v.	Plessen, v.
-Müller, v.	Müller, v.
+Plessen, v.	Plessen
+Müller, v.	Müller
 Ritter	-
-Haase, v.	Haase, v.
+Haase, v.	Haase
 Beier	Beier
 Wiegels	Wiegels
 Bruhn	Bruhn
@@ -27760,7 +27760,7 @@ Winter	Winter
 Wagenknecht	Wagenknecht
 Skudlinski	Skudlinski
 -	-
-Kalckreuth, v.	Kalckreuth, v.
+Kalckreuth, v.	Kalckreuth
 Donath	Donath
 Thürmer	Thürmer
 Leonhardi	Leonhardi
@@ -27874,7 +27874,7 @@ Kuball	Kuball
 Krause	Krause
 -	-
 Luders	Luders
-Friedländer, v.	Friedländer, v.
+Friedländer, v.	Friedländer
 -	-
 -	-
 -	-
@@ -28004,7 +28004,7 @@ Sander	Sander
 Brühl	Brühl
 Malluschke	Malluschke
 Horn	Horn
-Korn, Dr., v.	Korn, , v.
+Korn, Dr., v.	Korn
 Scholz	Scholz
 Unverricht	Unverricht
 Brühl	Brühl
@@ -28028,7 +28028,7 @@ Rothe	Rothe
 Fritsche	Fritsche
 Holub	Holub
 Richter, Dr. med.	Richter
-Lieres, v.	Lieres, v.
+Lieres, v.	Lieres
 Lampel	Lampel
 Liebetanz	Liebetanz
 Ledermann	Ledermann
@@ -28073,7 +28073,7 @@ Krahl	Krahl
 Luniatschek	Luniatschek
 Walter	Walter
 Siebe, Dr. phil.	Siebe
-Sallwürk, v.	Sallwürk, v.
+Sallwürk, v.	Sallwürk
 Vogler	Vogler
 Ulber	Ulber
 Magnis, Graf	Magnis
@@ -28091,8 +28091,8 @@ Mierzwa	Mierzwa
 Lambertin	Lambertin
 Marpert	Marpert
 Katz	Katz
-Schaffgotsch, Graf v.	Schaffgotsch, v.
-Francken-Sierstorpff, Graf v.	Francken-Sierstorpff, v.
+Schaffgotsch, Graf v.	Schaffgotsch
+Francken-Sierstorpff, Graf v.	Francken-Sierstorpff
 Biskup	Biskup
 Kügler	Kügler
 Hoppe	Hoppe
@@ -28104,19 +28104,19 @@ Locke	Locke
 Jentschura	Jentschura
 Strauß	Strauß
 Nogly	Nogly
-v. Keil	v. Keil
+v. Keil	Keil
 Strasilla	Strasilla
 Slezak	Slezak
 Schober	Schober
 Luczny, Dr.	Luczny
 Woide	Woide
 Hoffmann	Hoffmann
-Matuschka, Graf v.	Matuschka, v.
+Matuschka, Graf v.	Matuschka
 Modlich	Modlich
 Kolbe	Kolbe
 Joachimski	Joachimski
 Illmer	Illmer
-Thielmann, v., Freiherr	Thielmann, v.
+Thielmann, v., Freiherr	Thielmann
 -	-
 Schlegelmilch	Schlegelmilch
 Schmidt	Schmidt
@@ -28143,14 +28143,14 @@ Kostka	Kostka
 Ernst	Ernst
 Gotschalt	Gotschalt
 Knobloch	Knobloch
-Müffling, v., Frhr.	Müffling, v., Frhr.
+Müffling, v., Frhr.	Müffling
 Nepila	Nepila
 Basch	Basch
 Wiede	Wiede
 König	König
 Reuter	Reuter
 Dhein	Dhein
-Hohenau, Graf v.	Hohenau, v.
+Hohenau, Graf v.	Hohenau
 Herzog	-
 Friedrich	Friedrich
 Förster	Förster
@@ -28169,7 +28169,7 @@ Bischoff	Bischoff
 Hohberg	Hohberg
 Rentz	Rentz
 Schöpplenberg	Schöpplenberg
-v. Sprenger	v. Sprenger
+v. Sprenger	Sprenger
 Stocker	Stocker
 Rockstroh	Rockstroh
 Grundmann	Grundmann
@@ -28268,7 +28268,7 @@ Luthe	Luthe
 Warburg	Warburg
 Krüger	Krüger
 Neubauer	Neubauer
-Eichen, v.	Eichen, v.
+Eichen, v.	Eichen
 Beckmann	Beckmann
 -	-
 -	-
@@ -28383,7 +28383,7 @@ Klusmann	Klusmann
 Klusmann	Klusmann
 -	-
 Jüdel	Jüdel
-Bahlhorn geb. Fuhrmann	Bahlhorn geb. Fuhrmann
+Bahlhorn geb. Fuhrmann	Bahlhorn Fuhrmann
 Preiß	Preiß
 Großklaus	Großklaus
 Rosenbaum	Rosenbaum
@@ -28544,7 +28544,7 @@ Schneider	Schneider
 Böhmer	Böhmer
 Boleg	Boleg
 Heinrichs	Heinrichs
-Gahlen, v.	Gahlen, v.
+Gahlen, v.	Gahlen
 Hiddemann, Dr.	Hiddemann
 Hermes	Hermes
 Kleinstoll	Kleinstoll
@@ -28630,12 +28630,12 @@ Hardt	Hardt
 Clasen	Clasen
 Einmahl	Einmahl
 Kraus	Kraus
-Langen, v.	Langen, v.
+Langen, v.	Langen
 -	-
 Schöne	Schöne
 Zöllner	Zöllner
 Thelen-Krender	Thelen-Krender
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
 Löhnig	Löhnig
 -	-
 -	-
@@ -28653,7 +28653,7 @@ Goldschmidt	Goldschmidt
 Broich	Broich
 Wenzel, Dr.	Wenzel
 Murhard	Murhard
-Galen, Graf v.	Galen, v.
+Galen, Graf v.	Galen
 Roselli	Roselli
 Mayer	Mayer
 Schmitz	Schmitz
@@ -28674,10 +28674,10 @@ Wittmer	Wittmer
 Pickhardt	Pickhardt
 Steinmüller	Steinmüller
 Rose	Rose
-Rigol-Grunland, Freiherr v.	Rigol-Grunland, v.
+Rigol-Grunland, Freiherr v.	Rigol-Grunland
 Wendelstadt	Wendelstadt
 Sklarek, Dr.	Sklarek
-Keller, v.	Keller, v.
+Keller, v.	Keller
 Rath, vom	Rath
 Wendelstadt	Wendelstadt
 Blondian	Blondian
@@ -28691,7 +28691,7 @@ Stiel	Stiel
 Blum	Blum
 Wolter	Wolter
 Diederichs	Diederichs
-Herberg, v. d.	Herberg, v. d.
+Herberg, v. d.	Herberg d.
 Wurm	Wurm
 Altenhofen	Altenhofen
 Blum	Blum
@@ -28734,7 +28734,7 @@ Harting	Harting
 Lentz	Lentz
 Mertz Söhne	Mertz Söhne
 Villeroy	Villeroy
-Scheid, v.	Scheid, v.
+Scheid, v.	Scheid
 Fries	Fries
 Bollbrügge	Bollbrügge
 Suhn	Suhn
@@ -28795,7 +28795,7 @@ Faensen	Faensen
 Plum	Plum
 Bündgens	Bündgens
 Vagedes, Dr.	Vagedes
-Schlippenbach, Frhr. v.	Schlippenbach, Frhr. v.
+Schlippenbach, Frhr. v.	Schlippenbach
 Weuksbach	Weuksbach
 Vagedes, Dr.	Vagedes
 Lambertz	Lambertz
@@ -28874,21 +28874,21 @@ Hahmann	Hahmann
 Knaff	Knaff
 Kaiser	Kaiser
 Schröder	Schröder
-Osterroth, v.	Osterroth, v.
+Osterroth, v.	Osterroth
 Tripke	Tripke
 -	-
 Lehmkuhl	Lehmkuhl
 Später	Später
 Rhomberg	Rhomberg
 Teßmar	Teßmar
-Espinol, v.	Espinol, v.
+Espinol, v.	Espinol
 Höfer	Höfer
 -	-
 Kretzer	Kretzer
 -	-
 Wasum	Wasum
 Musaeus	Musaeus
-Osterroth, v.	Osterroth, v.
+Osterroth, v.	Osterroth
 Threß	Threß
 Tschepke	Tschepke
 Klein	Klein
@@ -28919,7 +28919,7 @@ Klein	Klein
 Erdmann	Erdmann
 -	-
 Sandberg	Sandberg
-Villers, Graf v.	Villers, v.
+Villers, Graf v.	Villers
 Feldhaus jr.	Feldhaus
 Bongartz	Bongartz
 Jäger	Jäger
@@ -28965,7 +28965,7 @@ Derr	Derr
 Baldes	Baldes
 Schindler	Schindler
 Röchling	Röchling
-Miquel, v.	Miquel, v.
+Miquel, v.	Miquel
 Deesz	Deesz
 Kniers	Kniers
 Regitz	Regitz
@@ -28998,7 +28998,7 @@ Becker	Becker
 Watzeck	Watzeck
 Bonn	Bonn
 Rolffs	Rolffs
-Ernst, v.	Ernst, v.
+Ernst, v.	Ernst
 Mülhens, Dr.	Mülhens
 -	-
 Stamm, Dr.	Stamm
@@ -29032,7 +29032,7 @@ Hagen	Hagen
 Hagen	Hagen
 Mörriger	Mörriger
 Vogel	Vogel
-Oheimb, Baron v.	Oheimb, v.
+Oheimb, Baron v.	Oheimb
 Bohland, Dr.	Bohland
 Pletzer, Dr.	Pletzer
 Bachern	Bachern
@@ -29095,7 +29095,7 @@ Bischof	Bischof
 -	-
 Liffmann	Liffmann
 Körfer	Körfer
-Vowinkel Gebr.	Vowinkel .
+Vowinkel Gebr.	Vowinkel
 Peier	Peier
 Perthel	Perthel
 Nolzen	Nolzen
@@ -29131,7 +29131,7 @@ Schmidt-Barker	Schmidt-Barker
 Georg	Georg
 Fiedler	Fiedler
 Porschen	Porschen
-Carstanjen, v.	Carstanjen, v.
+Carstanjen, v.	Carstanjen
 Döllinger	Döllinger
 Hirsch	Hirsch
 Beuel	Beuel
@@ -29206,7 +29206,7 @@ Bochum	Bochum
 Liermann	Liermann
 Caspers	Caspers
 Köchling	Köchling
-Bönninghausen, v.	Bönninghausen, v.
+Bönninghausen, v.	Bönninghausen
 Bönniger	Bönniger
 Schmitz, Dr.	Schmitz
 Bredemeyer	Bredemeyer
@@ -29495,7 +29495,7 @@ Bastian	Bastian
 Walter	Walter
 Seyler	Seyler
 -	-
-Bippen, v.	Bippen, v.
+Bippen, v.	Bippen
 König	König
 -	-
 Valdenaire	Valdenaire
@@ -29543,7 +29543,7 @@ Seiter	Seiter
 Söhnlein	Söhnlein
 Bubeck	Bubeck
 Rosenstein	Rosenstein
-Hallavanya, v.	Hallavanya, v.
+Hallavanya, v.	Hallavanya
 Johnston	Johnston
 Richartz	Richartz
 Hantelmann	Hantelmann
@@ -29587,7 +29587,7 @@ Göhler	Göhler
 Lickteig, Dr.	Lickteig
 Seiler, Dr.	Seiler
 Kallenberg	Kallenberg
-Reischach-Eck, Freiherr v.	Reischach-Eck, v.
+Reischach-Eck, Freiherr v.	Reischach-Eck
 Bubenhofer	Bubenhofer
 Bantlin, Dr. med.	Bantlin
 Betz	Betz
@@ -29660,7 +29660,7 @@ Jäckle	Jäckle
 Zeeb	Zeeb
 Gehring	Gehring
 Dahm	Dahm
-Enzberg, Frhr. v.	Enzberg, Frhr. v.
+Enzberg, Frhr. v.	Enzberg
 Hauser	Hauser
 Schäfer	Schäfer
 Hohner	Hohner
@@ -29816,7 +29816,7 @@ Reichardt	Reichardt
 Below	Below
 Rückeshäuser	Rückeshäuser
 Obert	Obert
-Waldhausen, v.	Waldhausen, v.
+Waldhausen, v.	Waldhausen
 Sprenger, Dr.	Sprenger
 Bühling	Bühling
 Stimbert	Stimbert
@@ -29827,7 +29827,7 @@ Mann	Mann
 Dexheimer	Dexheimer
 Luff II.	Luff II.
 Reinhart	Reinhart
-Gössel, v.	Gössel, v.
+Gössel, v.	Gössel
 Kinkel	Kinkel
 Gergen, Dr.	Gergen
 Pawlowski, Dr.	Pawlowski
@@ -29874,7 +29874,7 @@ König	König
 Pflugfelder	Pflugfelder
 Schmidt	Schmidt
 Pfähler	Pfähler
-Marchtaler, v., Dr. med.	Marchtaler, v.
+Marchtaler, v., Dr. med.	Marchtaler
 Öchelhäuser, Dr.	Öchelhäuser
 Geyer, Dr. med.	Geyer
 Steinmeyer	Steinmeyer
@@ -29906,7 +29906,7 @@ Baer	Baer
 Feil	Feil
 Metzger	Metzger
 Wormser	Wormser
-Kaitz, v.	Kaitz, v.
+Kaitz, v.	Kaitz
 Taubenberger	Taubenberger
 Rieker	Rieker
 -	-
@@ -29926,7 +29926,7 @@ Leeb	Leeb
 Diehl, Dr.	Diehl
 Weck	Weck
 Gattermann	Gattermann
-Riederer, Frhr. v.	Riederer, Frhr. v.
+Riederer, Frhr. v.	Riederer
 -	-
 Obermeier	Obermeier
 Kratzer	Kratzer
@@ -29964,9 +29964,9 @@ Hofmann	Hofmann
 Urban	Urban
 Schütz	Schütz
 Rabl	Rabl
-Schmieder, v.	Schmieder, v.
+Schmieder, v.	Schmieder
 Englmeier	Englmeier
-Lang-Puchhof, v.	Lang-Puchhof, v.
+Lang-Puchhof, v.	Lang-Puchhof
 Preller	Preller
 Hindlmeier	Hindlmeier
 Kröll	Kröll
@@ -30035,7 +30035,7 @@ Lehmann	Lehmann
 Zeitler	Zeitler
 Preiß	Preiß
 Winter, Dr.	Winter
-Zedtwitz, Graf v.	Zedtwitz, v.
+Zedtwitz, Graf v.	Zedtwitz
 Schönauer	Schönauer
 Rockstroh	Rockstroh
 Winterling	Winterling
@@ -30043,7 +30043,7 @@ Gegner	Gegner
 Weiß	Weiß
 Merton, Dr.	Merton
 Zahn	Zahn
-Seldeneck, v.	Seldeneck, v.
+Seldeneck, v.	Seldeneck
 Lorenz	Lorenz
 Wienholt	Wienholt
 Lucke	Lucke
@@ -30079,7 +30079,7 @@ Traut	Traut
 Lämmle	Lämmle
 Schaubacher	Schaubacher
 Richter	Richter
-vPetrow, v.	vPetrow, v.
+vPetrow, v.	vPetrow
 Mayer	Mayer
 Heyden, von der	Heyden der
 Müller	Müller
@@ -30156,14 +30156,14 @@ Eysenbach	Eysenbach
 Klingenberg	Klingenberg
 Hildebrand	Hildebrand
 Frank, Dr.	Frank
-v. Neufville	v. Neufville
+v. Neufville	Neufville
 Reuter	Reuter
 Lautermann	Lautermann
 Bingel	Bingel
 Kuhn	Kuhn
 Starke	Starke
 Weise	Weise
-Bausen, v.	Bausen, v.
+Bausen, v.	Bausen
 Hugenschütz	Hugenschütz
 Ewald III.	Ewald III.
 Joseph	Joseph
@@ -30184,7 +30184,7 @@ Breidert	Breidert
 Erbach-Schönberg, Fürst zu	Erbach-Schönberg
 Zimper, Dr. med.	Zimper
 Bergsträßer, Dr. med.	Bergsträßer
-Solms-Braunfels, zu, geb. Reuß jüngere Linie	Solms-Braunfels, geb. Reuß jüngere Linie
+Solms-Braunfels, zu, geb. Reuß jüngere Linie	Solms-Braunfels Reuß jüngere Linie
 Jochim	Jochim
 Berg, Dr. med.	Berg
 Erbach-Schönberg, Fürst zu	Erbach-Schönberg
@@ -30269,7 +30269,7 @@ Jobin	Jobin
 Heilmann	Heilmann
 König	König
 Kling-Jenny	Kling-Jenny
-Samson, v.	Samson, v.
+Samson, v.	Samson
 Hofstetter	Hofstetter
 Nilsen	Nilsen
 Schwob	Schwob
@@ -30282,7 +30282,7 @@ Freund, Dr.	Freund
 Scheurer	Scheurer
 Schwartz	Schwartz
 Werner	Werner
-Gorrißen, v.	Gorrißen, v.
+Gorrißen, v.	Gorrißen
 Fritz	Fritz
 Bretegnier	Bretegnier
 Weber	Weber
@@ -30310,7 +30310,7 @@ Riggenbach, Dr.	Riggenbach
 Krusi	Krusi
 Eberschweiler	Eberschweiler
 Dudde	Dudde
-Haniel, Dr. v.	Haniel, v.
+Haniel, Dr. v.	Haniel
 Paul	Paul
 Chamant	Chamant
 Voi{.}rd	Voi{.}rd
@@ -30435,7 +30435,7 @@ Ab-der-Halden	Ab-der-Halden
 Schlösser, Dr.	Schlösser
 Riß	Riß
 Koch	Koch
-Schlumberger, v.	Schlumberger, v.
+Schlumberger, v.	Schlumberger
 Stoecklin	Stoecklin
 Friederich	Friederich
 Bretegnier	Bretegnier
@@ -30482,10 +30482,10 @@ Pauli, Dr.	Pauli
 Löhner	Löhner
 Seibold	Seibold
 Manz	Manz
-Hornstein, Freiherr v.	Hornstein, v.
+Hornstein, Freiherr v.	Hornstein
 Schuhwerk	Schuhwerk
 Hartmann, Dr. med.	Hartmann
-Boeck, v.	Boeck, v.
+Boeck, v.	Boeck
 Oßwald	Oßwald
 Kneißler	Kneißler
 Hafner, Dr. med.	Hafner
@@ -30560,7 +30560,7 @@ Peter	Peter
 Dummel	Dummel
 Schneider, Dr.	Schneider
 Thoresen	Thoresen
-Fehleisen, Baron v.	Fehleisen, v.
+Fehleisen, Baron v.	Fehleisen
 Werzinger	Werzinger
 Weber	Weber
 Held	Held
@@ -30729,7 +30729,7 @@ Batz	Batz
 Ritter	-
 Gruber	Gruber
 Öhler	Öhler
-Schultze, v.	Schultze, v.
+Schultze, v.	Schultze
 Fohr, Dr. med.	Fohr
 Bennetz	Bennetz
 Fay	Fay
@@ -30897,7 +30897,7 @@ Baumeister	Baumeister
 Berdux	Berdux
 Landauer	Landauer
 Heßelberger	Heßelberger
-Bethmann, Frhr. v.	Bethmann, Frhr. v.
+Bethmann, Frhr. v.	Bethmann
 Hümmer	Hümmer
 Otto	Otto
 Brems	Brems
@@ -30906,7 +30906,7 @@ Tyler	Tyler
 -	-
 Landauer	Landauer
 Mannheimer, Dr. phil.	Mannheimer
-Hirsch-Gereuth, Frhr. v., Dr.	Hirsch-Gereuth, Frhr. v.
+Hirsch-Gereuth, Frhr. v., Dr.	Hirsch-Gereuth
 Kraemer	Kraemer
 Schäffer	Schäffer
 -	-
@@ -30918,8 +30918,8 @@ Törring-Jettenbach, Graf zu	Törring-Jettenbach
 Friedmann	Friedmann
 Deiglmayr	Deiglmayr
 Lechner	Lechner
-Bray-Steinburg, Graf v.	Bray-Steinburg, v.
-Bray-Steinburg, Graf v.	Bray-Steinburg, v.
+Bray-Steinburg, Graf v.	Bray-Steinburg
+Bray-Steinburg, Graf v.	Bray-Steinburg
 Jungwirt	Jungwirt
 Haberland, Dr.	Haberland
 Schramm	Schramm
@@ -31017,8 +31017,8 @@ Janauschek	Janauschek
 Wagner	Wagner
 Schweitzer	Schweitzer
 Grünert	Grünert
-Kempf, Edler v.	Kempf, v.
-Pach, Frhr. v.	Pach, Frhr. v.
+Kempf, Edler v.	Kempf
+Pach, Frhr. v.	Pach
 -	-
 Frei	Frei
 Schübel	Schübel
@@ -31061,7 +31061,7 @@ Kugler	Kugler
 Popp	Popp
 Wolf	Wolf
 Schäuffelen	Schäuffelen
-Horstig d'Aubigny, v.	Horstig d'Aubigny, v.
+Horstig d'Aubigny, v.	Horstig d'Aubigny
 Vörg	Vörg
 Reiter	Reiter
 -	-
@@ -31081,13 +31081,13 @@ Reinhard	Reinhard
 -	-
 Söhlke	Söhlke
 Trommsdorf, Dr.	Trommsdorf
-Landberg, Graf v., Dr.	Landberg, v.
+Landberg, Graf v., Dr.	Landberg
 Egli	Egli
-Gemmingen-Massenbach, Frhr. v.	Gemmingen-Massenbach, Frhr. v.
+Gemmingen-Massenbach, Frhr. v.	Gemmingen-Massenbach
 Vallee	Vallee
 -	-
 -	-
-Oberndorf, Graf v.	Oberndorf, v.
+Oberndorf, Graf v.	Oberndorf
 Garbari, Dr.	Garbari
 Traphöner	Traphöner
 Helberger	Helberger
@@ -31104,8 +31104,8 @@ Werner, Dr. med.	Werner
 Schlemm, Dr.	Schlemm
 Schönemann	Schönemann
 Beck	Beck
-Wedel, Graf v.	Wedel, v.
-v. Kmosko	v. Kmosko
+Wedel, Graf v.	Wedel
+v. Kmosko	Kmosko
 Ehrsam	Ehrsam
 Hack	Hack
 Weise	Weise
@@ -31157,7 +31157,7 @@ Struck	Struck
 Krogmann	Krogmann
 Bruns	Bruns
 -	-
-Hammel, v.	Hammel, v.
+Hammel, v.	Hammel
 Tameling	Tameling
 Klassen	Klassen
 Strenge	Strenge
@@ -31199,16 +31199,16 @@ Herbst	Herbst
 Ziegler	Ziegler
 Roloff	Roloff
 Schwiedeps	Schwiedeps
-Walther, v.	Walther, v.
+Walther, v.	Walther
 Marcus	Marcus
-Arnim, v.	Arnim, v.
+Arnim, v.	Arnim
 Schulze	Schulze
 Möller	Möller
 Schröder	Schröder
 Jeppner	Jeppner
 Hormann	Hormann
 Suhrbier	Suhrbier
-Sydow, v.	Sydow, v.
+Sydow, v.	Sydow
 Winckelmann	Winckelmann
 Hallier	Hallier
 Lißner	Lißner
@@ -31227,10 +31227,10 @@ Moennich, Dr.	Moennich
 Hampe	Hampe
 Martens	Martens
 Schultz, Dr. med.	Schultz
-Haase, v.	Haase, v.
+Haase, v.	Haase
 Rusch	Rusch
 Möller	Möller
-Örtzen, v.	Örtzen, v.
+Örtzen, v.	Örtzen
 Podens	Podens
 Harder	Harder
 Kootz, Dr. phil.	Kootz
@@ -31240,7 +31240,7 @@ Anton	Anton
 Schott	Schott
 Rohleder	Rohleder
 Lehmann	Lehmann
-Schwerin, Graf v.	Schwerin, v.
+Schwerin, Graf v.	Schwerin
 Oldörp	Oldörp
 Möhring	Möhring
 Möhring	Möhring
@@ -31253,11 +31253,11 @@ Lippmann	Lippmann
 Wolf	Wolf
 Krämer	Krämer
 Behrens	Behrens
-Hünlinghof geb. Bennaton	Hünlinghof geb. Bennaton
+Hünlinghof geb. Bennaton	Hünlinghof Bennaton
 Bröhan	Bröhan
 -	-
 Raben	Raben
-Sternenfels, Frhr. v.	Sternenfels, Frhr. v.
+Sternenfels, Frhr. v.	Sternenfels
 Wiechers	Wiechers
 Kellinghusen	Kellinghusen
 -	-
@@ -31272,7 +31272,7 @@ Alberts	Alberts
 Lühmann	Lühmann
 Ballin	Ballin
 Kloß	Kloß
-Eisenmann, geb. Rodda	Eisenmann, geb. Rodda
+Eisenmann, geb. Rodda	Eisenmann Rodda
 Bohne	Bohne
 Scholtz	Scholtz
 Nottebohm, Dr. jur.	Nottebohm
@@ -31571,13 +31571,13 @@ Brutscher	Brutscher
 Schuricht	Schuricht
 -	-
 Gink	Gink
-Pfister, v.	Pfister, v.
-Pfister, v.	Pfister, v.
+Pfister, v.	Pfister
+Pfister, v.	Pfister
 Sedlmayr	Sedlmayr
 -	-
 -	-
 Werner, Dr.	Werner
-Truchseß-Wetzhausen, Freifrau v.	Truchseß-Wetzhausen, v.
+Truchseß-Wetzhausen, Freifrau v.	Truchseß-Wetzhausen
 Bartholomä	Bartholomä
 -	-
 Schlegel	Schlegel
@@ -31587,22 +31587,22 @@ Eibl	Eibl
 Angerer, von, Dr.	Angerer
 Nopitsch, Dr.	Nopitsch
 Hölzle	Hölzle
-Trentini, v.	Trentini, v.
+Trentini, v.	Trentini
 Fischer	Fischer
 -	-
 Bayern, Ihre Kgl. Hoheit Frau Herzogin in	Bayern, Ihre Kgl. Hoheit Frau in
 Thomaß	Thomaß
-Quadt-Wykradt-Isny, Sr. Durchl. Fürst v.	Quadt-Wykradt-Isny, Sr. Durchl. v.
+Quadt-Wykradt-Isny, Sr. Durchl. Fürst v.	Quadt-Wykradt-Isny, Sr. Durchl.
 Bach	Bach
 Straub	Straub
-Michael, v.	Michael, v.
+Michael, v.	Michael
 Mink, Dr.	Mink
 Kneißl	Kneißl
 Müller	Müller
 Kreß	Kreß
 Schönecker	Schönecker
 Metzger	Metzger
-Kraus, v., Dr.	Kraus, v.
+Kraus, v., Dr.	Kraus
 -	-
 Schardt	Schardt
 Wittgenstein, Ihre Durchl. Prinzessin von und zu	Wittgenstein, Ihre Durchl.
@@ -31610,7 +31610,7 @@ Lindpaintner	Lindpaintner
 -	-
 Hafenmaier	Hafenmaier
 Socke	Socke
-Österreich, Se. Kais. Königl. Hoheit Erzherzog v.	Österreich, Se. Kais. Königl. Hoheit v.
+Österreich, Se. Kais. Königl. Hoheit Erzherzog v.	Österreich, Se. Kais. Königl. Hoheit
 Starzmann	Starzmann
 Walter	Walter
 Otto	Otto
@@ -31711,8 +31711,8 @@ Nitschke	Nitschke
 Nathenstedt	Nathenstedt
 Schmachtel	Schmachtel
 Behrens	Behrens
-Halle, v.	Halle, v.
-Halle, v.	Halle, v.
+Halle, v.	Halle
+Halle, v.	Halle
 Jordan	Jordan
 Eilks	Eilks
 Onnen	Onnen
@@ -31793,7 +31793,7 @@ Busch	Busch
 Meinshausen	Meinshausen
 Henning	Henning
 Hartmann	Hartmann
-Breilmann, geb. Glöe	Breilmann, geb. Glöe
+Breilmann, geb. Glöe	Breilmann Glöe
 Thiele	Thiele
 Beyer	Beyer
 Nolte	Nolte
@@ -31866,7 +31866,7 @@ Magnus-Köster	Magnus-Köster
 Hagemann	Hagemann
 Gengelbach	Gengelbach
 Suhr	Suhr
-Walther, v.	Walther, v.
+Walther, v.	Walther
 Buettner	Buettner
 Reins	Reins
 Giesecke	Giesecke
@@ -31918,7 +31918,7 @@ Kanzler	Kanzler
 Haitzinger	Haitzinger
 Bauer	Bauer
 Paur	Paur
-Poschinger, v.	Poschinger, v.
+Poschinger, v.	Poschinger
 Gerl	Gerl
 Heiß	Heiß
 Weiß	Weiß
@@ -32004,7 +32004,7 @@ Krause	Krause
 Kleinschmidt	Kleinschmidt
 -	-
 Fehde, Dr.	Fehde
-Bleichröder, Baron v.	Bleichröder, v.
+Bleichröder, Baron v.	Bleichröder
 Hutschenreuter	Hutschenreuter
 -	-
 Erdmann	Erdmann
@@ -32051,7 +32051,7 @@ Hellner, Dr.	Hellner
 Lewy	Lewy
 Stepney	Stepney
 -	-
-Hermann, Dr. v.	Hermann, v.
+Hermann, Dr. v.	Hermann
 -	-
 Derreck	Derreck
 Lindenberg	Lindenberg
@@ -32061,11 +32061,11 @@ Lande	Lande
 Wertheim	Wertheim
 Wertheim	Wertheim
 Hohenstein, Graf zu	Hohenstein
-Berkheim, Graf v.	Berkheim, v.
+Berkheim, Graf v.	Berkheim
 Sandmann	Sandmann
 Grosse	Grosse
 -	-
-Henkel v. Donnersmark, Graf	Henkel v. Donnersmark
+Henkel v. Donnersmark, Graf	Henkel Donnersmark
 -	-
 Nortmann	Nortmann
 Goldmann	Goldmann
@@ -32085,7 +32085,7 @@ Hedtstedt	Hedtstedt
 -	-
 Bodenstedt	Bodenstedt
 Sauerbier	Sauerbier
-Wogan, v., Dr.	Wogan, v.
+Wogan, v., Dr.	Wogan
 -	-
 -	-
 -	-
@@ -32097,21 +32097,21 @@ Cassierer	Cassierer
 Berger	Berger
 -	-
 Lemm	Lemm
-Siemens, v.	Siemens, v.
+Siemens, v.	Siemens
 -	-
 -	-
 Wigankow	Wigankow
-Kaufmann, v.	Kaufmann, v.
+Kaufmann, v.	Kaufmann
 Gerbsch	Gerbsch
 Gerbsch	Gerbsch
 Herzberg	Herzberg
 Guttmann	Guttmann
-Schlippenbach, Gräfin v.	Schlippenbach, v.
+Schlippenbach, Gräfin v.	Schlippenbach
 -	-
 Freund, Dr.	Freund
 Lange	Lange
 -	-
-Wogau, v., Dr. phil.	Wogau, v.
+Wogau, v., Dr. phil.	Wogau
 -	-
 Otto	Otto
 Busch	Busch
@@ -32140,7 +32140,7 @@ Henke	Henke
 Meyer, Dr.	Meyer
 Elliot	Elliot
 Wertheim	Wertheim
-Magnis, Graf v.	Magnis, v.
+Magnis, Graf v.	Magnis
 Hagemann	Hagemann
 -	-
 -	-
@@ -32180,7 +32180,7 @@ Weinert	Weinert
 -	-
 Lückensmeyer	Lückensmeyer
 Schmidt	Schmidt
-Braganza, Prinz v.	Braganza, v.
+Braganza, Prinz v.	Braganza
 Berthold	Berthold
 Pintsch	Pintsch
 Tiemann	Tiemann
@@ -32230,7 +32230,7 @@ Jeschke	Jeschke
 Flohr	Flohr
 -	-
 Kullack	Kullack
-Bleichröder, Dr. v.	Bleichröder, v.
+Bleichröder, Dr. v.	Bleichröder
 -	-
 Kiesow	Kiesow
 Heymann	Heymann
@@ -32249,14 +32249,14 @@ Ryeken	Ryeken
 -	-
 -	-
 Hempel	Hempel
-Lipperheide, Freiherr v.	Lipperheide, v.
+Lipperheide, Freiherr v.	Lipperheide
 Uhlig	Uhlig
 Becker	Becker
 Reiser	Reiser
 Zauber	Zauber
 Futter	Futter
 Isenbeck	Isenbeck
-Einem, v., Exzellenz	Einem, v., Exzellenz
+Einem, v., Exzellenz	Einem, Exzellenz
 Böttcher	Böttcher
 Hardy	Hardy
 -	-
@@ -32269,7 +32269,7 @@ Noah, Dr.	Noah
 Wenk	Wenk
 Heyl	Heyl
 Montù	Montù
-Eulenburg, Graf v.	Eulenburg, v.
+Eulenburg, Graf v.	Eulenburg
 Ulbrich	Ulbrich
 Fink	Fink
 Müller	Müller
@@ -32284,7 +32284,7 @@ Schmoller	Schmoller
 -	-
 Boerner	Boerner
 Konschewski	Konschewski
-Krohn, v.	Krohn, v.
+Krohn, v.	Krohn
 Tauscher	Tauscher
 Eisenblätter	Eisenblätter
 Heidemann	Heidemann
@@ -32352,7 +32352,7 @@ Ocko	Ocko
 Bahnemann	Bahnemann
 Gans	Gans
 Stodte	Stodte
-Guaita, v.	Guaita, v.
+Guaita, v.	Guaita
 Lehmann	Lehmann
 Beringer	Beringer
 Zwitusch	Zwitusch
@@ -32384,9 +32384,9 @@ Gaßner	Gaßner
 Gronewaldt	Gronewaldt
 Eisenhardt	Eisenhardt
 Beschnidt	Beschnidt
-Lüdinghausen, Frhr. v.	Lüdinghausen, Frhr. v.
-Lüdinghausen, Frhr. v.	Lüdinghausen, Frhr. v.
-Lüdinghausen, Frhr. v.	Lüdinghausen, Frhr. v.
+Lüdinghausen, Frhr. v.	Lüdinghausen
+Lüdinghausen, Frhr. v.	Lüdinghausen
+Lüdinghausen, Frhr. v.	Lüdinghausen
 Henscl	Henscl
 Galweit	Galweit
 Turicum	Turicum
@@ -32415,7 +32415,7 @@ Peters	Peters
 Jacobson	Jacobson
 Korn	Korn
 Hänisch	Hänisch
-Tarnowski, Graf v.	Tarnowski, v.
+Tarnowski, Graf v.	Tarnowski
 -	-
 Dederscheck	Dederscheck
 Wollburg	Wollburg
@@ -32428,7 +32428,7 @@ Hahn	Hahn
 Pietschmann	Pietschmann
 Schulze	Schulze
 Hansen	Hansen
-Friedrich, geb. Vetter	Friedrich, geb. Vetter
+Friedrich, geb. Vetter	Friedrich Vetter
 -	-
 -	-
 -	-
@@ -32464,7 +32464,7 @@ Köhler	Köhler
 Wertheim	Wertheim
 Wertheim	Wertheim
 Roß	Roß
-Saurma-Jeltsch Frhr. v.	Saurma-Jeltsch Frhr. v.
+Saurma-Jeltsch Frhr. v.	Saurma-Jeltsch
 Chronick	Chronick
 Ehrke	Ehrke
 -	-
@@ -32492,7 +32492,7 @@ Filip	Filip
 -	-
 Scharwies	Scharwies
 Gottheiner	Gottheiner
-Schelling, v.	Schelling, v.
+Schelling, v.	Schelling
 Beermann	Beermann
 Oliaß	Oliaß
 Rosenthal	Rosenthal
@@ -32559,7 +32559,7 @@ Blei	Blei
 Reuter	Reuter
 Holzmüller	Holzmüller
 Roß	Roß
-Moisy, v.	Moisy, v.
+Moisy, v.	Moisy
 Woitschack	Woitschack
 Picht	Picht
 Größler	Größler
@@ -32596,7 +32596,7 @@ Dähn	Dähn
 -	-
 Meyer	Meyer
 Ziesemer	Ziesemer
-Dücker, v.	Dücker, v.
+Dücker, v.	Dücker
 Weist	Weist
 Glaser	Glaser
 Nitschke	Nitschke
@@ -32646,7 +32646,7 @@ Pietsch	Pietsch
 Badowski	Badowski
 Schedlinski	Schedlinski
 Janz, Dr.	Janz
-Below, v.	Below, v.
+Below, v.	Below
 Dammasch	Dammasch
 Wiegers	Wiegers
 Lüdicke	Lüdicke
@@ -32815,7 +32815,7 @@ Heidepriem	Heidepriem
 Wiesener	Wiesener
 Wenzel	Wenzel
 Kruse	Kruse
-Saporski, v.	Saporski, v.
+Saporski, v.	Saporski
 Seefluth	Seefluth
 Krüger	Krüger
 Mackmann	Mackmann
@@ -32858,15 +32858,15 @@ Lehmann	Lehmann
 Fiedler	Fiedler
 Aschke	Aschke
 Gansauge	Gansauge
-Kayser, v.	Kayser, v.
-Hinüber, v.	Hinüber, v.
+Kayser, v.	Kayser
+Hinüber, v.	Hinüber
 Bastian	Bastian
 Mantey, Dr. med.	Mantey
 Herrmann	Herrmann
 Kaiser	Kaiser
 Hußke	Hußke
 Schmidt, Dr. med.	Schmidt
-Arnim, v.	Arnim, v.
+Arnim, v.	Arnim
 Ecknig	Ecknig
 Kecke	Kecke
 Finsch, Dr. med.	Finsch
@@ -33020,10 +33020,10 @@ Lücke	Lücke
 Ralfs	Ralfs
 Münnichhof	Münnichhof
 Ptok	Ptok
-Maubeuge, v.	Maubeuge, v.
+Maubeuge, v.	Maubeuge
 Bittner	Bittner
 Pisarczyk	Pisarczyk
-Matuschka, Graf v.	Matuschka, v.
+Matuschka, Graf v.	Matuschka
 Kolodzej	Kolodzej
 Franciok	Franciok
 Kirsch	Kirsch
@@ -33037,7 +33037,7 @@ Seiler	Seiler
 Seiler	Seiler
 Wietzorek	Wietzorek
 Dziechel	Dziechel
-Groeling, v.	Groeling, v.
+Groeling, v.	Groeling
 Sliwinski	Sliwinski
 Pleß, Fürst von	Pleß
 Sluzalek	Sluzalek
@@ -33048,7 +33048,7 @@ Reiners	Reiners
 Pawlik	Pawlik
 Roesner	Roesner
 Noack	Noack
-v. Schwerin	v. Schwerin
+v. Schwerin	Schwerin
 Reitknecht	Reitknecht
 Okon	Okon
 Martigny	Martigny
@@ -33074,11 +33074,11 @@ Droß	Droß
 Gläser	Gläser
 Fritsch	Fritsch
 Faber	Faber
-Schweidnitz u. Crain, v., Graf	Schweidnitz u. Crain, v.
+Schweidnitz u. Crain, v., Graf	Schweidnitz u. Crain
 Wernicke	Wernicke
 Gotsch	Gotsch
 Seibt	Seibt
-Üchtritz, v., Baron	Üchtritz, v.
+Üchtritz, v., Baron	Üchtritz
 Scholz	Scholz
 Heckert	Heckert
 Brüggemann	Brüggemann
@@ -33087,7 +33087,7 @@ Vater	Vater
 Härtel	Härtel
 Schrom	Schrom
 Junge	Junge
-Dirksen, v.	Dirksen, v.
+Dirksen, v.	Dirksen
 Ostersetzer, Dr.	Ostersetzer
 Kauschke	Kauschke
 Scholz	Scholz
@@ -33096,7 +33096,7 @@ Rutsch	Rutsch
 Hammer	Hammer
 Richter	Richter
 Rohr	Rohr
-Freyberg, v.	Freyberg, v.
+Freyberg, v.	Freyberg
 Gilka-Bötzow	Gilka-Bötzow
 Tesch	Tesch
 Berger	Berger
@@ -33111,9 +33111,9 @@ Klemm	Klemm
 Becker	Becker
 Abrahamsohn	Abrahamsohn
 Gottwald	Gottwald
-Schickfus, v.	Schickfus, v.
+Schickfus, v.	Schickfus
 Kunert	Kunert
-Glasenapp, v.	Glasenapp, v.
+Glasenapp, v.	Glasenapp
 Koffmahne	Koffmahne
 Maltzan, Gräfin	Maltzan
 Hoffmann	Hoffmann
@@ -33124,7 +33124,7 @@ Frischmuth	Frischmuth
 Richter	Richter
 Scholz	Scholz
 Lange	Lange
-Richthofen, v.	Richthofen, v.
+Richthofen, v.	Richthofen
 Stephan	Stephan
 Ulrich, Dr.	Ulrich
 Besuch	Besuch
@@ -33137,7 +33137,7 @@ Bergwelt	Bergwelt
 Spitzer	Spitzer
 Biensk	Biensk
 Pelkhofer	Pelkhofer
-Ballestrem, Graf v.	Ballestrem, v.
+Ballestrem, Graf v.	Ballestrem
 Hachtig	Hachtig
 Lux	Lux
 Suchan	Suchan
@@ -33153,7 +33153,7 @@ Königsfeld	Königsfeld
 Simon, Dr.	Simon
 Rieger	Rieger
 Beck	Beck
-Eickstedt, Baron v.	Eickstedt, v.
+Eickstedt, Baron v.	Eickstedt
 Sahm	Sahm
 -	-
 Madeja	Madeja
@@ -33171,17 +33171,17 @@ Adamietz	Adamietz
 Löbel	Löbel
 Roessing	Roessing
 Leo, Dr. Med.	Leo
-Löbbecke, v.	Löbbecke, v.
+Löbbecke, v.	Löbbecke
 Schenke	Schenke
 Mastag	Mastag
 Bergmann	Bergmann
 Frenzel	Frenzel
 Reichstein	Reichstein
-Martin, v.	Martin, v.
+Martin, v.	Martin
 Pfennig	Pfennig
 Becker	Becker
-Nickisch, v.	Nickisch, v.
-Arnim, v.	Arnim, v.
+Nickisch, v.	Nickisch
+Arnim, v.	Arnim
 Zillmann	Zillmann
 Hoffmann	Hoffmann
 Wünsche	Wünsche
@@ -33208,13 +33208,13 @@ Stephan	Stephan
 Liß	Liß
 Frey	Frey
 Furch, Dr.	Furch
-Mankowski, v.	Mankowski, v.
+Mankowski, v.	Mankowski
 -	-
-Wietersheim, v.	Wietersheim, v.
+Wietersheim, v.	Wietersheim
 Bieder	Bieder
 Krause	Krause
 Gröger	Gröger
-Bornsdorff, v.	Bornsdorff, v.
+Bornsdorff, v.	Bornsdorff
 Lex	Lex
 Kretschmer	Kretschmer
 Ehlert	Ehlert
@@ -33227,7 +33227,7 @@ Sametschek	Sametschek
 Machnig	Machnig
 Sanatorium Ulbrichshöhe	Sanatorium Ulbrichshöhe
 Junggebauer	Junggebauer
-Wittich, v.	Wittich, v.
+Wittich, v.	Wittich
 Neumann	Neumann
 Bredig	Bredig
 Krause	Krause
@@ -33236,7 +33236,7 @@ Kettner	Kettner
 Obplatz	Obplatz
 Posselt	Posselt
 Berger	Berger
-Naehrich, v.	Naehrich, v.
+Naehrich, v.	Naehrich
 Zadeck	Zadeck
 Rüster	Rüster
 -	-
@@ -33289,7 +33289,7 @@ Schramm	Schramm
 Skorzisko	Skorzisko
 Wewerka	Wewerka
 Nitzke	Nitzke
-Francken-Sierstorpff, Graf v.	Francken-Sierstorpff, v.
+Francken-Sierstorpff, Graf v.	Francken-Sierstorpff
 Donnersmark,  Graf Henckel von	Donnersmark, Henckel
 Schröder	Schröder
 -	-
@@ -33305,7 +33305,7 @@ Jesehonert	Jesehonert
 Krause	Krause
 Reisenfeld	Reisenfeld
 Kittel	Kittel
-v. Friedenthal-Falkenhausen, Baron	v. Friedenthal-Falkenhausen
+v. Friedenthal-Falkenhausen, Baron	Friedenthal-Falkenhausen
 Czwiklitzer, Dr.	Czwiklitzer
 Pieler	Pieler
 Aust	Aust
@@ -33380,7 +33380,7 @@ Heimann	Heimann
 Gronheid	Gronheid
 Holtvoges	Holtvoges
 Berentelg	Berentelg
-Gravemeyer, v.	Gravemeyer, v.
+Gravemeyer, v.	Gravemeyer
 Buchsbaum	Buchsbaum
 Boers	Boers
 Maug	Maug
@@ -33391,7 +33391,7 @@ Speckmann	Speckmann
 Petermann	Petermann
 Picker	Picker
 Take	Take
-Metternich, Freiherr v.	Metternich, v.
+Metternich, Freiherr v.	Metternich
 Wimhöfer, Dr.	Wimhöfer
 Kreis	Kreis
 Petri	Petri
@@ -33428,7 +33428,7 @@ Bleckmann	Bleckmann
 Rieks	Rieks
 Müller	Müller
 -	-
-Recklinghausen, v.	Recklinghausen, v.
+Recklinghausen, v.	Recklinghausen
 Streuber	Streuber
 Paul	Paul
 Wolbrecht, Dr.	Wolbrecht
@@ -33438,7 +33438,7 @@ Thomas, Dr.	Thomas
 Fickermann, Dr.	Fickermann
 Beinke	Beinke
 Pollmann	Pollmann
-Korff-Schmising, v.	Korff-Schmising, v.
+Korff-Schmising, v.	Korff-Schmising
 Wellensiek	Wellensiek
 Klein, Dr. med.	Klein
 Eustermann	Eustermann
@@ -33516,13 +33516,13 @@ Schünke	Schünke
 Klein, Dr.	Klein
 Kiehn	Kiehn
 Stadie	Stadie
-v. Hochberg, Reichsgraf	v. Hochberg
+v. Hochberg, Reichsgraf	Hochberg
 Knezyk	Knezyk
 Goetze	Goetze
 Wenzel	Wenzel
 Bauer, Dr.	Bauer
 May	May
-v. Eickstedt	v. Eickstedt
+v. Eickstedt	Eickstedt
 Hoeres	Hoeres
 -	-
 -	-
@@ -33533,11 +33533,11 @@ Forstmann	Forstmann
 Dudzinski	Dudzinski
 Fiebig	Fiebig
 Siebeck	Siebeck
-Szoldrski, v., Graf, Dr.	Szoldrski, v.
+Szoldrski, v., Graf, Dr.	Szoldrski
 Kordecki	Kordecki
 Gunsch	Gunsch
 Albrecht	Albrecht
-Sowinski geb. Rybakowski	Sowinski geb. Rybakowski
+Sowinski geb. Rybakowski	Sowinski Rybakowski
 Karschuck	Karschuck
 Plewkiewicz	Plewkiewicz
 Kordecki	Kordecki
@@ -33619,7 +33619,7 @@ Anderson	Anderson
 Nicklaus	Nicklaus
 Urbanski	Urbanski
 Wegner	Wegner
-Janta-Polczynski, v.	Janta-Polczynski, v.
+Janta-Polczynski, v.	Janta-Polczynski
 Kubalski	Kubalski
 Losensky	Losensky
 Kayser	Kayser
@@ -33637,7 +33637,7 @@ Mielert, Dr.	Mielert
 Schwartz	Schwartz
 Reiche	Reiche
 Glapa	Glapa
-Chrzanowski, v.	Chrzanowski, v.
+Chrzanowski, v.	Chrzanowski
 Lengowski	Lengowski
 Bartz	Bartz
 Pflanz	Pflanz
@@ -33682,7 +33682,7 @@ Ahelm	Ahelm
 Berger	Berger
 Trömel	Trömel
 Wentworth-Paul	Wentworth-Paul
-Trebra, v.	Trebra, v.
+Trebra, v.	Trebra
 Herrmann	Herrmann
 Jentzsch	Jentzsch
 Lehmann	Lehmann
@@ -33706,11 +33706,11 @@ Prahl	Prahl
 -	-
 Sarnighausen	Sarnighausen
 Koch	Koch
-v. Eicken	v. Eicken
+v. Eicken	Eicken
 Amsinck	Amsinck
 Langhans	Langhans
 Kock	Kock
-v. Esmarch	v. Esmarch
+v. Esmarch	Esmarch
 -	-
 Ott	Ott
 Johansen, Dr. med.	Johansen
@@ -33730,12 +33730,12 @@ Hinrichs	Hinrichs
 Hauschildt	Hauschildt
 Abel	Abel
 Berlin	Berlin
-v. Appen	v. Appen
+v. Appen	Appen
 Clausen	Clausen
-v. Minden	v. Minden
+v. Minden	Minden
 Koch	Koch
 Grelk	Grelk
-Thaden, v.	Thaden, v.
+Thaden, v.	Thaden
 Simon	Simon
 Thiel	Thiel
 Tschorn	Tschorn
@@ -33748,7 +33748,7 @@ Bayer	Bayer
 Wittwer	Wittwer
 Walter	Walter
 Menz	Menz
-Richthofen, Frhr. v.	Richthofen, Frhr. v.
+Richthofen, Frhr. v.	Richthofen
 Vogler	Vogler
 Haase	Haase
 Chutsch	Chutsch
@@ -33824,7 +33824,7 @@ Tölke	Tölke
 Siegel	Siegel
 Siegel	Siegel
 Siegel	Siegel
-Müller, v.	Müller, v.
+Müller, v.	Müller
 Schulz	Schulz
 Nahrstedt	Nahrstedt
 Moritz	Moritz
@@ -33850,13 +33850,13 @@ Dernburg	Dernburg
 -	-
 Siedow	Siedow
 Langenscheidt	Langenscheidt
-Mendelsohn-Bartholdy, v.	Mendelsohn-Bartholdy, v.
+Mendelsohn-Bartholdy, v.	Mendelsohn-Bartholdy
 Rose	Rose
 Podratz	Podratz
 Meyer	Meyer
 Richter	Richter
 Oliven; Dr.	Oliven;
-Ihering, v.	Ihering, v.
+Ihering, v.	Ihering
 Witte	Witte
 Reichstein	Reichstein
 Appelt	Appelt
@@ -33950,10 +33950,10 @@ Schwartz	Schwartz
 Otto	Otto
 Albrecht	Albrecht
 Barth	Barth
-Mendelsohn, v.	Mendelsohn, v.
+Mendelsohn, v.	Mendelsohn
 Alexander	Alexander
 Lindhorst	Lindhorst
-Mendelsohn, v.	Mendelsohn, v.
+Mendelsohn, v.	Mendelsohn
 Vogdt	Vogdt
 Opitz, Dr.	Opitz
 Brandenburg	Brandenburg
@@ -34009,7 +34009,7 @@ Schlapmann	Schlapmann
 Dammann	Dammann
 Müller	Müller
 Wienhold	Wienhold
-v. Heyden	v. Heyden
+v. Heyden	Heyden
 Kieselbach	Kieselbach
 Falk	Falk
 Bartelt	Bartelt
@@ -34046,13 +34046,13 @@ Hindenberg	Hindenberg
 Siewert	Siewert
 Baumgärtner	Baumgärtner
 Hirsch, Dr.	Hirsch
-Blank, geb. Quappe	Blank, geb. Quappe
+Blank, geb. Quappe	Blank Quappe
 Spörl	Spörl
 Kettlitz, Dr. med.	Kettlitz
 Dieke	Dieke
 Wiegand	Wiegand
 Jüngling	Jüngling
-Voigt, geb. Gärold	Voigt, geb. Gärold
+Voigt, geb. Gärold	Voigt Gärold
 Neumann	Neumann
 Stemmwedel	Stemmwedel
 Pleuse	Pleuse
@@ -34108,7 +34108,7 @@ Schwartz, Dr.	Schwartz
 -	-
 Schulz	Schulz
 Koberstein	Koberstein
-Dücker, v.	Dücker, v.
+Dücker, v.	Dücker
 Sambraus	Sambraus
 Hoede	Hoede
 Pitzschke	Pitzschke
@@ -34117,7 +34117,7 @@ Jursch	Jursch
 Scheer, Dr.	Scheer
 Schildt	Schildt
 Hanschke	Hanschke
-Glisczinski, v.	Glisczinski, v.
+Glisczinski, v.	Glisczinski
 Mittag	Mittag
 Emmrich	Emmrich
 Pfalzgraf, Dr. med.	Pfalzgraf
@@ -34138,7 +34138,7 @@ Müller	Müller
 Jordan	Jordan
 Peters	Peters
 Freudenberg	Freudenberg
-Hermersberg, Graf v.	Hermersberg, v.
+Hermersberg, Graf v.	Hermersberg
 Schmidt	Schmidt
 Jochow	Jochow
 Schäfer	Schäfer
@@ -34157,7 +34157,7 @@ Dernburg	Dernburg
 Schulz	Schulz
 Schön	Schön
 Borzechowski	Borzechowski
-Eberstein, Baron v.	Eberstein, v.
+Eberstein, Baron v.	Eberstein
 Gollert	Gollert
 Woog	Woog
 Thiesler	Thiesler
@@ -34166,7 +34166,7 @@ Graetz	Graetz
 Hille	Hille
 -	-
 Oswald	Oswald
-Schwabach, v., Dr.	Schwabach, v.
+Schwabach, v., Dr.	Schwabach
 Rochow	Rochow
 Krumbach	Krumbach
 Laitsch	Laitsch
@@ -34186,7 +34186,7 @@ Kübel	Kübel
 Dotti	Dotti
 Gentsch	Gentsch
 Pfeiffer	Pfeiffer
-Friedländer, v.	Friedländer, v.
+Friedländer, v.	Friedländer
 Schultze	Schultze
 Laabs	Laabs
 Pellowski	Pellowski
@@ -34194,7 +34194,7 @@ Wasilewski	Wasilewski
 Lange	Lange
 Hirschfeld	Hirschfeld
 Jordan	Jordan
-v. Alvensleben, Graf	v. Alvensleben
+v. Alvensleben, Graf	Alvensleben
 Fisch	Fisch
 Tietz, Dr.	Tietz
 Lehr	Lehr
@@ -34217,7 +34217,7 @@ Klimmeck	Klimmeck
 Fritsch	Fritsch
 Hache	Hache
 Kamulla	Kamulla
-Schultze, v.	Schultze, v.
+Schultze, v.	Schultze
 Krause	Krause
 Krahn	Krahn
 Krahn	Krahn
@@ -34260,7 +34260,7 @@ Ohm	Ohm
 Gruhl	Gruhl
 Kripke	Kripke
 Krone, jr.	Krone
-Backmann, v.	Backmann, v.
+Backmann, v.	Backmann
 Stansch	Stansch
 Becker	Becker
 Grell, Dr.	Grell
@@ -34278,7 +34278,7 @@ Kluge	Kluge
 Goethert	Goethert
 Puseh	Puseh
 Benke	Benke
-v. Kobyletzki	v. Kobyletzki
+v. Kobyletzki	Kobyletzki
 Trilse	Trilse
 Altmeyer	Altmeyer
 Torwarth & Hilscher	Torwarth & Hilscher
@@ -34297,13 +34297,13 @@ Tritzschler	Tritzschler
 Kaufmann	Kaufmann
 Rauch	Rauch
 Hatzfeldt, Fürst von	Hatzfeldt
-Eichmann, v.	Eichmann, v.
+Eichmann, v.	Eichmann
 Heim, Dr. med.	Heim
 Mattner	Mattner
 Tümler	Tümler
 Klose	Klose
 Neugebauer	Neugebauer
-Tschischwitz, v.	Tschischwitz, v.
+Tschischwitz, v.	Tschischwitz
 Soeffing	Soeffing
 Sachsen-Weimar, Seine Königl. Hoheit Großherzog von	Sachsen-Weimar, Seine Königl. Hoheit
 Stolz	Stolz
@@ -34327,7 +34327,7 @@ Zander	Zander
 Jaschob	Jaschob
 Schrader	Schrader
 Czerminsky	Czerminsky
-Kameke, v.	Kameke, v.
+Kameke, v.	Kameke
 Kolterjahn	Kolterjahn
 Schmitz	Schmitz
 Wille	Wille
@@ -34392,7 +34392,7 @@ Hoffmann	Hoffmann
 Münchberg	Münchberg
 Meier	Meier
 Hartwig, Dr.	Hartwig
-Bredow, v.	Bredow, v.
+Bredow, v.	Bredow
 Schneider	Schneider
 Buß	Buß
 Arnold	Arnold
@@ -34426,7 +34426,7 @@ Freyer	Freyer
 -	-
 -	-
 Kulke	Kulke
-Friedländer-Fuld, v.	Friedländer-Fuld, v.
+Friedländer-Fuld, v.	Friedländer-Fuld
 Günther	Günther
 Vanselow	Vanselow
 -	-
@@ -34434,7 +34434,7 @@ Vanselow	Vanselow
 Toews	Toews
 Martin	Martin
 Waldmann	Waldmann
-Pleß, Herzogin v.	Pleß, v.
+Pleß, Herzogin v.	Pleß
 Pioretzki, Dr.	Pioretzki
 Pieschek	Pieschek
 Sander	Sander
@@ -34449,7 +34449,7 @@ Raschke	Raschke
 Bittner	Bittner
 Galuschka	Galuschka
 Krombholz	Krombholz
-Hochberg, Graf v.	Hochberg, v.
+Hochberg, Graf v.	Hochberg
 Brich	Brich
 Jordan	Jordan
 Ambraß	Ambraß
@@ -34463,7 +34463,7 @@ Raschke	Raschke
 Sentkowski	Sentkowski
 Likfeld	Likfeld
 Weiß	Weiß
-Lettow, v.	Lettow, v.
+Lettow, v.	Lettow
 Bauer	Bauer
 Biella	Biella
 Boche	Boche
@@ -34511,7 +34511,7 @@ Brünlinger	Brünlinger
 Kabus	Kabus
 Voigt	Voigt
 Mischke	Mischke
-Paleske, Freiherr v.	Paleske, v.
+Paleske, Freiherr v.	Paleske
 Knobel	Knobel
 Rutz	Rutz
 Rutz	Rutz
@@ -34533,7 +34533,7 @@ Hillebrandt	Hillebrandt
 Gruse	Gruse
 Arnthal	Arnthal
 -	-
-Brüning, v.	Brüning, v.
+Brüning, v.	Brüning
 Köhntopp	Köhntopp
 -	-
 Jemke	Jemke
@@ -34557,7 +34557,7 @@ Bartels	Bartels
 Kurts	Kurts
 Forchmann	Forchmann
 Mikulas	Mikulas
-Hagen, v.	Hagen, v.
+Hagen, v.	Hagen
 Träger	Träger
 Lenz	Lenz
 Hensel	Hensel
@@ -34599,7 +34599,7 @@ Eck	Eck
 Fould	Fould
 Eckert	Eckert
 Poulain	Poulain
-Zeppelin und Aschenhausen, Graf v.	Zeppelin und Aschenhausen, v.
+Zeppelin und Aschenhausen, Graf v.	Zeppelin und Aschenhausen
 Coetlosquet, Gräfin de	Coetlosquet
 Dany	Dany
 -	-
@@ -34611,7 +34611,7 @@ Rheinboldt, Dr.	Rheinboldt
 Hartner	Hartner
 Ortegel	Ortegel
 Krauß	Krauß
-Deuster, v.	Deuster, v.
+Deuster, v.	Deuster
 Lermann	Lermann
 Spörer	Spörer
 Becker	Becker
@@ -34840,7 +34840,7 @@ Onken	Onken
 Sticht	Sticht
 Janßen	Janßen
 Eyfrig, Dr.	Eyfrig
-Borstel, v.	Borstel, v.
+Borstel, v.	Borstel
 Vagts	Vagts
 Cammann	Cammann
 Kühlke	Kühlke
@@ -34852,7 +34852,7 @@ Wischer	Wischer
 Wagner	Wagner
 Schröder	Schröder
 Ehrichs	Ehrichs
-Heyde, v. d.	Heyde, v. d.
+Heyde, v. d.	Heyde d.
 Diercks	Diercks
 Schumacher	Schumacher
 Häßig	Häßig
@@ -34939,8 +34939,8 @@ Eisenberg, Dr. med.	Eisenberg
 Poppe	Poppe
 Grimme, Dr.	Grimme
 Fuhr, Dr. med.	Fuhr
-Knoop, v.	Knoop, v.
-Stumm, v.	Stumm, v.
+Knoop, v.	Knoop
+Stumm, v.	Stumm
 Ritzel	Ritzel
 Sippel	Sippel
 Greiner	Greiner
@@ -34999,7 +34999,7 @@ Heintzmann, Dr. jr.	Heintzmann
 Mertz	Mertz
 Brömme	Brömme
 Petitjean	Petitjean
-v. Tschammer	v. Tschammer
+v. Tschammer	Tschammer
 Heiter	Heiter
 Eggers	Eggers
 Anders	Anders
@@ -35019,7 +35019,7 @@ Montonari	Montonari
 Cox	Cox
 Sepp	Sepp
 Stroh	Stroh
-Goldschmidt-Rothschild, v.	Goldschmidt-Rothschild, v.
+Goldschmidt-Rothschild, v.	Goldschmidt-Rothschild
 Nimphius	Nimphius
 Raulf	Raulf
 Stalmann	Stalmann
@@ -35141,7 +35141,7 @@ Freyse	Freyse
 Wippern	Wippern
 Schwieger	Schwieger
 Lege.	Lege.
-Thünen, v.	Thünen, v.
+Thünen, v.	Thünen
 Seeligmann	Seeligmann
 Frommknecht	Frommknecht
 Bade, Dr. med.	Bade
@@ -35273,7 +35273,7 @@ Daubert	Daubert
 Behn	Behn
 Bornemann	Bornemann
 Sohns	Sohns
-Butler, v.	Butler, v.
+Butler, v.	Butler
 Fürböter	Fürböter
 Ehrhardt	Ehrhardt
 Millauer	Millauer
@@ -35288,7 +35288,7 @@ Ahrens	Ahrens
 Kuhlemann	Kuhlemann
 Hollmann	Hollmann
 Gerke	Gerke
-Heimburg, v.	Heimburg, v.
+Heimburg, v.	Heimburg
 Gummi-Kamm-Compagnie	Gummi-Kamm-Compagnie
 Balzer	Balzer
 Ulrich, Dr. med.	Ulrich
@@ -35302,7 +35302,7 @@ Loos, Dr. med.	Loos
 Rehmke	Rehmke
 Kleinwort	Kleinwort
 Kompas	Kompas
-v. Holstein	v. Holstein
+v. Holstein	Holstein
 Granz	Granz
 Fuhrmann	Fuhrmann
 Franzen	Franzen
@@ -35372,7 +35372,7 @@ Ueltzen	Ueltzen
 Schmeelcke	Schmeelcke
 Früchtnicht	Früchtnicht
 Plathner, Dr. med.	Plathner
-Wehde,v., Dr.	Wehde,v.
+Wehde,v., Dr.	Wehde
 Kloosterhuis	Kloosterhuis
 Beckmann	Beckmann
 Ringelmann	Ringelmann
@@ -35443,7 +35443,7 @@ Böhm	Böhm
 Wichmann, Dr. med.	Wichmann
 Hogrefe	Hogrefe
 Carstens	Carstens
-Reventlow, Graf v.	Reventlow, v.
+Reventlow, Graf v.	Reventlow
 Behrens	Behrens
 Behrens	Behrens
 Maßmann	Maßmann
@@ -35469,7 +35469,7 @@ Krollmann	Krollmann
 Küster	Küster
 Nolte	Nolte
 Müller, Dr.	Müller
-Broken, v.	Broken, v.
+Broken, v.	Broken
 Janßen	Janßen
 Stange	Stange
 Ahlers	Ahlers
@@ -35484,9 +35484,9 @@ Specht	Specht
 Wickel	Wickel
 Engler	Engler
 Schmahl	Schmahl
-Abercron, v.	Abercron, v.
+Abercron, v.	Abercron
 Blohm	Blohm
-v. Reventlow-Criminil, Graf	v. Reventlow-Criminil
+v. Reventlow-Criminil, Graf	Reventlow-Criminil
 Eilers	Eilers
 Perl	Perl
 Lieder	Lieder
@@ -35502,7 +35502,7 @@ Pfotenhauer	Pfotenhauer
 -	-
 Lassen	Lassen
 Peters	Peters
-v. Unruh	v. Unruh
+v. Unruh	Unruh
 Höltzcke, Dr. phil.	Höltzcke
 Mühlig	Mühlig
 Mehrens	Mehrens
@@ -35610,7 +35610,7 @@ Kempf	Kempf
 Kirstner	Kirstner
 Hirschoff	Hirschoff
 Philipp	Philipp
-Perglas, Freiherr Pergler v.	Perglas, Pergler v.
+Perglas, Freiherr Pergler v.	Perglas, Pergler
 -	-
 Hajeck	Hajeck
 Gieber	Gieber
@@ -35618,7 +35618,7 @@ Becher	Becher
 Stade	Stade
 Schulz	Schulz
 Rößler	Rößler
-v. Trebra-Lindenau	v. Trebra-Lindenau
+v. Trebra-Lindenau	Trebra-Lindenau
 Hähne	Hähne
 -	-
 Bräuer	Bräuer
@@ -35637,7 +35637,7 @@ Trepte	Trepte
 Rüger	Rüger
 Holtzhausen	Holtzhausen
 Sonntag	Sonntag
-Holleben, v.	Holleben, v.
+Holleben, v.	Holleben
 Enterlein	Enterlein
 Nacke	Nacke
 Krüger	Krüger
@@ -35655,7 +35655,7 @@ Titzig	Titzig
 Köpke	Köpke
 Jehmlich	Jehmlich
 Helm	Helm
-Szymonski, v.	Szymonski, v.
+Szymonski, v.	Szymonski
 Strobel	Strobel
 Fleischhauer	Fleischhauer
 Dillner, Dr. med.	Dillner
@@ -35779,7 +35779,7 @@ Billi	Billi
 Demange	Demange
 Bechel	Bechel
 Maillier	Maillier
-Jaunez, Dr. v.	Jaunez, v.
+Jaunez, Dr. v.	Jaunez
 Müller	Müller
 Paglia	Paglia
 -	-
@@ -35883,7 +35883,7 @@ Fehrmann	Fehrmann
 Schrimer	Schrimer
 Mühlhaus	Mühlhaus
 -	-
-Gruben, Freiherr v.	Gruben, v.
+Gruben, Freiherr v.	Gruben
 Küttner	Küttner
 Seck	Seck
 Fischer, Dr. med.	Fischer
@@ -36155,7 +36155,7 @@ Heller	Heller
 Neuland	Neuland
 Freyburg, Dr.	Freyburg
 Eisemann	Eisemann
-Hausmann, v.	Hausmann, v.
+Hausmann, v.	Hausmann
 Dressel	Dressel
 Floßmann	Floßmann
 Torres	Torres
@@ -36439,7 +36439,7 @@ Gehrt	Gehrt
 Schubert	Schubert
 -	-
 Richter	Richter
-Schönburg, Graf v.	Schönburg, v.
+Schönburg, Graf v.	Schönburg
 Diehl	Diehl
 Flohrer	Flohrer
 Hecker	Hecker
@@ -36483,7 +36483,7 @@ Meyer	Meyer
 Hinné	Hinné
 Hammer	Hammer
 Pohle	Pohle
-Zimmermann, v.	Zimmermann, v.
+Zimmermann, v.	Zimmermann
 Harnapp, Dr. med.	Harnapp
 Graupner	Graupner
 Hensel	Hensel
@@ -36491,10 +36491,10 @@ Zehr	Zehr
 -	-
 Dottermusch	Dottermusch
 Mädler	Mädler
-Volland, geb. Lohse	Volland, geb. Lohse
+Volland, geb. Lohse	Volland Lohse
 Hellinger	Hellinger
 Kühn	Kühn
-Sternburg, Speck von Frhr.	Sternburg, Speck Frhr.
+Sternburg, Speck von Frhr.	Sternburg, Speck
 -	-
 -	-
 Göbel	Göbel
@@ -36507,7 +36507,7 @@ Weber	Weber
 Heine	Heine
 Becker	Becker
 Krannich	Krannich
-Roda, v.	Roda, v.
+Roda, v.	Roda
 Fischer	Fischer
 Uhlemann	Uhlemann
 Luther, Dr. med.	Luther
@@ -36599,7 +36599,7 @@ Ott	Ott
 Günther	Günther
 Müller	Müller
 Pöhler	Pöhler
-Döhler, v.	Döhler, v.
+Döhler, v.	Döhler
 Klemet	Klemet
 Rödel	Rödel
 Bürke	Bürke
@@ -36774,7 +36774,7 @@ Prée	Prée
 Lange	Lange
 Schmidt	Schmidt
 Mattes	Mattes
-Axelson, v.	Axelson, v.
+Axelson, v.	Axelson
 -	-
 -	-
 Loße, cand. chem.	Loße, cand. chem.
@@ -36814,13 +36814,13 @@ Graiche	Graiche
 Kühn	Kühn
 Junghanns	Junghanns
 Hucke	Hucke
-Löben, v.	Löben, v.
+Löben, v.	Löben
 Schulz, Dr. med.	Schulz
 Richter	Richter
 Dodel	Dodel
 Lehmann	Lehmann
 -	-
-Schönberg, Freiherr v.	Schönberg, v.
+Schönberg, Freiherr v.	Schönberg
 Spiegelberg	Spiegelberg
 König	König
 Lindner	Lindner
@@ -36990,13 +36990,13 @@ Palm	Palm
 Schmidt	Schmidt
 Hüther	Hüther
 Kennerknecht	Kennerknecht
-Hornstein, Frhr. v.	Hornstein, Frhr. v.
+Hornstein, Frhr. v.	Hornstein
 Pock	Pock
 Müller	Müller
 Holzinger	Holzinger
 Holzinger	Holzinger
-Thurn u. Taxis, Fürst v.	Thurn u. Taxis, v.
-Thurn u. Taxis, Fürst v.	Thurn u. Taxis, v.
+Thurn u. Taxis, Fürst v.	Thurn u. Taxis
+Thurn u. Taxis, Fürst v.	Thurn u. Taxis
 Boeckh	Boeckh
 Volkert	Volkert
 Zrenner	Zrenner
@@ -37075,7 +37075,7 @@ Löwel	Löwel
 Kießling	Kießling
 Schrön, Dr.	Schrön
 Weymar	Weymar
-Isenburg u. Birstein, Prinzessin v.	Isenburg u. Birstein, v.
+Isenburg u. Birstein, Prinzessin v.	Isenburg u. Birstein
 Illig	Illig
 Krichling	Krichling
 Kraft	Kraft
@@ -37120,7 +37120,7 @@ Heckmann	Heckmann
 Pflug	Pflug
 Giesemann	Giesemann
 Baetzer, Dr.	Baetzer
-Hirschfeld, v.	Hirschfeld, v.
+Hirschfeld, v.	Hirschfeld
 Storch	Storch
 Wien, Dr.	Wien
 Krieger	Krieger
@@ -37142,9 +37142,9 @@ Huck	Huck
 Weil	Weil
 Herrmann	Herrmann
 Herrmann	Herrmann
-Brüning, v.	Brüning, v.
+Brüning, v.	Brüning
 Maikranz	Maikranz
-Lang-Puchhoff, v.	Lang-Puchhoff, v.
+Lang-Puchhoff, v.	Lang-Puchhoff
 Bender	Bender
 Horstmann	Horstmann
 Horstmann	Horstmann
@@ -37167,7 +37167,7 @@ Weil	Weil
 Noll	Noll
 Lochner	Lochner
 Kuhmichel	Kuhmichel
-Brüning, v., Dr.	Brüning, v.
+Brüning, v., Dr.	Brüning
 -	-
 Klepper	Klepper
 -	-
@@ -37179,13 +37179,13 @@ Raymond	Raymond
 Ruppert	Ruppert
 Lackner	Lackner
 de Furnhjelm, Dr.	Furnhjelm
-Meister, v.	Meister, v.
+Meister, v.	Meister
 Oldak	Oldak
 Frensch	Frensch
 Quint	Quint
 Elger	Elger
-Knoop, Frhr. v.	Knoop, Frhr. v.
-Ende, Baron v.	Ende, v.
+Knoop, Frhr. v.	Knoop
+Ende, Baron v.	Ende
 de Osa	Osa
 Meyer, Dr.	Meyer
 Kleiner	Kleiner
@@ -37220,7 +37220,7 @@ Schneider	Schneider
 Oppenheimer	Oppenheimer
 Rohkämper	Rohkämper
 Borgnis	Borgnis
-Mumm v. Schwarzenstein	Mumm v. Schwarzenstein
+Mumm v. Schwarzenstein	Mumm Schwarzenstein
 Carl	Carl
 Schönknecht	Schönknecht
 Hoff	Hoff
@@ -37335,7 +37335,7 @@ Becker	Becker
 Schulze-Velmede	Schulze-Velmede
 Mayer	Mayer
 Friedrich	Friedrich
-Rath, v.	Rath, v.
+Rath, v.	Rath
 Schulmeyer	Schulmeyer
 Bieger	Bieger
 -	-
@@ -37366,7 +37366,7 @@ Schenck	Schenck
 Klein, Dr.	Klein
 Beuth	Beuth
 Rößner	Rößner
-Ohnesorge, v.	Ohnesorge, v.
+Ohnesorge, v.	Ohnesorge
 Rother	Rother
 Witt	Witt
 Wissenback	Wissenback
@@ -37382,7 +37382,7 @@ Haßler	Haßler
 Hausecker	Hausecker
 -	-
 Bauer	Bauer
-Freifrau Rothschild, v.	Rothschild, v.
+Freifrau Rothschild, v.	Rothschild
 Rebhahn	Rebhahn
 Stawitz, Dr.	Stawitz
 Hacker	Hacker
@@ -37464,7 +37464,7 @@ Haritz	Haritz
 Bremer	Bremer
 Bäumler	Bäumler
 Jaeckel	Jaeckel
-Lehwald, v.	Lehwald, v.
+Lehwald, v.	Lehwald
 Brinckmann	Brinckmann
 Fricke	Fricke
 Schmidt	Schmidt
@@ -37491,7 +37491,7 @@ Kleinschmidt	Kleinschmidt
 Doebel	Doebel
 Stertkamp	Stertkamp
 Gemmcke	Gemmcke
-Schorlemer, Freiherr v.	Schorlemer, v.
+Schorlemer, Freiherr v.	Schorlemer
 Hagemeier	Hagemeier
 Kersting, Dr.	Kersting
 Rüdiger	Rüdiger
@@ -37705,7 +37705,7 @@ Mühlschlegel	Mühlschlegel
 Moser, Dr.	Moser
 Allgöwer	Allgöwer
 Haggenmüller	Haggenmüller
-Lupin, Frhr. v.	Lupin, Frhr. v.
+Lupin, Frhr. v.	Lupin
 Schmitt	Schmitt
 Degenhart	Degenhart
 Staimer	Staimer
@@ -37794,7 +37794,7 @@ Krausneck	Krausneck
 Höfelein	Höfelein
 Brückner	Brückner
 Meyer	Meyer
-Sperl, v.	Sperl, v.
+Sperl, v.	Sperl
 Uebler	Uebler
 Krauß	Krauß
 Frank, Dr.	Frank
@@ -37870,7 +37870,7 @@ Weil	Weil
 Wagner	Wagner
 Vandewart	Vandewart
 Heyer	Heyer
-Castell-Rüdenhausen, Fürst v.	Castell-Rüdenhausen, v.
+Castell-Rüdenhausen, Fürst v.	Castell-Rüdenhausen
 Heller	Heller
 Ernst	Ernst
 Schenk	Schenk
@@ -37914,7 +37914,7 @@ Wolf	Wolf
 Deeg	Deeg
 Fischer	Fischer
 Endreß	Endreß
-Künsberg, Frhr. v.	Künsberg, Frhr. v.
+Künsberg, Frhr. v.	Künsberg
 Fiedler	Fiedler
 Schultheiß	Schultheiß
 -	-
@@ -38018,7 +38018,7 @@ Schwarz	Schwarz
 Maurer	Maurer
 Köstle	Köstle
 Württemberg, S. Kgl. Hoheit Herzog von	Württemberg, S. Kgl. Hoheit
-Reitzenstein, Freifrau v.	Reitzenstein, v.
+Reitzenstein, Freifrau v.	Reitzenstein
 Misol	Misol
 Köstlin, Dr. med. et. chir.	Köstlin, et. chir.
 Leibrand	Leibrand
@@ -38107,13 +38107,13 @@ Berckhemer	Berckhemer
 Beck	Beck
 Frech	Frech
 Ammon	Ammon
-Forster, Ritter v.	Forster, v.
+Forster, Ritter v.	Forster
 Gstatter	Gstatter
 Haindl	Haindl
 Plattner	Plattner
 Brandl	Brandl
 Simon	Simon
-Forster, Ritter v.	Forster, v.
+Forster, Ritter v.	Forster
 Toskana, K. K. Hoheit Großherzogin von	Toskana, K. K. Hoheit
 Sattler	Sattler
 Lang	Lang
@@ -38165,7 +38165,7 @@ Misol	Misol
 Keller	Keller
 Schwörer	Schwörer
 Dann	Dann
-Maur, v.	Maur, v.
+Maur, v.	Maur
 Sigle	Sigle
 Wohlfarth	Wohlfarth
 Andrae	Andrae
@@ -38173,7 +38173,7 @@ Wolf	Wolf
 Otto	Otto
 Vollmöller	Vollmöller
 Fuchs	Fuchs
-Gemmingen-Hornberg, Frhr. Fr. v.	Gemmingen-Hornberg, Frhr. Fr. v.
+Gemmingen-Hornberg, Frhr. Fr. v.	Gemmingen-Hornberg, Fr.
 -	-
 Wider	Wider
 Reinert, Dr. med.	Reinert
@@ -38296,11 +38296,11 @@ Blumensaat, Dr. med.	Blumensaat
 Wecker	Wecker
 Dittmann	Dittmann
 Clasbrummel	Clasbrummel
-Droste zu Hülshoff, Frhr.	Droste Hülshoff, Frhr.
+Droste zu Hülshoff, Frhr.	Droste Hülshoff
 Kroeger	Kroeger
 Schröder	Schröder
 Walkenhorst	Walkenhorst
-Wolff-Metternich, Frhr. v.	Wolff-Metternich, Frhr. v.
+Wolff-Metternich, Frhr. v.	Wolff-Metternich
 Diek	Diek
 Hof	Hof
 -	-
@@ -38348,7 +38348,7 @@ Sluyter, Dr.	Sluyter
 Coesfeld, Dr. med	Coesfeld, med
 Brünninghaus	Brünninghaus
 Schönert	Schönert
-Wrede, Freiherr v.	Wrede, v.
+Wrede, Freiherr v.	Wrede
 Scheffer-Hoppenhöfer	Scheffer-Hoppenhöfer
 Kuhn, Dr.	Kuhn
 Lange	Lange
@@ -38409,12 +38409,12 @@ Becker	Becker
 Seeth	Seeth
 Diener	Diener
 Kremsky	Kremsky
-Schey,  Baon v.	Schey, Baon v.
+Schey,  Baon v.	Schey, Baon
 Dauth	Dauth
 -	-
 Mössinger	Mössinger
 Knöll	Knöll
-Mumm, v.	Mumm, v.
+Mumm, v.	Mumm
 Hirsch	Hirsch
 Reutlinger	Reutlinger
 Rasche	Rasche
@@ -38459,7 +38459,7 @@ Bauer	Bauer
 Gieler	Gieler
 Sperber	Sperber
 Ludwig	Ludwig
-Isenburg, v.	Isenburg, v.
+Isenburg, v.	Isenburg
 Denner	Denner
 Deppe, Dr.	Deppe
 Schafhirt	Schafhirt
@@ -38560,7 +38560,7 @@ Gärke	Gärke
 Gärke	Gärke
 Janclaes	Janclaes
 Klee	Klee
-v. Luttitz	v. Luttitz
+v. Luttitz	Luttitz
 Jansen	Jansen
 Kütgens	Kütgens
 Messerschmidt & Co.	Messerschmidt & Co.
@@ -38650,7 +38650,7 @@ Blonsky	Blonsky
 Meirowsky	Meirowsky
 Backers	Backers
 -	-
-Schulenburg, v. d.	Schulenburg, v. d.
+Schulenburg, v. d.	Schulenburg d.
 Schmitz	Schmitz
 Esser	Esser
 -	-
@@ -38701,7 +38701,7 @@ Püll	Püll
 Stürcken	Stürcken
 Gerspacher	Gerspacher
 Bracklo, Dr. med.	Bracklo
-Essen, v.	Essen, v.
+Essen, v.	Essen
 Brehme, Dr.	Brehme
 Wegener	Wegener
 Tobias	Tobias
@@ -38761,7 +38761,7 @@ Wolfes, Dr. med.	Wolfes
 -	-
 Reiners	Reiners
 Edel	Edel
-Schmising, v. Graf	Schmising, v.
+Schmising, v. Graf	Schmising
 Hupfer	Hupfer
 Muths	Muths
 Lamers	Lamers
@@ -38823,7 +38823,7 @@ Rodenstein	Rodenstein
 Schaeper, Dr.	Schaeper
 Tillmann	Tillmann
 Schwenken	Schwenken
-Westphalen, Graf v.	Westphalen, v.
+Westphalen, Graf v.	Westphalen
 Schockmann	Schockmann
 Altenroxel	Altenroxel
 Albert, Dr.	Albert
@@ -38866,15 +38866,15 @@ Kruck	Kruck
 -	-
 Schnapper, Dr.	Schnapper
 Schnapper, Dr.	Schnapper
-Königswarter, Baron v.	Königswarter, v.
-Weinberg, Dr. v.	Weinberg, v.
+Königswarter, Baron v.	Königswarter
+Weinberg, Dr. v.	Weinberg
 -	-
 Heinz	Heinz
 Nagel	Nagel
 Riese	Riese
 -	-
 Weinschenk	Weinschenk
-Lüde, v.	Lüde, v.
+Lüde, v.	Lüde
 Rother	Rother
 -	-
 -	-
@@ -38894,7 +38894,7 @@ Wiesbader	Wiesbader
 Schumann	Schumann
 -	-
 Hoff	Hoff
-Mumm, v.	Mumm, v.
+Mumm, v.	Mumm
 Hunkemöller	Hunkemöller
 Pape & Böhm	Pape & Böhm
 Potthoff	Potthoff
@@ -38989,7 +38989,7 @@ Kenter	Kenter
 Schinke	Schinke
 Pletsch	Pletsch
 Scholand, Dr.	Scholand
-v. Ketteler	v. Ketteler
+v. Ketteler	Ketteler
 Wolf	Wolf
 Estor, Dr.	Estor
 Braselmann	Braselmann
@@ -39006,7 +39006,7 @@ Kuznitzky	Kuznitzky
 Biskupski	Biskupski
 Lengowski	Lengowski
 Ohnstein	Ohnstein
-Antoniewicz, v.	Antoniewicz, v.
+Antoniewicz, v.	Antoniewicz
 Klupiec	Klupiec
 Pietsch	Pietsch
 Leonhard	Leonhard
@@ -39035,7 +39035,7 @@ Ponschke	Ponschke
 Morenz	Morenz
 Sommer	Sommer
 Sohr, Dr.	Sohr
-v. Raczynski	v. Raczynski
+v. Raczynski	Raczynski
 Seigalski	Seigalski
 Noiwicki	Noiwicki
 Lewinsohn	Lewinsohn
@@ -39046,8 +39046,8 @@ Schwantes, Dr.	Schwantes
 Brzeski	Brzeski
 Brzeski	Brzeski
 Hoffmann	Hoffmann
-Sulerzyski, v.	Sulerzyski, v.
-Mieczkowski, v.	Mieczkowski, v.
+Sulerzyski, v.	Sulerzyski
+Mieczkowski, v.	Mieczkowski
 Janiszewski	Janiszewski
 Gittermann	Gittermann
 Stobiecki	Stobiecki
@@ -39108,7 +39108,7 @@ Simrodt	Simrodt
 Reim	Reim
 Konczak	Konczak
 Palkowski	Palkowski
-Plucinski, v.	Plucinski, v.
+Plucinski, v.	Plucinski
 Bergmann	Bergmann
 Seil	Seil
 Merkl	Merkl
@@ -39144,7 +39144,7 @@ Schlick	Schlick
 Kupke	Kupke
 Leberwurst	Leberwurst
 Buschendorf	Buschendorf
-Bültzingslöven, v.	Bültzingslöven, v.
+Bültzingslöven, v.	Bültzingslöven
 Künzel	Künzel
 Rudorf	Rudorf
 Feustel	Feustel
@@ -39169,7 +39169,7 @@ Munkelt	Munkelt
 Ruppe	Ruppe
 Müller	Müller
 Engel	Engel
-Wedel, Graf v.	Wedel, v.
+Wedel, Graf v.	Wedel
 von Memerty	Memerty
 Bosse	Bosse
 Ebert	Ebert
@@ -39212,7 +39212,7 @@ Bischoff	Bischoff
 Hartmann	Hartmann
 Brühl	Brühl
 Spann, Dr.	Spann
-v. Eichel-Streiber, Baron	v. Eichel-Streiber
+v. Eichel-Streiber, Baron	Eichel-Streiber
 Seiß	Seiß
 Müller	Müller
 Tröger	Tröger
@@ -39374,7 +39374,7 @@ Rée	Rée
 Ascher	Ascher
 Westendarp	Westendarp
 Wilop	Wilop
-Schröder, Baron v.	Schröder, v.
+Schröder, Baron v.	Schröder
 Petznick	Petznick
 Rensch-Seyd	Rensch-Seyd
 -	-
@@ -39408,7 +39408,7 @@ Mugdan	Mugdan
 Graetz	Graetz
 -	-
 Aly, Dr. med.	Aly
-Hammerstein, Freifrau v.	Hammerstein, v.
+Hammerstein, Freifrau v.	Hammerstein
 Häveker	Häveker
 Wichmann, Dr. med.	Wichmann
 Ewers	Ewers
@@ -39441,21 +39441,21 @@ Wehmann	Wehmann
 Dessau	Dessau
 Rath	Rath
 Böckmann	Böckmann
-Ohlendorff, Frhr. v.	Ohlendorff, Frhr. v.
+Ohlendorff, Frhr. v.	Ohlendorff
 Reckling	Reckling
 Jenß	Jenß
 Schmidt	Schmidt
 Machalowski	Machalowski
-Pentz, v.	Pentz, v.
+Pentz, v.	Pentz
 Westermann	Westermann
 Beu, Dr.	Beu
-Griesheim, v., Dr.	Griesheim, v.
-Griesheim, v., Dr.	Griesheim, v.
+Griesheim, v., Dr.	Griesheim
+Griesheim, v., Dr.	Griesheim
 Lütken	Lütken
 Behrens	Behrens
 Bartsch, Dr.	Bartsch
-Brocken, v.	Brocken, v.
-Krause geb. Hefter	Krause geb. Hefter
+Brocken, v.	Brocken
+Krause geb. Hefter	Krause Hefter
 Baader	Baader
 Holtz	Holtz
 Thiele	Thiele
@@ -39559,7 +39559,7 @@ Szintay	Szintay
 -	-
 -	-
 -	-
-Friedrich, geb. Vetter	Friedrich, geb. Vetter
+Friedrich, geb. Vetter	Friedrich Vetter
 Hoffmann	Hoffmann
 Lewin	Lewin
 -	-
@@ -39580,7 +39580,7 @@ Haustein	Haustein
 Günnel	Günnel
 Bär	Bär
 -	-
-Beulwitz, v.	Beulwitz, v.
+Beulwitz, v.	Beulwitz
 Lagatz	Lagatz
 Wolf	Wolf
 Reinhold	Reinhold
@@ -39817,7 +39817,7 @@ Rehm	Rehm
 Krohe, sen.	Krohe
 Rüdiger	Rüdiger
 Bayer	Bayer
-Mutzenbecher, v.	Mutzenbecher, v.
+Mutzenbecher, v.	Mutzenbecher
 Seidel	Seidel
 Hoffmann	Hoffmann
 Jantke	Jantke
@@ -39852,7 +39852,7 @@ Quistorp	Quistorp
 Gollnow	Gollnow
 Pflug	Pflug
 Rosenbaum	Rosenbaum
-Karwinski, v.	Karwinski, v.
+Karwinski, v.	Karwinski
 Freyert	Freyert
 Reishaus, Dr.	Reishaus
 Riegel	Riegel
@@ -39863,7 +39863,7 @@ Slevogt	Slevogt
 Hansen	Hansen
 Beyer	Beyer
 Kohnert, Dr.	Kohnert
-Schwerin, v.	Schwerin, v.
+Schwerin, v.	Schwerin
 Demmin	Demmin
 Steinbach	Steinbach
 Schmidt	Schmidt
@@ -39889,7 +39889,7 @@ Pretzel	Pretzel
 Lau	Lau
 Brock	Brock
 Radochla	Radochla
-Kossowski, v.	Kossowski, v.
+Kossowski, v.	Kossowski
 Kallenbach	Kallenbach
 Krumbach	Krumbach
 Marquardt	Marquardt
@@ -39919,7 +39919,7 @@ Brieger	Brieger
 Neumann	Neumann
 Pollack	Pollack
 Fraenkel	Fraenkel
-Wallenberg-Pachaly, v.	Wallenberg-Pachaly, v.
+Wallenberg-Pachaly, v.	Wallenberg-Pachaly
 Vogler	Vogler
 -	-
 Kühn	Kühn
@@ -39956,7 +39956,7 @@ Schmidt, Dr. med.	Schmidt
 Sukdolak	Sukdolak
 Junge	Junge
 Lindert	Lindert
-Perponcher, Graf v.	Perponcher, v.
+Perponcher, Graf v.	Perponcher
 Zadeck	Zadeck
 Kelling	Kelling
 Oesser	Oesser
@@ -39972,7 +39972,7 @@ George	George
 Härtel	Härtel
 Meißner	Meißner
 Gräser	Gräser
-Niegolewski, v.	Niegolewski, v.
+Niegolewski, v.	Niegolewski
 Beninde	Beninde
 Sambale	Sambale
 Sambale	Sambale
@@ -40196,7 +40196,7 @@ Klinger	Klinger
 -	-
 -	-
 de Sampayo e Mello	Sampayo e Mello
-Münchhausen, v.	Münchhausen, v.
+Münchhausen, v.	Münchhausen
 -	-
 Leonhardt	Leonhardt
 Hagedorn	Hagedorn
@@ -40273,7 +40273,7 @@ Wulzo	Wulzo
 Schulz-Schomburgk	Schulz-Schomburgk
 Spindler	Spindler
 Dennhardt	Dennhardt
-Arnim, v.	Arnim, v.
+Arnim, v.	Arnim
 Neumüller	Neumüller
 Kuhnert	Kuhnert
 Groß	Groß
@@ -40282,7 +40282,7 @@ Alexander	Alexander
 Schneider	Schneider
 Bevington	Bevington
 Müller	Müller
-Schönburg-Forderglauchau, Gräfin v.	Schönburg-Forderglauchau, v.
+Schönburg-Forderglauchau, Gräfin v.	Schönburg-Forderglauchau
 Zöbisch	Zöbisch
 Jahn	Jahn
 Fiedler	Fiedler
@@ -40298,15 +40298,15 @@ Merker	Merker
 Mann	Mann
 Kühn	Kühn
 Dominguer	Dominguer
-Piller, v.	Piller, v.
+Piller, v.	Piller
 Hupfeld	Hupfeld
-Wendt, v., Dr. med.	Wendt, v.
+Wendt, v., Dr. med.	Wendt
 Terestschenks	Terestschenks
 Gebauer	Gebauer
 Faywißewitsch	Faywißewitsch
 Ueksche	Ueksche
 Hoffmann, Dr. med.	Hoffmann
-Kozlowski, v.	Kozlowski, v.
+Kozlowski, v.	Kozlowski
 Nestler	Nestler
 Freyer	Freyer
 Maluschka	Maluschka
@@ -40362,7 +40362,7 @@ Kühn	Kühn
 Schürer, cand. math.	Schürer, cand. math.
 Gascard	Gascard
 Focke	Focke
-Schönberg, Freihr. v.	Schönberg, Freihr. v.
+Schönberg, Freihr. v.	Schönberg, Freihr.
 Schneider	Schneider
 Brückner	Brückner
 Kroneberg	Kroneberg
@@ -40406,7 +40406,7 @@ Kolanus	Kolanus
 -	-
 Schwartzkopf	Schwartzkopf
 -	-
-Schwerin, v., Graf	Schwerin, v.
+Schwerin, v., Graf	Schwerin
 Rochow	Rochow
 Graczyk	Graczyk
 Graewe	Graewe
@@ -40454,7 +40454,7 @@ Dränert	Dränert
 Haemisch, Dr.	Haemisch
 Laasch	Laasch
 Strey	Strey
-Arnim, Graf v.	Arnim, v.
+Arnim, Graf v.	Arnim
 Röhling	Röhling
 Trapp	Trapp
 Hewald	Hewald
@@ -40487,7 +40487,7 @@ Rudolph	Rudolph
 Gaebert	Gaebert
 Troplowitz	Troplowitz
 -	-
-Preußen, Prinz v.	Preußen, v.
+Preußen, Prinz v.	Preußen
 Fischer	Fischer
 Dellschau	Dellschau
 Bolzani	Bolzani
@@ -40596,9 +40596,9 @@ Rieger	Rieger
 Schütt	Schütt
 Albrecht	Albrecht
 Tegeder	Tegeder
-Varendorff, v., Dr. med.	Varendorff, v.
+Varendorff, v., Dr. med.	Varendorff
 Ebbinghaus	Ebbinghaus
-Mendelssohn, v.	Mendelssohn, v.
+Mendelssohn, v.	Mendelssohn
 Denk	Denk
 Günther	Günther
 Hofschneider	Hofschneider
@@ -40636,7 +40636,7 @@ Fischer	Fischer
 Preß	Preß
 Krüger	Krüger
 Kersten	Kersten
-Seidel, v.	Seidel, v.
+Seidel, v.	Seidel
 Kloninger	Kloninger
 Bittorf	Bittorf
 Boje	Boje
@@ -40685,7 +40685,7 @@ Reinhold	Reinhold
 Thyssen	Thyssen
 Däveritz	Däveritz
 Wade	Wade
-Friedländer-Fuld, v.	Friedländer-Fuld, v.
+Friedländer-Fuld, v.	Friedländer-Fuld
 -	-
 -	-
 -	-
@@ -40721,7 +40721,7 @@ Müller	Müller
 Arnhold	Arnhold
 Fischer	Fischer
 Szczodrowski	Szczodrowski
-Mendelsohn, v.	Mendelsohn, v.
+Mendelsohn, v.	Mendelsohn
 Schütt	Schütt
 Wendelstädt	Wendelstädt
 Krause	Krause
@@ -40731,7 +40731,7 @@ Haug, Dr.	Haug
 Lutze	Lutze
 Traube	Traube
 Gantzer	Gantzer
-Mendelsohn, v.	Mendelsohn, v.
+Mendelsohn, v.	Mendelsohn
 -	-
 Gantzer	Gantzer
 Smiatecki	Smiatecki
@@ -40761,7 +40761,7 @@ Hensel	Hensel
 Eichler	Eichler
 Schulz	Schulz
 Bohne	Bohne
-Langenn-Steinkeller, v.	Langenn-Steinkeller, v.
+Langenn-Steinkeller, v.	Langenn-Steinkeller
 -	-
 Meyhöffer, Dr.	Meyhöffer
 Kliem	Kliem
@@ -40795,7 +40795,7 @@ Zwies	Zwies
 Saul	Saul
 Pohl	Pohl
 Gelenk	Gelenk
-Linde, v. d.	Linde, v. d.
+Linde, v. d.	Linde d.
 Spilker	Spilker
 Bremer	Bremer
 Scheunemann	Scheunemann
@@ -40836,14 +40836,14 @@ Köppen	Köppen
 Rändel	Rändel
 Kaiser	Kaiser
 Metscher	Metscher
-Saldern, v.	Saldern, v.
+Saldern, v.	Saldern
 Schulze	Schulze
 Meißner	Meißner
 Krege	Krege
 Warnecke	Warnecke
 Martins, Dr.	Martins
 Weber	Weber
-Bethe, v.	Bethe, v.
+Bethe, v.	Bethe
 Ewald	Ewald
 Trübe	Trübe
 Dannenberg	Dannenberg
@@ -40885,7 +40885,7 @@ Kurzidim	Kurzidim
 Krebs	Krebs
 Hübner	Hübner
 Kretschmer	Kretschmer
-Tiele-Winkler, Graf v.	Tiele-Winkler, v.
+Tiele-Winkler, Graf v.	Tiele-Winkler
 Mischke	Mischke
 Schubert	Schubert
 Roesler	Roesler
@@ -40947,7 +40947,7 @@ Janßen	Janßen
 de Veer	Veer
 Hoppe	Hoppe
 Schulz	Schulz
-v. Zitzewitz	v. Zitzewitz
+v. Zitzewitz	Zitzewitz
 Bolck, Dr.	Bolck
 Denzer	Denzer
 Hartmann	Hartmann
@@ -40955,7 +40955,7 @@ Unruh, Dr.	Unruh
 Denzer	Denzer
 Rhein, Dr.	Rhein
 Homann	Homann
-Voß- Wolffradt, v.	Voß- Wolffradt, v.
+Voß- Wolffradt, v.	Voß- Wolffradt
 Kronsfoth	Kronsfoth
 Nüske	Nüske
 Roloff	Roloff
@@ -40973,13 +40973,13 @@ Beckmann & Co.	Beckmann & Co.
 Eitner	Eitner
 Kotzerke	Kotzerke
 Gruber	Gruber
-v. Kobyletzki	v. Kobyletzki
+v. Kobyletzki	Kobyletzki
 Schmidt	Schmidt
 Barthusel	Barthusel
 Poralla	Poralla
 Walter	Walter
 Nitsch	Nitsch
-v. Lebinski	v. Lebinski
+v. Lebinski	Lebinski
 Sachs	Sachs
 Krell	Krell
 Karow	Karow
@@ -41147,7 +41147,7 @@ Lang, Dr. med.	Lang
 Rath	Rath
 Koch	Koch
 Lassetzki	Lassetzki
-Duttenhofer, v.	Duttenhofer, v.
+Duttenhofer, v.	Duttenhofer
 Stauß	Stauß
 Baumeister	Baumeister
 Platz	Platz
@@ -41248,7 +41248,7 @@ Erhart	Erhart
 Gengenbach	Gengenbach
 Mohn	Mohn
 Vollrath	Vollrath
-Fugger, v.	Fugger, v.
+Fugger, v.	Fugger
 Bareis	Bareis
 Krum	Krum
 Becker	Becker
@@ -41388,7 +41388,7 @@ Schmidt II.	Schmidt II.
 Riel	Riel
 Söhngen	Söhngen
 Gafga	Gafga
-Metzler, v.	Metzler, v.
+Metzler, v.	Metzler
 Weber, Dr.	Weber
 Heinmüller	Heinmüller
 Martens	Martens
@@ -41401,9 +41401,9 @@ Götz	Götz
 Bach	Bach
 -	-
 -	-
-Fuchs, Wwe.	Fuchs.
+Fuchs, Wwe.	Fuchs
 Kellner	Kellner
-Passavant, v.	Passavant, v.
+Passavant, v.	Passavant
 Peter	Peter
 Brubacher & Co.	Brubacher & Co.
 Jüngling	Jüngling
@@ -41416,7 +41416,7 @@ Römer	Römer
 Keil	Keil
 -	-
 -	-
-Donnersberg, v.	Donnersberg, v.
+Donnersberg, v.	Donnersberg
 Arnold	Arnold
 Wagner	Wagner
 -	-
@@ -41424,8 +41424,8 @@ Schäfer	Schäfer
 -	-
 -	-
 Seiffermann	Seiffermann
-Weinberg, v.	Weinberg, v.
-Achenbach, v.	Achenbach, v.
+Weinberg, v.	Weinberg
+Achenbach, v.	Achenbach
 Bingel	Bingel
 Stubenrecht	Stubenrecht
 Benz	Benz
@@ -41460,7 +41460,7 @@ Wolff, Dr.	Wolff
 Wolff, Dr.	Wolff
 Grewe	Grewe
 Meßer	Meßer
-Castelane, Graf v.	Castelane, v.
+Castelane, Graf v.	Castelane
 Schweimler	Schweimler
 Pariser, Dr.	Pariser
 Rücker	Rücker
@@ -41546,7 +41546,7 @@ Greiff, de	Greiff
 -	-
 Jacobiny	Jacobiny
 Schaper	Schaper
-Beckerath, v.	Beckerath, v.
+Beckerath, v.	Beckerath
 Bellscheidt	Bellscheidt
 Pannes	Pannes
 Kauert	Kauert
@@ -41561,8 +41561,8 @@ Deutz	Deutz
 Lotheisen	Lotheisen
 Gebhard	Gebhard
 Schimmel jr.	Schimmel
-Böttinger, Dr. v.	Böttinger, v.
-Böttinger, Dr. v.	Böttinger, v.
+Böttinger, Dr. v.	Böttinger
+Böttinger, Dr. v.	Böttinger
 Rudolph	Rudolph
 Schlichthaar, Dr.	Schlichthaar
 Ludwig	Ludwig
@@ -41603,7 +41603,7 @@ Bandelow	Bandelow
 Bröhl	Bröhl
 Komp	Komp
 Hemichs	Hemichs
-Rautenstrauch, v.	Rautenstrauch, v.
+Rautenstrauch, v.	Rautenstrauch
 Brink	Brink
 Walter	Walter
 Fastenrath	Fastenrath
@@ -41622,7 +41622,7 @@ Wolff	Wolff
 Müller	Müller
 Buhr	Buhr
 Schürfeld	Schürfeld
-Miesen Gebr.	Miesen .
+Miesen Gebr.	Miesen
 Egbers	Egbers
 Hoffmann	Hoffmann
 Fontes	Fontes
@@ -41657,7 +41657,7 @@ Salm	Salm
 -	-
 Kobs jr.	Kobs
 Hartoch Gebrüder	Hartoch
-Krüger, Dr. v.	Krüger, v.
+Krüger, Dr. v.	Krüger
 Leiffmann	Leiffmann
 Zapp	Zapp
 -	-
@@ -41690,7 +41690,7 @@ Hülsen	Hülsen
 Isfort, Dr.	Isfort
 Becker, Dr.	Becker
 Koster	Koster
-Ansembourg, Graf v.	Ansembourg, v.
+Ansembourg, Graf v.	Ansembourg
 Marock, Dr.	Marock
 Göpfert	Göpfert
 Vennedey	Vennedey
@@ -41742,7 +41742,7 @@ Schmitz	Schmitz
 Krusius	Krusius
 Kupferberg, Dr.	Kupferberg
 Kalcher	Kalcher
-Waldhausen, v.	Waldhausen, v.
+Waldhausen, v.	Waldhausen
 Raupp	Raupp
 Schreiber, Dr.	Schreiber
 -	-
@@ -41886,10 +41886,10 @@ Müller, Dr.	Müller
 -	-
 Hirth	Hirth
 Auer	Auer
-Tietzen, Dr. v.	Tietzen, v.
+Tietzen, Dr. v.	Tietzen
 -	-
 Vollmer	Vollmer
-Böcklin v. Böcklinsau, Frhr.	Böcklin v. Böcklinsau, Frhr.
+Böcklin v. Böcklinsau, Frhr.	Böcklin Böcklinsau
 Weinacker	Weinacker
 Vogel	Vogel
 Deubel	Deubel
@@ -41897,11 +41897,11 @@ Himstedt	Himstedt
 Pyhrr	Pyhrr
 Pyhrr	Pyhrr
 Bauer, Dr.	Bauer
-Kageneck, Gräfin v.	Kageneck, v.
+Kageneck, Gräfin v.	Kageneck
 Holderried	Holderried
 Stuers, De	Stuers
-Stalewski, v., Dr. med.	Stalewski, v.
-Stalewski, v., Dr. med.	Stalewski, v.
+Stalewski, v., Dr. med.	Stalewski
+Stalewski, v., Dr. med.	Stalewski
 Weyermann	Weyermann
 Mez	Mez
 Volz	Volz
@@ -41947,7 +41947,7 @@ Becker	Becker
 Huber	Huber
 Schmitten	Schmitten
 Klein	Klein
-Wedel, Graf v.	Wedel, v.
+Wedel, Graf v.	Wedel
 Haueisen	Haueisen
 Burger	Burger
 Engelbrecht, Dr.	Engelbrecht
@@ -41971,7 +41971,7 @@ Herrenschmitt	Herrenschmitt
 Müller	Müller
 Zündel	Zündel
 Simon	Simon
-Holnstein, Graf v.	Holnstein, v.
+Holnstein, Graf v.	Holnstein
 Weid	Weid
 Karcher	Karcher
 Lewit, Dr.	Lewit
@@ -42007,7 +42007,7 @@ Egger	Egger
 Botzenhardt	Botzenhardt
 Kilgus	Kilgus
 Hensler	Hensler
-v. Lilien-Waldau, Frhr. Dr. med.	v. Lilien-Waldau, Frhr.
+v. Lilien-Waldau, Frhr. Dr. med.	Lilien-Waldau
 Müller	Müller
 Hölz	Hölz
 Nördlinger, Dr. med.	Nördlinger
@@ -42059,7 +42059,7 @@ Sonntag, Dr.	Sonntag
 Hofelich	Hofelich
 Gerster	Gerster
 Schwer	Schwer
-Kapff, v.	Kapff, v.
+Kapff, v.	Kapff
 -	-
 Seiberlich	Seiberlich
 Rettich	Rettich
@@ -42069,7 +42069,7 @@ Warth	Warth
 Schellenbach	Schellenbach
 Waldburg-Wolfegg-Waldsee, Fürst von	Waldburg-Wolfegg-Waldsee
 Vater	Vater
-Königsegg-Aulendorf, Graf v., Erlaucht	Königsegg-Aulendorf, v., Erlaucht
+Königsegg-Aulendorf, Graf v., Erlaucht	Königsegg-Aulendorf, Erlaucht
 Ludwig	Ludwig
 Jauch	Jauch
 Elbs	Elbs
@@ -42082,7 +42082,7 @@ Rieß	Rieß
 Schnekenburger, Dr. med.	Schnekenburger
 Zöllner	Zöllner
 Lauffs	Lauffs
-Wartensleben, Graf v.	Wartensleben, v.
+Wartensleben, Graf v.	Wartensleben
 Schiffbauer	Schiffbauer
 Henniger	Henniger
 Breuer, Dr.	Breuer
@@ -42103,7 +42103,7 @@ Schmidt	Schmidt
 Fiedler	Fiedler
 Pietsch	Pietsch
 Guier, Dr.	Guier
-Carstanjen, v.	Carstanjen, v.
+Carstanjen, v.	Carstanjen
 Fiedler	Fiedler
 -	-
 Beutler, Dr.	Beutler
@@ -42132,14 +42132,14 @@ Franken	Franken
 Eicks	Eicks
 Becker	Becker
 Friedmann	Friedmann
-Recklinghausen, v.	Recklinghausen, v.
-Recklinghausen, v.	Recklinghausen, v.
+Recklinghausen, v.	Recklinghausen
+Recklinghausen, v.	Recklinghausen
 Cremer	Cremer
 Wachendorf	Wachendorf
 Henkels	Henkels
 Clouth	Clouth
-Guilleaume, v.	Guilleaume, v.
-Guilleaume, v.	Guilleaume, v.
+Guilleaume, v.	Guilleaume
+Guilleaume, v.	Guilleaume
 Aschoff	Aschoff
 Utermöhle	Utermöhle
 Lickes	Lickes
@@ -42147,7 +42147,7 @@ Großmann	Großmann
 -	-
 Pauli	Pauli
 Flatten, Dr.	Flatten
-Mallinkrodt, Dr. v.	Mallinkrodt, v.
+Mallinkrodt, Dr. v.	Mallinkrodt
 Fleischmann	Fleischmann
 Deichmann	Deichmann
 Vorster	Vorster
@@ -42160,7 +42160,7 @@ Schäfer	Schäfer
 -	-
 -	-
 Delfoße	Delfoße
-Oppenheim, v.	Oppenheim, v.
+Oppenheim, v.	Oppenheim
 Bestgen	Bestgen
 Kyll	Kyll
 Zypen, van der	Zypen der
@@ -42186,7 +42186,7 @@ Adams	Adams
 Kreuels	Kreuels
 Kürten	Kürten
 Segermann	Segermann
-Niessen, v.	Niessen, v.
+Niessen, v.	Niessen
 Winzen	Winzen
 -	-
 Klein	Klein
@@ -42207,7 +42207,7 @@ Klein	Klein
 Schmidt	Schmidt
 Mertés	Mertés
 Ungeheuer	Ungeheuer
-Meester-Tilbourg, v.	Meester-Tilbourg, v.
+Meester-Tilbourg, v.	Meester-Tilbourg
 Bullrich	Bullrich
 Friedhofen	Friedhofen
 Cremer	Cremer
@@ -42403,7 +42403,7 @@ Schneidere	Schneidere
 Bieling, Dr.	Bieling
 Cortez de Loboa	Cortez Loboa
 Roxroth	Roxroth
-Waldhausen, v.	Waldhausen, v.
+Waldhausen, v.	Waldhausen
 Usinger	Usinger
 Ickrath	Ickrath
 Ickrath	Ickrath
@@ -42570,12 +42570,12 @@ Feierling	Feierling
 Römmele	Römmele
 Kornmann	Kornmann
 Hoek, Dr. phil.	Hoek
-Reischach, Freiherr v.	Reischach, v.
+Reischach, Freiherr v.	Reischach
 Hüglin	Hüglin
 Eckert	Eckert
 Löffler, Dr.	Löffler
 Gäng	Gäng
-Gayling, Freiherr v.	Gayling, v.
+Gayling, Freiherr v.	Gayling
 Dill	Dill
 Pflüger	Pflüger
 Brüggemann	Brüggemann
@@ -42625,7 +42625,7 @@ Asch	Asch
 Blaue	Blaue
 Eberlein	Eberlein
 Sebell	Sebell
-Chrustschoff, v.	Chrustschoff, v.
+Chrustschoff, v.	Chrustschoff
 Guhl	Guhl
 Taboada	Taboada
 Schmieder	Schmieder
@@ -42638,7 +42638,7 @@ Maciejewsky	Maciejewsky
 Edelmann	Edelmann
 Karrer	Karrer
 Blos, Dr.	Blos
-Henning v. Lieben	Henning v. Lieben
+Henning v. Lieben	Henning Lieben
 Jacobs	Jacobs
 Imbach	Imbach
 Imbach	Imbach
@@ -42845,13 +42845,13 @@ Burck	Burck
 Cron	Cron
 Reichel	Reichel
 Müller	Müller
-GrafLüttichau, v.	GrafLüttichau, v.
+GrafLüttichau, v.	GrafLüttichau
 Heymann	Heymann
 Gottfried	Gottfried
 Goebel	Goebel
 Hartoch	Hartoch
 Esch	Esch
-Knoop, v.	Knoop, v.
+Knoop, v.	Knoop
 Seufert	Seufert
 Schellenberg	Schellenberg
 Steinfurth, Freiherr Löw von und zu	Steinfurth, Löw
@@ -43001,7 +43001,7 @@ Gesecus	Gesecus
 Wömpner	Wömpner
 Feldmann, Dr. med.	Feldmann
 Weidemann	Weidemann
-Wangenheim, v. Frhr.	Wangenheim, v. Frhr.
+Wangenheim, v. Frhr.	Wangenheim
 Molsen	Molsen
 Wesermann	Wesermann
 Hinz	Hinz
@@ -43038,7 +43038,7 @@ Kleinrath	Kleinrath
 -	-
 -	-
 Sichel	Sichel
-Gorrissen, Baron v.	Gorrissen, v.
+Gorrissen, Baron v.	Gorrissen
 Pellegrini	Pellegrini
 Hartmann	Hartmann
 Reidenbach	Reidenbach
@@ -43138,14 +43138,14 @@ Wilm, Dr. med.	Wilm
 Deeters	Deeters
 Sandering	Sandering
 Nettels	Nettels
-Tebbenhoff,geb. Unbefunde	Tebbenhoff,geb. Unbefunde
+Tebbenhoff,geb. Unbefunde	Tebbenhoff Unbefunde
 Schürmann	Schürmann
 Landwehr	Landwehr
 Pannenborg, Dr. med.	Pannenborg
 Pannenborg, Dr. med.	Pannenborg
 Weber	Weber
 Dieken	Dieken
-Rosenberg, v.	Rosenberg, v.
+Rosenberg, v.	Rosenberg
 Keidel	Keidel
 Wäcken	Wäcken
 Boekhoff	Boekhoff
@@ -43194,7 +43194,7 @@ Haupt	Haupt
 -	-
 Bruhns	Bruhns
 -	-
-Dannenberg, v.	Dannenberg, v.
+Dannenberg, v.	Dannenberg
 Kerger	Kerger
 -	-
 Zwicker	Zwicker
@@ -43239,7 +43239,7 @@ Tepling	Tepling
 Raabe, Dr. med.	Raabe
 Heerich	Heerich
 Horn	Horn
-Biedenfeld, v.	Biedenfeld, v.
+Biedenfeld, v.	Biedenfeld
 Pauli	Pauli
 Sauer	Sauer
 Junghaus	Junghaus
@@ -43318,7 +43318,7 @@ Wolf	Wolf
 Sennewald	Sennewald
 Thieme	Thieme
 Wünscher	Wünscher
-Freyberg, v.	Freyberg, v.
+Freyberg, v.	Freyberg
 Wiegand	Wiegand
 Reiner	Reiner
 Neumeister	Neumeister
@@ -43436,7 +43436,7 @@ Dellwig	Dellwig
 Reiche	Reiche
 Stapel	Stapel
 Petterson	Petterson
-Ide, geb. Petersen	Ide, geb. Petersen
+Ide, geb. Petersen	Ide Petersen
 Nielsen	Nielsen
 Knudsen	Knudsen
 Christiansen	Christiansen
@@ -43506,7 +43506,7 @@ Göttsch	Göttsch
 Boll	Boll
 Remien	Remien
 Gundermann	Gundermann
-Hollen, Freiherr v.	Hollen, v.
+Hollen, Freiherr v.	Hollen
 Krefting, Dr.	Krefting
 Deinert	Deinert
 Sinn	Sinn
@@ -43516,7 +43516,7 @@ Imhoff	Imhoff
 Stelting	Stelting
 Rasch	Rasch
 Helmecke	Helmecke
-v. Stein	v. Stein
+v. Stein	Stein
 Beckmann	Beckmann
 Weirich	Weirich
 Wulf, Dr. med.	Wulf
@@ -43588,7 +43588,7 @@ Wilcke	Wilcke
 Lassen	Lassen
 Reuß, XXX., Prinz, Durchl.	Reuß, XXX., , Durchl.
 -	-
-v. Platen, Graf	v. Platen
+v. Platen, Graf	Platen
 Kropp	Kropp
 Buck	Buck
 Terp	Terp
@@ -43669,7 +43669,7 @@ Hinkelbein	Hinkelbein
 Kafler	Kafler
 Immer	Immer
 Keßler	Keßler
-Stubenrauch, Dr. v.	Stubenrauch, v.
+Stubenrauch, Dr. v.	Stubenrauch
 Angermayr	Angermayr
 -	-
 Kreß	Kreß
@@ -43706,7 +43706,7 @@ Malia	Malia
 Seebacher	Seebacher
 Ostermaier	Ostermaier
 Burghard	Burghard
-Kast, Frhr. v.	Kast, Frhr. v.
+Kast, Frhr. v.	Kast
 Mühlthaler	Mühlthaler
 Salzberger	Salzberger
 Ankerschmit	Ankerschmit
@@ -43775,17 +43775,17 @@ Waltl	Waltl
 Mayer	Mayer
 Mayer	Mayer
 Boos	Boos
-Pollchinger, Freiin v.	Pollchinger, Freiin v.
+Pollchinger, Freiin v.	Pollchinger, Freiin
 Sollfrank	Sollfrank
 Oberer	Oberer
 Wimmer	Wimmer
-Poschinger, Ritter v.	Poschinger, v.
+Poschinger, Ritter v.	Poschinger
 Raith	Raith
 Kohn	Kohn
 Ittlinger	Ittlinger
 Fuchs	Fuchs
 Kiermeier	Kiermeier
-Schmieder, v.	Schmieder, v.
+Schmieder, v.	Schmieder
 Bayerl	Bayerl
 Hiendlmeier	Hiendlmeier
 Köllnberger	Köllnberger
@@ -43798,9 +43798,9 @@ Keller	Keller
 Krichenbauer	Krichenbauer
 Rieder	Rieder
 Penn	Penn
-Preysing, Graf v.	Preysing, v.
-Preysing, Graf v.	Preysing, v.
-Salburg, Graf v., Dr.	Salburg, v.
+Preysing, Graf v.	Preysing
+Preysing, Graf v.	Preysing
+Salburg, Graf v., Dr.	Salburg
 Gahbauer	Gahbauer
 Jung	Jung
 Keller	Keller
@@ -43901,7 +43901,7 @@ Spengler	Spengler
 Halder	Halder
 Herb	Herb
 Hiedl	Hiedl
-Brederlow, v.	Brederlow, v.
+Brederlow, v.	Brederlow
 Henning von Lieben	Henning Lieben
 Peskoller	Peskoller
 Pausch	Pausch
@@ -43949,8 +43949,8 @@ Evelth	Evelth
 Bock, Dr.	Bock
 -	-
 -	-
-Arco-Zinneberg, Graf v.	Arco-Zinneberg, v.
-Montgelas, Graf v.	Montgelas, v.
+Arco-Zinneberg, Graf v.	Arco-Zinneberg
+Montgelas, Graf v.	Montgelas
 Flaucher	Flaucher
 Wallach	Wallach
 Goldschmitt	Goldschmitt
@@ -43961,8 +43961,8 @@ Kufner	Kufner
 -	-
 Schwann	Schwann
 Aster	Aster
-Schrenk-Notzing, Frhr. v., Dr.	Schrenk-Notzing, Frhr. v.
-Tyszkiewicz, Graf v.	Tyszkiewicz, v.
+Schrenk-Notzing, Frhr. v., Dr.	Schrenk-Notzing
+Tyszkiewicz, Graf v.	Tyszkiewicz
 Schudt	Schudt
 Schudt	Schudt
 -	-
@@ -43974,18 +43974,18 @@ Alfons von Bayern, Prinzessin	Alfons Bayern
 Zellhuber, Dr.	Zellhuber
 Reiter	Reiter
 Stepf	Stepf
-Schönborn-Wiesentheid, Graf v.	Schönborn-Wiesentheid, v.
+Schönborn-Wiesentheid, Graf v.	Schönborn-Wiesentheid
 Schürlein	Schürlein
 Schlagenhaufer	Schlagenhaufer
 -	-
 Schönburg-Waidenburg, Prinz von	Schönburg-Waidenburg
-Schlieben, Graf v.	Schlieben, v.
+Schlieben, Graf v.	Schlieben
 Kussius	Kussius
 Osterrieder	Osterrieder
 Weitzenbauer	Weitzenbauer
 Bauer	Bauer
 -	-
-Horstig d. Aubigny, v.	Horstig d. Aubigny, v.
+Horstig d. Aubigny, v.	Horstig d. Aubigny
 Wendl	Wendl
 Bayern, Prinz von	Bayern
 -	-
@@ -44009,7 +44009,7 @@ Kreitmair	Kreitmair
 -	-
 Schmederer	Schmederer
 Boos-Waldeck, Graf	Boos-Waldeck
-Poschinger, v.	Poschinger, v.
+Poschinger, v.	Poschinger
 Bayern, Sr. Kgl. Hoheit Prinz von	Bayern, Sr. Kgl. Hoheit
 Malterer	Malterer
 Pallikan	Pallikan
@@ -44032,7 +44032,7 @@ Reinhard	Reinhard
 Gamba	Gamba
 Belat	Belat
 Rank	Rank
-Grote, v.	Grote, v.
+Grote, v.	Grote
 Schmidhuber	Schmidhuber
 Schöffel	Schöffel
 Gillmann	Gillmann
@@ -44082,7 +44082,7 @@ Hurler	Hurler
 Streicher, Dr.	Streicher
 Langer	Langer
 Schmid	Schmid
-Gravenreuth, Frhr. v.	Gravenreuth, Frhr. v.
+Gravenreuth, Frhr. v.	Gravenreuth
 Breitsamer	Breitsamer
 Waltner	Waltner
 Lang	Lang
@@ -44180,7 +44180,7 @@ Achatz	Achatz
 Wittmann	Wittmann
 Münch	Münch
 Warnberger	Warnberger
-Cetto, Frhr. v., Dr.	Cetto, Frhr. v.
+Cetto, Frhr. v., Dr.	Cetto
 Buchenrieder	Buchenrieder
 Lechleuthner, Dr.	Lechleuthner
 Stern	Stern
@@ -44206,7 +44206,7 @@ Moser	Moser
 Steidele	Steidele
 Moser	Moser
 Buchsteiner, Dr.	Buchsteiner
-Bernstorff, Graf v.	Bernstorff, v.
+Bernstorff, Graf v.	Bernstorff
 Graf, Dr.	-
 Pfister	Pfister
 Weber	Weber
@@ -44246,7 +44246,7 @@ Neidhart	Neidhart
 Schorr	Schorr
 Elis. zu Hohenlohe, Durchlaucht Prinzessin	Elis. Hohenlohe, Durchlaucht
 Zierle	Zierle
-AmannDr.	Amann
+AmannDr.	AmannDr.
 Mettin	Mettin
 Schmalschläger	Schmalschläger
 Braun	Braun
@@ -44260,7 +44260,7 @@ Baunscheidt	Baunscheidt
 Ritzinger	Ritzinger
 Knorr	Knorr
 Gerstendörfer	Gerstendörfer
-Kaulbach, Ritter v.	Kaulbach, v.
+Kaulbach, Ritter v.	Kaulbach
 Reiner	Reiner
 Reiner	Reiner
 Reiner	Reiner
@@ -44279,7 +44279,7 @@ Wrede, Fürst	Wrede
 -	-
 Waitzfelder	Waitzfelder
 Adami	Adami
-Frankenburg u. Ludwigsdorf, v.	Frankenburg u. Ludwigsdorf, v.
+Frankenburg u. Ludwigsdorf, v.	Frankenburg u. Ludwigsdorf
 Bopp	Bopp
 Bopp	Bopp
 -	-
@@ -44356,7 +44356,7 @@ Grill	Grill
 Buch	Buch
 Reeps, Dr.	Reeps
 Jacquot	Jacquot
-Jaunez, v., Dr.	Jaunez, v.
+Jaunez, v., Dr.	Jaunez
 Blume	Blume
 Gille	Gille
 Goulon	Goulon
@@ -44505,7 +44505,7 @@ Hilfiger	Hilfiger
 Martin	Martin
 Herings, Dr.	Herings
 Devergranne	Devergranne
-Schlumberger, v.	Schlumberger, v.
+Schlumberger, v.	Schlumberger
 Haag, Dr.	Haag
 Burrus	Burrus
 Spoerndle	Spoerndle
@@ -44778,7 +44778,7 @@ Güls & Kautz	Güls & Kautz
 Stall	Stall
 -	-
 Allot, Dr.	Allot
-Koeberle, geb. Henriette	Koeberle, geb. Henriette
+Koeberle, geb. Henriette	Koeberle Henriette
 Draber	Draber
 Foell	Foell
 Roth	Roth
@@ -45006,7 +45006,7 @@ Draeske	Draeske
 Frost	Frost
 Heilfron	Heilfron
 Schwanke	Schwanke
-Ossowski, v.	Ossowski, v.
+Ossowski, v.	Ossowski
 -	-
 Zaremba	Zaremba
 Nehlipp	Nehlipp
@@ -45040,7 +45040,7 @@ Maschinenbauanstalt	Maschinenbauanstalt
 Burghalter	Burghalter
 Binnebesel	Binnebesel
 Hubert	Hubert
-Gajewski, v.	Gajewski, v.
+Gajewski, v.	Gajewski
 Krause, Dr.	Krause
 Bertam	Bertam
 Preuß, Dr.	Preuß
@@ -45052,7 +45052,7 @@ Kling	Kling
 Schwarz	Schwarz
 Nieckau	Nieckau
 Ochsler	Ochsler
-Laszewski, v.	Laszewski, v.
+Laszewski, v.	Laszewski
 Gantzer	Gantzer
 Schlubeck	Schlubeck
 Gresitza	Gresitza
@@ -45065,7 +45065,7 @@ Mudrich	Mudrich
 Schmidt	Schmidt
 Steinhaus	Steinhaus
 Weiß	Weiß
-v. Grabla-Nisciszewski	v. Grabla-Nisciszewski
+v. Grabla-Nisciszewski	Grabla-Nisciszewski
 Wanderscheck	Wanderscheck
 Wuttig	Wuttig
 Polizei	Polizei
@@ -45107,14 +45107,14 @@ Müller	Müller
 Klaus	Klaus
 Koch	Koch
 Hauswaldt	Hauswaldt
-Ploetz, v.	Ploetz, v.
+Ploetz, v.	Ploetz
 -	-
 -	-
 -	-
 Hirte	Hirte
 Hirte	Hirte
 Michaelis	Michaelis
-Veltheim, v.	Veltheim, v.
+Veltheim, v.	Veltheim
 Tinke	Tinke
 Fricke	Fricke
 Krummacher, Dr. med.	Krummacher
@@ -45254,7 +45254,7 @@ Lehmann	Lehmann
 Müller	Müller
 Liebmann	Liebmann
 Warnecke	Warnecke
-Leipzig, v.	Leipzig, v.
+Leipzig, v.	Leipzig
 Hanckel	Hanckel
 Hahn	Hahn
 Schuchardt	Schuchardt
@@ -45292,18 +45292,18 @@ Tauber	Tauber
 Pretor	Pretor
 Schlosser	Schlosser
 Kattner	Kattner
-Matuschka, Graf v.	Matuschka, v.
+Matuschka, Graf v.	Matuschka
 Czeppan	Czeppan
-Tiele-Winkler, Graf v.	Tiele-Winkler, v.
+Tiele-Winkler, Graf v.	Tiele-Winkler
 Mildner	Mildner
 Böhm	Böhm
 Glomb	Glomb
 Schubert	Schubert
 Meyer	Meyer
-Ballestrem, Graf v.	Ballestrem, v.
+Ballestrem, Graf v.	Ballestrem
 Geyer	Geyer
 Sterz	Sterz
-Garnier-Turawa, Graf v.	Garnier-Turawa, v.
+Garnier-Turawa, Graf v.	Garnier-Turawa
 Lux	Lux
 Pleß, Fürst von	Pleß
 Haucke	Haucke
@@ -45323,13 +45323,13 @@ Galuschka	Galuschka
 Klimek	Klimek
 Suchetzki	Suchetzki
 Sornik	Sornik
-Thiele, v.	Thiele, v.
+Thiele, v.	Thiele
 Anders	Anders
 Dworatzek	Dworatzek
 -	-
 Kochmann	Kochmann
 Kolowrat	Kolowrat
-Matuschka, Graf v.	Matuschka, v.
+Matuschka, Graf v.	Matuschka
 Brier	Brier
 Hartwig, Dr.	Hartwig
 Behnisch	Behnisch
@@ -45349,7 +45349,7 @@ Geisler	Geisler
 Sokolowski	Sokolowski
 Lademann	Lademann
 Lorenz, Dr. med.	Lorenz
-Wietersheim, v.	Wietersheim, v.
+Wietersheim, v.	Wietersheim
 Konetzny	Konetzny
 Hartmann	Hartmann
 Joachimsky	Joachimsky
@@ -45375,12 +45375,12 @@ Röhle	Röhle
 -	-
 Meyer	Meyer
 Raupach	Raupach
-Martin, v.	Martin, v.
+Martin, v.	Martin
 Stadthagen, Dr.	Stadthagen
 Bödelt	Bödelt
 Mader	Mader
 Köhler, Dr. med.	Köhler
-Lüttwitz, v.	Lüttwitz, v.
+Lüttwitz, v.	Lüttwitz
 Flechter	Flechter
 Klamt	Klamt
 Sturm	Sturm
@@ -45452,7 +45452,7 @@ Spiegel	Spiegel
 Preuß	Preuß
 Hanke	Hanke
 Stenzel	Stenzel
-Freyberg, v.	Freyberg, v.
+Freyberg, v.	Freyberg
 Primm	Primm
 Grande	Grande
 Kurczydmin	Kurczydmin
@@ -45466,9 +45466,9 @@ Limburg-Stirum, Graf zu	Limburg-Stirum
 Gelse	Gelse
 Puschmann	Puschmann
 Asche	Asche
-Schickfus, v.	Schickfus, v.
+Schickfus, v.	Schickfus
 Lorenz	Lorenz
-Schickfus, v.	Schickfus, v.
+Schickfus, v.	Schickfus
 Willmann	Willmann
 Maltzan, Graf	Maltzan
 Micke	Micke
@@ -45483,7 +45483,7 @@ Hermann	Hermann
 Schultz	Schultz
 Riediger	Riediger
 Kretsch	Kretsch
-Magnis, Graf v.	Magnis, v.
+Magnis, Graf v.	Magnis
 Koerner	Koerner
 Pietschmann	Pietschmann
 Golla	Golla
@@ -45508,7 +45508,7 @@ Pischel	Pischel
 Hahn	Hahn
 Ptaczek	Ptaczek
 Seiffert	Seiffert
-Bischoffshausen, v.	Bischoffshausen, v.
+Bischoffshausen, v.	Bischoffshausen
 Tobolla	Tobolla
 Pietrzyk	Pietrzyk
 Jung	Jung
@@ -45589,7 +45589,7 @@ Meisel	Meisel
 Otto	Otto
 Meister	Meister
 Brehmer, Dr.	Brehmer
-Koenig, v.	Koenig, v.
+Koenig, v.	Koenig
 Wiegand	Wiegand
 Wiegand, Gebrüder	Wiegand
 Rusche	Rusche
@@ -45615,7 +45615,7 @@ Lenoir	Lenoir
 Hofmann	Hofmann
 Knape	Knape
 Greif	Greif
-Mayenburg, v., Dr. phil.	Mayenburg, v.
+Mayenburg, v., Dr. phil.	Mayenburg
 Jank	Jank
 Gleisberg	Gleisberg
 Müller	Müller
@@ -45685,7 +45685,7 @@ Kunath	Kunath
 Eichenberg	Eichenberg
 Buscheck	Buscheck
 Klinger	Klinger
-Zehmen, v.	Zehmen, v.
+Zehmen, v.	Zehmen
 Hoffmann	Hoffmann
 Schuster	Schuster
 Hofmann	Hofmann
@@ -45751,7 +45751,7 @@ Seeber	Seeber
 Schade	Schade
 Sauerbrey, Dr. med.	Sauerbrey
 Mergell	Mergell
-v. Külmer	v. Külmer
+v. Külmer	Külmer
 Ruge	Ruge
 Voigt	Voigt
 Walther	Walther
@@ -45803,7 +45803,7 @@ Wauer	Wauer
 Werner	Werner
 Unger	Unger
 Kondakoff	Kondakoff
-Ponickau, v.	Ponickau, v.
+Ponickau, v.	Ponickau
 Huhn	Huhn
 Klingenberger	Klingenberger
 Zobler	Zobler
@@ -45857,14 +45857,14 @@ Dieterich	Dieterich
 Krumbiegel	Krumbiegel
 Kelling	Kelling
 Fritzsche	Fritzsche
-Dambrowski, v.	Dambrowski, v.
+Dambrowski, v.	Dambrowski
 Hillmann	Hillmann
 Rämisch	Rämisch
 Schüler	Schüler
 Müller	Müller
 Nathan	Nathan
 Wolf	Wolf
-Einsiedel, v., Dr. med.	Einsiedel, v.
+Einsiedel, v., Dr. med.	Einsiedel
 -	-
 Krisch	Krisch
 Schwarz	Schwarz
@@ -45952,7 +45952,7 @@ Schmieder	Schmieder
 Beyreuther	Beyreuther
 Hantsche	Hantsche
 Seidel, Dr. med.	Seidel
-Zimmermann, Baron v.	Zimmermann, v.
+Zimmermann, Baron v.	Zimmermann
 Rothhan	Rothhan
 Fischer	Fischer
 Boltze, Dr. med.	Boltze
@@ -45969,7 +45969,7 @@ Träbert	Träbert
 Schultz	Schultz
 Zorn	Zorn
 Schlick	Schlick
-Nostitz-Wallwitz, v.	Nostitz-Wallwitz, v.
+Nostitz-Wallwitz, v.	Nostitz-Wallwitz
 Seidemann	Seidemann
 Grebe	Grebe
 Rüger	Rüger
@@ -46062,13 +46062,13 @@ Karthaus	Karthaus
 -	-
 -	-
 -	-
-Steinmetz, v.	Steinmetz, v.
+Steinmetz, v.	Steinmetz
 -	-
 Harlander	Harlander
 Krauthahn	Krauthahn
 -	-
 -	-
-Bleichröder, Dr. Baron v.	Bleichröder, v.
+Bleichröder, Dr. Baron v.	Bleichröder
 Seyffert	Seyffert
 -	-
 Dörfler	Dörfler
@@ -46122,7 +46122,7 @@ Müller	Müller
 Simon, Dr. jur.	Simon
 Neumann	Neumann
 -	-
-Vieragh, Baronin v.	Vieragh, v.
+Vieragh, Baronin v.	Vieragh
 Berg	Berg
 Conze	Conze
 Rathenau, Dr.	Rathenau
@@ -46133,10 +46133,10 @@ Bonn	Bonn
 -	-
 Schimpf	Schimpf
 Kluge	Kluge
-Bittenfeld, v.	Bittenfeld, v.
+Bittenfeld, v.	Bittenfeld
 -	-
 Winzer	Winzer
-Caro, v.	Caro, v.
+Caro, v.	Caro
 Idel, Dr. phil.	Idel
 Hirsch	Hirsch
 -	-
@@ -46217,7 +46217,7 @@ Mahl	Mahl
 Seiler	Seiler
 Köppe	Köppe
 -	-
-Goldschmidt-Rothschild, v.	Goldschmidt-Rothschild, v.
+Goldschmidt-Rothschild, v.	Goldschmidt-Rothschild
 -	-
 vom Rath	Rath
 -	-
@@ -46235,7 +46235,7 @@ Fadder	Fadder
 Kieling	Kieling
 Klemp	Klemp
 Kopetzki	Kopetzki
-Caro, v., Dr. jur.	Caro, v.
+Caro, v., Dr. jur.	Caro
 Zimmermann	Zimmermann
 Eisner	Eisner
 Pautz, Dr.	Pautz
@@ -46424,7 +46424,7 @@ Trinks	Trinks
 Gebbrich	Gebbrich
 -	-
 Just	Just
-Hohenfels, v., Baron	Hohenfels, v.
+Hohenfels, v., Baron	Hohenfels
 Preiß	Preiß
 Schmidt	Schmidt
 Küchenmeister	Küchenmeister
@@ -46488,7 +46488,7 @@ Gieps	Gieps
 Levefre	Levefre
 -	-
 -	-
-Hollitscher, v.	Hollitscher, v.
+Hollitscher, v.	Hollitscher
 Gaikow	Gaikow
 Wagner	Wagner
 Karg	Karg
@@ -46563,7 +46563,7 @@ Wallich	Wallich
 Hohenlohe-Öhringen, Prinz zu	Hohenlohe-Öhringen
 Kühlstein	Kühlstein
 Hagen	Hagen
-Wülfing, v.	Wülfing, v.
+Wülfing, v.	Wülfing
 -	-
 -	-
 -	-
@@ -46654,7 +46654,7 @@ Kleemann	Kleemann
 Baruch	Baruch
 Fleischer	Fleischer
 Hirschlaff, Dr.	Hirschlaff
-Jenken, v.	Jenken, v.
+Jenken, v.	Jenken
 Bagdad, de	Bagdad
 Baste	Baste
 Schauer	Schauer
@@ -46720,7 +46720,7 @@ Büsing	Büsing
 Ziesig	Ziesig
 Reinhold	Reinhold
 -	-
-Friedländer-Fuld, v.	Friedländer-Fuld, v.
+Friedländer-Fuld, v.	Friedländer-Fuld
 Uhles	Uhles
 Schwarzkopf	Schwarzkopf
 Herz	Herz
@@ -46756,8 +46756,8 @@ Schwartz	Schwartz
 Dichl	Dichl
 Zartnack	Zartnack
 Rüde	Rüde
-Esmarch, v.	Esmarch, v.
-Esmarch, v.	Esmarch, v.
+Esmarch, v.	Esmarch
+Esmarch, v.	Esmarch
 Buchloh	Buchloh
 Hentschel	Hentschel
 Heyer	Heyer
@@ -46783,7 +46783,7 @@ Arnold	Arnold
 Schubz	Schubz
 Bauer	Bauer
 -	-
-Cranach, v.	Cranach, v.
+Cranach, v.	Cranach
 Spitta	Spitta
 Schorcht	Schorcht
 Keydel	Keydel
@@ -46829,13 +46829,13 @@ Utsch	Utsch
 Fligg	Fligg
 Sternkopf	Sternkopf
 -	-
-Dönhoff, Graf v.	Dönhoff, v.
+Dönhoff, Graf v.	Dönhoff
 Kauffmann, Dr.	Kauffmann
-Schichau, v.	Schichau, v.
+Schichau, v.	Schichau
 Pempe	Pempe
 Doell	Doell
 Werning	Werning
-Schichau, v.	Schichau, v.
+Schichau, v.	Schichau
 Fleischer	Fleischer
 Tupschöwski	Tupschöwski
 Pollitt	Pollitt
@@ -46891,7 +46891,7 @@ Woick	Woick
 Winkler	Winkler
 Gärtner, Dr. med.	Gärtner
 Lukowski	Lukowski
-Warmuth, geb. Isler	Warmuth, geb. Isler
+Warmuth, geb. Isler	Warmuth Isler
 Ruschau	Ruschau
 Bauer	Bauer
 Pust	Pust
@@ -46905,7 +46905,7 @@ Malsch	Malsch
 Dück	Dück
 Borowski	Borowski
 Ast	Ast
-Werner, geb. Behlau	Werner, geb. Behlau
+Werner, geb. Behlau	Werner Behlau
 Blietschau	Blietschau
 Diethelm	Diethelm
 Helm	Helm
@@ -46932,4 +46932,4 @@ Barrnel	Barrnel
 Bessert-Nettelbeck	Bessert-Nettelbeck
 Hinkel	Hinkel
 Endert, van, Dr. med.	Endert
-Brüning, v., Dr.	Brüning, v.
+Brüning, v., Dr.	Brüning
