@@ -9,7 +9,7 @@ Ablauf (siehe run):
        bestätigte Schreibfehler korrigieren, eingemeindete Vororte auflösen.
     3. Abgleich mit dem Gemeindeverzeichnis 1910 - nur innerhalb des Gebiets.
 
-Das erklärende Notebook ist notebooks/A_PreprocessData/A08_preprocess_Orte.ipynb.
+Das erklärende Notebook ist notebooks/A_PreprocessData/A03a_Ortsnamen_zuordnen.ipynb.
 """
 
 import difflib

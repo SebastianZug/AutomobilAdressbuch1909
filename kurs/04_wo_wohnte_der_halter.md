@@ -283,9 +283,9 @@ Zu diesem Kapitel gehören drei Notebooks, eines für jede Station.
 
 **Notebooks:**
 
-1. [A08: Ortsnamen zuordnen](https://github.com/SebastianZug/AutomobilAdressbuch1909/blob/main/notebooks/A_PreprocessData/A08_preprocess_Orte.ipynb)
-2. [A08b: Verknüpfung mit dem GOV](https://github.com/SebastianZug/AutomobilAdressbuch1909/blob/main/notebooks/A_PreprocessData/A08b_gov_Orte.ipynb)
-3. [A08c: Die heutige Gemeinde](https://github.com/SebastianZug/AutomobilAdressbuch1909/blob/main/notebooks/A_PreprocessData/A08c_heute_Orte.ipynb)
+1. [A03a: Ortsnamen zuordnen](https://github.com/SebastianZug/AutomobilAdressbuch1909/blob/main/notebooks/A_PreprocessData/A03a_Ortsnamen_zuordnen.ipynb)
+2. [A03b: Verknüpfung mit dem GOV](https://github.com/SebastianZug/AutomobilAdressbuch1909/blob/main/notebooks/A_PreprocessData/A03b_Orte_im_GOV.ipynb)
+3. [A03c: Die heutige Gemeinde](https://github.com/SebastianZug/AutomobilAdressbuch1909/blob/main/notebooks/A_PreprocessData/A03c_Heutige_Gemeinde.ipynb)
 
 **Code:** [src/orte.py](https://github.com/SebastianZug/AutomobilAdressbuch1909/blob/main/src/orte.py), [src/gov.py](https://github.com/SebastianZug/AutomobilAdressbuch1909/blob/main/src/gov.py), [src/heute.py](https://github.com/SebastianZug/AutomobilAdressbuch1909/blob/main/src/heute.py)
 

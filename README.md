@@ -96,9 +96,9 @@ Automobile1909/
 │   ├── haltertyp.py                # Person, Firma, Gemeinschaft oder Institution (erklärt in A02)
 │   ├── namen.py                    # Vornamen mit Konfidenz, Familiennamen (erklärt in A02)
 │   ├── geschlecht.py               # Geschlecht aus Titel, Familienstand, Beruf, Vorname (erklärt in A02)
-│   ├── orte.py                     # Pipeline-Schritt Orte (erklärt in A08)
-│   ├── gov.py                      # Abgleich mit dem Geschichtlichen Ortsverzeichnis GOV (erklärt in A08b)
-│   ├── heute.py                    # Heutige Gemeinde per Punkt-in-Fläche: VG250, GISCO LAU, OSM (erklärt in A08c)
+│   ├── orte.py                     # Pipeline-Schritt Orte (erklärt in A03a)
+│   ├── gov.py                      # Abgleich mit dem Geschichtlichen Ortsverzeichnis GOV (erklärt in A03b)
+│   ├── heute.py                    # Heutige Gemeinde per Punkt-in-Fläche: VG250, GISCO LAU, OSM (erklärt in A03c)
 │   └── orte_sequencer.py           # Ortsnamen-Ähnlichkeitsanalyse (optional)
 ├── tests/                          # pytest, z.B. tests/test_orte.py
 ├── data/
@@ -130,7 +130,7 @@ Automobile1909/
 │   ├── A_PreprocessData/           # Datenbereinigung
 │   │   ├── A01_Zeile_und_Fahrzeug.ipynb
 │   │   ├── A02_Wer_war_der_Halter.ipynb
-│   │   ├── A08_preprocess_Orte.ipynb, A08b_gov_Orte.ipynb, A08c_heute_Orte.ipynb
+│   │   ├── A03a_Ortsnamen_zuordnen.ipynb, A03b_Orte_im_GOV.ipynb, A03c_Heutige_Gemeinde.ipynb
 │   │   ├── A09_preprocess_Berufe.ipynb
 │   │   └── A10_aggregate_AlleDaten.ipynb
 │   ├── B_AggregateFeatures/        # Geschlecht, Wikidata
@@ -307,9 +307,9 @@ Einige Einträge sind Firmen ohne Personennamen.
 | 2 | `src/titel.py` (erklärt in A02) | AAB_titel_preprocessed.csv |
 | 3 | `src/haltertyp.py` (erklärt in A02) | AAB_haltertyp_preprocessed.csv |
 | 4 | `src/namen.py` (erklärt in A02) | AAB_vornamen_preprocessed.csv, AAB_familiennamen_preprocessed.csv |
-| 5 | `src/orte.py` (erklärt in A08) | AAB_orte_preprocessed.csv |
-| 6 | `src/gov.py` (erklärt in A08b) | AAB_gov.csv |
-| 7 | `src/heute.py` (erklärt in A08c) | AAB_heute.csv |
+| 5 | `src/orte.py` (erklärt in A03a) | AAB_orte_preprocessed.csv |
+| 6 | `src/gov.py` (erklärt in A03b) | AAB_gov.csv |
+| 7 | `src/heute.py` (erklärt in A03c) | AAB_heute.csv |
 | 8 | `A09_preprocess_Berufe.ipynb` | Berufe_Korrekturen.csv |
 | 9 | `A10_aggregate_AlleDaten.ipynb` | AAB_final.csv |
 | 10 | `src/geschlecht.py` (erklärt in A02) | ergänzt AAB_final.csv |
@@ -334,7 +334,7 @@ python src/orte_sequencer.py --threshold 0.9
 python src/orte_sequencer.py --dry-run
 ```
 
-**Hinweis:** Die Analyse ist rechenintensiv (O(n²)) und kann mehrere Minuten dauern. Das Ergebnis wird in `data/reference/orte/sequencer_analyse.csv` gespeichert und kann dann in `notebooks/A_PreprocessData/A08_review_Ortskorrekturen.ipynb` manuell geprüft werden.
+**Hinweis:** Die Analyse ist rechenintensiv (O(n²)) und kann mehrere Minuten dauern. Das Ergebnis wird in `data/reference/orte/sequencer_analyse.csv` gespeichert und kann dann in `notebooks/A_PreprocessData/A00_review_Ortskorrekturen.ipynb` manuell geprüft werden.
 
 **TODO: Manuelle Prüfung der Ortsliste**
 - [ ] Die Datei `data/reference/orte/sequencer_analyse.csv` manuell durchgehen

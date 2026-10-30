@@ -63,21 +63,21 @@ PIPELINE_STEPS = [
     {
         "step": 5,
         "function": "orte.run",
-        "notebook": "A_PreprocessData/A08_preprocess_Orte.ipynb",
+        "notebook": "A_PreprocessData/A03a_Ortsnamen_zuordnen.ipynb",
         "description": "Ortsnamen bereinigen und im Gebiet des Kennzeichens zuordnen",
         "output": "AAB_orte_preprocessed.csv"
     },
     {
         "step": 6,
         "function": "gov.run",
-        "notebook": "A_PreprocessData/A08b_gov_Orte.ipynb",
+        "notebook": "A_PreprocessData/A03b_Orte_im_GOV.ipynb",
         "description": "Orte mit dem GOV verknüpfen (Kennung, Koordinaten, Gemeinde 1910)",
         "output": "AAB_gov.csv"
     },
     {
         "step": 7,
         "function": "heute.run",
-        "notebook": "A_PreprocessData/A08c_heute_Orte.ipynb",
+        "notebook": "A_PreprocessData/A03c_Heutige_Gemeinde.ipynb",
         "description": "Ortspunkte der heutigen Gemeinde zuordnen (VG250)",
         "output": "AAB_heute.csv"
     },
