@@ -49,17 +49,10 @@ csv:
 pipeline:
   version: "2.0"
   steps:
-    - name: "01_preprocess_SpaltenUmbenennen"
+    - name: "01_fahrzeuge"
       input: "automobil_adressbuch"
-      output: "aab_cleaned"
-    - name: "02_preprocess_Kennzeichen"
-      input: "aab_cleaned"
-      output: "aab_kennzeichen"
-      description: "Expandiert Kennzeichen-Bereiche (z.B. 155-56) zu Einzeleinträgen"
-    - name: "03_preprocess_Reindex"
-      input: "aab_kennzeichen"
-      output: "aab_reindexed"
-      description: "Erstellt eindeutigen Index nach Kennzeichen-Expansion"
+      output: ["aab_cleaned", "aab_kennzeichen", "aab_reindexed"]
+      description: "Spalten bereinigen, Nummernbereiche und Mengen ausrollen, eindeutigen Index vergeben"
     - name: "04_preprocess_Titel"
       input: "aab_reindexed"
       output: "aab_titel"

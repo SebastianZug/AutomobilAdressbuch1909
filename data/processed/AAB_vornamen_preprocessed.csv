@@ -11772,6 +11772,8 @@ Alfred	Alfred	False
 Alfred	Alfred	False	
 Ernst	Ernst	False	
 -	-	False	
+-	-	False	
+-	-	False	
 Paul	Paul	False	
 Paul	Paul	False	
 Paul	Paul	False	
@@ -17078,6 +17080,9 @@ Otto	Otto	False
 Johannes	Johannes	False	
 Alfred	Alfred	False	
 Emil	Emil	False	
+Emil	Emil	False	
+Emil	Emil	False	
+Emil	Emil	False	
 Georg	Georg	False	
 Theodor	Theodor	False	
 Robert	Robert	False	
@@ -22234,6 +22239,7 @@ Karl	Karl	False
 Theodor	Theodor	False	
 Julius	Julius	False	
 Bernard	Bernard	False	
+Bernard	Bernard	False	
 Joh. Wilh.	Johann Wilhelm	True	sicher
 Wilh.	Wilhelm	True	sicher
 F. und W.	F. und W.	False	unklar
@@ -26073,6 +26079,7 @@ Friedrich	Friedrich	False
 Paul	Paul	False	
 Otto	Otto	False	
 W.	W.	False	unklar
+W.	W.	False	unklar
 Kurt	Kurt	False	
 -	-	False	
 Robert	Robert	False	
@@ -26087,6 +26094,7 @@ Gottfried	Gottfried	False
 Ernst	Ernst	False	
 Jul.	Julius	True	sicher
 Ulrich	Ulrich	False	
+-	-	False	
 -	-	False	
 -	-	False	
 Willem Carel	Willem Carel	False	
@@ -28269,6 +28277,10 @@ Friedrich	Friedrich	False
 Wilhelm	Wilhelm	False	
 Karl	Karl	False	
 Karl	Karl	False	
+Karl	Karl	False	
+Karl	Karl	False	
+Karl	Karl	False	
+Karl	Karl	False	
 Eduard	Eduard	False	
 Alfred	Alfred	False	
 Marie	Marie	False	
@@ -29840,6 +29852,7 @@ Hermann	Hermann	False
 Otto	Otto	False	
 Jakob	Jakob	False	
 Albert	Albert	False	
+Fritz	Fritz	False	
 Fritz	Fritz	False	
 Friedrich	Friedrich	False	
 -	-	False	
@@ -44142,6 +44155,7 @@ Adolf	Adolf	False
 M.	M.	False	unklar
 Karl	Karl	False	
 Karl	Karl	False	
+Johann	Johann	False	
 Johann	Johann	False	
 -	-	False	
 H.	H.	False	unklar

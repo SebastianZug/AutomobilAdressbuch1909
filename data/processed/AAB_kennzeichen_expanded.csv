@@ -11771,7 +11771,9 @@ Seite	Familienname	Vorname	Beruf_Stand	Wohnort	Adresse	Fzg_Typ	Kreis_Stadt	Firma
 1008	Kern	Alfred	-	Untertürkheim	-	PW.	Stuttgart	-	17121613	IIIA	509	IIIA-509	IIIA509	III A	509-10	509-10	2		1
 1008	Kern	Alfred	-	Untertürkheim	-	PW.	Stuttgart	-	17121613	IIIA	510	IIIA-510	IIIA510	III A	509-10	509-10	2		1
 1008	Frank	Ernst	Kaufmann	Stuttgart	Ludwigsburgerstraße 73	TW.	Stuttgart	-	17138973	IIIA	366	IIIA-366	IIIA366	III A	366		1		1
-1008	-	-	-	Stuttgart	Königstr. 16	PW.	Stuttgart	H. Balz & Cie.	17138978	IIIA	449 - 51	IIIA-449 - 51	IIIA449 - 51	III A	449 - 51		1		1
+1008	-	-	-	Stuttgart	Königstr. 16	PW.	Stuttgart	H. Balz & Cie.	17138978	IIIA	449	IIIA-449	IIIA449	III A	449 - 51	449 - 51	3		1
+1008	-	-	-	Stuttgart	Königstr. 16	PW.	Stuttgart	H. Balz & Cie.	17138978	IIIA	450	IIIA-450	IIIA450	III A	449 - 51	449 - 51	3		1
+1008	-	-	-	Stuttgart	Königstr. 16	PW.	Stuttgart	H. Balz & Cie.	17138978	IIIA	451	IIIA-451	IIIA451	III A	449 - 51	449 - 51	3		1
 1009	Staiger	Paul	-	Stuttgart	Militärstr. 4/6	PW.	Stuttgart	-	17121618	IIIA	528	IIIA-528	IIIA528	III A	528-30	528-30	3		1
 1009	Staiger	Paul	-	Stuttgart	Militärstr. 4/6	PW.	Stuttgart	-	17121618	IIIA	529	IIIA-529	IIIA529	III A	528-30	528-30	3		1
 1009	Staiger	Paul	-	Stuttgart	Militärstr. 4/6	PW.	Stuttgart	-	17121618	IIIA	530	IIIA-530	IIIA530	III A	528-30	528-30	3		1
@@ -17077,7 +17079,10 @@ Seite	Familienname	Vorname	Beruf_Stand	Wohnort	Adresse	Fzg_Typ	Kreis_Stadt	Firma
 17	Franke	Otto	Kaufmann	Holzminden	-	KrR.	Kreis Holzminden	-	17088560	B	1045	B-1045	B1045	B	1045		1		1
 18	Wentscher, Dr. med.	Johannes	-	Braunlage	-	KrR.	Kreis Blankenburg	-	17088565	B	1112	B-1112	B1112	B	1112		1		1
 19	Hofmann	Alfred	Fabrikbesitzer	Koburg	Ernstplatz 1	GW.	Stadt Koburg	-	17088591	CG	47	CG-47	CG47	C G	47		1		1
-19	Kohles	Emil	Kaufmann	Koburg	Kreuzwehrstr. 26 c	GW.	Stadt Koburg	-	17147710	CG	19 - 22	CG-19 - 22	CG19 - 22	C G	19 - 22		1		1
+19	Kohles	Emil	Kaufmann	Koburg	Kreuzwehrstr. 26 c	GW.	Stadt Koburg	-	17147710	CG	19	CG-19	CG19	C G	19 - 22	19 - 22	4		1
+19	Kohles	Emil	Kaufmann	Koburg	Kreuzwehrstr. 26 c	GW.	Stadt Koburg	-	17147710	CG	20	CG-20	CG20	C G	19 - 22	19 - 22	4		1
+19	Kohles	Emil	Kaufmann	Koburg	Kreuzwehrstr. 26 c	GW.	Stadt Koburg	-	17147710	CG	21	CG-21	CG21	C G	19 - 22	19 - 22	4		1
+19	Kohles	Emil	Kaufmann	Koburg	Kreuzwehrstr. 26 c	GW.	Stadt Koburg	-	17147710	CG	22	CG-22	CG22	C G	19 - 22	19 - 22	4		1
 19	Kempf	Georg	Maurermeister	Koburg	Probstgrund 26	GW.	Stadt Koburg	-	17088584	CG	38	CG-38	CG38	C G	38		1		1
 19	Schwesinger	Theodor	Tierarzt	Koburg	Mauer 14	BW.	Stadt Koburg	-	17088589	CG	44	CG-44	CG44	C G	44		1		1
 19	Kob	Robert	Mechaniker	Koburg	Steinweg 37	GW.	Stadt Koburg	-	17088577	CG	29	CG-29	CG29	C G	29		1		1
@@ -22233,7 +22238,8 @@ Seite	Familienname	Vorname	Beruf_Stand	Wohnort	Adresse	Fzg_Typ	Kreis_Stadt	Firma
 665	Steinkröger	Karl	Kaufmann	Brackwede	Kaiserstr. 33	KrR.	Provinz Westfalen	-	17109954	IX	429	IX-429	IX429	I X	429		1		1
 665	Wienhöfer	Theodor	Kaufmann	Halle i. W.	Bahnhofstr. 38	KrR.	Provinz Westfalen	-	17109959	IX	436	IX-436	IX436	I X	436		1		1
 665	Knemeier	Julius	Kaufmann	Hesselteich	No. 4	KrR.	Provinz Westfalen	-	17109961	IX	438	IX-438	IX438	I X	438		1		1
-666	Runte	Bernard	Kaufmann	Paderborn	Bahnhofstr. 12	PW.	Provinz Westfalen	-	17109966	IX	462--63	IX-462--63	IX462--63	I X	462--63		1		1
+666	Runte	Bernard	Kaufmann	Paderborn	Bahnhofstr. 12	PW.	Provinz Westfalen	-	17109966	IX	462	IX-462	IX462	I X	462--63	462--63	2		1
+666	Runte	Bernard	Kaufmann	Paderborn	Bahnhofstr. 12	PW.	Provinz Westfalen	-	17109966	IX	463	IX-463	IX463	I X	462--63	462--63	2		1
 666	Wiethaup	Joh. Wilh.	Kaufmann	Paderborn	Königstr. 1	GW.	Provinz Westfalen	-	17109973	IX	470	IX-470	IX470	I X	470		1		1
 666	Grützemacher, Dr.	Wilh.	pr. Arzt	Lippspringe	Marktstr. 8	KrR.	Provinz Westfalen	-	17109978	IX	478	IX-478	IX478	I X	478		1		1
 666	Ottomeyer	F. und W.	Fabrikbes.	Steinheim	-	PW.	Provinz Westfalen	-	17109980	IX	481	IX-481	IX481	I X	481		1		1
@@ -26072,7 +26078,8 @@ Seite	Familienname	Vorname	Beruf_Stand	Wohnort	Adresse	Fzg_Typ	Kreis_Stadt	Firma
 78	Erdmann	Friedrich	Fabrikant	Gera	Goethestr. 7	PW.	Stadt Gera	-	17143983	RJ	19	RJ-19	RJ19	R J	19		1		1
 78	Schulenburg	Paul	Kaufmann	Gera	Waldstr. 108	Lxw.	Stadt Gera	-	17143995	RJ	23	RJ-23	RJ23	R J	23		1		1
 78	Eckardt	Otto	Privatier	Gera	Göbenstr. 1	Lxw.	Stadt Gera	-	17090583	RJ	41	RJ-41	RJ41	R J	41		1		1
-81	Störig	W.	-	Blankenhain	-	PW.	Bezirk Weimar	Fahrradbauanstalt	17090653	S	21 - 22	S-21 - 22	S21 - 22	S	21 - 22		1		1
+81	Störig	W.	-	Blankenhain	-	PW.	Bezirk Weimar	Fahrradbauanstalt	17090653	S	21	S-21	S21	S	21 - 22	21 - 22	2		1
+81	Störig	W.	-	Blankenhain	-	PW.	Bezirk Weimar	Fahrradbauanstalt	17090653	S	22	S-22	S22	S	21 - 22	21 - 22	2		1
 80	Häußer	Kurt	Brauereibesitzer	Untermhaus	Prinzenstr. 1	KrR.	Kreis Gera	-	17146747	RJ	210	RJ-210	RJ210	R J	210		1		1
 81	-	-	-	Weimar	-	Lxw.	Sachsen-Weimar	Großh. Staatsministerium, Depart. des Innern	17090646	S	10	S-10	S10	S	10		1		1
 81	Eberle, Dr. med.	Robert	Arzt	Weimar	Erfurter Str. 9	Lxw.	Bezirk Weimar	-	17090660	S	36	S-36	S36	S	36		1		1
@@ -26087,7 +26094,8 @@ Seite	Familienname	Vorname	Beruf_Stand	Wohnort	Adresse	Fzg_Typ	Kreis_Stadt	Firma
 82	Seichter	Ernst	Bäcker	Weimar	Watzdorfstr. 11	KrR.	Bezirk Weimar	-	17090696	S	104	S-104	S104	S	104		1		1
 82	Klapprodt	Jul.	Ziegeleibesitzer	Mittelhausen	-	Lxw.	Bezirk Weimar	-	17090689	S	95	S-95	S95	S	95		1		1
 81	Deinhardt	Ulrich	Brauereibesitzer	Vieselbach	-	KrR.	Bezirk Weimar	-	17090672	S	52	S-52	S52	S	52		1		1
-81	Sachsen-Weimar, Großherzog von	-	S. K. Hoh.	Weimar	-	Lxw.	Sachsen-Weimar	-	17146824	S	1 - 2	S-1 - 2	S1 - 2	S	1 - 2		1		1
+81	Sachsen-Weimar, Großherzog von	-	S. K. Hoh.	Weimar	-	Lxw.	Sachsen-Weimar	-	17146824	S	1	S-1	S1	S	1 - 2	1 - 2	2		1
+81	Sachsen-Weimar, Großherzog von	-	S. K. Hoh.	Weimar	-	Lxw.	Sachsen-Weimar	-	17146824	S	2	S-2	S2	S	1 - 2	1 - 2	2		1
 82	Nipperdey, Dr. med	-	Arzt	Berka a.J.	-	Lxw.	Bezirk Weimar	-	17149568	S	86	S-86	S86	S	86		1		1
 130	van Ameyden van Duym	Willem Carel	Konsul der Niederlande	Loschwitz	-	-	Kreishauptmannschaft Dresden	-	17155604	II	709	II-709	II709	II	709		1		1
 130	Müller	Kl.	Nähmaschinenfabrikant	Dresden	-	-	Kreishauptmannschaft Dresden	-	17155596	II	716	II-716	II716	II	716		1		1
@@ -28267,7 +28275,11 @@ Seite	Familienname	Vorname	Beruf_Stand	Wohnort	Adresse	Fzg_Typ	Kreis_Stadt	Firma
 18	Rüger	Alwin	Photograph	Blankenburg	Mühlenstraße 37	KrR.	Kreis Blankenburg	-	17137884	B	1106	B-1106	B1106	B	1106		1		1
 18	Rehm, Dr. med.	Friedrich	-	Blankenburg	Thiestr. 8	KrR.	Kreis Blankenburg	-	17147713	B	1119	B-1119	B1119	B	1119		1		1
 19	Hagedorn	Wilhelm	Kaufmann	Koburg	Judengasse 26	GW.	Stadt Koburg	-	17088570	CG	2	CG-2	CG2	C G	2		1		1
-19	Balzer	Karl	Kaufmann	Koburg	Steinweg 14	GW.	Stadt Koburg	-	17088575	CG	23 - 27	CG-23 - 27	CG23 - 27	C G	23 - 27		1		1
+19	Balzer	Karl	Kaufmann	Koburg	Steinweg 14	GW.	Stadt Koburg	-	17088575	CG	23	CG-23	CG23	C G	23 - 27	23 - 27	5		1
+19	Balzer	Karl	Kaufmann	Koburg	Steinweg 14	GW.	Stadt Koburg	-	17088575	CG	24	CG-24	CG24	C G	23 - 27	23 - 27	5		1
+19	Balzer	Karl	Kaufmann	Koburg	Steinweg 14	GW.	Stadt Koburg	-	17088575	CG	25	CG-25	CG25	C G	23 - 27	23 - 27	5		1
+19	Balzer	Karl	Kaufmann	Koburg	Steinweg 14	GW.	Stadt Koburg	-	17088575	CG	26	CG-26	CG26	C G	23 - 27	23 - 27	5		1
+19	Balzer	Karl	Kaufmann	Koburg	Steinweg 14	GW.	Stadt Koburg	-	17088575	CG	27	CG-27	CG27	C G	23 - 27	23 - 27	5		1
 19	Herold	Karl	Mechaniker	Koburg	Kanonenweg 50	KrR.	Stadt Koburg	-	17088582	CG	35	CG-35	CG35	C G	35		1		1
 19	Bischoff	Eduard	Kaufmann	Koburg	Gerbergasse 6	GW.	Stadt Koburg	-	17088587	CG	42	CG-42	CG42	C G	42		1		1
 19	Hofmann	Alfred	Fabrikbesitzer	Koburg	Ernstplatz 1	GW.	Stadt Koburg	-	17088594	CG	50	CG-50	CG50	C G	50		1		1
@@ -29840,7 +29852,8 @@ Seite	Familienname	Vorname	Beruf_Stand	Wohnort	Adresse	Fzg_Typ	Kreis_Stadt	Firma
 1015	Habermaas, Dr. med.	Otto	Sanitätsrat	Stetten i. R.	-	BW.	OAB. Cannstatt	-	17121743	IIIC	401	IIIC-401	IIIC401	III C	401		1		1
 1015	Reyer	Jakob	Mechaniker	Fellbach	-	LW.	OAB. Cannstatt	-	17121748	IIIC	410	IIIC-410	IIIC410	III C	410		1		1
 1015	Funck	Albert	Milchkuranstaltsbes.	Hedelfingen	-	GW.	OAB. Cannstatt	-	17121750	IIIC	412	IIIC-412	IIIC412	III C	412		1		1
-1015	Hochstetter	Fritz	Professor	Eßlingen	Mettingerstr. 19	KrR.	OAB. Esslingen	-	17121755	IIIC	502/03	IIIC-502/03	IIIC502/03	III C	502/03		1		1
+1015	Hochstetter	Fritz	Professor	Eßlingen	Mettingerstr. 19	KrR.	OAB. Esslingen	-	17121755	IIIC	502	IIIC-502	IIIC502	III C	502/03	502/03	2		1
+1015	Hochstetter	Fritz	Professor	Eßlingen	Mettingerstr. 19	KrR.	OAB. Esslingen	-	17121755	IIIC	503	IIIC-503	IIIC503	III C	502/03	502/03	2		1
 1015	Starz	Friedrich	Bauunternehmer	Plochingen	-	KrR.	OAB. Esslingen	-	17121762	IIIC	513	IIIC-513	IIIC513	III C	513		1		1
 1015	-	-	-	Fellbach	-	-	OAB. Cannstatt	Ziegelwerk Haugleiter	17140255	IIIC	405	IIIC-405	IIIC405	III C	405		1		1
 1015	-	-	-	Eßlingen	Obereßlingen	LW.	OAB. Esslingen	Prlüger & Steinert, Maschinenfabrik	17140281	IIIC	-	IIIC--	IIIC-	III C	-		1		1
@@ -44142,7 +44155,8 @@ Seite	Familienname	Vorname	Beruf_Stand	Wohnort	Adresse	Fzg_Typ	Kreis_Stadt	Firma
 900	Duschl, Dr.	M.	Steueramtsadjunkt	Hallein	-	Lxw.	Reg.-Bezirk Oberbayern	-	17117931	IIB	699	IIB-699	IIB699	II B	699		1		1
 900	Steffens, Dr.	Karl	Zementwerkbes.	Schliersee	-	Lxw.	Reg.-Bezirk Oberbayern	-	17117936	IIB	710	IIB-710	IIB710	II B	710		1		1
 900	Kriege	Karl	Kupferschmiedmstr.	Holzkirchen	-	PW.	Reg.-Bezirk Oberbayern	-	17117943	IIB	721	IIB-721	IIB721	II B	721		1		1
-900	Partenhauser	Johann	Fahrradhdlr.	Agatharied	-	TW.	Reg.-Bezirk Oberbayern	-	17117948	IIB	728,730	IIB-728,730	IIB728,730	II B	728,730		1		1
+900	Partenhauser	Johann	Fahrradhdlr.	Agatharied	-	TW.	Reg.-Bezirk Oberbayern	-	17117948	IIB	728	IIB-728	IIB728	II B	728,730	728,730	2		1
+900	Partenhauser	Johann	Fahrradhdlr.	Agatharied	-	TW.	Reg.-Bezirk Oberbayern	-	17117948	IIB	730	IIB-730	IIB730	II B	728,730	728,730	2		1
 900	-	-	-	Miesbach	-	GW.	Reg.-Bezirk Oberbayern	Waitzinger-Bräu, A.-G.	17117950	IIB	734	IIB-734	IIB734	II B	734		1		1
 900	Weilhammer	H.	Büchsenmacher	Schwaighof	-	KrR.	Reg.-Bezirk Oberbayern	-	17117955	IIB	742	IIB-742	IIB742	II B	742		1		1
 900	Karcher	Fritz	Kaufmann	Tegernsee	-	Lxw.	Reg.-Bezirk Oberbayern	-	17117962	IIB	750	IIB-750	IIB750	II B	750		1		1

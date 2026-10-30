@@ -11771,7 +11771,9 @@ IIIA482	III A	481-82	481-82	2		1	person	Vorname vorhanden
 IIIA509	III A	509-10	509-10	2		1	person	Vorname vorhanden
 IIIA510	III A	509-10	509-10	2		1	person	Vorname vorhanden
 IIIA366	III A	366		1		1	person	Vorname vorhanden
-IIIA449 - 51	III A	449 - 51		1		1	firma	Nur Firma-Feld
+IIIA449	III A	449 - 51	449 - 51	3		1	firma	Nur Firma-Feld
+IIIA450	III A	449 - 51	449 - 51	3		1	firma	Nur Firma-Feld
+IIIA451	III A	449 - 51	449 - 51	3		1	firma	Nur Firma-Feld
 IIIA528	III A	528-30	528-30	3		1	person	Vorname vorhanden
 IIIA529	III A	528-30	528-30	3		1	person	Vorname vorhanden
 IIIA530	III A	528-30	528-30	3		1	person	Vorname vorhanden
@@ -17077,7 +17079,10 @@ B1006	B	1006		1		1	person	Vorname vorhanden
 B1045	B	1045		1		1	person	Vorname vorhanden
 B1112	B	1112		1		1	person	Vorname vorhanden
 CG47	C G	47		1		1	person	Vorname vorhanden
-CG19 - 22	C G	19 - 22		1		1	person	Vorname vorhanden
+CG19	C G	19 - 22	19 - 22	4		1	person	Vorname vorhanden
+CG20	C G	19 - 22	19 - 22	4		1	person	Vorname vorhanden
+CG21	C G	19 - 22	19 - 22	4		1	person	Vorname vorhanden
+CG22	C G	19 - 22	19 - 22	4		1	person	Vorname vorhanden
 CG38	C G	38		1		1	person	Vorname vorhanden
 CG44	C G	44		1		1	person	Vorname vorhanden
 CG29	C G	29		1		1	person	Vorname vorhanden
@@ -22233,7 +22238,8 @@ IX418	I X	418		1		1	person	Vorname vorhanden
 IX429	I X	429		1		1	person	Vorname vorhanden
 IX436	I X	436		1		1	person	Vorname vorhanden
 IX438	I X	438		1		1	person	Vorname vorhanden
-IX462--63	I X	462--63		1		1	person	Vorname vorhanden
+IX462	I X	462--63	462--63	2		1	person	Vorname vorhanden
+IX463	I X	462--63	462--63	2		1	person	Vorname vorhanden
 IX470	I X	470		1		1	person	Vorname vorhanden
 IX478	I X	478		1		1	person	Vorname vorhanden
 IX481	I X	481		1		1	gemeinschaftlich	und/& im Vornamen
@@ -26072,7 +26078,8 @@ RJ13	R J	13		1		1	person	Vorname vorhanden
 RJ19	R J	19		1		1	person	Vorname vorhanden
 RJ23	R J	23		1		1	person	Vorname vorhanden
 RJ41	R J	41		1		1	person	Vorname vorhanden
-S21 - 22	S	21 - 22		1		1	person	Vorname vorhanden
+S21	S	21 - 22	21 - 22	2		1	person	Vorname vorhanden
+S22	S	21 - 22	21 - 22	2		1	person	Vorname vorhanden
 RJ210	R J	210		1		1	person	Vorname vorhanden
 S10	S	10		1		1	firma	Nur Firma-Feld
 S36	S	36		1		1	person	Vorname vorhanden
@@ -26087,7 +26094,8 @@ S72	S	72		1		1	unklar	Keine eindeutigen Merkmale
 S104	S	104		1		1	person	Vorname vorhanden
 S95	S	95		1		1	person	Vorname vorhanden
 S52	S	52		1		1	person	Vorname vorhanden
-S1 - 2	S	1 - 2		1		1	unklar	Keine eindeutigen Merkmale
+S1	S	1 - 2	1 - 2	2		1	unklar	Keine eindeutigen Merkmale
+S2	S	1 - 2	1 - 2	2		1	unklar	Keine eindeutigen Merkmale
 S86	S	86		1		1	firma	Kein Vorname + Firmenname-Struktur
 II709	II	709		1		1	person	Vorname vorhanden
 II716	II	716		1		1	person	Vorname vorhanden
@@ -28267,7 +28275,11 @@ B1118	B	1118		1		1	firma	Firmenform-Bezeichnung
 B1106	B	1106		1		1	person	Vorname vorhanden
 B1119	B	1119		1		1	person	Vorname vorhanden
 CG2	C G	2		1		1	person	Vorname vorhanden
-CG23 - 27	C G	23 - 27		1		1	person	Vorname vorhanden
+CG23	C G	23 - 27	23 - 27	5		1	person	Vorname vorhanden
+CG24	C G	23 - 27	23 - 27	5		1	person	Vorname vorhanden
+CG25	C G	23 - 27	23 - 27	5		1	person	Vorname vorhanden
+CG26	C G	23 - 27	23 - 27	5		1	person	Vorname vorhanden
+CG27	C G	23 - 27	23 - 27	5		1	person	Vorname vorhanden
 CG35	C G	35		1		1	person	Vorname vorhanden
 CG42	C G	42		1		1	person	Vorname vorhanden
 CG50	C G	50		1		1	person	Vorname vorhanden
@@ -29840,7 +29852,8 @@ IIIC-	III C	-		1		1	firma	Nur Firma-Feld
 IIIC401	III C	401		1		1	person	Vorname vorhanden
 IIIC410	III C	410		1		1	person	Vorname vorhanden
 IIIC412	III C	412		1		1	person	Vorname vorhanden
-IIIC502/03	III C	502/03		1		1	person	Vorname vorhanden
+IIIC502	III C	502/03	502/03	2		1	person	Vorname vorhanden
+IIIC503	III C	502/03	502/03	2		1	person	Vorname vorhanden
 IIIC513	III C	513		1		1	person	Vorname vorhanden
 IIIC405	III C	405		1		1	firma	Nur Firma-Feld
 IIIC-	III C	-		1		1	firma	Nur Firma-Feld
@@ -44142,7 +44155,8 @@ IIB697	II B	697		1		1	person	Vorname vorhanden
 IIB699	II B	699		1		1	person	Vorname vorhanden
 IIB710	II B	710		1		1	person	Vorname vorhanden
 IIB721	II B	721		1		1	person	Vorname vorhanden
-IIB728,730	II B	728,730		1		1	person	Vorname vorhanden
+IIB728	II B	728,730	728,730	2		1	person	Vorname vorhanden
+IIB730	II B	728,730	728,730	2		1	person	Vorname vorhanden
 IIB734	II B	734		1		1	firma	Nur Firma-Feld
 IIB742	II B	742		1		1	person	Vorname vorhanden
 IIB750	II B	750		1		1	person	Vorname vorhanden

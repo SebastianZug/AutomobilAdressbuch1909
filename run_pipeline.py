@@ -34,95 +34,78 @@ PIPELINE_STEPS = [
     # A_PreprocessData (A-Serie)
     {
         "step": 1,
-        "notebook": "A_PreprocessData/A01_preprocess_SpaltenUmbenennen.ipynb",
-        "description": "Spalten umbenennen und Datentypen korrigieren",
-        "output": "AAB_cleaned.csv"
-    },
-    {
-        "step": 2,
-        "notebook": "A_PreprocessData/A02_preprocess_Kennzeichen.ipynb",
-        "description": "Kennzeichen-Bereiche expandieren (z.B. 155-56 zu Einzeleinträgen)",
-        "output": "AAB_kennzeichen_expanded.csv"
-    },
-    {
-        "step": 3,
-        "notebook": "A_PreprocessData/A02b_preprocess_Fahrzeugtyp.ipynb",
-        "description": "Fahrzeugtyp-Mengen expandieren (z.B. 6LW. zu 6 Einzeleinträgen)",
-        "output": "AAB_kennzeichen_expanded.csv"
-    },
-    {
-        "step": 4,
-        "notebook": "A_PreprocessData/A03_preprocess_Reindex.ipynb",
-        "description": "Eindeutigen Index nach Kennzeichen-/Fahrzeugtyp-Expansion erstellen",
+        "function": "fahrzeuge.run",
+        "notebook": "A_PreprocessData/A01_Zeile_und_Fahrzeug.ipynb",
+        "description": "Spalten bereinigen, Nummernbereiche und Mengen ausrollen, Index vergeben",
         "output": "AAB_reindexed.csv"
     },
     {
-        "step": 5,
+        "step": 2,
         "notebook": "A_PreprocessData/A04_preprocess_Titel.ipynb",
         "description": "Titel (akademisch, Adel, Ehrentitel) aus Namen extrahieren",
         "output": "AAB_titel_preprocessed.csv"
     },
     {
-        "step": 6,
+        "step": 3,
         "notebook": "A_PreprocessData/A05_preprocess_Haltertyp.ipynb",
         "description": "Haltertyp klassifizieren (Person/Firma/Gemeinschaftlich)",
         "output": "AAB_haltertyp_preprocessed.csv"
     },
     {
-        "step": 7,
+        "step": 4,
         "notebook": "A_PreprocessData/A06_preprocess_Vornamen.ipynb",
         "description": "Vornamen-Abkürzungen auflösen mit Konfidenz",
         "output": "AAB_vornamen_preprocessed.csv"
     },
     {
-        "step": 8,
+        "step": 5,
         "notebook": "A_PreprocessData/A07_preprocess_Familiennamen.ipynb",
         "description": "Familiennamen bereinigen",
         "output": "AAB_familiennamen_preprocessed.csv"
     },
     {
-        "step": 9,
+        "step": 6,
         "function": "orte.run",
         "notebook": "A_PreprocessData/A08_preprocess_Orte.ipynb",
         "description": "Ortsnamen bereinigen und im Gebiet des Kennzeichens zuordnen",
         "output": "AAB_orte_preprocessed.csv"
     },
     {
-        "step": 10,
+        "step": 7,
         "function": "gov.run",
         "notebook": "A_PreprocessData/A08b_gov_Orte.ipynb",
         "description": "Orte mit dem GOV verknüpfen (Kennung, Koordinaten, Gemeinde 1910)",
         "output": "AAB_gov.csv"
     },
     {
-        "step": 11,
+        "step": 8,
         "function": "heute.run",
         "notebook": "A_PreprocessData/A08c_heute_Orte.ipynb",
         "description": "Ortspunkte der heutigen Gemeinde zuordnen (VG250)",
         "output": "AAB_heute.csv"
     },
     {
-        "step": 12,
+        "step": 9,
         "notebook": "A_PreprocessData/A09_preprocess_Berufe.ipynb",
         "description": "Berufsbezeichnungen bereinigen (Schreibfehler, Varianten)",
         "output": "Berufe_Korrekturen.csv"
     },
     {
-        "step": 13,
+        "step": 10,
         "notebook": "A_PreprocessData/A10_aggregate_AlleDaten.ipynb",
         "description": "Alle Daten zusammenführen",
         "output": "AAB_final.csv"
     },
     # B_AggregateFeatures (B-Serie)
     {
-        "step": 14,
+        "step": 11,
         "notebook": "B_AggregateFeatures/B01_aggregate_Geschlecht.ipynb",
         "description": "Geschlecht aus Vornamen ableiten",
         "output": "AAB_geschlecht_aggregated.csv"
     },
-    # B02 (Geocoding über Wikidata/Nominatim) ist stillgelegt: Koordinaten kommen aus dem GOV (Schritt 10)
+    # B02 (Geocoding über Wikidata/Nominatim) ist stillgelegt: Koordinaten kommen aus dem GOV (Schritt 7)
     {
-        "step": 15,
+        "step": 12,
         "notebook": "B_AggregateFeatures/B03_wikidata_halter_abgleich.ipynb",
         "description": "Wikidata-Abgleich für Halter",
         "output": "AAB_wikidata_aggregated.csv"
