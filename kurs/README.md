@@ -40,7 +40,7 @@ siehst du das Problem in den Daten und probierst die Lösung aus, die in `src/` 
 1. Die Quelle *(in Arbeit)*
 2. [Eine Zeile ist nicht ein Fahrzeug](https://liascript.github.io/course/?https://raw.githubusercontent.com/SebastianZug/AutomobilAdressbuch1909/main/kurs/02_zeile_und_fahrzeug.md)
 3. [Wer war der Halter?](https://liascript.github.io/course/?https://raw.githubusercontent.com/SebastianZug/AutomobilAdressbuch1909/main/kurs/03_wer_war_der_halter.md)
-4. Wo wohnte der Halter? *(in Arbeit)*
+4. [Wo wohnte der Halter?](https://liascript.github.io/course/?https://raw.githubusercontent.com/SebastianZug/AutomobilAdressbuch1909/main/kurs/04_wo_wohnte_der_halter.md)
 5. Was machte der Halter? *(in Arbeit)*
 6. Alles zusammenführen *(in Arbeit)*
 
