@@ -13,6 +13,9 @@ wandern diese Angaben in eigene Spalten:
 Die Reihenfolge in SCHRITTE ist wichtig: Jede Stufe arbeitet auf dem Rest der vorherigen. 'v.'
 darf erst gesucht werden, wenn 'Graf v.' schon getrennt ist, und 'Gebr.' entscheidet später
 über den Haltertyp. Die Listen der Titel stehen in data/reference/familiennamen/.
+
+Bekannte Lücke: Mehrteilige Prädikate fehlen in der Liste. 'von der Recke' ergibt das Prädikat
+'von' und den Familiennamen 'der Recke', 'Wehl, von der' den Familiennamen 'Wehl der'.
 """
 
 import re

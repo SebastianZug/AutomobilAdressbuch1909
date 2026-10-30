@@ -12,6 +12,10 @@ nennt die Regel, damit jede Einordnung nachvollziehbar bleibt.
     person             hat einen Vornamen, einen Adelsnamen oder einen akademischen Titel
     unklar             nichts davon
 
+Bewusste Entscheidungen: Eine Person mit gefülltem Feld Firma zählt als firma (Fritz Mette, Mette & Co.),
+weil das Fahrzeug vermutlich der Firma diente. Ein Beruf allein macht keine Person; solche Einträge
+bleiben unklar (Kaufmann, Tierarzt), weil eine Regel hier mehr raten als wissen würde.
+
 Die Reihenfolge zählt: 'Kgl. Postamt' hätte keinen Vornamen und könnte sonst als Firma gelten.
 Diese Einordnung muss vor der Bereinigung der Vornamen stehen, die nur für Personen Sinn hat.
 """

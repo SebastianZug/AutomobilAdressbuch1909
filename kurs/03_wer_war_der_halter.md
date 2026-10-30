@@ -132,6 +132,16 @@ Pschorr ist ein schöner Grenzfall: „Kgl.“ steht im Firmenfeld, aber nicht a
 zwischen Fehlern in beide Richtungen.
 ***
 
+{{1}}
+****
+Zwei Entscheidungen sind bewusst so getroffen:
+
+- Eine Person mit gefülltem Feld `Firma` zählt als `firma`, wie Fritz Mette mit „Mette & Co.“. Das Fahrzeug
+  diente vermutlich der Firma.
+- Ein Beruf allein macht keine Person. 1.243 Einträge wie „Freigang, Tierarzt“ bleiben `unklar`, weil eine Regel
+  hier mehr raten als wissen würde.
+****
+
 # Vermutungen kennzeichnen
 
 Das Buch kürzt Vornamen ab. `Wilh.` ist eindeutig, `Fr.` nicht. Wir lösen trotzdem auf, halten aber fest, wie

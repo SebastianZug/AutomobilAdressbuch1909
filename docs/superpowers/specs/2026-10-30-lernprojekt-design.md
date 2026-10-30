@@ -48,6 +48,18 @@ Es gibt keinen Termin. Kapitel 2 wird zuerst vollständig gebaut und ist das Mus
 `src`-Modul mit Tests, ein erklärendes Notebook, ein LiaScript-Dokument. Danach Kapitel 3 bis 6,
 dann 1, dann der Analyseteil, zuletzt die Seite.
 
+## Entscheidungen zu den Daten
+
+Von Sebastian Zug bestätigt am 30.10.2026:
+
+- **Person mit Firma zählt als Firma.** Fritz Mette mit „Mette & Co.“ im Feld `Firma` ist `firma`, weil das
+  Fahrzeug vermutlich der Firma diente. Der Vorname bleibt in der Tabelle erhalten.
+- **Beruf allein macht keine Person.** Einträge ohne Vorname, Titel und Firma bleiben `unklar`, auch wenn ein
+  Beruf genannt ist (Kaufmann, Tierarzt, 1.243 Einträge). Eine Regel würde hier mehr raten als wissen.
+- **Mehrteilige Adelsprädikate sind eine bekannte Lücke.** Aus „von der Recke“ wird das Prädikat „von“ und der
+  Familienname „der Recke“, aus „Wehl, von der“ wird „Wehl der“, weil „von der“ nicht in
+  `data/reference/familiennamen/adelspraedikate.csv` steht.
+
 ## Offen
 
 - Bilder von Automobilen: Quelle und Rechte sind noch zu klären (Wikimedia Commons, Archive).
