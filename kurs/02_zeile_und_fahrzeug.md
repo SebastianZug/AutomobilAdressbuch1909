@@ -79,7 +79,7 @@ von Sachsen-Weimar mit `S 1 - 2`. Er hatte in unseren Daten lange ein Auto zu we
 
 {{1}}
 ****
-Texterkennung und Setzer erzeugen selten neue Bedeutungen, aber oft neue Schreibweisen. Deshalb gilt:
+Erfassung und Setzer erzeugen selten neue Bedeutungen, aber oft neue Schreibweisen. Deshalb gilt:
 **Erst die Muster zählen, dann die Regel schreiben.**
 
 Was steckt hinter den seltenen Formen? Ordne zu:
@@ -174,7 +174,7 @@ Einträgen:
 Was könnte dahinterstecken?
 
 [[X]] Das Fahrzeug wechselte den Halter, und beide stehen im Buch.
-[[X]] Die Texterkennung las eine Ziffer falsch.
+[[X]] Bei der Erfassung wurde eine Ziffer falsch gelesen.
 [[X]] Das Buch enthält einen Druckfehler.
 [[X]] Derselbe Halter steht zweimal im Buch.
 ***

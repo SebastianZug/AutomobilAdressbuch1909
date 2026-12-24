@@ -68,6 +68,13 @@ ABKUERZUNGEN_AUFLOESUNG = {
     'Mülh.': 'Mülhausen',  # Elsass
 }
 
+# Das Buch nennt in diesen Abschnitten nur die Straße, die Stadt steht in der Überschrift. Beim Erfassen wurde daraus 'Berlin'
+ABSCHNITT_STATT_BERLIN = {
+    'Stadt Charlottenburg': 'Charlottenburg',
+    'Stadt Berlin-Schöneberg': 'Schöneberg',
+    'Stadt Berlin-Rixdorf': 'Rixdorf',
+}
+
 # Präfixe die entfernt werden sollen
 PRAEFIX_ENTFERNEN = ['Stadt ', 'Provinz ', 'Kreis ', 'Amt ', 'Bezirk ']
 
@@ -93,28 +100,7 @@ BINDESTRICH_LEERZEICHEN = {
     'M.-Gladbach': 'München Gladbach',
 }
 
-# Großstädte, die bis 1910 zahlreiche Vororte eingemeindet hatten
-GROSSSTAEDTE_MIT_EINGEMEINDUNGEN = [
-    # Preußen
-    'Berlin', 'Köln', 'Düsseldorf', 'Essen', 'Duisburg', 'Dortmund',
-    'Hannover', 'Magdeburg', 'Stettin', 'Königsberg', 'Breslau',
-    'Frankfurt', 'Wiesbaden', 'Kiel', 'Altona', 'Elberfeld', 'Barmen',
-    'Bochum', 'Gelsenkirchen', 'Krefeld', 'Aachen', 'Mülheim',
-    # Sachsen
-    'Leipzig', 'Dresden', 'Chemnitz', 'Plauen', 'Zwickau',
-    # Bayern
-    'München', 'Nürnberg', 'Augsburg', 'Würzburg',
-    # Württemberg
-    'Stuttgart', 'Ulm',
-    # Baden
-    'Mannheim', 'Karlsruhe', 'Freiburg',
-    # Hessen
-    'Darmstadt', 'Mainz', 'Offenbach',
-    # Weitere
-    'Hamburg', 'Bremen', 'Lübeck', 'Straßburg', 'Metz',
-]
-
-# Bekannte Vororte, die nicht dem Muster "Stadt-Ortsteil" folgen
+# Eingemeindete Vororte ohne Stadt im Namen, 'Stadt-Ortsteil' löst stadtteil_finden auf
 VORORT_MAPPINGS = {
     # Leipzig - eingemeindete Vororte (1889-1891)
     'Gohlis': ('Leipzig', 'Gohlis'),
@@ -126,19 +112,12 @@ VORORT_MAPPINGS = {
     'Volkmarsdorf': ('Leipzig', 'Volkmarsdorf'),
     'Sellerhausen': ('Leipzig', 'Sellerhausen'),
     'Schleußig': ('Leipzig', 'Schleußig'),
-    # Berlin - Vororte (vor Groß-Berlin 1920)
-    'Oberschönweide': ('Berlin', 'Oberschönweide'),
-    'Niederschönweide': ('Berlin', 'Niederschönweide'),
-    'Tempelhof': ('Berlin', 'Tempelhof'),
-    'Neukölln': ('Berlin', 'Neukölln'),
     # Köln
     'Kalk': ('Köln', 'Kalk'),
     'Deutz': ('Köln', 'Deutz'),
-    'Mülheim': ('Köln', 'Mülheim'),  # Köln-Mülheim, nicht Mülheim/Ruhr
     # Stuttgart
     'Cannstatt': ('Stuttgart', 'Cannstatt'),
     'Untertürkheim': ('Stuttgart', 'Untertürkheim'),
-    'Feuerbach': ('Stuttgart', 'Feuerbach'),
 }
 
 KREIS_PRAEFIXE = ['Stadt ', 'Provinz ', 'Kreis ', 'Amt ', 'Bezirk ',
@@ -260,14 +239,6 @@ def detect_eingemeindung(ort, kreis=None) -> tuple:
 
     ort = str(ort).strip()
 
-    # 1. Muster "Großstadt-Ortsteil" (z.B. "Leipzig-Gohlis")
-    for stadt in GROSSSTAEDTE_MIT_EINGEMEINDUNGEN:
-        if ort.startswith(f'{stadt}-'):
-            ortsteil = ort[len(stadt) + 1:].strip()
-            if ortsteil:
-                return stadt, ortsteil
-
-    # 2. Spezielle Vorort-Mappings
     if ort in VORORT_MAPPINGS:
         mapped_stadt, mapped_ortsteil = VORORT_MAPPINGS[ort]
 
@@ -285,12 +256,47 @@ def detect_eingemeindung(ort, kreis=None) -> tuple:
     return None, None
 
 
+def stadtteil_finden(ort: str, kreis_norm: str, gebiet: pd.Series, gv_index: dict):
+    """
+    Löst 'Stadt-Teil' über das Gemeindeverzeichnis auf, 'Küstrin-Altst' gehört zu Küstrin.
+
+    Die Stadt muss im Gebiet des Kennzeichens liegen. Steht der Teil im selben Kreis als eigene Gemeinde,
+    gilt diese: Leubnitz war 1910 keine Eingemeindung von Werdau.
+
+    Returns:
+        tuple: (gv_eintrag, ortsteil), ortsteil ist bei einer eigenen Gemeinde None; None ohne Stadt
+    """
+    stadt, trenner, teil = ort.partition('-')
+    stadt, teil = stadt.strip(), teil.strip()
+    if not trenner or not teil:
+        return None
+    staedte = [e for e in gv_index.get(stadt, []) if im_gebiet(e, gebiet) and e['gemeindeart'] == 'Stadt']
+    if not staedte:
+        return None
+    _, entry = _kreis_kontext(staedte, kreis_norm)
+    entry = entry or _groesste(staedte)
+    eigene = [e for e in gv_index.get(teil, []) if e['kreisname'] == entry['kreisname']]
+    return (_groesste(eigene), None) if eigene else (entry, teil)
+
+
+def ort_aus_abschnitt(ort, abschnitt):
+    """'Berlin' im Abschnitt 'Stadt Charlottenburg' ist Charlottenburg, die Überschrift des Buchs gilt."""
+    return ABSCHNITT_STATT_BERLIN.get(abschnitt, ort) if ort == 'Berlin' else ort
+
+
 def normalize_kreis(kreis) -> str:
-    """Normalisiert Kreis-Bezeichnungen für den Vergleich ('Bezirk Adelsheim' -> 'Adelsheim')."""
+    """
+    Normalisiert Kreis-Bezeichnungen für den Vergleich ('Bezirk Adelsheim' -> 'Adelsheim').
+
+    Eine Kreishauptmannschaft ist ein ganzer Bezirk, das Kennzeichen sagt das schon. Als Kreis gelesen
+    gewänne das Dorf Auerbach im Kreis Zwickau gegen die Stadt Auerbach im Vogtland.
+    """
     if pd.isna(kreis) or kreis == '-':
         return ''
 
     s = str(kreis).strip()
+    if s.startswith('Kreishauptman'):
+        return ''
     for prefix in KREIS_PRAEFIXE:
         if s.startswith(prefix):
             s = s[len(prefix):]
@@ -631,6 +637,7 @@ def match_gv(ort, kreis_norm: str, gebiet, gv_index: dict, namen_im_gebiet: list
                            ('Köthen' -> 'Cöthen', 'Winsen a. L' -> 'Winsen an der Luhe')
         aehnlich_im_gebiet ähnlicher Name im Gebiet, vermutlich Erfassungsfehler (unsicher)
                            ('Frankenthai' -> 'Frankenthal')
+        stadtteil          Stadt mit Zusatz, setzt preprocess_orte ('Küstrin-Altst' -> 'Küstrin')
         ausserhalb_gebiet  Name existiert, aber nicht im Gebiet (Wohnort außerhalb,
                            Namensvariante oder Fehler) - Wahl wie bisher reichsweit
 
@@ -727,6 +734,12 @@ def preprocess_orte(df: pd.DataFrame, df_gv: pd.DataFrame, gebiete: pd.DataFrame
     df.loc[fehler, '_Ort_Adaption'] = True
     df.loc[fehler & df['_Ort_Korrektur_Typ'].isna(), '_Ort_Korrektur_Typ'] = 'schreibfehler'
 
+    richtig = [ort_aus_abschnitt(o, k) for o, k in zip(df['Wohnort_korrigiert'], df['Kreis_Stadt'])]
+    aus_abschnitt = df['Wohnort_korrigiert'] != richtig
+    df['Wohnort_korrigiert'] = richtig
+    df.loc[aus_abschnitt, '_Ort_Adaption'] = True
+    df.loc[aus_abschnitt, '_Ort_Korrektur_Typ'] = 'abschnitt'
+
     eingemeindet = [detect_eingemeindung(o, k) for o, k in zip(df['Wohnort_korrigiert'], df['Kreis_Stadt'])]
     df['_Ortsteil'] = [teil for _, teil in eingemeindet]
     treffer = df['_Ortsteil'].notna()
@@ -746,20 +759,30 @@ def preprocess_orte(df: pd.DataFrame, df_gv: pd.DataFrame, gebiete: pd.DataFrame
         gebiet = gebiete.loc[kz] if kz in gebiete.index else None
         staat, markiert = ausland_staat(ort, ausland or {})
         if markiert:
-            results[(ort, kreis_norm, kz)] = ('ausland', None, staat)
+            results[(ort, kreis_norm, kz)] = ('ausland', None, staat, None)
             continue
         q, entry = match_gv(ort, kreis_norm, gebiet, gv_index, namen.get(kz))
         if staat and q in ('nicht_gefunden', 'ausserhalb_gebiet'):
             q, entry = 'ausland', None
-        results[(ort, kreis_norm, kz)] = (q, entry, staat if q == 'ausland' else None)
+        teil = None
+        if q == 'nicht_gefunden' and gebiet is not None:
+            gefunden = stadtteil_finden(str(ort), kreis_norm, gebiet, gv_index)
+            if gefunden:
+                q, (entry, teil) = 'stadtteil', gefunden
+        results[(ort, kreis_norm, kz)] = (q, entry, staat if q == 'ausland' else None, teil)
     matched = [results[k] for k in zip(*(df[c] for c in keys))]
-    df['_GV_Match_Qualitaet'] = [q for q, _, _ in matched]
-    df['Ausland_1909'] = [staat for _, _, staat in matched]
+    df['_GV_Match_Qualitaet'] = [q for q, _, _, _ in matched]
+    df['Ausland_1909'] = [staat for _, _, staat, _ in matched]
+    aufgeloest = pd.Series([q == 'stadtteil' for q, _, _, _ in matched], index=df.index)
+    df.loc[aufgeloest, 'Wohnort_korrigiert'] = [e['name'] for q, e, _, _ in matched if q == 'stadtteil']
+    df.loc[aufgeloest, '_Ortsteil'] = [t for q, _, _, t in matched if q == 'stadtteil']
+    df.loc[aufgeloest, '_Ort_Adaption'] = True
+    df.loc[aufgeloest, '_Ort_Korrektur_Typ'] = 'eingemeindung'
     for col, field in [('_GV_Land', 'land'), ('_GV_Provinz', 'provinz'), ('_GV_Bezirk', 'bezirk'),
                        ('_GV_Kreisname', 'kreisname'), ('_GV_Gemeindename', 'name'),
                        ('_GV_Gemeindeart', 'gemeindeart'),
                        ('_GV_Einwohner', 'einwohner')]:
-        df[col] = [e[field] if e else None for _, e, _ in matched]
+        df[col] = [e[field] if e else None for _, e, _, _ in matched]
 
     # Kreis-Feld bereinigen (Verwaltungspräfixe entfernen)
     for vwbz in VERWALTUNGS_BEZEICHNUNGEN:

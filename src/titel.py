@@ -29,6 +29,10 @@ ENDE = r"(?:(?<=\.)|\b)"
 AMTSTITEL = [r"Geh\.?\s*-?", r"K\.\s*", r"Kgl\.\s*", r"Kais\.\s*", r"Gr\.?\s*-?herzogl\.?"]
 MUSTER_AMT = r"\b(" + "|".join(AMTSTITEL) + r")"
 MUSTER_FAMILIENSTAND = r",?\s*\b(Wwe\.?|Witwe|geb\.)" + ENDE
+# Nennt die Frau auch hinter dem Namen ihres Mannes: 'Fritz Meyer, Ww.'. Vorn nur klein: 'Verw.-Aktuar' ist die Verwaltung
+WEIBLICHE_BEZEICHNUNG = (r"(?-i:^(?:verw\.(?:\s|$)|vereh))|\b(?:[a-zäöüß]*witwe|[a-zäöüß]+witw\.|Wwe\.?|Ww\.|Frl\.|Frau|"
+                         r"Privatiere|Privatière|Rentiere|Rentière|Rentnerin|"
+                         r"[a-zäöüß]+erin|[a-zäöüß]+rätin|[a-zäöüß]+frau|[a-zäöüß]+gattin|[a-zäöüß]+inhaberin)" + ENDE)
 MUSTER_GEMEINSCHAFT = r"\b(Gebr\.?|Gebrüder)" + ENDE
 MUSTER_GENERATION = r",?\s*\b(jr\.?|jun\.?|sr\.?|sen\.?)\s*$"
 
@@ -84,6 +88,12 @@ def _heraus(name, muster: str, normalform, einmal: bool = False, kommas: str = "
     return normalform(treffer.group(1)), rest or "-"
 
 
+def _adelstitel(name, m: dict) -> tuple:
+    """Ein Titel braucht einen Namen: 'Graf' allein ist der Bäcker Graf, kein Graf ohne Namen."""
+    fund, rest = _heraus(name, m["adel"], lambda f: m["adel_formen"].get(f, f), einmal=True)
+    return (None, name) if rest == "-" and fund != "Großherzog" else (fund, rest)
+
+
 def _akademisch_normalform(fund: str, formen: dict) -> str:
     fund = fund.strip()
     return next((titel for muster, titel in formen.items() if re.fullmatch(muster, fund, re.IGNORECASE)), fund)
@@ -115,7 +125,7 @@ def schritte(m: dict) -> list:
         ("_Titel_Akademisch", lambda n: _heraus(n, m["akademisch"], lambda f: _akademisch_normalform(f, m["akademisch_formen"]),
                                                 einmal=True), [FAMILIENNAME, VORNAME]),
         ("_Titel_Amt", lambda n: _heraus(n, MUSTER_AMT, _amt_normalform, einmal=True, kommas=None), [VORNAME]),
-        ("_Titel_Adel", lambda n: _heraus(n, m["adel"], lambda f: m["adel_formen"].get(f, f), einmal=True), [FAMILIENNAME]),
+        ("_Titel_Adel", lambda n: _adelstitel(n, m), [FAMILIENNAME]),
         ("_Adelspraedikat", lambda n: _heraus(n, m["praedikat"], lambda f: m["praedikat_formen"].get(f, f)), [FAMILIENNAME]),
         ("_Familienstand", lambda n: _heraus(n, MUSTER_FAMILIENSTAND, _familienstand_normalform, kommas="ende"),
          [VORNAME, FAMILIENNAME]),
@@ -155,7 +165,7 @@ def run(config: dict) -> pd.DataFrame:
     sep = get_csv_settings(config)["separator"]
     muster = muster_laden(config["_project_root"] / "data/reference/familiennamen")
     df = titel_extrahieren(pd.read_csv(get_path(config, "processed", "aab_reindexed"), sep=sep), muster)
-    df[AUSGABE].to_csv(get_path(config, "processed", "aab_titel"), sep=sep, index=False)
+    df[["idx"] + AUSGABE].to_csv(get_path(config, "processed", "aab_titel"), sep=sep, index=False)
     for spalte in AUSGABE[2:]:
         print(f"      {spalte:20} {df[spalte].notna().sum():6,}")
     return df

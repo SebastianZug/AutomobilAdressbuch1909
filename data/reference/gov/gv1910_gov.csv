@@ -69264,7 +69264,7 @@ Großherzogtum	Baden	Landeskommissariatsbezirk	Mannheim	Kreis	Mannheim	Bezirksam
 Großherzogtum	Baden	Landeskommissariatsbezirk	Mannheim	Kreis	Mannheim	Bezirksamt	Schwetzingen	Abgesonderte Gemarkung	Rheinwald	0	unbewohnt	object_320487	13							
 Großherzogtum	Baden	Landeskommissariatsbezirk	Mannheim	Kreis	Mannheim	Bezirksamt	Schwetzingen	Stadt	Schwetzingen	7876		object_320487	13	SCHGENJN49HJ	Schwetzingen	kreis	49.3861	8.5736	SCHGENJN49HJ	
 Großherzogtum	Baden	Landeskommissariatsbezirk	Mannheim	Kreis	Mannheim	Bezirksamt	Schwetzingen	Abgesonderte Gemarkung	Schwetzinger Hardt	0	unbewohnt	object_320487	13							
-Großherzogtum	Baden	Landeskommissariatsbezirk	Mannheim	Kreis	Mannheim	Bezirksamt	Mannheim	Landgemeinde	Seckenheim	9684		object_320445	10	object_1368438	Seckenheim	kreis	49.46306666666666	8.554333333333334	object_1368438	
+Großherzogtum	Baden	Landeskommissariatsbezirk	Mannheim	Kreis	Mannheim	Bezirksamt	Mannheim	Landgemeinde	Seckenheim	9684		object_320445	10	object_1368438	Seckenheim	kreis	49.4678	8.561	SECEIMJN49GL	
 Großherzogtum	Baden	Landeskommissariatsbezirk	Mannheim	Kreis	Mannheim	Bezirksamt	Schwetzingen	Abgesonderte Gemarkung	Speyerer Grün	0	unbewohnt	object_320487	13							
 Großherzogtum	Baden	Landeskommissariatsbezirk	Mannheim	Kreis	Mannheim	Bezirksamt	Weinheim	Landgemeinde	Großsachsen	1213		object_320488	13	GROSENJN49HM	Großsachsen	kreis	49.512550000000005	8.65965	GROSENJN49HM	
 Großherzogtum	Baden	Landeskommissariatsbezirk	Mannheim	Kreis	Mannheim	Bezirksamt	Weinheim	Landgemeinde	Heddesheim	2983		object_320488	13	GROEIM_W6945	Heddesheim	suche	49.51879	8.61064	object_1364772	
@@ -70246,7 +70246,7 @@ Großherzogtum	Hessen			Provinz	Oberhessen	Kreis	Friedberg	Stadt	Butzbach	4579		
 Großherzogtum	Hessen			Provinz	Oberhessen	Kreis	Friedberg	Landgemeinde	Dorheim	1103		object_292395	73	object_1386087	Dorheim	kreis	50.351886666666665	8.793369999999998	object_1386087	
 Großherzogtum	Hessen			Provinz	Oberhessen	Kreis	Friedberg	Landgemeinde	Dorn-Assenheim	599		object_292395	73	object_1386088	Dorn-Assenheim	kreis	50.32567295015036	8.73763576309775	object_1386088	
 Großherzogtum	Hessen			Provinz	Oberhessen	Kreis	Friedberg	Landgemeinde	Dortelweil	727		object_292395	73	object_1386046	Dortelweil	kreis	50.2083609	8.7472201	object_1386046	
-Großherzogtum	Hessen			Provinz	Oberhessen	Kreis	Friedberg	Landgemeinde	Fauerbach vor der Höhe	530		object_292395	73	object_1386057	Fauerbach vor der Höhe	kreis	50.37938164733106	8.707011193667913	object_1386057	
+Großherzogtum	Hessen			Provinz	Oberhessen	Kreis	Friedberg	Landgemeinde	Fauerbach vor der Höhe	530		object_292395	73	object_1386057	Fauerbach vor der Höhe	kreis	50.32957	8.77331	FAUACHJO40JI	
 Großherzogtum	Hessen			Provinz	Oberhessen	Kreis	Friedberg	Stadt	Friedberg	9518		object_292395	73	FRIER1JO40JI	Friedberg	kreis	50.3371	8.75526	FRIER1JO40JI	
 Großherzogtum	Hessen			Provinz	Oberhessen	Kreis	Friedberg	Selbständige Gemarkung	Friedberger Burgwald	0	unbewohnt	object_292395	73							
 Großherzogtum	Hessen			Provinz	Oberhessen	Kreis	Friedberg	Landgemeinde	Gambach	1456		object_292395	73	object_1333359	Gambach	kreis	50.46078	8.757862857142857	object_1333359	

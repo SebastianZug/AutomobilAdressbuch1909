@@ -88,9 +88,11 @@ def run(config: dict):
     vornamen = vornamen_bereinigen(df["Vorname"], titel["_Vorname_Bereinigt"],
                                    typos_laden(root / "data/reference/vornamen/typos.csv"),
                                    abkuerzungen_laden(root / "data/reference/vornamen/abkuerzungen.csv"))
+    vornamen.insert(0, "idx", df["idx"].values)
     vornamen.to_csv(get_path(config, "processed", "aab_vornamen"), sep=sep, index=False)
 
-    familiennamen = pd.DataFrame({"_Familienname_Original": df["Familienname"],
+    familiennamen = pd.DataFrame({"idx": df["idx"],
+                                  "_Familienname_Original": df["Familienname"],
                                   "_Familienname": titel["_Familienname_Bereinigt"].map(familienname_aufraeumen)})
     familiennamen.to_csv(get_path(config, "processed", "aab_familiennamen"), sep=sep, index=False)
 

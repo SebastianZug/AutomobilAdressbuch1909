@@ -38,6 +38,13 @@ def gv_index():
         gv_row("Basel", "Baden", "Lörrach", 100, staatsform="Großherzogtum"),
         gv_row("Arnstadt", "Schwarzburg-Sondershausen", "Arnstadt", 17830, staatsform="Fürstentum"),
         gv_row("Cöthen", "Anhalt", "Cöthen", 23000, staatsform="Herzogtum", gemeindeart="Stadt"),
+        gv_row("Küstrin", "Preußen", "Königsberg (Neumark)", 17600, provinz="Brandenburg", bezirk="Frankfurt",
+               gemeindeart="Stadt"),
+        gv_row("Werdau", "Sachsen", "Zwickau", 20000, bezirk="Zwickau", gemeindeart="Stadt"),
+        gv_row("Leubnitz", "Sachsen", "Zwickau", 1000, bezirk="Zwickau"),
+        gv_row("Auerbach", "Sachsen", "Auerbach", 12588, bezirk="Zwickau", gemeindeart="Stadt"),
+        gv_row("Auerbach", "Sachsen", "Zwickau", 1285, bezirk="Zwickau"),
+        gv_row("Feuerbach", "Württemberg", "Stuttgart", 14244, bezirk="Neckarkreis", gemeindeart="Stadt"),
     ])
     return orte.build_gv_index(df)
 
@@ -88,10 +95,57 @@ def test_normalize_ortname(roh, erwartet, typ):
     assert orte.normalize_ortname(roh) == (erwartet, True, typ)
 
 
+@pytest.mark.parametrize("ort, abschnitt, erwartet", [
+    ("Berlin", "Stadt Charlottenburg", "Charlottenburg"),     # Seite 243: nur die Überschrift nennt die Stadt
+    ("Berlin", "Stadt Berlin-Schöneberg", "Schöneberg"),
+    ("Berlin", "Stadt Berlin-Rixdorf", "Rixdorf"),
+    ("Berlin", "Stadt Berlin", "Berlin"),
+    ("Wilmersdorf", "Stadt Berlin-Schöneberg", "Wilmersdorf"),
+    ("Spandau", "Provinz Brandenburg", "Spandau"),
+])
+def test_abschnitt_nennt_die_stadt(ort, abschnitt, erwartet):
+    assert orte.ort_aus_abschnitt(ort, abschnitt) == erwartet
+
+
 def test_eingemeindung():
-    assert orte.detect_eingemeindung("Leipzig-Gohlis") == ("Leipzig", "Gohlis")
     assert orte.detect_eingemeindung("Kalk", "Köln") == ("Köln", "Kalk")
     assert orte.detect_eingemeindung("Kalk") == (None, None)
+
+
+def test_feuerbach_blieb_1910_selbstaendig():
+    assert orte.detect_eingemeindung("Feuerbach", "Stuttgart Amt") == (None, None)
+
+
+@pytest.mark.parametrize("ort, stadt, teil", [
+    ("Küstrin-Altst", "Küstrin", "Altst"),
+    ("Küstrin - Neustadt", "Küstrin", "Neustadt"),
+])
+def test_stadtteil_gehoert_zur_stadt(gv_index, gebiete, ort, stadt, teil):
+    entry, ortsteil = orte.stadtteil_finden(ort, "Brandenburg", gebiete.loc["I E"], gv_index)
+    assert (entry["name"], ortsteil) == (stadt, teil)
+
+
+def test_eigene_gemeinde_geht_vor_stadtteil(gv_index, gebiete):
+    # Leubnitz steht als eigene Gemeinde im selben Kreis wie Werdau
+    entry, ortsteil = orte.stadtteil_finden("Werdau-Leubnitz", "Zwickau", gebiete.loc["V"], gv_index)
+    assert (entry["name"], ortsteil) == ("Leubnitz", None)
+
+
+@pytest.mark.parametrize("ort, kennzeichen", [
+    ("Küstrin-Altst", "I Z"),       # die Stadt liegt nicht im Gebiet des Kennzeichens
+    ("Leubnitz-Dorf", "V"),         # vorn steht keine Stadt
+    ("Küstrin", "I E"),             # kein Zusatz
+])
+def test_kein_stadtteil(gv_index, gebiete, ort, kennzeichen):
+    assert orte.stadtteil_finden(ort, "", gebiete.loc[kennzeichen], gv_index) is None
+
+
+def test_kreishauptmannschaft_ist_kein_kreis(gv_index, gebiete):
+    # Die Überschrift nennt den ganzen Bezirk, sonst gewänne das Dorf im Kreis Zwickau gegen die Stadt
+    for ueberschrift in ("Kreishauptmannschaft Zwickau", "Kreishauptmanschaft Zwickau"):
+        assert orte.normalize_kreis(ueberschrift) == ""
+    qualitaet, eintrag = orte.match_gv("Auerbach", "", gebiete.loc["V"], gv_index)
+    assert (qualitaet, eintrag["kreisname"]) == ("groesste_gemeinde", "Auerbach")
 
 
 def test_normalize_kreis():

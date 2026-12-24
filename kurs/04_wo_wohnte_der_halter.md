@@ -63,7 +63,7 @@ sauberen, eindeutigen Treffer. Falsche Treffer dieser Art sind gefährlicher als
 
 {{1}}
 ****
-Ein naheliegender Ausweg: bei mehreren Treffern die größte Gemeinde im Reich nehmen. Damit landen 1.712 Einträge
+Ein naheliegender Ausweg: bei mehreren Treffern die größte Gemeinde im Reich nehmen. Damit landen 1.694 Einträge
 in einem anderen Kreis als mit dem Kennzeichen, darunter 145 Frankfurter in Bayern.
 ****
 
@@ -120,10 +120,10 @@ Selbst im richtigen Gebiet stimmen die Namen oft nicht überein. Drei Quellen vo
 |:--------|:--------|:---------------|
 | Schreibweise von 1909 | Köthen | Cöthen |
 | Abkürzung | Winsen a. L | Winsen an der Luhe |
-| Texterkennung (OCR) | Frankenthai | Frankenthal |
-| Texterkennung (OCR) | llmenau | Ilmenau |
+| Lesefehler | Frankenthai | Frankenthal |
+| Lesefehler | llmenau | Ilmenau |
 
-Welchen Fehler hat die Texterkennung in `llmenau` gemacht?
+Welcher Lesefehler steckt in `llmenau`?
 
 [[ (großes I als kleines l gelesen) | Buchstabe verdoppelt | Umlaut verloren ]]
 
@@ -188,7 +188,7 @@ finden 1.342 Einträge doch noch ihren Ort, zum Beispiel Kalk (Köln) und Langfu
 ****
 Wichtig ist auch, wie wir abfragen: nicht Ort für Ort, sondern **kreisweise**. Eine Anfrage liefert alle Gemeinden
 eines Kreises zum Stichtag. Das schont den Dienst und verringert die Verwechslungsgefahr bei Namen wie Neustadt.
-Am Ende haben 44.323 von 46.934 Einträgen Koordinaten, das sind **94,4 %**.
+Am Ende haben 44.345 von 46.934 Einträgen Koordinaten, das sind **94,5 %**.
 ****
 
 # Warum Ulm auf der Alb lag
@@ -214,7 +214,7 @@ Eingegebene Werte haben höchstens sieben Nachkommastellen. So lässt sich ein R
 ****
 Die Pipeline ersetzt solche Punkte durch eine gleichnamige Siedlung im Umkreis von 30 km, aber nur, wenn eine zweite
 Angabe passt: Die Siedlung gehört im GOV dazu, oder ihre Lage passt zum Kreis. Sonst würde aus Sulz am Neckar ein
-Weiler bei Bad Rippoldsau. Das betrifft 18.107 Einträge in 2.846 Orten.
+Weiler bei Bad Rippoldsau. Das betrifft 18.501 Einträge in 2.849 Orten.
 
 Aufgefallen ist das Problem erst durch den Abgleich mit einer unabhängigen Quelle, den Wikipedia-Koordinaten.
 ****

@@ -113,7 +113,10 @@ Das Buch sagt es nicht. Wir schließen es aus der Form des Eintrags, mit einer g
 | GmbH, A.-G., & Co., Fabrik | firma |
 | nur das Feld Firma gefüllt | firma |
 | weiblicher Adelstitel | person |
+| Frau, Witwe, geb. ohne Vorname | person |
 | Adelsname oder Dr. ohne Vorname | person |
+| kein Vorname, Betrieb im Feld Beruf | firma |
+| kein Vorname, Beruf für Menschen | person |
 | kein Vorname, Name wie eine Firma | firma |
 | Vorname vorhanden | person |
 | sonst | unklar |
@@ -138,8 +141,9 @@ Zwei Entscheidungen sind bewusst so getroffen:
 
 - Eine Person mit gefülltem Feld `Firma` zählt als `firma`, wie Fritz Mette mit „Mette & Co.“. Das Fahrzeug
   diente vermutlich der Firma.
-- Ein Beruf allein macht keine Person. 1.243 Einträge wie „Freigang, Tierarzt“ bleiben `unklar`, weil eine Regel
-  hier mehr raten als wissen würde.
+- Im Feld Beruf stehen Menschen und Betriebe, deshalb entscheidet die Wortform: `Zapf, Tierarzt` ist `person`,
+  `Daimler, Motorenfabrik` ist `firma`. Plurale wie „Kaufleute“ bleiben offen, sie nennen keinen einzelnen Halter. Am Ende
+  sind nur noch 112 Einträge `unklar`, meist ohne jede Angabe außer dem Namen.
 ****
 
 # Vermutungen kennzeichnen
@@ -179,23 +183,23 @@ zuerst und den Vornamen zuletzt:
 
 | Quelle | Frauen |
 |:-------|------:|
-| weibliche Berufsbezeichnung (Rentiere, Witwe, Frau) | 185 |
-| Vorname | 116 |
+| weibliche Bezeichnung im Feld Beruf (Rentiere, Witwe, Frau) | 227 |
+| Vorname | 93 |
 | Adelstitel (Gräfin, Fürstin) | 56 |
-| Familienstand | 40 |
-| Anrede | 6 |
+| Familienstand | 44 |
+| Anrede | 7 |
 
-Wie viele der 403 gefundenen Frauen hätte eine reine Vornamen-Erkennung gefunden?
+Wie viele der 427 gefundenen Frauen hätte eine reine Vornamen-Erkennung gefunden?
 
-[[116]]
+[[93]]
 ***
-Weniger als ein Drittel. Die anderen wären übersehen oder als Männer gezählt worden.
+Nur gut ein Fünftel. Die anderen wären übersehen oder als Männer gezählt worden.
 ***
 
 {{1}}
 ****
-403 von 35.536 Personen mit erkanntem Geschlecht, das sind **1,1 %**. Dieser Wert ist eine Untergrenze: Eine Frau,
-die als „A. Müller“ im Buch steht, bleibt unsichtbar. Mehr dazu in Kapitel 7.
+427 von 35.816 Fahrzeugen mit erkanntem Geschlecht, das sind **1,2 %**. Dieser Wert ist eine Untergrenze: Eine Frau,
+die als „A. Müller“ im Buch steht, bleibt unsichtbar. Wie viele das sein könnten, schätzen wir in Kapitel 7.
 ****
 
 # Jetzt du

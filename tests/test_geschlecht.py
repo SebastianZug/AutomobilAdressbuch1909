@@ -37,6 +37,19 @@ def zeile(vorname="-", original=None, haltertyp="person", titel=None, stand=None
     (zeile("A.", beruf="Rentiere"), ("female", "beruf")),
     (zeile("Robert", haltertyp="firma"), ("nicht_anwendbar", None)),
     (zeile("A."), ("unknown", None)),
+    (zeile("Fritz", beruf="Ww."), ("female", "beruf")),                   # die Punkt-Falle: \b hinter 'Ww.'
+    (zeile("A.", beruf="Kaufmannswitwe"), ("female", "beruf")),
+    (zeile("E.", beruf="verw. Fabrikbes."), ("female", "beruf")),
+    (zeile(beruf="verehel. Volksanwalt"), ("female", "beruf")),
+    (zeile("Karl", beruf="Geheimrätin, Frau"), ("female", "beruf")),
+    (zeile("Joseph", beruf="Verw.-Aktuar"), ("male", "bereinigt")),       # Verwaltung, nicht verwitwet
+    (zeile("Alex", beruf="Frauenarzt"), ("male", "bereinigt")),
+    (zeile("Nicola", titel="Prinz"), ("male", "titel_adel")),
+    (zeile("A.", titel="Graf"), ("male", "titel_adel")),
+    (zeile("Marie August"), ("male", "bereinigt")),
+    (zeile("Marie Heinrich Andreas"), ("male", "bereinigt")),
+    (zeile("Anna Maria"), ("female", "bereinigt")),
+    (zeile("Christel", beruf="Dachdeckermeister"), ("andy", "bereinigt")),
 ])
 def test_geschlecht_bestimmen(eintrag, erwartet):
     assert geschlecht.geschlecht_bestimmen(eintrag) == erwartet

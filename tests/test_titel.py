@@ -27,6 +27,17 @@ def test_hoheit_prinz_von():
     assert e["_Adelspraedikat"] == "von"
 
 
+@pytest.mark.parametrize("name", ["Graf", "Ritter", "Herzog", "Prinz"])
+def test_titel_allein_ist_ein_familienname(name):
+    z = eintrag(name, "Rich. Wilh.")
+    assert z["_Familienname_Bereinigt"] == name
+    assert pd.isna(z["_Titel_Adel"])
+
+
+def test_grossherzog_allein_bleibt_titel():
+    assert eintrag("Großherzog")["_Titel_Adel"] == "Großherzog"         # 'Se. Königl. Hoheit' im Feld Beruf
+
+
 def test_doktor_im_familiennamen():
     e = eintrag("Jordan, Dr. med.", "M.")
     assert e[titel.FAMILIENNAME] == "Jordan"
