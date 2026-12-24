@@ -1,0 +1,928 @@
+idx	Kfz_Kennzeichen	Familienname	Vorname	Wohnort	Beruf_Stand	Geschlecht	Stufe	Name_Beleg	Ort_Beleg	Beruf_Beleg	qid	artikel	geboren	gestorben	beschreibung	sprachen	bild
+70	CG-319	Bothmann	Fritz	Gotha	Fabrikbesitzer	male	belegt	voll	feld	True	Q1465782	Fritz Bothmann	1858.0	1928.0	deutscher Unternehmer	2	
+145	HH-457	Rüther	Karl	Hamburg	-	male	moeglich	voll	artikel	False	Q124608428	Karl Rüther	1885.0		deutscher Jurist, Landgerichtspräsident in Bremen	1	
+164	HH-656	Mutzenbecher	H. F. M.	Hamburg	Kaufmann	unknown	moeglich	initial	feld	True	Q23071782	Hermann Mutzenbecher	1855.0	1932.0	1855-1932; deutscher Versicherungsunternehmer	1	
+199	HL-70	Hefti	Johannes	Lübeck	Kaufmann	male	belegt	voll	feld	True	Q30087281	Johannes Hefti	1881.0	1936.0	Unternehmer und Mitglied der Lübecker Bürgerschaft	2	HL Damals – Hefti.jpg
+349	V-349	Meinel	Edmund	Tannenbergsthal	Kommerzienrat	male	belegt	voll	feld	True	Q1286622	Edmund Meinel	1864.0	1943.0	deutscher Unternehmer und Abgeordneter im Sächsischen Landtag	1	
+468	IV-849	Beckert	Ernst	Chemnitz	-	nicht_anwendbar	moeglich	voll	artikel	False	Q1357504	Ernst Beckert	1840.0	1909.0	deutscher Unternehmer und Erfinder	1	
+521	III-1753	Ruppe	Hugo	Markranstädt	Automobilfabrikbes.	male	belegt	voll	artikel	True	Q1635617	Hugo Ruppe	1879.0	1949.0	deutscher Motorenkonstrukteur	3	
+522	III-1754	Ruppe	Hugo	Markranstädt	Automobilfabrikbes.	male	belegt	voll	artikel	True	Q1635617	Hugo Ruppe	1879.0	1949.0	deutscher Motorenkonstrukteur	3	
+552	III-1903	Ruppe	Hugo	Markranstädt	Oberingenieur	male	belegt	voll	artikel	True	Q1635617	Hugo Ruppe	1879.0	1949.0	deutscher Motorenkonstrukteur	3	
+593	IV-601	Facius	Rudolf	Lugau	-	male	moeglich	voll	feld	False	Q2174397	Rudolph Facius	1861.0	1921.0	deutscher Unternehmer und Politiker, MdL (Königreich Sachsen)	1	
+656	V-143	Horch	August	Zwickau	Fabrikdirektor	male	belegt	voll	artikel	True	Q58035	August Horch	1868.0	1951.0	deutscher Maschinenbauingenieur und Gründer der Automobilbauunternehmen Horch und Audi	35	August Horch 1906.jpg
+690	III-1444	Beda	Heinrich	Wurzen	Fabrikbesitzer	male	belegt	voll	feld	True	Q1345066	Heinrich Beda	1863.0	1929.0	deutscher Papierfabrikant und Politiker (NLP, DDP), MdL (Königreich Sachsen)	1	
+714	III-1585	Brenneke	Wilhelm	Leipzig	lnh. einer Kraftf.-Handlung	male	belegt	voll	feld	True	Q8002114	Wilhelm Brenneke	1865.0	1951.0	deutscher Erfinder	7	Wilhelm Brenneke.JPG
+812	II-2344	Stöckel	Georg	Dresden	Justizrat	male	belegt	voll	artikel	True	Q116453194	Johannes Georg Stöckel	1855.0	1923.0	deutscher Politiker, MdL Sachsen	1	Schlachthof Dresden - Büste Johannes Georg Stöckel - Messering 1.jpg
+860	III-161	Kröner	Alfred	Leipzig	Verlagsbuchhändler	male	belegt	voll	feld	True	Q1716561	Alfred Kröner	1861.0	1922.0	deutscher Verleger (1861–1922)	2	Alfred Kröner.jpg
+876	III-374	Pagenstecher	Alexander	Steinbach	Rittergutsbes.	male	belegt	voll	artikel	True	Q28916395	Alexander Pagenstecher (Politiker)	1862.0	1928.0	deutscher Rittergutsbesitzer, Offizier und Politiker	2	701. Pagenstecher, Alexander B.png
+931	II-2043	Nacke	E.	Kötitz	Fabrikbesitzer	unknown	moeglich	initial	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+932	II-2045	Nacke	E.	Kötitz	Fabrikbesitzer	unknown	moeglich	initial	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+961	II-2191	Luckner	Felix	Altfranken	-	male	belegt	voll	artikel	True	Q215804	Felix Graf von Luckner	1881.0	1966.0	deutscher Seefahrer und Schriftsteller	17	Luckner.png
+1060	IE-1358	Stöwer	Willy	Tegel	Marinemaler	male	belegt	voll	feld	True	Q453612	Willy Stöwer	1864.0	1931.0	deutscher Marinemaler der Kaiserzeit	16	Willy Stöwer (BerlLeben 1903-06).jpg
+1216	IE-3010	Gilka	Albert	Grunewald	Fabrikbesitzer	male	belegt	voll	artikel	True	Q52845122	Albert Gilka	1870.0	1924.0	deutscher Spirituosenfabrikant	1	
+1231	IE-3187	Preußen	Friedrich Leopold	Klein Glienicke	-	male	belegt	voll	artikel	True	Q215902	Friedrich Leopold von Preußen	1865.0	1931.0	preußischer Prinz und Offizier, zuletzt Generaloberst	21	Prince Friedrich Leopold of Prussia, ca 1904.jpg
+1232	IE-3200	Preußen	Friedrich Leopold	Klein Glienicke	-	male	belegt	voll	artikel	True	Q215902	Friedrich Leopold von Preußen	1865.0	1931.0	preußischer Prinz und Offizier, zuletzt Generaloberst	21	Prince Friedrich Leopold of Prussia, ca 1904.jpg
+1321	IE-3258	Hamspohn	-	Wannsee	Direktor	unknown	moeglich	offen	artikel	True	Q1694302	Johann Hamspohn	1840.0	1926.0	deutscher Unternehmer und Politiker (DHP), MdR	3	
+1363	IE-4118	Lochow	-	Petkus	Rittergutsbesitzer	unknown	moeglich	offen	feld	True	Q1405995	Ferdinand von Lochow (Pflanzenzüchter)	1849.0	1924.0	deutscher Aristokrat, Landwirt und Züchter einer neuen Roggensorte (1849–1924)	3	FvLIII 2.JPG
+1665	IH-417	Stoewer	-	Stettin	Fabrikbesitzer	unknown	moeglich	offen	artikel	True	Q826006	Bernhard Stoewer	1834.0	1908.0	deutscher Mechaniker und Unternehmer (Stettin)	1	
+1671	IH-428	Stoewer	-	Stettin, Neu-Westend	Fabrikbesitzer	unknown	moeglich	offen	artikel	True	Q826006	Bernhard Stoewer	1834.0	1908.0	deutscher Mechaniker und Unternehmer (Stettin)	1	
+1784	IS-2577	Müssemeier	F.	Hoya	Kreistierarzt	unknown	moeglich	initial	artikel	True	Q21560695	Friedrich Müssemeier	1876.0	1957.0	deutscher Veterinärmediziner	1	
+1902	IT-32	Kircher	R.	Fulda	Kraftfahrzeughdlg.	unknown	moeglich	initial	feld	True	Q131764389	Robert Kircher	1852.0	1911.0	deutscher Kaufmann und Mitglied des Preußischen Abgeordnetenhauses	1	
+2013	IS-1334	Fränkel	Gustav	Hildesheim	Fabrikant	male	belegt	voll	feld	True	Q28017820	Gustav Fränkel (Unternehmer)	1871.0	1944.0	deutscher Kaufmann und Textil-Unternehmer	1	
+2207	IS-941	Beindorff	Fritz	Hannover	Fabrikant	male	belegt	voll	feld	True	Q1465672	Fritz Beindorff	1860.0	1944.0	deutscher Unternehmer (Pelikan AG), rumänischer Konsul (1860-1944)	2	Hannoversche Köpfe aus Verwaltung, Wirtschaft, Kunst und Literatur, Bd. 1, S. 039 Kommerzienrat Senator Beindorff.jpg
+2513	IZ-6521	Guilleaume	M.	Köln	Kommerz.-Rat	unknown	moeglich	initial	feld	True	Q55850994	Max von Guilleaume	1866.0	1932.0	1866 bis 1932 Beruf/Funktion Fabrikant ; Industrieller ; Geheimer Kommerzienrat Konfession katholischer Vater Namensvarianten Guilleaume, Max von	3	
+2514	IZ-6522	Guilleaume	M.	Köln	Kommerz.-Rat	unknown	moeglich	initial	feld	True	Q55850994	Max von Guilleaume	1866.0	1932.0	1866 bis 1932 Beruf/Funktion Fabrikant ; Industrieller ; Geheimer Kommerzienrat Konfession katholischer Vater Namensvarianten Guilleaume, Max von	3	
+2515	IZ-6523	Guilleaume	M.	Köln	Kommerz.-Rat	unknown	moeglich	initial	feld	True	Q55850994	Max von Guilleaume	1866.0	1932.0	1866 bis 1932 Beruf/Funktion Fabrikant ; Industrieller ; Geheimer Kommerzienrat Konfession katholischer Vater Namensvarianten Guilleaume, Max von	3	
+2518	IZ-6544	Guilleaume	Max	Köln	Kommerz.-Rat	male	belegt	voll	feld	True	Q55850994	Max von Guilleaume	1866.0	1932.0	1866 bis 1932 Beruf/Funktion Fabrikant ; Industrieller ; Geheimer Kommerzienrat Konfession katholischer Vater Namensvarianten Guilleaume, Max von	3	
+2519	IZ-6545	Guilleaume	Max	Köln	Kommerz.-Rat	male	belegt	voll	feld	True	Q55850994	Max von Guilleaume	1866.0	1932.0	1866 bis 1932 Beruf/Funktion Fabrikant ; Industrieller ; Geheimer Kommerzienrat Konfession katholischer Vater Namensvarianten Guilleaume, Max von	3	
+2537	IZ-6690	Guilleaume	M.	Köln	Kommerz.-Rat	unknown	moeglich	initial	feld	True	Q55850994	Max von Guilleaume	1866.0	1932.0	1866 bis 1932 Beruf/Funktion Fabrikant ; Industrieller ; Geheimer Kommerzienrat Konfession katholischer Vater Namensvarianten Guilleaume, Max von	3	
+2547	IZ-6750	Kellner	Heinrich	Köln	Rentner	male	moeglich	voll	artikel	False	Q19210644	Karl Adam Heinrich Kellner	1837.0	1915.0	Professor für Kirchengeschichte und Katechetik, Pfarrer, Liturgiker und Päpstlicher Hausprälat (1837–1915)	2	
+2620	IZ-5310	Vopelius	Richard	Sulzbach	Fabrikbesitzer	male	belegt	voll	artikel	True	Q2150809	Richard Vopelius	1843.0	1911.0	deutscher Unternehmer, Verbandsvertreter, Abgeordneter (1843-1911)	1	
+2622	IZ-5337	Röchling	Hermann	Völklingen	Hüttenbesitzer	male	belegt	voll	feld	True	Q91364	Hermann Röchling	1872.0	1955.0	deutscher Industrieller, Wehrwirtschaftsführer des Dritten Reiches	8	Dr. Hermann Röchling 1872-1955.jpg
+2666	IZ-6159	Cremer	Jakob	Frechen	Kaufmann	male	belegt	voll	feld	True	Q110088005	Jakob Cremer	1872.0	1940.0	deutscher Unternehmer	1	
+2734	IZ-4248	Haniel	Franz	Düsseldorf	Geheimrat	male	belegt	voll	feld	True	Q15434228	Franz Haniel (Industrieller)	1883.0	1965.0	deutscher Großindustrieller	1	
+2789	IZ-3434	Clouth	Franz	Köln	Fabrikbesitzer	male	belegt	voll	feld	True	Q1446489	Franz Clouth	1838.0	1910.0	deutscher Unternehmer und Pionier der Gummiverarbeitung	3	
+2798	IZ-3483	Langen	Arnold	Köln	Direktor	male	moeglich	voll	feld	True	Q695672	Arnold Langen	1876.0	1947.0	deutscher Ingenieur und Unternehmer	1	
+2804	IZ-3530	Selve	Gustav	Bonn	Geh. Kommerzienrat	male	belegt	voll	feld	True	Q120152	Gustav Selve	1842.0	1909.0	deutscher Unternehmer	4	Altena - Gustav-Selve-Denkmal 03 ies.jpg
+2865	IZ-3976	Soennecken	F.	Bonn	Kommerzienrat	unknown	moeglich	initial	feld	True	Q872278	Friedrich Soennecken	1848.0	1919.0	deutscher Erfinder und Unternehmer	12	Friedrich Soennecken 1848-1919.jpg
+2896	IZ-2931	Lettow-Vorbeck	-	Wetzlar	Reg.-Assessor	unknown	moeglich	offen	artikel	True	Q60631149	Kurt von Lettow-Vorbeck	1879.0	1960.0	deutscher Landrat	1	
+2907	IZ-3023	Müller-Erkelenz	Heinrich	Köln	Architekt	male	belegt	voll	artikel	True	Q1500974	Heinrich Müller-Erkelenz	1878.0	1945.0	deutscher Architekt	3	
+2914	IZ-3071	Guilleaume	Arnold	Köln	Fabrikbes.	male	belegt	voll	feld	True	Q15445580	Arnold von Guilleaume	1868.0	1939.0	deutscher Unternehmer	1	
+2945	IZ-3272	Stollwerck	Ludwig	Köln	Kaufmann	male	belegt	voll	feld	True	Q1875071	Ludwig Stollwerck	1857.0	1922.0	deutscher Unternehmer und Förderer der Filmkunst	3	StollwerckLudwig1918.JPG
+2965	IZ-1708	Heusch	Karl Hugo	Aachen	Fabrikant	male	belegt	voll	feld	True	Q1288366	Eduard Friedrich Hugo Heusch	1865.0	1937.0	deutscher Unternehmer	2	Eduard Heusch.jpg
+3021	IZ-2196	Schorlemer-Lieser	-	Koblenz	Ober-Präsident der Rheinprovinz	male	moeglich	offen	artikel	True	Q99853	Clemens Freiherr von Schorlemer-Lieser	1856.0	1922.0	deutscher Politiker und Oberpräsidenten der preußischen Rheinprovinz	4	Clemens Freiherr von Schorlemer-Lieser.jpg
+3064	IZ-1007	Pastor	Karl	Aachen	Kgl. Landrat	male	belegt	voll	feld	True	Q1733651	Karl von Pastor	1857.0	1919.0	Verwaltungsbeamter und Landrat	1	
+3073	IZ-1134	Hammacher	-	Aachen	Kgl. Polizeipräsdt.	unknown	moeglich	offen	feld	True	Q20242786	Karl von Hammacher	1852.0	1936.0	deutscher Verwaltungsjurist und Polizeibeamter	1	
+3202	IZ-5116	Boch-Galhau	L.	Mettlach	Fabrikbesitzer	unknown	moeglich	initial	feld	True	Q19295151	Luitwin von Boch-Galhau	1875.0	1932.0	deutscher Unternehmer	1	
+3203	IZ-5117	Boch-Galhau	L.	Mettlach	Fabrikbesitzer	unknown	moeglich	initial	feld	True	Q19295151	Luitwin von Boch-Galhau	1875.0	1932.0	deutscher Unternehmer	1	
+3205	IZ-5124	Eichhorn	Bruno	Merzig	Landrat	male	belegt	voll	artikel	True	Q28194134	Bruno Eichhorn	1864.0	1926.0	deutscher Jurist und Politiker	1	
+3386	IIZ-1002	Arnold	Benno	Augsburg	Fabrikbesitzer	male	moeglich	voll	feld	True	Q109685	Benno Arnold (Industrieller)	1876.0	1944.0	deutscher Industrieller	3	
+3422	IIU-195	Dessauer	Friedrich	Aschaffenburg	Ingenieur	male	belegt	voll	feld	True	Q78116	Friedrich Dessauer	1881.0	1963.0	deutscher Physiker, Unternehmer, Publizist und Politiker (Zentrum), MdR	13	
+3448	IIU-624	Werther	Waldemar	Waltershausen	Hauptm. a. D.	male	belegt	voll	feld	True	Q50821236	Waldemar Werther (Afrikaforscher)	1867.0	1932.0	deutscher Offizier, Afrikaforscher	2	
+3465	IIU-904	Sachs	Ernst	Schweinfurt	Fabrikant	male	moeglich	voll	feld	True	Q108198	Ernst Sachs (Unternehmer)	1867.0	1932.0	deutscher Erfinder	8	Sachs11.jpg
+3511	IIN-1088	Bach	Siegfried	Nürnberg	Kaufm.	male	moeglich	voll	feld	True	Q80921080	Siegfried Bach	1862.0	1919.0	deutscher Unternehmer und Konsul	1	
+3609	IIN-33	Petri	Oskar	Nürnberg	Kgl. Geh. Kommerz.-Rat, Generaldirektor	male	belegt	voll	feld	True	Q2034157	Oskar von Petri	1860.0	1944.0	deutscher Bauingenieur und Manager	1	
+3749	IIH-45	Amos	Hermann	Bayreuth	-	male	moeglich	voll	artikel	False	Q131928152	Hermann Amos (Ingenieur)	1880.0	1950.0	deutscher Ingenieur und Baubeamter	1	
+3768	IID-282	Pfaff	G. M	Kaiserslautern	Nähmaschinenfabrik	unknown	moeglich	initial	feld	True	Q27907133	Georg Pfaff	1853.0	1917.0	deutscher Unternehmer und Nähmaschinenfabrikant	1	
+3786	IID--	Pfaff	G. M.	Kaiserslautern	Nähmaschinenfabrik	unknown	moeglich	initial	feld	True	Q27907133	Georg Pfaff	1853.0	1917.0	deutscher Unternehmer und Nähmaschinenfabrikant	1	
+3839	IID-851	Leinenweber	Louis	Pirmasens	Kommerzienrat	male	belegt	voll	feld	True	Q1871816	Louis Leinenweber	1850.0	1914.0	deutscher Lederfabrikant und Politiker (NLP), MdR	3	
+3871	IIIA-133	Mittnacht	-	Stuttgart	Kammerherr, Major z. D.	male	moeglich	offen	feld	True	Q108833	Hermann von Mittnacht	1825.0	1909.0	deutscher Politiker, erster Ministerpräsident des Königreichs Württemberg	6	Minister von Mittnacht.jpg
+3872	IIIA-140	Hirth	Albert	Stuttgart	Ingenieur	male	belegt	voll	artikel	True	Q2638146	Albert Hirth	1858.0	1935.0	deutscher Erfinder	3	Albert Hirth.png
+3874	IIIA-149	Bosch	Robert	Stuttgart	Fabrikant	male	belegt	voll	feld	True	Q71032	Robert Bosch	1861.0	1942.0	deutscher Industrieller	50	Robert Bosch, 1925.jpg
+3883	IIIA-196	Leitz	Louis	Stuttgart	Fabrikant	male	belegt	voll	feld	True	Q95295	Louis Leitz	1846.0	1918.0	deutscher Erfinder und Unternehmer	5	
+3945	IIIA--	Möhrlin	Emil	Stuttgart	Fabrikant	male	belegt	voll	feld	True	Q1336565	Emil Möhrlin	1883.0	1952.0	baden-württembergischer Unternehmer und Politiker	2	
+4015	IID-65	Jost	Johann	Grünstadt	Brauer	male	moeglich	voll	feld	True	Q50175346	Johannes Jost (Brauer)	1850.0	1916.0	deutscher Brauer und Unternehmer	1	
+4053	IIH-611	Hornschuch	Fritz	Kulmbach	Spinnereidirekt.	male	belegt	voll	feld	True	Q1022351	Fritz Hornschuch	1874.0	1955.0	deutscher Unternehmer	2	
+4090	VIC-95	Jaunez	Eduard	Saargemünd	Fabrikant	male	belegt	voll	feld	True	Q102268	Eduard Jaunez	1834.0	1916.0	Ingenieur, Besitzer einer Tonwarenfabrik, Bürgermeister der Stadt Saargemünd, MdR	5	Edouard Jaunez.jpg
+4175	VIC-665	Mérot	Peter	Fentsch	Rentner	male	moeglich	voll	artikel	False	Q2077027	Peter Merot	1848.0	1919.0	französisch-deutscher Brauereibesitzer und Politiker	2	
+4473	VIC-1129	Haniel	John	Landonvillers	Landrat a. D., Gutsbesitzer	andy	belegt	voll	artikel	True	Q1700361	John Haniel	1849.0	1912.0	Landrat, Unternehmer, Abgeordneter	2	John und Helene von Haniel.jpg
+4526	VIA-516	Mathis	E. E. C.	Straßburg	Automobilgeschäft	unknown	moeglich	initial	feld	True	Q330925	Émile Mathis	1880.0	1956.0	Automobilproduzent	10	Ernest Charles Mathis - 1931.png
+4527	VIA-517	Mathis	E. E. C.	Straßburg	Automobilgeschäft	unknown	moeglich	initial	feld	True	Q330925	Émile Mathis	1880.0	1956.0	Automobilproduzent	10	Ernest Charles Mathis - 1931.png
+4586	VS-955	Weintraud	Robert	Offenbach	Fabrikant	male	belegt	voll	artikel	True	Q2159167	Robert Weintraud	1860.0	1927.0	deutscher Unternehmer	1	ROBERTWN.jpg
+4591	VS-980	Feistmann	Eugen	Offenbach	Fabrikant	male	belegt	voll	artikel	True	Q1372493	Eugen Feistmann	1859.0	1920.0	Landtagsabgeordneter Volksstaat Hessen	1	
+4633	VIA-214	Huldschinsky	Kurt	Straßburg	pr. Arzt	male	belegt	voll	artikel	True	Q1523601	Kurt Huldschinsky	1883.0	1940.0	deutscher Arzt, Entdecker einer Behandlungsmöglichkeit von Rachitis	3	
+4744	B-19	Loewenthal	Siegfried	Braunschweig	-	male	moeglich	voll	feld	False	Q110805	Siegfried Loewenthal	1869.0	1951.0	deutscher Dermatologe und Strahlentherapeut	2	
+4805	HB-290	Francke	Karl	Bremen	Maschinenfabrikant	male	belegt	voll	feld	True	Q1037805	Carl Francke	1843.0	1931.0	deutscher Industrieller, Handwerker und Unternehmer	1	
+4812	HB-224	Rickmers	Andreas	Bremen	Kaufmann	male	belegt	voll	feld	True	Q500236	Andreas Rickmers	1835.0	1924.0	deutscher Werftbesitzer, Reeder und Reiskaufmann	1	
+4823	HB-377	Rickmers	Robert	Oberneuland	Kaufmann	male	belegt	voll	artikel	True	Q2158601	Robert Rickmers	1864.0	1948.0	deutscher Werftbesitzer, Reeder und Reiskaufmann	1	
+4848	HH-144	Weygandt	Wilhelm	Hamburg	Professor	male	belegt	voll	feld	True	Q215256	Wilhelm Weygandt	1870.0	1939.0	deutscher Psychiater	5	Wilhelm Weygandt.JPG
+4858	HH-177	Campe	Julius	Hamburg	Kaufmann	male	belegt	voll	feld	True	Q15430234	Julius Heinrich Wilhelm Campe	1846.0	1909.0	deutscher Kaufmann, Verleger und Politiker, MdHB	1	
+4913	HH-1073	Metzger	Ottilie	Hamburg	Opernsängerin	female	belegt	voll	artikel	True	Q91841	Ottilie Metzger	1878.0	1943.0	deutsche Sängerin (Alt) und Gesangslehrerin	8	Metzger LCCN2014715783.jpg
+5012	OI-623	Lahusen	Karl	Delmenhorst	Kommerzienrat	male	belegt	voll	feld	True	Q1672868	Carl Lahusen (Unternehmer)	1858.0	1921.0	deutscher Unternehmer	1	
+5127	II-1487	Millington-Herrmann	Paul	Dresden	Bankdirektor	male	belegt	voll	artikel	True	Q64589931	Paul Millington-Herrmann	1858.0	1935.0	deutscher Bankier	1	Crone-Munzebrock - Gennes - Kempner - Brunswig - Kayzer - Millington-Herrmann - Schroeder - Kraemer - Hillger - Keinath - Urbig - Havenstein - Lentze - Roesicke - Dietrich LCCN2014716674.jpg
+5143	II-1798	Bernhard	Robert	Dresden	-	male	moeglich	voll	artikel	False	Q1628272	Robert Bernhard	1862.0	1943.0	deutscher Forstwissenschaftler	1	
+5167	II-1928	Nacke	E.	Kötitz	Automobilfabrikant	unknown	moeglich	initial	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+5173	II-1967	Nacke	E.	Coswig	Maschinenfabrikant	unknown	moeglich	initial	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+5198	II-1577	Nacke	Emil Hermann	Naundorf	Ingenieur	male	belegt	voll	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+5384	SL-28	Lagershausen	Karl	Stadthagen	Fabrikdirekt.	male	belegt	voll	feld	True	Q19277131	Carl Lagershausen	1875.0	1961.0	deutscher Manager und Politiker (DVP, DNVP), MdL	1	
+5485	IA-4202	Schrey	Ferdinand	Berlin	Kaufmann	male	belegt	voll	feld	True	Q89791	Ferdinand Schrey	1850.0	1938.0	deutscher Erfinder, Mitbegründer der Stenografie	5	Schrey-ferdinand-1920-07-29-illustrirte-zeitung-bd155-nr4022-s129.jpg
+5486	IA-4212	Straßmann	Paul	Berlin	-	male	moeglich	voll	feld	False	Q2062613	Paul Straßmann	1866.0	1938.0	deutscher Gynäkologe, der sich besondere Verdienste um die Geburtshilfe erworben hat	3	Paul Ferdinand Strassmann.png
+5525	IA-4407	Dönhoff	Bogislav	Berlin	Referendar	male	belegt	voll	artikel	True	Q58398952	Bogislav von Dönhoff	1881.0	1961.0	deutscher Diplomat und Politiker (NSDAP), MdPl	1	
+5554	IA-4678	Scherl	August	Berlin	Verlagsbuchhändler	male	belegt	voll	feld	True	Q91318	August Scherl	1849.0	1921.0	deutscher Verleger	8	August Scherl, founder and proprietor of the Berliner Lokal-Anzeiger.jpg
+5576	IA-4828	Knoblauch	Bernhard	Berlin	Direktor	male	belegt	voll	feld	True	Q53639521	Bernhard Knoblauch	1851.0	1927.0	deutscher Gärungschemiker, Brauereidirektor und Verbandspräsident	1	
+5614	IA-1735	Gruyter	-	Charlottenburg	Fabrikbesitzer	unknown	moeglich	offen	artikel	True	Q15429281	Paul de Gruyter	1866.0	1939.0	deutscher Unternehmer und Kommunalpolitiker	1	
+5663	IA-2331	Ravene	Louis	Berlin	Geh. Kommerz.-Rat	male	belegt	voll	feld	True	Q1871502	Louis Auguste Ravené	1866.0	1944.0	deutscher Industrieller, Mäzen	1	
+5675	IA-2501	Rathenau	Emil	Berlin	Direktor	male	belegt	voll	feld	True	Q215586	Emil Rathenau	1838.0	1915.0	deutscher Maschinenbauingenieur und Unternehmer; Gründer der AEG (1838-1915)	18	Emil-Rathenau.jpg
+5689	IA-3556	Koch	Rudolf	Berlin	Direktor	male	moeglich	voll	feld	True	Q989766	Rudolph von Koch	1847.0	1923.0	deutscher Bankmanager	1	
+5722	IA-3768	Gutmann	Eugen	Berlin	Direktor	male	belegt	voll	feld	True	Q1372556	Eugen Gutmann	1840.0	1925.0	deutscher Bankier (1840-1925)	3	Max Liebermann Portrait Eugen Gutmann.jpg
+5771	IA-2543	Schlesinger	Ludwig	Berlin	-	male	moeglich	voll	artikel	False	Q72104	Ludwig Schlesinger (Mathematiker)	1864.0	1933.0	deutscher Mathematiker	16	Ludwig Schlesinger.jpg
+5773	IA-2577	Ravene	Louis	Berlin	Geh. Kommerz.-Rat	male	belegt	voll	feld	True	Q1871502	Louis Auguste Ravené	1866.0	1944.0	deutscher Industrieller, Mäzen	1	
+5793	IA-2719	Steinthal	Max	Charlottenburg	Kommerzienrat	male	belegt	voll	artikel	True	Q1913493	Max Steinthal	1850.0	1940.0	deutscher Bankier (1850-1940)	4	1893 Max-Steinthal.jpg
+6015	IA-1291	Melchior	Karl	Berlin	-	male	moeglich	voll	artikel	False	Q96415	Carl Melchior	1871.0	1933.0	deutscher Jurist, Bankier und Politiker	7	Carl-melchior-ein-buch-des-gedenkens-und-der-freundschaft-tuebingen-mohr-1967-s112f.jpg
+6045	IA-5060	Bechstein	Edwin	Berlin	Fabrikbesitzer	male	belegt	voll	feld	True	Q123169	Edwin Bechstein	1859.0	1934.0	deutscher Klavierproduzent	4	
+6061	IA-5168	Franke	Rudolf	Berlin	Fabrikbesitzer	male	moeglich	voll	feld	True	Q2172656	Rudolf Franke (Ingenieur, 1870)	1870.0	1962.0	deutscher Ingenieur	2	Franke-rudolf-in-trommsdorff-paul-der-lehrkoerper-der-TH-hannover-1831-1931-hannover-1931-s088.jpg
+6087	IA-5343	Frosch	Paul	Berlin	-	male	moeglich	voll	feld	False	Q121304	Paul Frosch	1860.0	1928.0	deutscher Bakteriologe und Virologe	9	Frosch um 1925.jpg
+6092	IA-5376	Thurm	-	Berlin	Rechtsanwalt	unknown	moeglich	offen	feld	True	Q57509977	Fritz Thurm	1883.0	1937.0	deutscher Buchdrucker und Mitglied des Widerstands im Dritten Reich	3	
+6119	IA-82	Schmidt	P. Max	Berlin	Kaufmann	male	moeglich	voll	feld	True	Q1246894	Max Schmidt (Politiker, 1873)	1873.0	1956.0	deutscher Ingenieur, Industrieller und Politiker (DVP), MdR	1	
+6514	IM-1073	Borries	-	Magdeburg	Regierungspräsident	unknown	moeglich	offen	feld	True	Q1794308	Kurt von Borries (Politiker)	1885.0	1968.0	deutscher Regierungsbeamter, Landrat des Kreises Lübbecke	1	
+6782	IK-1053	Wallenberg-Pachaly	Fritz	Breslau	-	male	moeglich	voll	feld	False	Q17321774	Friedrich von Wallenberg-Pachaly	1878.0	1965.0	deutscher Bankier	1	
+6841	IK-1528	Stiebler	Otto	Breslau	Kaufmann	male	belegt	voll	feld	True	Q124246639	Otto Stiebler	1856.0	1932.0	deutscher Unternehmer und Kaufhausbetreiber	1	
+6878	IK-1786	Magnis	Anton	Eckersdorf	Rittergutsbes.	male	belegt	voll	artikel	True	Q97689	Anton Franz von Magnis	1862.0	1944.0	deutscher Bergwerksbesitzer und Politiker (Zentrum), MdR	4	
+6998	IM-62	Polte	Eugen	Magdeburg	Kgl. Kommerzienrat	male	belegt	voll	feld	True	Q1372821	Eugen Polte	1849.0	1911.0	deutscher Ingenieur und Unternehmer	2	
+7000	IM-75	Wolf	Rudolf	Magdeburg	Fabrikbesitzer	male	moeglich	voll	feld	True	Q2172603	Rudolf Ernst Wolf	1831.0	1910.0	deutscher Unternehmer	1	00000006 Rudolf Wolf.jpg
+7001	IM-78	Wolf	Rudolf	Magdeburg	Fabrikbesitzer	male	moeglich	voll	feld	True	Q2172603	Rudolf Ernst Wolf	1831.0	1910.0	deutscher Unternehmer	1	00000006 Rudolf Wolf.jpg
+7063	IX-1747	Althoff	Theodor	Dortmund	Kaufmann	male	belegt	voll	artikel	True	Q2417305	Theodor Althoff	1858.0	1931.0	deutscher Kaufmann, Textil-Einzelhändler und Warenhaus-Unternehmer	2	
+7067	IX-1833	Franken	Hermann	Gelsenkirchen	Fabrikbesitzer	male	belegt	voll	artikel	True	Q1611088	Hermann Franken	1846.0	1931.0	deutscher Industrieller und Politiker (NLP), MdR	2	
+7116	IX-2748	Haenel	Walter	Haspe	Generaldirektor	male	belegt	voll	artikel	True	Q1310054	Walter Haenel	1862.0	1928.0	deutscher Industrieller	1	
+7137	IT-1835	Henschel	Karl	Kassel	Kommerzienrat	male	belegt	voll	feld	True	Q94845097	Karl Henschel	1873.0	1924.0	deutscher Unternehmer, Inhaber der Maschinenfabrik Henschel & Sohn in Kassel	1	
+7158	IT-1908	Kleydorff	-	Hohenwehrda	Frhr., Rittergutsbes.	unknown	moeglich	offen	artikel	True	Q2575937	Wilhelm von Kleydorff	1871.0	1914.0	deutscher Adliger	1	
+7233	IT-1327	Henkell	Otto	Wiesbaden	Fabrikant	male	belegt	voll	artikel	True	Q1554929	Otto Henkell	1869.0	1929.0	Mainzer Unternehmer und Inhaber der Sektfirma Henkell & Co	3	
+7234	IT-1328	Henkell	Otto	Wiesbaden	Fabrikant	male	belegt	voll	artikel	True	Q1554929	Otto Henkell	1869.0	1929.0	Mainzer Unternehmer und Inhaber der Sektfirma Henkell & Co	3	
+7270	IT-1556	Stempel	David	Frankfurt am Main	Kaufmann	male	belegt	voll	feld	True	Q28070906	David Stempel	1869.0	1927.0	Frankfurter Schriftgießer und Unternehmer	3	
+7282	IT-1633	Offenheimer	Philipp	Frankfurt am Main	Fabrikant	male	belegt	voll	feld	True	Q1613977	Philipp Offenheimer	1861.0	1930.0	jüdischer Unternehmer, Kommerzienrat, Erfinder	1	
+7341	IX-3904	Stein	Paul	Recklinghausen	Bergwerksdirektor	male	moeglich	voll	feld	True	Q1578101	Paul Stein (Bergbauingenieur)	1874.0	1956.0	deutscher Manager und Verbandsfunktionär	1	
+7468	IZ-88	Peill	Leopold	Düren	-	male	moeglich	voll	feld	False	Q1819787	Leopold Peill	1872.0	1941.0	deutscher Fabrikant	1	
+7514	IT-736	Dyckerhoff	Rudolf	Biebrich	Fabrikant	male	belegt	voll	feld	True	Q55842739	Rudolf Dyckerhoff	1842.0	1917.0	deutscher Chemiker und Unternehmer	1	
+7571	IT-1181	Rooy	Anton	Frankfurt am Main	Konzertsänger	male	belegt	voll	artikel	True	Q4776079	Anton van Rooy	1870.0	1932.0	niederländischer Opernsänger (Bassbariton)	6	Anton van Rooy as The Wanderer in Siegfried 1906 - Aimé Dupont.jpg
+7572	IT-1187	Merton	Wilhelm	Frankfurt am Main	Rentner	male	moeglich	voll	feld	False	Q98009	Wilhelm Merton	1848.0	1916.0	Gründer der Metallgesellschaft in Frankfurt am Main (1848 - 1916)	5	Wilhelm Merton (Porträt).png
+7659	IX-601	Thomée	Friedrich	Altena	Kgl. Landrat	male	belegt	voll	artikel	True	Q1468661	Fritz Thomée	1862.0	1944.0	deutscher Politiker und Kunstsammler (1862-1944)	2	
+7671	IX-777	Dassel	Georg	Allagen	Fabrikbesitzer	male	belegt	voll	feld	True	Q118108391	Georg Dassel	1852.0	1934.0	deutscher Unternehmer, Marmorfabrikant und Mäzen	3	Georg Dassel sen..png
+7676	IX-842	Baare	Wilhelm	Bochum	-	male	moeglich	voll	feld	False	Q2571788	Wilhelm Baare	1857.0	1938.0	deutscher Unternehmer	1	
+7842	IZ-7502	Stinnes	Hugo	Mülheim an der Ruhr	Kaufmann	male	belegt	voll	feld	True	Q66864	Hugo Stinnes	1870.0	1924.0	deutscher Unternehmer und Politiker (DVP), MdR	18	Hugo Stinnes ca1890.jpg
+7942	IZ-8170	Gahlen	Hugo	Düsseldorf	Rentner	male	moeglich	voll	feld	False	Q19959521	Hugo von Gahlen (Unternehmer, 1860)	1860.0	1933.0	deutscher Unternehmer	1	
+8181	IIA-1182	Selmayr	Joseph	München	Kommerzienrat	male	belegt	voll	feld	True	Q50679443	Josef Selmayr (Unternehmer)	1851.0	1909.0	bayrischer Gutsbesitzer, Ziegeleiunternehmer, Politiker und königlich-bayerischer Kommerzienrat	1	
+8190	IIA-1227	Stöhr	-	München	Ing. u. Baumeister	unknown	moeglich	offen	artikel	True	Q21831218	Karl Stöhr (Architekt)	1859.0	1931.0	Architekt, Baumeister, Geheimer Kommerzienrat	3	
+8232	IIB-1378	Eßlinger	Friedrich Xaver	Hart	Gutsbesitzer	male	belegt	voll	artikel	True	Q1300884	Franz Xaver Eßlinger	1859.0	2000.0	deutscher Brauereibesitzer und Politiker (BBB), MdR	2	
+8371	IIA-1474	Frommel	Richard	München	Kgl. Universitäts-Professor	male	belegt	voll	artikel	True	Q91284	Richard Frommel	1854.0	1912.0	Gynäkologe und Direktor der Universitäts-Frauenklinik Erlangen	8	Richard Frommel.jpg
+8424	IIA-1775	Heymel	Alfred Walter	München	Rentier	male	moeglich	voll	feld	False	Q1285464	Alfred Walter Heymel	1878.0	1914.0	deutscher Schriftsteller und Verleger	4	AWvHeymel.jpg
+8495	IIA-1285	Heilmann	Jakob	München	Kommerzienrat	male	belegt	voll	feld	True	Q881139	Jakob Heilmann	1846.0	1927.0	deutscher Bauunternehmer	5	Jakob Heilmann.jpg
+8523	IIA-1422	Neumann	Hans	München	Kunstmaler	male	moeglich	voll	feld	True	Q1581486	Hans Neumann (Grafiker)	1873.0	1957.0	deutscher Maler und Grafiker (1873-1957)	1	
+8544	IVB-2649	Nesselträger	Hermann	Karlsruhe	Hofschauspiel.	male	belegt	voll	artikel	True	Q20829751	Hermann Nesselträger	1870.0	1932.0	deutscher Schauspieler	1	
+8550	IVB-2686	Schrempp	Karl	Karlsruhe	Prokurist	male	belegt	voll	artikel	True	Q24238393	Karl Schrempp	1846.0	1919.0	Brauereidirektor und Gründer der Brauerei Schrempp	1	
+8723	IVB-3714	Lanz	Karl	Mannheim	Fabrikant	male	belegt	voll	feld	True	Q1732114	Karl Lanz	1873.0	1921.0	deutscher Unternehmer	2	Karl Lanz 1910 (cropped).jpg
+8724	IVB-3723	Reuther	Karl	Mannheim	Fabrikant	male	belegt	voll	feld	True	Q33083329	Carl Reuther (Unternehmer, 1846)	1846.0	1908.0	deutscher Unternehmer (1846–1908)	1	
+8727	IVB-3741	Smreker	Oskar	Mannheim	Ingenieur	male	belegt	voll	artikel	True	Q2033996	Oskar Smreker	1854.0	1935.0	österreichischer Bauingenieur	1	
+8757	IVB-4017	Benz	Richard	Ladenburg	Ingenieur	male	belegt	voll	feld	True	Q20156274	Richard Benz (Rennfahrer)	1874.0	1955.0	deutscher Industrieller und Automobilrennfahrer	2	
+8761	IVB-4037	Reuther	Fritz	Mannheim	Fabrikant	male	belegt	voll	feld	True	Q1467968	Fritz Reuther	1882.0	1967.0	deutscher Industrieller und NS-Wirtschaftsführer	1	
+8939	IIIZ-210	Wieland	Philipp	Ulm	Kommerzienrat	male	belegt	voll	feld	True	Q1768249	Philipp Wieland	1863.0	1949.0	deutscher Politiker (NLP, DDP), MdR	3	Emil Stumpp Philipp Wieland.jpg
+9202	IIID-23	Bruckmann	Peter	Heilbronn	Hofrat	male	belegt	voll	feld	True	Q2074164	Peter Bruckmann	1865.0	1937.0	Fabrikant	1	
+9224	IIID-301	Franck	Richard	Ludwigsburg	Fabrikant	male	moeglich	voll	feld	True	Q2149496	Richard Franck (Industrieller)	1871.0	1931.0	deutscher Großindustrieller	1	
+9225	IIID-306	Franck	Robert	Ludwigsburg	Kommerzienrat	male	moeglich	voll	feld	True	Q20743399	Robert Franck	1857.0	1939.0	deutscher Industrieller	1	
+9228	IIID-333	Pintus	Walter	Ludwigsburg	-	male	moeglich	voll	artikel	False	Q124759616	Walter Pintus	1880.0	1938.0	jüdischer Arzt in Ludwigsburg	2	Pintus Walter Dr (1880-1938) Arzt in Ludwigsburg.jpg
+9234	IIIE-25	Spohn	J.	Neckarsulm	Kommerzienrat	unknown	moeglich	initial	artikel	True	Q1432055	Julius Spohn	1841.0	1919.0	deutscher Textil- und Zementunternehmer	2	Ravensburg Konzerthaus Vestibül Gedenktafel Spohn detail.jpg
+9235	IIIE-26	Spohn	J.	Neckarsulm	Kommerzienrat	unknown	moeglich	initial	artikel	True	Q1432055	Julius Spohn	1841.0	1919.0	deutscher Textil- und Zementunternehmer	2	Ravensburg Konzerthaus Vestibül Gedenktafel Spohn detail.jpg
+9276	VO-313	Gail	Wilhelm	Gießen	Fabrikant	male	belegt	voll	feld	True	Q22691977	Wilhelm Gail (Fabrikant)	1854.0	1925.0	Fabrikant und Landtagsabgeordneter Großherzogtum Hessen	1	
+9305	VR-139	Hoepke	Hermann	Bingen	Direktor	male	belegt	voll	artikel	True	Q116737837	Hermann Hoepke (Bauingenieur)	1865.0	1928.0	deutscher Bauingenieur	2	Hermann Hoepke.jpg
+9306	VR-142	Erlanger	Wilhelm	Nieder-Ingelheim, Kreis Bingen	-	male	moeglich	voll	artikel	False	Q1388696	Wilhelm Hermann Carl von Erlanger	1834.0	1909.0	deutscher Bankdirektor	1	
+9332	VR-503	Rühl	Louis	Worms	Brauereidirektor	male	belegt	voll	feld	True	Q1000233	Louis Rühl	1871.0	1957.0	deutscher Brauereiunternehmer und Vorstand	1	
+9499	IK-1628	Weidner	Max	Breslau	Kgl. Sanitätsrat	male	belegt	voll	feld	True	Q23071998	Max Weidner	1859.0	1933.0	deutscher Alternativmediziner	1	
+9664	IK-2262	Hoffmeister	August	Glogau	Fabrikbesitzer	male	belegt	voll	artikel	True	Q761916	August Hoffmeister (Politiker)	1842.0	1926.0	deutscher Fabrikant und Politiker (FVg), MdR	2	
+9925	IC-992	Pohl	Eldor	Tilsit	Oberbürgermeister	andy	belegt	voll	artikel	True	Q610356	Eldor Pohl	1857.0	1935.0	deutscher Jurist und Politiker (DDP); Oberbürgermeister und Ehrenbürger von Tilsit, Verwaltungschef in Wilna	3	Eldor Pohl-2.png
+10228	IZ-3147	Mülhens	Peter	Köln	Fabrikant	male	belegt	voll	artikel	True	Q2077193	Peter Mülhens	1875.0	1945.0	deutscher Industrieller	1	
+10246	IZ-3258	Ahn	Albert	Köln	Verleger	male	belegt	voll	feld	True	Q1409218	Albert Ahn	1867.0	1935.0	deutscher Verleger und Industrieller	2	Albert Ahn.jpg
+10247	IZ-3259	Ahn	Albert	Köln	Verleger	male	belegt	voll	feld	True	Q1409218	Albert Ahn	1867.0	1935.0	deutscher Verleger und Industrieller	2	Albert Ahn.jpg
+10255	IZ-3320	Guilleaume	Arnold	Köln	Fabrikant	male	belegt	voll	feld	True	Q15445580	Arnold von Guilleaume	1868.0	1939.0	deutscher Unternehmer	1	
+10261	IZ-3391	Wolff	Otto	Köln	Eisengroßhändler	male	moeglich	voll	feld	True	Q2041046	Otto Wolff (Industrieller)	1881.0	1940.0	deutscher Großindustrieller	1	
+10263	IZ-3407	Hagen	Louis	Köln	Bankier	male	moeglich	voll	feld	True	Q1871710	Louis Hagen	1855.0	1932.0	deutscher Bankier	2	
+10312	IZ-571	Deuß	-	Krefeld	Fabrikant	unknown	moeglich	offen	feld	True	Q28336061	Wilhelm Deuß	1827.0	1911.0	deutscher Unternehmer der Textilindustrie	1	
+10585	IZ-2062	Ehrenwall	-	Ahrweiler	Sanitätsrat	unknown	moeglich	offen	feld	True	Q1041318	Carl von Ehrenwall	1855.0	1935.0	deutscher Neurologe, Kommunalpolitiker	2	
+10780	IZ-95	Peill	Leopold	Düren	Fabrikant, Geheimer Kommerzienrat	male	belegt	voll	feld	True	Q1819787	Leopold Peill	1872.0	1941.0	deutscher Fabrikant	1	
+10788	IZ-136	Korff	-	Malmedy	Landrat	male	moeglich	offen	artikel	True	Q1458415	Friedrich Bernard Hubert Freiherr von Korff	1865.0	1928.0	deutscher Offizier, Jurist, Polizeipräsident, Landrat	1	
+10806	IZ-255	Kippenberger	C.	Bonn	Professor	unknown	moeglich	initial	feld	True	Q15438217	Karl Kippenberger	1868.0	1937.0	deutscher pharmazeutischer Chemiker und Hochschullehrer	2	Karl Kippenberger.jpg
+10907	IZ-1023	Kirdorf	-	Aachen	Geh. Kommerzienrat	unknown	mehrdeutig	offen	artikel	True	Q365411	Adolph Kirdorf	1845.0	1923.0	deutscher Montanindustrieller	2	
+10907	IZ-1023	Kirdorf	-	Aachen	Geh. Kommerzienrat	unknown	mehrdeutig	offen	artikel	True	Q91815	Emil Kirdorf	1847.0	1938.0	deutscher Industrieller und Unterstützer Adolf Hitlers	11	Porträt Emil Kirdorf.jpg
+10921	IZ-1193	Talbot	Georg	Aachen	Fabrikant	male	belegt	voll	feld	True	Q1506175	Georg Talbot	1864.0	1948.0	deutscher Eisenbahningenieur und Fabrikant	1	
+11136	IIIA-61	Habich	Ludwig	Stuttgart	Professor	male	belegt	voll	feld	True	Q1874475	Ludwig Habich	1872.0	1949.0	deutscher Bildhauer und Medailleur	3	Emil Stumpp Ludwig Habich.jpg
+11143	IIIA-101	Kaulla	Alfred	Stuttgart	Privatier	male	moeglich	voll	feld	False	Q55842934	Alfred von Kaulla	1852.0	1924.0	1852 bis 1924 Geburtsort Straßburg (Elsaß) Sterbeort Stuttgart Beruf/Funktion Bankier Konfession keine Angabe Namensvarianten Kaulla, Alfred Kaulla, Alfred von Kaulla, Alfred	1	
+11144	IIIA-102	Kaulla	Alfred	Stuttgart	Privatier	male	moeglich	voll	feld	False	Q55842934	Alfred von Kaulla	1852.0	1924.0	1852 bis 1924 Geburtsort Straßburg (Elsaß) Sterbeort Stuttgart Beruf/Funktion Bankier Konfession keine Angabe Namensvarianten Kaulla, Alfred Kaulla, Alfred von Kaulla, Alfred	1	
+11150	IIIA-132	Bleyle	Wilhelm	Stuttgart	Fabrikant	male	belegt	voll	artikel	True	Q55847414	Wilhelm Bleyle	1850.0	1915.0	deutscher Textilfabrikant	1	Bleyle-wilhelm-hie-gut-wuerttemberg-allewege-stuttgart-1916-s125.jpg
+11151	IIIA-139	Hofmeister	-	Stuttgart	Professor	unknown	mehrdeutig	offen	artikel	True	Q15428292	Eugen Hofmeister	1843.0	1930.0	deutscher Maler, Zeichenlehrer, Kunsterzieher, Künstler, Pädagoge und Professor in Tübingen	2	Eugen Hofmeister.jpg
+11151	IIIA-139	Hofmeister	-	Stuttgart	Professor	unknown	mehrdeutig	offen	artikel	True	Q1312390	Franz von Hofmeister	1867.0	1926.0	deutscher Chirurg und Hochschullehrer	1	
+11154	IIIA-158	Levi	Max	Stuttgart	Fabrikant	male	belegt	voll	feld	True	Q94902381	Max Levi (Kaufmann)	1868.0	1925.0	deutscher Unternehmer	1	
+11164	IIIA-247	Kröner	Robert	Stuttgart	Verlagsbuchhändl.	male	belegt	voll	feld	True	Q1739388	Robert Kröner	1869.0	1945.0	deutscher Verleger	1	
+11251	IIU-875	Sachs	Ernst	Schweinfurt	Fabrikant	male	moeglich	voll	feld	True	Q108198	Ernst Sachs (Unternehmer)	1867.0	1932.0	deutscher Erfinder	8	Sachs11.jpg
+11447	IIIZ-247	Wieland	Philipp	Ulm	Kommerzienrat	male	belegt	voll	feld	True	Q1768249	Philipp Wieland	1863.0	1949.0	deutscher Politiker (NLP, DDP), MdR	3	Emil Stumpp Philipp Wieland.jpg
+11541	IIID-97	Rümelin	Hugo	Heilbronn	Kommerzienrat	male	belegt	voll	feld	True	Q2720857	Hugo von Rümelin	1851.0	1932.0	deutscher Bankier	1	
+11554	IIID-346	Sigle	Jakob	Kornwestheim	Fabrikant	male	belegt	voll	feld	True	Q27332245	Jakob Sigle	1861.0	1935.0	Schuhmacher in Kornwestheim	1	
+11659	IIIM-46	Etter	-	Schwenningen	Arzt	unknown	moeglich	offen	artikel	True	Q29180916	Hermann Etter	1870.0	1934.0	deutscher Arzt, Abgeordneter des württembergischen Landtags	1	
+11704	IIIS-41	Braun	Michael	Heubach	Fabrikant	male	moeglich	voll	feld	True	Q108903	Michael Braun (Unternehmer)	1866.0	1954.0	deutscher Unternehmer	5	Michael Braun Heubach - 1905.jpg
+11780	IIIA-717	Kröner	Robert	Stuttgart	Verlagsbuchhdlg.	male	belegt	voll	feld	True	Q1739388	Robert Kröner	1869.0	1945.0	deutscher Verleger	1	
+11799	IIIC-1	Hämmerle	Christian	Backnang	Oberamtsbaumeister a. D.	male	belegt	voll	feld	True	Q1080381	Christian Hämmerle	1843.0	1916.0	deutscher Oberamtsbaumeister	2	
+11802	IIIC-104	Amann	Alfred	Bönnigheim	Fabrikant	male	moeglich	voll	feld	True	Q15782340	Alfred Amann	1863.0	1942.0	deutscher Textilunternehmer	1	
+11803	IIIC-105	Amann	Alfred	Bönnigheim	Fabrikant	male	moeglich	voll	feld	True	Q15782340	Alfred Amann	1863.0	1942.0	deutscher Textilunternehmer	1	
+11831	IIID-22	Mandry	Gustav	Heilbronn	Arzt	male	belegt	voll	artikel	True	Q20753091	Gustav Mandry (Mediziner)	1863.0	1949.0	deutscher Chirurg	1	
+11856	IT-1452	Wussow	-	Dillenburg	Landrat	unknown	moeglich	offen	artikel	True	Q1494551	Waldemar von Wussow	1865.0	1938.0	deutscher Verwaltungsjurist und Herzoglich sachsen-altenburgischer Staatsminister	1	
+11857	IT-1457	Frank	Julius	Adolfshütte b. Dillenburg	Direktor	male	moeglich	voll	feld	True	Q94791899	Julius Frank (Unternehmer, 1865)	1865.0	1940.0	deutscher Bergingenieur und Bergwerksdirektor	1	
+11861	IT-1476	Rademacher	Leopold	Westerburg	Kgl. Landrat	male	belegt	voll	artikel	True	Q17463886	Leopold Rademacher	1864.0	1935.0	deutscher Verwaltungsbeamter	2	
+11893	IT-1655	Hirsch	Robert	Frankfurt am Main	Fabrikant	male	moeglich	voll	feld	True	Q2159298	Robert von Hirsch	1883.0	1977.0	deutscher Industrieller und Kunstmäzen	2	
+11936	IE-2475	Kaphengst	Axel	Kohlow	Rittergutsbes.	male	belegt	voll	artikel	True	Q792448	Axel von Kaphengst	1870.0	1913.0	deutscher Rittergutsbesitzer und Politiker, MdR	2	
+11991	IE-3074	Krause	Max	Steglitz	Kaufmann	male	moeglich	voll	feld	True	Q15446138	Max Krause (Unternehmer)	1838.0	1913.0	deutscher Unternehmer, Industrieller, Investor und Mäzen	1	
+12285	IT-1194	Bonn	Wilhelm	Frankfurt am Main	Rentner	male	moeglich	voll	feld	False	Q2572041	Wilhelm Bonn	1843.0	1910.0	deutscher Bankier	1	
+12319	IT-1904	Bischoffshausen	-	Witzenhausen	Landrat	unknown	moeglich	offen	feld	True	Q19285105	Heino von Bischoffshausen	1855.0	1933.0	deutscher Verwaltungsbeamter	1	
+12350	IT-2426	Teves	Alfred	Frankfurt am Main	Kaufmann	male	belegt	voll	artikel	True	Q1479849	Alfred Teves	1868.0	1953.0	deutscher Unternehmer	3	
+12367	IT-2478	Passavant	Richard	Frankfurt am Main	Kommerzienrat	male	belegt	voll	feld	True	Q110934730	Richard von Passavant	1852.0	1923.0	deutscher Kaufmann und Kunstmäzen	2	Richard von Passavant.JPG
+12376	IT-2631	Binding	Konrad	Frankfurt am Main	Privatier	male	moeglich	voll	feld	False	Q19825012	Conrad Binding	1846.0	1933.0	deutscher Bierbrauer und Unternehmer, Gründer der Binding-Brauerei	2	
+12383	IX-48	Lamers	Gerhard	Münster	Kunstmaler	male	belegt	voll	artikel	True	Q15428397	Gerhard Lamers	1871.0	1964.0	deutscher Kirchenmaler	1	
+12475	IT-135	Kleydorff	-	Hohenwehrda	-	male	moeglich	offen	artikel	True	Q2575937	Wilhelm von Kleydorff	1871.0	1914.0	deutscher Adliger	1	
+12699	IT-554	Schanz	August	Frankfurt am Main	Schlossermeister	male	belegt	voll	feld	True	Q763743	August Schanz	1871.0	1935.0	deutscher Schlossermeister und Kommunalpolitiker	1	
+12705	IT-590	Mouson	Jacques	Frankfurt am Main	Fabrikant	andy	belegt	voll	feld	True	Q39924961	Johann Jacques Mouson	1842.0	1915.0	deutscher Seifen- und Parfümfabrikant	1	
+12744	IIN-1014	Nüßlein	Heinrich	Nürnberg	Kaufmann	male	belegt	voll	feld	True	Q180291	Heinrich Nüßlein	1879.0	1947.0	deutscher Maler	3	Heinrich Nüsslein Eine unirdische Existenz von mir.jpg
+12886	IIN-167	Heiß	Adolf	Nürnberg	Leutnant	male	belegt	voll	artikel	True	Q362070	Adolf Heiß	1882.0	1945.0	deutscher Offizier und Führer des Wehrverbandes Reichsflagge	2	
+12940	IIE-4	Oberdorfer	Simon	Regensburg	Kaufmann	male	belegt	voll	feld	True	Q972046	Simon Oberdorfer	1872.0	1943.0	deutscher Unternehmer, Kunstradfahrer und Opfer des Holocaust	2	
+12989	IIA-1613	Brougier	Adolf	München	Kommerzienrat	male	belegt	voll	artikel	True	Q365277	Adolph Brougier	1840.0	1934.0	deutscher Kaufmann und Lebensmittelunternehmer sowie königlich-bayerischer Geheimer Kommerzienrat	1	
+13569	VIC-751	Röchling	Robert	Diedenhofen, Kreis Diedenhofen Ost	Ingenieur	male	belegt	voll	artikel	True	Q55859959	Robert Röchling	1877.0	1948.0	1877 bis 1948 Beruf/Funktion Unternehmer Konfession evangelisch Namensvarianten Röchling, Robert	2	
+13705	IM-1022	List	Adolf	Magdeburg	Fabrikbesitzer	male	belegt	voll	feld	True	Q365465	Adolph Moritz List	1861.0	1938.0	deutscher Chemiker und Unternehmer	2	Adolph Moritz List.jpg
+13742	IE-3349	Leichner	L.	Dahlem	Kommerzienrat	unknown	moeglich	initial	feld	True	Q1516867	Ludwig Leichner	1836.0	1912.0	deutscher Opernsänger und Kosmetik-Fabrikant	2	Werner Enthüllung Wagner-Denkmal detail04.jpg
+13793	IH-149	Stoewer	-	Stettin	Fabrikbesitzer	nicht_anwendbar	moeglich	offen	artikel	True	Q826006	Bernhard Stoewer	1834.0	1908.0	deutscher Mechaniker und Unternehmer (Stettin)	1	
+13794	IH-150	Stoewer	-	Stettin	Fabrikbesitzer	nicht_anwendbar	moeglich	offen	artikel	True	Q826006	Bernhard Stoewer	1834.0	1908.0	deutscher Mechaniker und Unternehmer (Stettin)	1	
+13835	IM-1430	Davier	Karl	Seggerde	Landrat a. D. und Rittergutsbesitzer	male	belegt	voll	feld	True	Q1358758	Karl von Davier	1853.0	1936.0	deutscher Politiker, Mitglied des Preußischen Abgeordnetenhauses, Kammerherr und Landrat	1	
+13849	IM-1530	Mooshake	Heinrich	Derenburg a. H	Rittergutsbesitz.	male	belegt	voll	artikel	True	Q1598341	Heinrich Mooshake	1836.0	1914.0	deutscher Kaufmann	1	
+13900	IM-1959	Lietz	Hermann	Ilsenburg	-	male	moeglich	voll	artikel	False	Q67192	Hermann Lietz	1868.0	1919.0	deutscher Reformpädagoge (1868–1919)	16	Hermann Lietz um 1910.tif
+13929	IM-3282	Vogelsang	-	Eisleben	Ober-Berg- und Hüttendirektor	unknown	moeglich	offen	feld	True	Q52398182	Karl Vogelsang (Geologe)	1866.0	1920.0	deutscher Geologe und Oberberg- und Hüttendirektor	1	
+14102	IM-2090	Wentzel	-	Brachwitz	Domänenpächter	unknown	moeglich	offen	feld	True	Q110092	Carl Wentzel (Agrarunternehmer)	1876.0	1944.0	deutscher Landwirt	9	Bundesarchiv Bild 151-53-30A, Volksgerichtshof, Carl Wentzel.jpg
+14194	IS-938	Jänecke	Max	Hannover	-	male	moeglich	voll	feld	False	Q1380218	Max Jänecke	1869.0	1912.0	deutscher Buchhändler, Druckereibesitzer und Politiker (NLP), MdR (1869-1912)	3	
+14198	IS-957	Sichel	Ferdinand	Hannover	Fabrikant	male	belegt	voll	feld	True	Q1405796	Ferdinand Sichel	1859.0	1930.0	deutscher Unternehmer und Erfinder u. a. des Tapezierleims	2	
+14206	IS-994	Flemming	Karl	Hannover	Kaufmann	male	belegt	voll	feld	True	Q84853719	Carl Flemming (Unternehmer)	1862.0	1934.0	deutscher Kohlenhändler, Tonindustrieller und Verbandsfunktionär	2	
+14226	IS-1040	Garvens	Wilhelm	Hannover	Fabrikbesitzer	male	belegt	voll	feld	True	Q2572770	Wilhelm Garvens (Industrieller)	1841.0	1913.0	deutscher Fabrikant	2	
+14244	IS-1169	Hoyermann	Gerhard	Hannover	Fabrikbesitz.	male	belegt	voll	artikel	True	Q1511799	Gerhard Hoyermann	1835.0	1911.0	deutscher Unternehmer, Mitglied des Preußischen Landtags (1883–1903) und (1907–1911)	1	
+14273	IS-1365	Benscheidt	Karl	Alfeld a. L	Betriebsleiter	male	belegt	voll	feld	True	Q57903445	Karl Benscheidt	1858.0	1947.0	deutscher Schuhleisten-Fabrikant, Gründer des Fagus-Werks in Alfeld an der Leine (1858-1947)	2	
+14518	IZ-7527	Nedelmann	Karl	Mülheim an der Ruhr	Fabrikbesitzer	male	belegt	voll	feld	True	Q1039886	Carl Nedelmann	1867.0	1947.0	deutscher Kaufmann und Glasfabrikant	2	
+14519	IZ-7532	Thyssen	Fritz	Mülheim an der Ruhr	Fabrikbesitzer	male	belegt	voll	artikel	True	Q62696	Fritz Thyssen	1873.0	1951.0	deutscher Unternehmer und Politiker (NSDAP), MdR	21	Bundesarchiv Bild 102-06788, Fritz Thyssen.jpg
+14542	IZ-7728	Funke	Karl	Essen	Geh. Kommerzienrat	male	moeglich	voll	feld	True	Q1038186	Carl Funke	1855.0	1912.0	Deutscher Unternehmer, Geheimer Kommerzienrat	3	Carl Funke.jpg
+14551	IZ-7809	Sachtleben	Rudolf	Krefeld	Chemiker und Fabrikbesitzer	male	belegt	voll	artikel	True	Q18412692	Rudolf Sachtleben	1856.0	1917.0	deutscher Chemiker und Unternehmer	1	
+14697	IZ-6562	Scheibler	Karl	Köln	Kommerzienrat	male	belegt	voll	feld	True	Q1039049	Carl Johann Heinrich Scheibler	1852.0	1920.0	deutscher Düngemittelfabrikant (1852–1920)	1	
+14755	IZ-4417	Goldschmidt	Karl	Essen	Fabrikbes.	male	moeglich	voll	feld	True	Q1731261	Karl Goldschmidt	1857.0	1926.0	deutscher Chemiker und Unternehmer	2	Karl Goldschmidt2.jpg
+14864	IZ-8878	Deußer	August	Monheim	Maler	male	belegt	voll	artikel	True	Q122979	August Deusser	1870.0	1942.0	deutscher Maler und Kunstpolitiker	8	Augus Deusser, Selbstbildnis im grünen Rock, um 1911.jpg
+14865	IZ-8879	Deußer	August	Monheim	Maler	male	belegt	voll	artikel	True	Q122979	August Deusser	1870.0	1942.0	deutscher Maler und Kunstpolitiker	8	Augus Deusser, Selbstbildnis im grünen Rock, um 1911.jpg
+14893	IZ-6749	Samuel	-	Köln	Frauenarzt	unknown	moeglich	offen	feld	True	Q114391592	Maximilian Samuel	1880.0	1943.0	deutscher Frauenarzt in Köln; Häftling und Arzt im KZ Auschwitz	1	
+14908	IZ-7091	Gahlen	Hugo	Düsseldorf	Rentner	male	moeglich	voll	feld	False	Q19959521	Hugo von Gahlen (Unternehmer, 1860)	1860.0	1933.0	deutscher Unternehmer	1	
+14919	IZ-7147	Poensgen	C. Rudolf	Düsseldorf	Komm.-Rat	male	belegt	voll	feld	True	Q1040317	Carl Rudolf Poensgen	1863.0	1946.0	Königlich Preußischer Kommerzienrat	1	Poensgen, Carl-Rudolf (1863–1946).jpg
+14982	IIA-711	Müller	Wilhelm	München	Ingenieur	male	moeglich	voll	feld	True	Q1712262	Wilhelm Müller (Physiker)	1880.0	1968.0	deutscher Physiker (1880-1968)	5	Mueller-wilhelm-physiker-in-trommsdorff-paul-der-lehrkoerper-der-TH-hannover-1831-1931-hannover-1931-s016.jpg
+14997	IIA-1069	Schmidt	Albert	München	Strickereifabrikant	male	moeglich	voll	feld	True	Q2638748	Albert Schmidt (Architekt)	1841.0	1913.0	deutscher Architekt und Bauunternehmer (1841-1913)	3	Albert Schmidt - Architekt.jpg
+15035	IIA-1301	Schlagintweit	F.	München	prakt. Arzt	unknown	moeglich	initial	artikel	True	Q29174991	Felix Schlagintweit	1868.0	1950.0	deutscher Arzt und Schriftsteller	2	Felix Schlagintweit.jpg
+15063	IZ-4852	Mannesmann	Reinhard	Remscheid	Ingenieur	male	belegt	voll	feld	True	Q106676	Reinhard Mannesmann	1856.0	1922.0	deutscher Erfinder und Unternehmer	7	1913-12-06, La Tribuna, Reinhard Mannesmann, Vidal (cropped).jpg
+15084	IZ-5003	Schaab	Joseph	Trier	Kaufmann	male	belegt	voll	feld	True	Q55682469	Joseph Schaab	1843.0	1925.0	deutscher Fabrikant und Weinhändler	1	
+15088	IZ-5027	Troschke	-	Trier	Landrat	male	moeglich	offen	artikel	True	Q94897034	Maximilian von Troschke (Landrat, 1864)	1864.0	1942.0	preußischer Landrat des Landkreises Trier	1	
+15092	IZ-5093	Brügman	Karl	Saarburg	Landrat	male	belegt	voll	artikel	True	Q94845752	Karl Brügman	1866.0	1946.0	preußischer Verwaltungsbeamter und von 1901 bis 1920 Landrat des Kreises Saarburg	1	
+15098	IZ-5118	Boch-Galhau	Roger	Mettlach	Fabrikbesitzer	male	belegt	voll	feld	True	Q2161951	Roger von Boch-Galhau	1873.0	1917.0	deutscher Unternehmer, Generaldirektor der Villeroy & Boch Keramische Werke	1	
+15109	IZ-5234	Heckel	Ernst	Saarbrücken	Fabrikant	male	moeglich	voll	feld	True	Q1358548	Ernst Heckel	1861.0	1949.0	deutscher Fabrikant	1	
+15118	IZ-5303	Vopelius	Richard	Sulzbach	Fabrikbesitzer	male	belegt	voll	artikel	True	Q2150809	Richard Vopelius	1843.0	1911.0	deutscher Unternehmer, Verbandsvertreter, Abgeordneter (1843-1911)	1	
+15122	IIA-25	Grashey	Rudolf	München	prakt. Arzt	male	belegt	voll	feld	True	Q2172770	Rudolf Grashey	1876.0	1950.0	deutscher Röntgenologe und Arzt	1	
+15205	IIA-1367	Montgelas	Joseph	München	K. Käm­merer, erbl. Reichsrat und Rittmeister a. l. s.	male	belegt	voll	feld	True	Q94781028	Joseph Maximilian von Montgelas	1870.0	1921.0	deutscher Gutsbesitzer, Mitglied der Bayerischen Ständeversammlung	1	
+15206	IIA-1373	Edelmann	Max	München	Ingenieur	male	belegt	voll	feld	True	Q17364083	Max Thomas Edelmann	1845.0	1913.0	deutscher Ingenieur, Physiker und Hochschullehrer	1	
+15224	IIA-1479	Bayern	Leopold	München	-	male	belegt	voll	feld	True	Q61015	Leopold von Bayern	1846.0	1930.0	deutscher Generalfeldmarschall, Prinz von Bayern  (1846–1930)	29	Prinz Leopold von Bayern 2 JS.jpg
+15243	VS-307	Wolfskehl	Eduard	Darmstadt	Reg.-Baumstr.	male	belegt	voll	feld	True	Q17321353	Eduard Wolfskehl	1874.0	1943.0	deutscher Regierungsbaumeister	1	
+15264	VS-649	Opel	Wilhelm	Rüsselsheim	Fabrikant	male	belegt	voll	artikel	True	Q106609	Wilhelm von Opel	1871.0	1948.0	deutscher Unternehmer, Gründer des Automobilherstellers Opel	15	Wilhelm von Opel (c. 1917).png
+15290	VS-944	Steingötter	Otto	Langen	Kaufmann	male	belegt	voll	feld	True	Q23071949	Otto Steingötter	1853.0	1909.0	Landtagsabgeordneter Großherzogtum Hessen	1	
+15299	VS-984	Fredenhagen	Wilhelm	Offenbach	Maschinenfabr.	male	belegt	voll	artikel	True	Q2572698	Wilhelm Fredenhagen	1843.0	1924.0	Offenbacher Maschinenfabrikant	1	
+15554	IVB-3713	Speer	Albert	Mannheim	Architekt	male	belegt	voll	feld	True	Q92368	Albert Friedrich Speer	1863.0	1947.0	deutscher Architekt	9	
+15556	IVB-3722	Engelhard	Emil	Mannheim	Fabrikant	male	belegt	voll	feld	True	Q1336014	Emil Engelhard (Politiker)	1854.0	1920.0	deutscher Industrieller und Politiker (DDP)	1	
+15613	VIA-704	Burghardt	Walter	Straßburg	Leutnant	male	belegt	voll	artikel	True	Q2543801	Walter Burghardt	1885.0	1938.0	deutscher Politiker (NSDAP), MdR	1	
+15674	VIB-88	Beyerlein	-	Thann	Kreisdirektor	unknown	moeglich	offen	artikel	True	Q23060217	Gustav Beyerlein	1870.0	1966.0	deutscher Verwaltungsjurist und Ministerialbeamter	1	
+15689	VR-107	Hoepke	Hermann	Bingen	Direktor	male	belegt	voll	artikel	True	Q116737837	Hermann Hoepke (Bauingenieur)	1865.0	1928.0	deutscher Bauingenieur	2	Hermann Hoepke.jpg
+15698	VR-238	Kempf	Rudolf	Mainz	Direktor der Automobilfachschule	male	belegt	voll	artikel	True	Q20752865	Rudolf Kempf	1864.0	1943.0	deutscher Kunsthistoriker, Architekt, Kunstmaler, Herausgeber und Fachschullehrer	1	
+15713	VR-308	Külb	Karl	Mainz	prakt. Arzt	male	belegt	voll	feld	True	Q1732091	Karl Külb	1870.0	1943.0	Oberbürgermeister von Mainz	2	Karl Kuelb.jpg
+15745	VS-139	Sames	Heinrich	Darmstadt	Bauunternehmer	male	belegt	voll	artikel	True	Q1598688	Heinrich Sames	1865.0	1939.0	Landtagsabgeordneter Volksstaat Hessen	1	
+15755	VS-155	Koban	Wilhelm	Darmstadt	Architekt	male	belegt	voll	feld	True	Q2573696	Wilhelm Koban	1885.0	1961.0	deutscher Architekt	2	
+15891	VIA-316	Mathis	E. E. C.	Straßburg	Automobilgeschäft	unknown	moeglich	initial	feld	True	Q330925	Émile Mathis	1880.0	1956.0	Automobilproduzent	10	Ernest Charles Mathis - 1931.png
+16059	B-199	Büßing	H.	Braunschweig	Motorwagenfabrikant	unknown	moeglich	initial	feld	True	Q326500	Heinrich Büssing	1843.0	1929.0	deutscher Konstrukteur und Unternehmensgründer	7	Heinrich Büssing (1843-1929).jpg
+16106	HB-376	Rickmers	Robert	Oberneuland	Kaufmann	male	belegt	voll	artikel	True	Q2158601	Robert Rickmers	1864.0	1948.0	deutscher Werftbesitzer, Reeder und Reiskaufmann	1	
+16113	HB-416	Francke	Karl	Bremen	Maschinenfabrikant	male	belegt	voll	feld	True	Q1037805	Carl Francke	1843.0	1931.0	deutscher Industrieller, Handwerker und Unternehmer	1	
+16125	HH-471	Nottebohm	Karl	Hamburg	Kaufmann	male	belegt	voll	feld	True	Q35853195	Carl Ludwig Nottebohm	1870.0	1945.0	deutscher Unternehmer und Banker	2	
+16144	HH-553	Lippert	Eduard	Hamburg	Kaufmann	male	belegt	voll	feld	True	Q1289175	Eduard Lippert	1844.0	1925.0	Hamburger Kaufmann, MdHB	2	Eduard Lippert.jpg
+16175	MI-63	Hillmann	F.	Schwerin	Domänenrat	unknown	moeglich	initial	artikel	True	Q100266832	Franz Hillmann (Politiker)	1859.0	1926.0	deutscher Politiker (DDP)	1	
+16193	OI-617	Lahusen	Karl	Delmenhorst	Kommerzienrat	male	belegt	voll	feld	True	Q1672868	Carl Lahusen (Unternehmer)	1858.0	1921.0	deutscher Unternehmer	1	
+16202	OI-609	Lahusen	Karl	Delmenhorst	Kommerzienrat	male	belegt	voll	feld	True	Q1672868	Carl Lahusen (Unternehmer)	1858.0	1921.0	deutscher Unternehmer	1	
+16282	IA-1023	Ravene	Louis	Berlin	Kommerzienrat	male	belegt	voll	feld	True	Q1871502	Louis Auguste Ravené	1866.0	1944.0	deutscher Industrieller, Mäzen	1	
+16295	IA-1149	Köhler	Albert	Berlin	Dentist	male	moeglich	voll	feld	True	Q2638339	Albert Köhler (Mediziner)	1850.0	1936.0	deutscher Sanitätsoffizier und Hochschullehrer	2	Albert Köhler (1850-1936).JPG
+16357	IA-3674	Freudenberg	Philipp	Berlin	Kommerzienrat	male	belegt	voll	feld	True	Q33314404	Philipp Freudenberg	1833.0	1919.0	deutscher Couturier, Kaufmann und Kunstsammler	2	Philipp Freudenberg 1860.png
+16393	IA-3958	Pintsch	Julius	Berlin	-	male	moeglich	voll	feld	False	Q1712734	Julius Karl Pintsch	1847.0	1912.0	deutscher Fabrikant und Ingenieur	1	
+16395	IA-3971	Jacoby	Wilhelm	Berlin	Rentier	male	moeglich	voll	artikel	False	Q110019	Wilhelm Jacoby	1855.0	1925.0	deutscher Lustspielautor	6	
+16396	IA-3982	Tesch	Gottlieb	Berlin	-	male	moeglich	voll	feld	False	Q130320783	Gottlieb Tesch	1849.0	1912.0	deutscher Maurermeister und Bauunternehmer in Berlin	2	G Tesch.jpg
+16451	IA-2731	Siemens	Wilhelm	Charlottenburg	Geh.-Rat	male	belegt	voll	artikel	True	Q77274	Georg Wilhelm von Siemens	1855.0	1919.0	deutscher Industrieller	14	Georg Wilhelm von Siemens.jpg
+16464	IA-3018	Frenkel	Hermann	Berlin	Bankier	male	belegt	voll	feld	True	Q5740655	Hermann Frenkel	1850.0	1932.0	Geheimer Kommerzienrat, Partner der Jacquier- und Securius-Bank	2	
+16473	IA-3110	Simon	James	Berlin	Kaufmann	andy	moeglich	voll	feld	True	Q84859	James Simon	1851.0	1932.0	Unternehmer der Kaiserzeit und Kunstmäzen	9	James Simon.png
+16500	IA-3399	Ravene	Louis	Berlin	Kommerzienrat	male	belegt	voll	feld	True	Q1871502	Louis Auguste Ravené	1866.0	1944.0	deutscher Industrieller, Mäzen	1	
+16563	IA-2091	Deutsch	Felix	Berlin	Kommerzienrat	male	belegt	voll	feld	True	Q105216	Felix Deutsch	1858.0	1928.0	deutscher Industrieller	3	Bundesarchiv Bild 102-05933, Felix Deutsch.jpg
+16706	IA-97	Schröder	Karl	Berlin	Ökonom	male	moeglich	voll	feld	True	Q75935	Karl Schröder (Schriftsteller, 1884)	1884.0	1950.0	deutscher Politiker und Schriftsteller	10	
+16723	IA-222	Bleichröder	James	Berlin	-	male	moeglich	voll	feld	False	Q1681344	James von Bleichröder	1859.0	1937.0	deutscher Bankier, Jurist und Kunstsammler (1859-1937)	3	
+16726	IA-248	Schwerdt	Franz	Berlin	-	male	moeglich	voll	artikel	False	Q21544680	Franz Ignaz Schwerdt	1830.0	1916.0	deutscher Klassischer Philologe	1	
+16735	IA-326	Schiller	Richard	Berlin	-	male	moeglich	voll	feld	False	Q1582312	Richard Schiller	1874.0	1941.0	deutscher Politiker (SPD), MdR	2	
+16787	IV-758	Escher	Bernhard	Chemnitz	-	male	moeglich	voll	feld	False	Q131622298	Bernhard Escher	1843.0	1934.0	deutscher Unternehmer	1	
+17004	V-689	Horch	August	Zwickau	Fabrikdirektor	male	belegt	voll	artikel	True	Q58035	August Horch	1868.0	1951.0	deutscher Maschinenbauingenieur und Gründer der Automobilbauunternehmen Horch und Audi	35	August Horch 1906.jpg
+17141	HH-835	Lattmann	August	Hamburg	Rentier	male	moeglich	voll	feld	False	Q762645	August Lattmann	1858.0	1936.0	Hamburger Senator und Bankier	1	
+17161	HH-1097	Deutschmann	-	Hamburg	Oberarzt	unknown	moeglich	offen	feld	True	Q20980100	Richard Deutschmann	1852.0	1935.0	deutscher Augenarzt (1852–1935)	1	
+17166	HH-1208	Emden	Max	Hamburg	Kaufmann	male	belegt	voll	feld	True	Q1912453	Max Emden	1874.0	1940.0	Deutsch-jüdischer Kaufmann und Kunstsammler, von den Nazis als Jude verfolgt	4	MaxEmden.JPG
+17182	MI-457	Koester	Hans	Schwerin	Landwirt	male	belegt	voll	feld	True	Q72206	Hans von Koester	1844.0	1928.0	deutscher Großadmiral (1844–1928)	11	Koester, Admiral Hans von, Agence Rol, BNF Gallica.jpg
+17255	III-1285	Pommer	Max	Leipzig	-	male	moeglich	voll	feld	False	Q1913228	Max Pommer (Architekt)	1847.0	1915.0	deutscher Architekt und Bauunternehmer	3	
+17262	III-1327	Geibel	Karl	Leipzig	Verlagsbuchhändler	male	belegt	voll	feld	True	Q1038221	Carl Geibel (Verleger, 1842)	1842.0	1910.0	deutscher Buchhändler und Verleger	2	
+17271	III-1379	Hupfeld	Ludwig	Leipzig	Fabrikdirektor	male	belegt	voll	feld	True	Q107754	Ludwig Hupfeld	1864.0	1949.0	Leipziger Industrieller	5	
+17299	II-1584	Lingner	A.	Dresden	Geh. Kommerzienrat	unknown	moeglich	initial	artikel	True	Q125103	Karl August Lingner	1861.0	1916.0	deutscher Unternehmer und Philanthrop	3	James Aurig - Karl August Lingner.jpg
+17385	III-1729	Brenneke	W.	Leipzig	Kraftfahrzeughdlr.	unknown	moeglich	initial	feld	True	Q8002114	Wilhelm Brenneke	1865.0	1951.0	deutscher Erfinder	7	Wilhelm Brenneke.JPG
+17398	II-2072	Nacke	E.	Kötitz	Fabrikbesitzer	unknown	moeglich	initial	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+17410	II-2134	Elb	Max	Dresden	Fabrikbesitzer	male	belegt	voll	feld	True	Q54689708	Max Elb	1851.0	1925.0	deutscher Unternehmer	1	
+17417	II-2168	Elb	Max	Dresden	-	nicht_anwendbar	moeglich	voll	feld	False	Q54689708	Max Elb	1851.0	1925.0	deutscher Unternehmer	1	
+17454	II-1808	Nacke	Emil	Kötitz	Fabrikbesitzer	male	belegt	voll	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+17457	II-1829	Ernemann	Heinrich	Dresden	Fabrikdirekt.	male	belegt	voll	feld	True	Q1597152	Heinrich Ernemann	1850.0	1928.0	deutscher Unternehmer	4	Robert Sterl - Bildnis Heinrich Ernemann 1919.jpg
+17492	II-2002	Mey	Bernhard	Sebnitz	Fabrikbesitzer	male	belegt	voll	feld	True	Q21415669	Bernhard Mey	1866.0	1935.0	1866-1935	1	
+17502	II-2046	Nacke	E.	Kötitz	Fabrikbesitzer	unknown	moeglich	initial	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+17544	III-822	Luttitz	-	Grimma	Oberstleutnant und Regimentskommandeur	unknown	moeglich	offen	artikel	True	Q63950679	Horst von Luttitz	1859.0	1917.0	sächsischer Generalmajor	1	
+17548	III-884	Herfurth	Edgar	Leipzig	Zeitungsverleger	male	belegt	voll	feld	True	Q1283929	Edgar Herfurth	1865.0	1950.0	deutscher Verleger	1	
+17573	II-1026	Galewsky	Eugen Iman	Dresden	-	male	moeglich	voll	feld	False	Q11697262	Eugen Galewsky	1864.0	1935.0	deutscher Dermatologe	2	
+17698	III-90	Blüthner	Robert	Leipzig	Fabriksbesitzer	male	belegt	voll	feld	True	Q2156581	Robert Blüthner	1867.0	1932.0	deutscher Jurist und Unternehmer	1	
+17784	HB-184	Biermann	Friedrich Karl	Bremen	Kaufmann	male	belegt	voll	feld	True	Q1460193	Friedrich Karl Biermann	1872.0	1923.0	deutscher Unternehmer, MdBB und Senator	1	
+17824	HH-709	Budge	Henry	Hamburg	-	male	moeglich	voll	feld	False	Q20980046	Henry Budge	1840.0	1928.0	amerikanischer Geschäftsmann deutscher Herkunft	1	
+17856	MI-138	Tiele-Winckler	-	Rothenmoor bei Dahmen	Rittergutsbesitzer	unknown	moeglich	offen	artikel	True	Q1447339	Franz Hubert von Tiele-Winckler	1857.0	1922.0	deutscher Großgrundbesitzer, Montanindustrieller und preußischer Landrat	3	Franz Hubert von Tiele-Winckler.jpg
+18021	S-135	Röhr	Bruno	Weimar	Architekt	male	belegt	voll	feld	True	Q17521737	Bruno Röhr	1875.0	1926.0	deutscher Architekt	3	
+18028	S-221	Ruppe	Hugo	Apolda	Oberingenieur	male	belegt	voll	feld	True	Q1635617	Hugo Ruppe	1879.0	1949.0	deutscher Motorenkonstrukteur	3	
+18065	I-73	Hiller	Gustav	Zittau	-	male	moeglich	voll	feld	False	Q1167384	Gustav Hiller	1863.0	1913.0	deutscher Erfinder und Industrieller	1	
+18183	SR-2	Richter	Adolf	Rudolstadt	Geh. Kommerzienrat und Fabrikbesitzer	male	moeglich	voll	feld	True	Q101176	Adolf Richter (Unternehmer)	1846.0	1910.0	deutscher Unternehmer und Produzent der Anker-Steinbaukästen	6	Friedrich Adolf Richter.jpg
+18227	S-11	Wette	Theodor	Weimar	Arzt	male	belegt	voll	feld	True	Q133759516	Theodor Wette	1864.0	1918.0	deutscher Chirurg und Politiker	2	
+18229	IA-5009	Scherl	August	Berlin	-	nicht_anwendbar	moeglich	voll	feld	False	Q91318	August Scherl	1849.0	1921.0	deutscher Verleger	8	August Scherl, founder and proprietor of the Berliner Lokal-Anzeiger.jpg
+18243	IA-5091	Koppel	Leopold	Berlin	Geh. Komm.-Rat	male	belegt	voll	feld	True	Q92411	Leopold Koppel	1843.0	1933.0	deutsch-jüdischer Bankier	7	
+18247	IA-5132	Grew	Joseph C.	Berlin	Sekretär der amerikanischen Botschaft	male	belegt	voll	artikel	True	Q3267622	Joseph Grew	1880.0	1965.0	US-amerikanischer Diplomat	22	GREW, JOSEPH. HONORABLE LCCN2016860203 (3x4a).jpg
+18261	IA-5226	Valentin	Julius	Berlin	K. Kommerzienrat	male	belegt	voll	feld	True	Q117317969	Wilhelm Julius Valentin	1876.0	1935.0	deutscher Industrieller	1	
+18291	IA-5427	Hellmuth	Friedrich	Berlin	-	male	moeglich	voll	artikel	False	Q21036055	Fritz Hellmuth	1878.0	1939.0	österreichischer Schriftsteller	1	
+18306	IA-5604	Aschinger	August	Charlottenburg	Rentier	male	moeglich	voll	feld	False	Q760833	August Aschinger	1862.0	1911.0	deutscher Unternehmer	3	
+18348	IA-6056	Epstein	Max	Deutsch-Wilmersdorf	Rechtsanwalt	male	belegt	voll	artikel	True	Q28172230	Max Epstein (Schriftsteller)	1874.0	1948.0	deutscher Schriftsteller und Theaterleiter	1	
+18488	IA-4377	Katzenellenbogen	L.	Berlin	Fabrikbesitz.	unknown	moeglich	initial	artikel	True	Q1361426	Ludwig Katzenellenbogen	1877.0	1944.0	Brauereidirektor (1877–1944), Ehemann von Tilla Durieux	3	WP Ludwig Katzenellenbogen.jpg
+18491	IA-4427	Mendelssohn	Robert	Berlin	Bankier	male	belegt	voll	feld	True	Q24068581	Robert von Mendelssohn (der Ältere)	1857.0	1917.0	deutscher Bankier, Kunstsammler und Mäzen	2	6 Michele dipinge Robert.jpg
+18507	IA-4499	Mamroth	Paul	Berlin	Direktor	male	belegt	voll	artikel	True	Q15428507	Paul Mamroth	1859.0	1938.0	deutscher Industrieller und Finanzfachmann	1	
+18562	IA-4742	Mosse	Rudolf	Berlin	-	male	moeglich	voll	feld	False	Q71476	Rudolf Mosse	1843.0	1920.0	Berliner Verleger und Geschäftsmann (1843-1920)	11	RudolfMosse.jpg
+18593	IA-4957	Schrey	Ferdinand	Berlin	Kaufmann	male	belegt	voll	feld	True	Q89791	Ferdinand Schrey	1850.0	1938.0	deutscher Erfinder, Mitbegründer der Stenografie	5	Schrey-ferdinand-1920-07-29-illustrirte-zeitung-bd155-nr4022-s129.jpg
+18606	IE-443	Arnim	-	Zichow b. Gramzow, Uck	Rittergutsbesitzer	male	moeglich	offen	artikel	True	Q2660923	Bernd Graf von Arnim	1868.0	1945.0	preußischer Politiker und Großgrundbesitzer	1	
+18689	ID-977	Ventzki	A.	Graudenz	Kommerzienrat	unknown	moeglich	initial	artikel	True	Q107369991	August Ventzki	1856.0	1922.0	deutscher Ingenieur, Erfinder und Unternehmer	1	
+18710	IE-45	Skopnik	Hugo	Friedenau	Justizrat	male	belegt	voll	artikel	True	Q48013995	Hugo Skopnik	1857.0	1943.0	deutscher Kolonialbeamter	2	
+18865	VS-858	Stroh	Fritz	Offenbach	Kaufmann	male	belegt	voll	artikel	True	Q131389725	Fritz Stroh	1842.0	1920.0	deutscher Verbandsfunktionär, Unternhmer und Mitglied der Ersten Kammer der Landstände des Großherzogtums Hessen	1	
+18884	VS-983	Fredenhagen	Wilhelm	Offenbach	Maschinenfabr.	male	belegt	voll	artikel	True	Q2572698	Wilhelm Fredenhagen	1843.0	1924.0	Offenbacher Maschinenfabrikant	1	
+19055	IIIS-322	Voith	Friedrich	Heidenheim	Geh. Komm.-Rat	male	belegt	voll	artikel	True	Q1462664	Friedrich Voith	1840.0	1913.0	deutscher Ingenieur und Unternehmer	1	
+19143	VIA-508	Mathis	E. E. C.	Straßburg	Automobilgeschäft	unknown	moeglich	initial	feld	True	Q330925	Émile Mathis	1880.0	1956.0	Automobilproduzent	10	Ernest Charles Mathis - 1931.png
+19188	VIA-829	Züblin	Eduard	Straßburg	Ingenieur	male	belegt	voll	artikel	True	Q1290520	Eduard Züblin	1850.0	1916.0	Bauingenieur und Bauunternehmer	3	
+19301	IIIA-100	Daimler	Adolf	Stuttgart	Direktor	male	belegt	voll	artikel	True	Q361191	Adolf Daimler	1871.0	1913.0	deutscher Unternehmer und Mitinhaber der Daimler-Motoren-Gesellschaft (1871–1913)	7	Adolf Daimler 1907.jpg
+19304	IIIA-126	Scharrer	Eduard	Stuttgart	Kaufmann und Konsul	male	belegt	voll	feld	True	Q1289774	Eduard Scharrer	1880.0	1932.0	deutscher Unternehmer	1	
+19307	IIIA-147	Bosch	Robert	Stuttgart	Fabrikant	male	belegt	voll	feld	True	Q71032	Robert Bosch	1861.0	1942.0	deutscher Industrieller	50	Robert Bosch, 1925.jpg
+19314	IIIA-186	Vollmoeller	Karl	Stuttgart	-	male	moeglich	voll	feld	False	Q96028	Karl Gustav Vollmoeller	1878.0	1948.0	deutscher Kosmopolit, als Lyriker dem George-Kreis zugehörig	6	Karl Vollmöller in Los Angeles, 1927.jpg
+19316	IIIA-197	Jobst	Julius	Stuttgart	Geh. Hofrat	male	belegt	voll	feld	True	Q1713111	Julius von Jobst	1839.0	1920.0	Fabrikant und Förderer der Neckarschifffahrt	2	
+19351	IIIA-709	Bauer	Ludwig	Stuttgart	Architekt	male	moeglich	voll	feld	True	Q116052302	Ludwig Bauer (Architekt, 1880)	1880.0	1955.0	deutscher Architekt und Bauunternehmer	1	
+19353	IIIA-716	Bareiß	Konrad	Stuttgart	Fabrikant	male	belegt	voll	artikel	True	Q84263213	Conrad Bareiß	1880.0	1958.0	deutscher Unternehmer und Kunstsammler	1	
+19360	IIIA-744	Bosch	Robert	Stuttgart	Fabrikant	male	belegt	voll	feld	True	Q71032	Robert Bosch	1861.0	1942.0	deutscher Industrieller	50	Robert Bosch, 1925.jpg
+19430	IIID-323	Sigle	Ernst	Kornwestheim	Fabrikant	male	belegt	voll	feld	True	Q1360221	Ernst Sigle	1872.0	1960.0	deutscher Unternehmer	1	
+19450	IIIE-74	Banzhaf	G.	Neckarsulm	Kommerzienrat	unknown	moeglich	initial	artikel	True	Q1539904	Gottlob Banzhaf	1858.0	1930.0	deutscher Unternehmer	2	
+19497	IIIK-301	Johannsen	Otto	Reutlingen	Professor	male	belegt	voll	feld	True	Q29566445	Otto Johannsen	1864.0	1954.0	deutscher Ingenieur	2	
+19509	IIIM-2	Mauthe	Fritz	Schwenningen	Fabrikdirektor	male	belegt	voll	artikel	True	Q23564580	Fritz Mauthe	1875.0	1951.0	deutscher Unternehmer, MdL (Württemberg)	1	
+19637	IVB-3704	Erle	Fritz	Mannheim	Ingenieur	male	belegt	voll	feld	True	Q19955703	Fritz Erle	1875.0	1957.0	deutscher Ingenieur und Motorsportler	4	Fritz Erle.jpg
+19638	IVB-3705	Erle	Fritz	Mannheim	Ingenieur	male	belegt	voll	feld	True	Q19955703	Fritz Erle	1875.0	1957.0	deutscher Ingenieur und Motorsportler	4	Fritz Erle.jpg
+19639	IVB-3712	Reiß	Karl	Mannheim	Geh. Kommerzienrat	male	belegt	voll	feld	True	Q1040192	Carl Reiß (Politiker)	1843.0	1914.0	Unternehmer, Politiker	2	
+19657	IVB-3830	Benz	Richard	Ladenburg	Ingenieur	male	belegt	voll	feld	True	Q20156274	Richard Benz (Rennfahrer)	1874.0	1955.0	deutscher Industrieller und Automobilrennfahrer	2	
+20002	VS-106	Battenberg	Franz Joseph	Darmstadt	-	male	moeglich	voll	artikel	False	Q61246	Franz Joseph von Battenberg	1861.0	1924.0	Mitglied des Hauses Battenberg, einer Nebenlinie des hessischen Herrscherhauses	20	Franz Joseph von Battenberg.jpg
+20029	VS-253	Schaumburg-Lippe	Otto	Darmstadt	-	male	belegt	voll	artikel	True	Q19297770	Otto Heinrich zu Schaumburg-Lippe	1854.0	1935.0	deutscher Adeliger, Prinz aus dem Hause Schaumburg-Lippe	2	
+20030	VS-254	Schaumburg-Lippe	Otto	Darmstadt	-	male	belegt	voll	artikel	True	Q19297770	Otto Heinrich zu Schaumburg-Lippe	1854.0	1935.0	deutscher Adeliger, Prinz aus dem Hause Schaumburg-Lippe	2	
+20051	VS-519	Erbach-Fürstenau	Adalbert	Fürstenau	-	male	belegt	voll	artikel	True	Q65588900	Adalbert zu Erbach-Fürstenau (Politiker, 1861)	1861.0	1944.0	Landtagsabgeordneter Großherzogtum Hessen	3	
+20061	VS-647	Opel	Heinrich Adam	Rüsselsheim	Fabrikant	male	belegt	voll	artikel	True	Q1599611	Heinrich von Opel	1873.0	1928.0	deutscher Unternehmer; Gründer des deutschen Automobilherstellers Opel	4	Heinrich von Opel (1901).jpg
+20161	IVB-3959	Lanz	Karl	Mannheim	Fabrikant	male	belegt	voll	feld	True	Q1732114	Karl Lanz	1873.0	1921.0	deutscher Unternehmer	2	Karl Lanz 1910 (cropped).jpg
+20162	IVB-3960	Lanz	Karl	Mannheim	Fabrikant	male	belegt	voll	feld	True	Q1732114	Karl Lanz	1873.0	1921.0	deutscher Unternehmer	2	Karl Lanz 1910 (cropped).jpg
+20261	IZ-3445	Tietz	Leonhard	Köln	Kaufmann	male	moeglich	voll	feld	True	Q120590	Leonhard Tietz	1849.0	1914.0	deutsch-jüdischer Kaufmann und Warenhaus-Unternehmer	5	Leonhard Tietz.jpg
+20269	IT-1299	Brüning	G.	Höchst am Main	Generaldirektor	unknown	moeglich	initial	artikel	True	Q113497588	Gustav von Brüning (Politiker)	1864.0	1913.0	deutscher Chemiker und Politiker	1	
+20328	IT-1654	Huck	August	Frankfurt am Main	Kaufmann	male	belegt	voll	artikel	True	Q32165100	August Huck	1849.0	1911.0	deutscher Verleger	1	
+20343	IT-1715	Grunelius	-	Hersfeld	Kgl. Landrat	unknown	moeglich	offen	artikel	True	Q18202171	Alexander von Grunelius (Landrat)	1869.0	1938.0	deutscher Beamter und Politiker	1	
+20395	IZ-8346	Klöckner	Peter	Duisburg	Kommerzienrat	male	belegt	voll	feld	True	Q2076333	Peter Klöckner	1863.0	1940.0	deutscher Industrieller & Politiker	3	Peter Klöckner.jpg
+20415	IZ-8670	Schieß	E.	Düsseldorf	Geh. Kommerzienrat	unknown	moeglich	initial	artikel	True	Q1360060	Ernst Schiess	1840.0	1915.0	deutscher Industrieller	1	2015 11 18 DSM Ernst Schiess IMG 4993.JPG
+20482	IZ-7744	Rausenberger	F.	Essen	Fabrikdirektor	unknown	moeglich	initial	artikel	True	Q102265	Fritz Rausenberger	1868.0	1926.0	deutscher Waffentechniker	4	Rausenberger-fritz-1914-12-06-rhein-und-duessel-nr49-s390.jpg
+20505	IZ-7907	Witzel	Oskar	Düsseldorf	Geh. Medizinalrat	male	belegt	voll	artikel	True	Q1792568	Oskar Witzel	1856.0	1925.0	deutscher Mediziner	1	
+20550	IZ-8154	Heye	Hermann	Düsseldorf	Fabrikbesitzer.	male	belegt	voll	artikel	True	Q94856894	Hermann Heye	1865.0	1941.0	deutscher Industrieller	1	Kommerzienrat Hermann Heye (1865–1941).jpg
+20635	IZ-5282	Roth	Karl	Saarbrücken	Kommerzienrat	male	moeglich	voll	feld	True	Q1040286	Carl Roth (Industrieller)	1846.0	1929.0	saarländischer Industrieller	1	
+20636	IZ-5283	Roth	Karl	Saarbrücken	Kommerzienrat	male	moeglich	voll	feld	True	Q1040286	Carl Roth (Industrieller)	1846.0	1929.0	saarländischer Industrieller	1	
+20673	IZ-5679	Burggraef	-	Prüm	Landrat	unknown	moeglich	offen	artikel	True	Q55682297	Joseph Burggraef	1876.0	1942.0	deutscher Landrat	1	
+20676	IZ-6051	Hüser	Alfred	Oberkassel	Fabrikant	male	belegt	voll	artikel	True	Q15455777	Alfred Hüser	1870.0	1938.0	deutscher Bauunternehmer und Verbandsfunktionär	1	
+20727	IZ-6541	Guilleaume	Max	Köln	Kommerz.-Rat	male	belegt	voll	feld	True	Q55850994	Max von Guilleaume	1866.0	1932.0	1866 bis 1932 Beruf/Funktion Fabrikant ; Industrieller ; Geheimer Kommerzienrat Konfession katholischer Vater Namensvarianten Guilleaume, Max von	3	
+20728	IZ-6542	Guilleaume	Max	Köln	Kommerz.-Rat	male	belegt	voll	feld	True	Q55850994	Max von Guilleaume	1866.0	1932.0	1866 bis 1932 Beruf/Funktion Fabrikant ; Industrieller ; Geheimer Kommerzienrat Konfession katholischer Vater Namensvarianten Guilleaume, Max von	3	
+20729	IZ-6551	Langen	Hans	Köln	Fabrikbesitzer	male	mehrdeutig	voll	feld	True	Q1582150	Hans Rudolph von Langen	1863.0	1935.0	deutscher Industrieller und Gutsbesitzer	1	
+20729	IZ-6551	Langen	Hans	Köln	Fabrikbesitzer	male	mehrdeutig	voll	feld	True	Q1694217	Johann Gottlieb von Langen	1858.0	1940.0	deutscher Industrieller	1	
+20731	IZ-6569	Minten	Joseph	Köln	Landrat	male	belegt	voll	artikel	True	Q96197992	Joseph Minten	1862.0	1940.0	deutscher Verwaltungsjurist	1	
+20761	IIA-1027	Littmann	M.	München	Prof. u. Architekt	unknown	moeglich	initial	feld	True	Q67407	Max Littmann	1862.0	1931.0	deutscher Architekt	14	1891 Hochzeit Max und Ida Littmann.jpg
+20762	IIA-1028	Littmann	M.	München	Prof. u. Architekt	unknown	moeglich	initial	feld	True	Q67407	Max Littmann	1862.0	1931.0	deutscher Architekt	14	1891 Hochzeit Max und Ida Littmann.jpg
+20792	IIA-1177	Winklhofer	Johann	München	Rentier	male	moeglich	voll	feld	False	Q1606911	Johann Baptist Winklhofer	1859.0	1949.0	deutscher Mechaniker, Maschinen- und Autobauer, Pionier der deutschen Büromaschinenindustrie	2	Winklhofer-johann-1929-gesellschaft-und-leben-jg03-juli-s37.jpg
+20803	IIA-1239	Montgelas	Maximilian	München	General­major u. Brigadekommandeur	male	mehrdeutig	voll	feld	True	Q94781028	Joseph Maximilian von Montgelas	1870.0	1921.0	deutscher Gutsbesitzer, Mitglied der Bayerischen Ständeversammlung	1	
+20803	IIA-1239	Montgelas	Maximilian	München	General­major u. Brigadekommandeur	male	mehrdeutig	voll	feld	True	Q215183	Maximilian von Montgelas (General)	1860.0	1938.0	deutscher Politiker, Diplomat (Militärattache) und Historiker	9	Max von Montgelas1.jpg
+20856	IIA-183	Pfann	H.	München	Dipl.-Ing. und städt. Hauptlehrer 1.Klasse	unknown	moeglich	initial	artikel	True	Q3126993	Hans Pfann (Bergsteiger)	1873.0	1958.0	deutscher Bergsteiger	5	Hans Pfann.jpg
+20938	IZ-4258	Haniel	Franz	Düsseldorf	Geheimrat	male	belegt	voll	feld	True	Q15434228	Franz Haniel (Industrieller)	1883.0	1965.0	deutscher Großindustrieller	1	
+20940	IZ-4271	Zapp	Adolf	Düsseldorf	Ingenieur	male	belegt	voll	artikel	True	Q15781751	Adolf Zapp	1869.0	1941.0	deutscher Unternehmer	1	
+20953	IZ-4323	Poensgen	Karl	Düsseldorf	Kommerzienrat	male	mehrdeutig	voll	feld	True	Q1040102	Carl Poensgen (Industrieller)	1838.0	1921.0	deutscher Industrieller und Kgl. Preuß. Geheimer Kommerzienrat (1838–1921)	1	Carl Poensgen.jpg
+20953	IZ-4323	Poensgen	Karl	Düsseldorf	Kommerzienrat	male	mehrdeutig	voll	feld	True	Q1040317	Carl Rudolf Poensgen	1863.0	1946.0	Königlich Preußischer Kommerzienrat	1	Poensgen, Carl-Rudolf (1863–1946).jpg
+21003	IIA-1411	Pschorr	Joseph	München	Brauereibesitzer	male	belegt	voll	feld	True	Q15430658	Joseph Pschorr (Brauer, 1867)	1867.0	1942.0	deutscher Brauereibesitzer	2	Photo - Joseph Pschor (1867-1942).jpg
+21025	IIA-1541	Diesel	Rudolf	München	Ingenieur	male	belegt	voll	artikel	True	Q12674	Rudolf Diesel	1858.0	1913.0	deutscher Ingenieur und Erfinder des nach ihm benannten Verbrennungsmotors (1858–1913)	95	Rudolf Diesel2.jpg
+21034	IIA-1596	Knorr	Thomas	München	Verleger	male	moeglich	voll	feld	True	Q94853740	Thomas Knorr (Verleger)	1851.0	1911.0	deutscher Verleger und Kunstsammler	2	
+21040	IIA-1628	Hofmann	Hans	München	Kaufmann	male	moeglich	voll	feld	True	Q1627993	Johannes Wilhelm Hofmann	1876.0	1956.0	deutscher Ingenieur	1	
+21055	IIA-1707	Michel	Karl	München	Kommerzienrat	male	moeglich	voll	feld	True	Q19273651	Karl Michel (Brauer)	1836.0	1922.0	deutscher Bierbrauer	3	Direktor Karl Michel 1907 Beiträge zur Entwicklungsgeschichte der Bierbrauerei.jpg
+21057	IIA-1721	Pschorr	Joseph	München	Kgl. Kommerzienrat	male	belegt	voll	feld	True	Q15430658	Joseph Pschorr (Brauer, 1867)	1867.0	1942.0	deutscher Brauereibesitzer	2	Photo - Joseph Pschor (1867-1942).jpg
+21064	IIA-1764	Michel	Karl	München	K. Kommerzienrat	male	moeglich	voll	feld	True	Q19273651	Karl Michel (Brauer)	1836.0	1922.0	deutscher Bierbrauer	3	Direktor Karl Michel 1907 Beiträge zur Entwicklungsgeschichte der Bierbrauerei.jpg
+21072	IX-1733	Althoff	Theodor	Dortmund	Kaufmann	male	belegt	voll	artikel	True	Q2417305	Theodor Althoff	1858.0	1931.0	deutscher Kaufmann, Textil-Einzelhändler und Warenhaus-Unternehmer	2	
+21248	IM-398	Schultze-Naumburg	-	Saaleck	Professor	unknown	moeglich	offen	feld	True	Q69257	Paul Schultze-Naumburg	1869.0	1949.0	deutscher Architekt, Kunsttheoretiker, Maler, Publizist und Politiker (NSDAP), MdR	13	Paul Schultze-Naumburg.jpg
+21279	IM-762	Etzel	Gustav	Mühlhausen i. Th., Z. Zt. in Paris	Leutnant a. D.	male	belegt	voll	artikel	True	Q28226645	Gustav Etzel	1877.0	1938.0	deutscher Offizier und Landrat	1	
+21282	IM-776	Etzel	Gustav	Mühlhausen i. Th., Z. Zt. in Paris	Leutnant a. D.	male	belegt	voll	artikel	True	Q28226645	Gustav Etzel	1877.0	1938.0	deutscher Offizier und Landrat	1	
+21320	IM--	Hauswaldt	Johann Gottlieb	Magdeburg	-	male	moeglich	voll	feld	False	Q53502325	Hans Hauswaldt	1851.0	1909.0	deutscher Unternehmer, Fotograf und Kristallograph	1	
+21352	IZ-389	Clouth	Franz	Köln	Gummifabrik	male	belegt	voll	feld	True	Q1446489	Franz Clouth	1838.0	1910.0	deutscher Unternehmer und Pionier der Gummiverarbeitung	3	
+21353	IZ-390	Clouth	Franz	Köln	Gummifabrik	male	belegt	voll	feld	True	Q1446489	Franz Clouth	1838.0	1910.0	deutscher Unternehmer und Pionier der Gummiverarbeitung	3	
+21369	IZ-497	Wilisch	Hugo	Königswinter	Fabrikant	male	belegt	voll	artikel	True	Q136635611	Hugo Wilisch	1857.0	1949.0	deutscher Unternehmer	1	
+21458	IZ-3667	Krawinkel	Bernhard	Vollmerhausen	Fabrikant	male	belegt	voll	feld	True	Q55847784	Bernhard Krawinkel	1851.0	1936.0	1851 bis 1936 Geburtsort Bergneustadt (Rheinland) Sterbeort Vollmerhausen bei Gummersbach Beruf/Funktion Textilindustrieller ; Politiker Konfession evangelisch Namensvarianten Krawinkel, Bernhard Krawinkel, Bernhard L. Krawinkel, Bernhard Leopold	1	
+21498	IZ-3972	Schaumburg-Lippe	Adolf	Bonn	-	male	belegt	voll	feld	True	Q51007	Adolf zu Schaumburg-Lippe	1859.0	1916.0	deutscher Adeliger, Prinz aus dem Hause Schaumburg-Lippe	23	AdolfvonSchaumburgLippe.jpg
+21522	IZ-1719	Honigmann	Moritz	Aachen	Fabrikant	male	belegt	voll	feld	True	Q1947958	Moritz Honigmann	1844.0	1918.0	deutscher Chemiker, Erfinder, Bergmann	1	
+21528	IZ-1772	Polis	-	Aachen	Direktor	unknown	moeglich	offen	feld	True	Q2077581	Peter Polis	1869.0	1929.0	deutscher Meteorologe und Direktor des meteorologischen Observatorium Aachens	2	Peter Polis (First Seismological Conference 1901).jpg
+21629	IX-3908	Still	Karl	Recklinghausen	Ingenieur	male	belegt	voll	feld	True	Q1040715	Carl Still	1868.0	1951.0	deutscher Unternehmer	1	
+21844	IY-579	Roberti-Jeßen	-	Posen	Regierungs-Assessor	unknown	moeglich	offen	artikel	True	Q53218043	Udo de Roberti-Jessen	1874.0	1953.0	deutscher Verwaltungsjurist, Landrat in Witkowo	2	
+21856	IZ-891	Coppel	Alexander	Solingen	Fabrik	male	belegt	voll	feld	True	Q2641933	Alexander Coppel	1865.0	1942.0	deutscher Unternehmer	2	
+21881	IZ-1180	Hammacher	-	Aachen	K. Polizeipräsident	unknown	moeglich	offen	feld	True	Q20242786	Karl von Hammacher	1852.0	1936.0	deutscher Verwaltungsjurist und Polizeibeamter	1	
+22068	IS-3676	Mundt	A. C.	Lehrte	Kaufmann	unknown	moeglich	initial	artikel	True	Q35541460	August Mundt	1866.0	1952.0	deutscher Industrieller (1866–1952)	1	
+22112	IT-1863	Stumm	Ferdinand	Holzhausen	-	male	moeglich	voll	artikel	False	Q1327430	Ferdinand Eduard von Stumm	1843.0	1925.0	deutscher Diplomat	2	
+22167	IT-2460	Flesch	-	Frankfurt am Main	Professor, Arzt	unknown	moeglich	offen	feld	True	Q1912502	Max Flesch	1852.0	1943.0	deutscher Anatom, Kriminalanthropologe, Gynäkologe, Sexual- und Sozialreformer	3	
+22168	IT-2468	Sulzbach	Emil	Frankfurt am Main	Kaufmann	male	belegt	voll	feld	True	Q1336900	Emil Sulzbach	1855.0	1932.0	deutscher Bankier, Komponist	1	
+22169	IT-2477	Mouson	Jacques	Frankfurt am Main	Fabrikant	andy	belegt	voll	feld	True	Q39924961	Johann Jacques Mouson	1842.0	1915.0	deutscher Seifen- und Parfümfabrikant	1	
+22170	IT-2493	Simon	Heinrich	Frankfurt am Main	Redakteur	male	moeglich	voll	feld	True	Q1523769	Heinrich Simon (Verleger)	1880.0	1941.0	deutscher Journalist und Verleger	2	Hilsdorf, Jacob - Heinrich Simon (Zeno Fotografie).jpg
+22259	IX-567	Dürkopp	Nikolaus	Bielefeld	Fabrikdirektor	male	belegt	voll	feld	True	Q1991407	Nikolaus Dürkopp	1842.0	1918.0	deutscher Unternehmer und Mechaniker	3	Nikolaus Dürkopp (18420-1918).jpg
+22279	IX-789	Siepmann	Hugo	Warstein	Fabrikant	male	belegt	voll	feld	True	Q112018870	Hugo Siepmann	1868.0	1950.0	deutscher Großindustrieller aus der Unternehmerfamilie Siepmann	3	RHS around 1890.png
+22414	IS-352	Sartorius	Florenz	Göttingen	Maschinenbautechniker	male	belegt	voll	feld	True	Q1429502	Florenz Sartorius	1846.0	1925.0	deutscher Feinmechaniker und Unternehmer	2	
+22563	IT-673	Spieß	Gustav	Schönberg	Arzt	male	belegt	voll	artikel	True	Q61993487	Gustav Spiess	1862.0	1948.0	deutscher Mediziner	1	
+22584	IT-859	Merton	Alfred	Frankfurt	Privatier	male	moeglich	voll	feld	False	Q2645486	Alfred Merton	1878.0	1954.0	deutscher Unternehmer	1	Alfred Merton (Zeitgenossen, 9) - Rudolf Großmann - G 58 004 i M f Neue Kunst Freiburg.png
+22620	IT-1136	Sulzbach	Karl	Frankfurt am Main	Bankier	male	belegt	voll	feld	True	Q17265686	Karl Sulzbach	1859.0	1931.0	deutscher Bankier und Mäzen	1	
+22631	IT-1198	Bonn	Wilhelm	Frankfurt am Main	Rentner	male	moeglich	voll	feld	False	Q2572041	Wilhelm Bonn	1843.0	1910.0	deutscher Bankier	1	
+22682	IT-354	Stumm	Ferdinand	Holzhausen	Kaiserlicher Botschafter a. D.	male	belegt	voll	artikel	True	Q1327430	Ferdinand Eduard von Stumm	1843.0	1925.0	deutscher Diplomat	2	
+22691	IT-404	Schellenberg	Gustav	Wiesbaden	-	male	moeglich	voll	feld	False	Q570881	Gustav Schellenberg	1882.0	1963.0	deutscher Botaniker und Zeitungsverleger (1882-1963)	6	
+22756	IX-930	Gerstein	-	Bochum	Kgl. Polizei-Präsident und Landrat	unknown	moeglich	offen	feld	True	Q1731237	Karl Gerstein	1864.0	1924.0	preußisch-westfälischer Politiker und Wirtschaftsführer	2	Karl Gerstein.JPG
+22810	IX-1611	Althoff	Theodor	Dortmund	Kaufmann	male	belegt	voll	artikel	True	Q2417305	Theodor Althoff	1858.0	1931.0	deutscher Kaufmann, Textil-Einzelhändler und Warenhaus-Unternehmer	2	
+22835	IZ-6668	Meirowsky	Max	Köln	Kaufmann	male	belegt	voll	feld	True	Q1725631	Max Meirowsky	1866.0	1949.0	deutscher Industrieller und Kunstsammler	4	Dr. Max Meirowsky.jpg
+22879	IZ-7120	Zapp	Adolf	Düsseldorf	Ingenieur	male	belegt	voll	artikel	True	Q15781751	Adolf Zapp	1869.0	1941.0	deutscher Unternehmer	1	
+22933	IIN-1055	Schulz	Otto	Nürnberg	Architekt	male	moeglich	voll	feld	True	Q37852066	Otto Schulz (Architekt)	1877.0	1943.0	deutscher Architekt	3	
+22934	IIN-1064	Rieppel	Anton	Nürnberg	K. Baurat und Fabrikdirektor	male	belegt	voll	feld	True	Q596378	Anton von Rieppel	1852.0	1926.0	deutscher Statiker, Maschinenbauer und Industrieller	2	Rieppel.jpg
+23023	IID-910	Adt	Eduard	Ensheim	K. Kommerzienrat	male	belegt	voll	feld	True	Q1287866	Eduard Adt	1850.0	1919.0	deutscher Fabrikant, Bürgermeister und Politiker, MdR	3	Eduard Adt.jpg
+23034	IIE-20	Oberdorfer	Simon	Regensburg	Kaufmann	male	belegt	voll	feld	True	Q972046	Simon Oberdorfer	1872.0	1943.0	deutscher Unternehmer, Kunstradfahrer und Opfer des Holocaust	2	
+23041	IIE-55	Oberdorfer	Simon	Regensburg	Kaufmann	male	belegt	voll	feld	True	Q972046	Simon Oberdorfer	1872.0	1943.0	deutscher Unternehmer, Kunstradfahrer und Opfer des Holocaust	2	
+23042	IIE-56	Oberdorfer	Simon	Regensburg	Kaufmann	male	belegt	voll	feld	True	Q972046	Simon Oberdorfer	1872.0	1943.0	deutscher Unternehmer, Kunstradfahrer und Opfer des Holocaust	2	
+23087	IIH-30	Frölich	Ludwig	Bayreuth	Rechtsanwalt	male	belegt	voll	feld	True	Q140032639	Ludwig Frölich	1870.0	1960.0	deutscher Rechtsanwalt und Mitglied des Bayerischen Landtags	1	
+23301	IIB-1051	Holzhey	Anton	Schongau	Fabrikdirektor	male	belegt	voll	artikel	True	Q15783674	Anton Holzhey	1875.0	1945.0	deutscher Papierfabrikant	1	
+23364	IIC-20	Harlander	Alois	Landshut	Baumeister	male	belegt	voll	feld	True	Q14630837	Alois Harlander	1870.0	1953.0	deutscher Bauunternehmer	1	
+23386	IID-293	Pfaff	G. M.	Kaiserslautern	Fabrikant	unknown	moeglich	initial	feld	True	Q27907133	Georg Pfaff	1853.0	1917.0	deutscher Unternehmer und Nähmaschinenfabrikant	1	
+23507	IIC--	Poschinger	F.	Buchenau	Fabrikbes.	male	moeglich	initial	feld	True	Q55859073	Ferdinand II. von Poschinger	1857.0	1921.0	Glasfabrikant und Gutsbesitzer	1	
+23508	IIC-724	Poschinger	F.	Buchenau	Fabrikbes.	male	moeglich	initial	feld	True	Q55859073	Ferdinand II. von Poschinger	1857.0	1921.0	Glasfabrikant und Gutsbesitzer	1	
+23643	IM-2111	Glatschke	Bruno	Falkenberg	-	male	moeglich	voll	artikel	False	Q993281	Bruno Glatschke	1869.0	1944.0	deutscher Mediziner	1	
+23822	IM-47	Polte	Eugen	Magdeburg	K. Kommerzienrat	male	belegt	voll	feld	True	Q1372821	Eugen Polte	1849.0	1911.0	deutscher Ingenieur und Unternehmer	2	
+24046	IK-1043	Schwerin	Ernst	Breslau	Fabrikbesitzer	male	belegt	voll	feld	True	Q1360180	Ernst Schwerin	1869.0	1946.0	deutscher Unternehmer	1	
+24164	IH-424	Stoewer	-	Stettin, Neu-Westend	Fabrikbesitzer	unknown	moeglich	offen	artikel	True	Q826006	Bernhard Stoewer	1834.0	1908.0	deutscher Mechaniker und Unternehmer (Stettin)	1	
+24214	IH-991	Brüning	-	Stolp	Kgl. Landrat	unknown	moeglich	offen	artikel	True	Q19513841	Walter von Brüning	1869.0	1947.0	deutscher Verwaltungsbeamter, Rittergutsbesitzer, Parlamentarier und Bibliophiler	1	
+24423	IP-1004	Preußen	Heinrich	Kiel	Kgl. Hoheit	male	belegt	voll	artikel	True	Q57569	Heinrich von Preußen (1862–1929)	1862.0	1929.0	preußischer Prinz, Marineoffizier, Großadmiral	33	Prince Henry of Prussia (1862-1929).png
+24579	IIU-21	Montgelas	M.	Würzburg	Generalmajor	male	moeglich	initial	artikel	True	Q215183	Maximilian von Montgelas (General)	1860.0	1938.0	deutscher Politiker, Diplomat (Militärattache) und Historiker	9	Max von Montgelas1.jpg
+24599	IIU-256	Schlagintweit	F.	Brückenau (Bad)	Spezialarzt	unknown	moeglich	initial	artikel	True	Q29174991	Felix Schlagintweit	1868.0	1950.0	deutscher Arzt und Schriftsteller	2	Felix Schlagintweit.jpg
+24626	IIU-879	Sachs	Ernst	Schweinfurt	Fabrikant	male	moeglich	voll	feld	True	Q108198	Ernst Sachs (Unternehmer)	1867.0	1932.0	deutscher Erfinder	8	Sachs11.jpg
+24727	IVB-2011	Schottelius	M.	Freiburg	Professor	unknown	moeglich	initial	artikel	True	Q15450546	Max Schottelius	1849.0	1919.0	deutscher Mediziner und Hochschullehrer	2	
+24733	IVB-2052	Brenzinger	Heinrich	Freiburg	Fabrikant	male	belegt	voll	artikel	True	Q1596834	Heinrich Brenzinger	1879.0	1960.0	deutscher Bauingenieur und Bauunternehmer	2	Freiburg Am Tisch; (Heinrich) Brenzinger, (Anton) Dichtel, Krumbach - W134Nr.051526 - Willy Pragher (cropped Brenzinger).jpg
+24839	A-512	Anhalt	Aribert	Dessau	-	male	moeglich	voll	artikel	False	Q572145	Aribert von Anhalt	1864.0	1933.0	Regent von Anhalt	21	Prince Aribert of Anhalt.jpg
+24896	HH-537	Lavy	Charles	Hamburg	Kaufmann	andy	belegt	voll	feld	True	Q1065290	Charles Lavy	1842.0	1928.0	Hamburger Kaufmann und Industrieller, MdHB	3	
+24897	HH-498	Götzen	-	Hamburg	Preuß. Gesandter	male	moeglich	offen	artikel	True	Q66695	Gustav Adolf von Götzen	1866.0	1910.0	deutscher Ostafrikaforscher und Gouverneur von Deutsch-Ostafrika	22	Gustav Adolf von Götzen.jpg
+24948	OI-283	Lauw	August	Bockhorn	Ziegeleibesitzer	male	belegt	voll	feld	True	Q43557119	August Lauw	1826.0	1917.0	deutscher Unternehmer	1	
+25164	IA-4579	Hirschberg	Julius	Berlin	Rentner	male	moeglich	voll	feld	False	Q75103	Julius Hirschberg	1843.0	1925.0	deutscher Augenarzt, Hochschullehrer und Medizinhistoriker (1843–1925)	10	Julius Hirschberg.jpg
+25165	IA-4586	Harlander	Karl	Berlin	Major	male	belegt	voll	artikel	True	Q18628062	Karl Harlander	1861.0	1936.0	bayerischer Generalleutnant	1	
+25185	IA-4770	Landau	-	Berlin	Professor, Geheimer Medizinalrat	unknown	mehrdeutig	offen	feld	True	Q820374	Leopold Landau (Mediziner)	1848.0	1920.0	deutscher Mediziner	10	Leopold Landau.jpg
+25185	IA-4770	Landau	-	Berlin	Professor, Geheimer Medizinalrat	unknown	mehrdeutig	offen	feld	True	Q94790035	Theodor Landau	1861.0	1932.0	deutscher Mediziner	1	
+25212	IA-4945	Cambon	Jules	Berlin	Franz. Botschafter	andy	belegt	voll	artikel	True	Q706123	Jules Cambon	1845.0	1935.0	französischer Diplomat	21	Jules Cambon.jpg
+25219	IA-4988	Mankiewitz	Paul	Berlin	Bankdirektor	male	belegt	voll	artikel	True	Q2061103	Paul Mankiewitz	1857.0	1924.0	deutscher Bankier	2	
+25265	IA-5260	Hirschberg	Leopold	Berlin	-	male	moeglich	voll	feld	False	Q1819686	Leopold Hirschberg	1867.0	1929.0	deutscher Musikwissenschaftler	1	
+25278	IA-5348	Schrey	Ferdinand	Berlin	-	male	moeglich	voll	feld	False	Q89791	Ferdinand Schrey	1850.0	1938.0	deutscher Erfinder, Mitbegründer der Stenografie	5	Schrey-ferdinand-1920-07-29-illustrirte-zeitung-bd155-nr4022-s129.jpg
+25300	IA-5514	Siemens	Arnold	Berlin	-	male	moeglich	voll	feld	False	Q77913	Arnold von Siemens	1853.0	1918.0	deutscher Industrieller und Politiker	9	Arnold-von-Siemens.jpg
+25381	IC-8	Rehn	Eduard	Königsberg	Arzt	male	belegt	voll	artikel	True	Q1289631	Eduard Rehn	1880.0	1972.0	deutscher Chirurg	1	
+25395	IC-87	Heumann	Felix	Königsberg	Fabrikbesitzer	male	belegt	voll	feld	True	Q51953157	Felix Heumann	1869.0	1932.0	deutscher Maschinenbau-Ingenieur und Unternehmer	1	
+25485	IE-934	Wilkins	E.	Hornow	Landrat u.Rittergutsbes.	unknown	moeglich	initial	artikel	True	Q18620912	Erwin Wilkins	1868.0	1940.0	deutscher Verwaltungsbeamter und Rittergutsbesitzer	1	
+25592	IE-1645	Wollank	Otto	Groß-Glienicke	Rittergutsbesitzer	male	belegt	voll	artikel	True	Q25323661	Otto von Wollank	1862.0	1929.0	deutscher Landwirt und Gutsbesitzer	1	
+25594	IE-1631	Schurig	-	Etzin	Gutsbesitzer	unknown	moeglich	offen	artikel	True	Q94931823	Arthur Schurig (Landwirt)	1869.0	1932.0	deutscher Landwirt, Gutspächter, Agrarwissenschaftler und Fabrikant	1	
+25597	IE-1817	Reichstein	-	Brandenburg	Fabrikbesitzer	nicht_anwendbar	moeglich	offen	artikel	True	Q55848003	Carl Reichstein	1847.0	1931.0	Deutscher Fabrikant (Herstellung von Kinderwagen, Fahrrädern und Automobilen)	2	
+25902	B-47	Löbbecke	Alfred	Braunschweig	Kaufmann	male	belegt	voll	feld	True	Q55844655	Alfred Löbbecke	1855.0	1944.0	deutscher Bankier	1	
+25939	HB-28	Schreyer	Julius	Bremen	Kaufmann	male	belegt	voll	artikel	True	Q1460117	Friedrich Julius Schreyer	1861.0	1932.0	deutscher Unternehmer	1	
+26077	RJ-23	Schulenburg	Paul	Gera	Kaufmann	male	belegt	voll	feld	True	Q51003381	Paul Schulenburg	1871.0	1937.0	deutscher Unternehmer und Mäzen	2	
+26175	II-2288	Nacke	Emil Hermann	Kötitz	Fabrikbesitzer	male	belegt	voll	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+26202	II-2360	Lingner	Karl A.	Dresden	Kommerzienrat	male	belegt	voll	artikel	True	Q125103	Karl August Lingner	1861.0	1916.0	deutscher Unternehmer und Philanthrop	3	James Aurig - Karl August Lingner.jpg
+26283	IA-1495	Frenkel	Hermann	Berlin	Bankier	male	belegt	voll	feld	True	Q5740655	Hermann Frenkel	1850.0	1932.0	Geheimer Kommerzienrat, Partner der Jacquier- und Securius-Bank	2	
+26316	IA-2733	Steinthal	Max	Charlottenburg	Kommerzienrat	male	belegt	voll	artikel	True	Q1913493	Max Steinthal	1850.0	1940.0	deutscher Bankier (1850-1940)	4	1893 Max-Steinthal.jpg
+26341	IA-3028	Bamberg	Hermann	Berlin	Kommerzienrat	male	belegt	voll	feld	True	Q1610600	Hermann Bamberg	1846.0	1928.0	deutsch-jüdischer Kaufmann und Berliner Kommunalpolitiker	2	
+26347	IA-3089	Goldberger	L.	Berlin	Geh. Kommerz.-Rat	unknown	moeglich	initial	feld	True	Q55847547	Ludwig Max Goldberger	1848.0	1913.0	Bankier und Wirtschaftspolitiker; Konfession jüdisch	1	Ludwig Max Goldberger 1896.jpg
+26438	IA-2053	Mankiewitz	Paul	Berlin	Direktor	male	belegt	voll	artikel	True	Q2061103	Paul Mankiewitz	1857.0	1924.0	deutscher Bankier	2	
+26483	IA-3550	Scherl	August	Berlin	-	nicht_anwendbar	moeglich	voll	feld	False	Q91318	August Scherl	1849.0	1921.0	deutscher Verleger	8	August Scherl, founder and proprietor of the Berliner Lokal-Anzeiger.jpg
+26489	IA-3599	Simon	James	Berlin	Kaufmann	andy	moeglich	voll	feld	True	Q84859	James Simon	1851.0	1932.0	Unternehmer der Kaiserzeit und Kunstmäzen	9	James Simon.png
+26524	IA-3891	Scherl	August	Berlin	-	male	moeglich	voll	feld	False	Q91318	August Scherl	1849.0	1921.0	deutscher Verleger	8	August Scherl, founder and proprietor of the Berliner Lokal-Anzeiger.jpg
+26527	IA-3914	Frenkel	Hermann	Berlin	-	male	moeglich	voll	feld	False	Q5740655	Hermann Frenkel	1850.0	1932.0	Geheimer Kommerzienrat, Partner der Jacquier- und Securius-Bank	2	
+26531	IA-3944	Cords	Gustav	Berlin	-	male	moeglich	voll	feld	False	Q1555724	Gustav Cords	1870.0	1951.0	deutscher Komponist	3	
+26561	IA-4195	Oliven	Oskar	Berlin	Direktor	male	belegt	voll	artikel	True	Q1303615	Oskar Oliven	1870.0	1939.0	deutscher Unternehmer	1	
+26710	IA-474	Tornau	Otto	Berlin	-	male	moeglich	voll	artikel	False	Q2040802	Otto Tornau	1886.0	1982.0	deutscher Pflanzenbauwissenschaftler	1	
+26808	IV-701	Esche	Herbert Eugen	Chemnitz	Kaufmann	male	belegt	voll	feld	True	Q1274287	Herbert Eugen Esche	1874.0	1962.0	deutscher Textilunternehmer und Kunstmäzen	4	Herbert E Esche 1898 Portrait Raupp.jpg
+26864	IV-1016	Pöge	W.	Chemnitz	Ingenieur u. Fabrikdir.	unknown	moeglich	initial	artikel	True	Q111072	Willy Pöge	1869.0	1914.0	deutscher Unternehmer, Pferde-, Rad- und Motorsportler	8	Willy Pöge, vainqueur sur Mercedes de la Course de Westend à l'hippodrome de Berlin, en octobre 1903.jpg
+26958	V-281	Bauer	Alwin	Aue	Fabrikbesitzer	male	moeglich	voll	feld	True	Q449785	Alwin Bauer	1856.0	1928.0	deutscher Unternehmer und nationalliberaler Politiker, MdL (Königreich Sachsen)	2	Alwin Bauer.jpg
+26992	HB-183	Francke	Karl	Bremen	Fabrikant	male	belegt	voll	feld	True	Q1037805	Carl Francke	1843.0	1931.0	deutscher Industrieller, Handwerker und Unternehmer	1	
+26993	HB-173	Leisewitz	Lambert	Bremen	Kaufmann	male	belegt	voll	feld	True	Q1384285	Lambert Leisewitz	1846.0	1909.0	deutscher Kaufmann und Politiker, MdBB	2	
+27035	HL-11	Dräger	Bernhard	Lübeck	Fabrikant	male	belegt	voll	feld	True	Q26998165	Bernhard Dräger	1870.0	1928.0	deutscher Ingenieur und Fabrikant; entwickelte den ersten Narkose-Automaten der Welt sowie tragbare Atemgeräte.	3	Draeger-bernhard-in-die-heimat-jg27-1917-heft02-februar1917-S027.jpg
+27091	S-304	Appelius	-	Eisenach	Rechtsanwalt	unknown	moeglich	offen	feld	True	Q2644643	Alfred Appelius	1858.0	1932.0	deutscher Politiker, Landtagspräsident (SWE)	2	Alfred appelius.jpg
+27095	S-347	Schürmann	Gustav	Eisenach	Ingenieur	male	belegt	voll	artikel	True	Q55843343	Gustav Schürmann	1872.0	1962.0	deutscher Ingenieur und Unternehmer	1	
+27214	III-1400	Pagenstecher	A.	Steinbach	Rittergutsbesitzer	unknown	moeglich	initial	artikel	True	Q28916395	Alexander Pagenstecher (Politiker)	1862.0	1928.0	deutscher Rittergutsbesitzer, Offizier und Politiker	2	701. Pagenstecher, Alexander B.png
+27278	B-197	Büssing	Heinrich	Braunschweig	Fabrikbesitzer	male	belegt	voll	feld	True	Q326500	Heinrich Büssing	1843.0	1929.0	deutscher Konstrukteur und Unternehmensgründer	7	Heinrich Büssing (1843-1929).jpg
+27284	HH-404	Traun	-	Hamburg	Fabrikanten	nicht_anwendbar	moeglich	offen	feld	True	Q98849	Heinrich Traun	1838.0	1909.0	deutscher Industrieller und Politiker, MdHB, Senator	3	Heinrich Traun 1905.jpg
+27299	HH-314	Sudeck	Paul	Hamburg	Oberarzt	male	belegt	voll	artikel	True	Q107383	Paul Sudeck	1866.0	1945.0	deutscher Chirurg	3	Paul Sudeck.JPG
+27312	HH-262	Budge	Henry	Hamburg	Kaufmann	male	belegt	voll	feld	True	Q20980046	Henry Budge	1840.0	1928.0	amerikanischer Geschäftsmann deutscher Herkunft	1	
+27325	HH-460	Emden	Max	Hamburg	Kaufmann	male	belegt	voll	feld	True	Q1912453	Max Emden	1874.0	1940.0	Deutsch-jüdischer Kaufmann und Kunstsammler, von den Nazis als Jude verfolgt	4	MaxEmden.JPG
+27421	SS-76	Ley	Alfred	Arnstadt	Fabrikbesitzer	male	moeglich	voll	feld	True	Q2645405	Alfred Ley	1873.0	1945.0	Pionier des deutschen Automobilbaus	3	19240515 Alfred Ley.jpg
+27504	III-1582	Heine	Fritz Ferdinand	Leipzig	Dipl.-Ingenieur	male	moeglich	voll	feld	True	Q5503939	Friedrich Wilhelm Heine	1845.0	1921.0	deutscher Maler, Illustrator und Kriegsberichterstatter und -zeichner, US-amerikanischer Unternehmer und Lehrer	7	Friedrich Wilhelm Heine portrait-photograph.jpg
+27548	B-10	Jüdel	Max	Braunschweig	Geh. Kommerzienrat	male	belegt	voll	feld	True	Q1912795	Max Jüdel	1845.0	1910.0	deutscher Industrieller, Hersteller von Eisenbahn-Signaltechnik (1845–1910)	2	
+27766	II-2041	Arnhold	Georg	Dresden	Kommerzienrat	male	belegt	voll	artikel	True	Q105744	Georg Arnhold	1859.0	1926.0	deutsch-jüdischer Bankier und Pazifist	4	
+27802	III-144	Bleichert	Paul	Leipzig	Konsul u. Fabriksbes.	male	belegt	voll	feld	True	Q18629733	Paul von Bleichert	1877.0	1938.0	deutscher Großindustrieller und Kunstsammler (1877-1938)	1	
+28061	IK-1599	Friedenthal	-	Breslau	Arzt	unknown	moeglich	offen	feld	True	Q1375712	Hans Wilhelm Carl Friedenthal	1870.0	1942.0	deutscher Anthropologe und Physiologe	3	
+28067	IK-1627	Schwerin	Ernst	Breslau	Fabrikbesitzer	male	belegt	voll	feld	True	Q1360180	Ernst Schwerin	1869.0	1946.0	deutscher Unternehmer	1	
+28077	IK-1784	Magnis	Anton	Eckersdorf	Rittergutsbes.	male	belegt	voll	artikel	True	Q97689	Anton Franz von Magnis	1862.0	1944.0	deutscher Bergwerksbesitzer und Politiker (Zentrum), MdR	4	
+28151	IK-3332	Hohenau	Fritz	Ochelhermsdorf, Kreis Grünberg	-	male	belegt	voll	artikel	True	Q86181	Friedrich von Hohenau	1857.0	1914.0	deutscher Adliger	12	Friedrich Graf von Hohenau (1857-1914).png
+28240	HH-6	Brodersen	J. E. H.	Hamburg	Hauptlehrer	unknown	moeglich	initial	feld	True	Q16605083	Johannes Brodersen	1878.0	1970.0	deutscher Anatom und Hochschullehrer	2	Johannes Brodersen.jpg
+28266	HH-189	Warburg	Max	Hamburg	Kaufmann	male	belegt	voll	feld	True	Q67580	Max Warburg	1867.0	1946.0	deutscher Bankier und Politiker, MdHB	14	Max Warburg 1905.jpg
+28323	HB-68	Lahusen	Gustav	Bremen	Kaufmann	male	belegt	voll	feld	True	Q1556134	Gustav Lahusen	1854.0	1939.0	Kaufmann und Unternehmer	1	
+28329	HB-148	Stapelfeldt	Franz	Bremen	Kaufmann·	male	belegt	voll	feld	True	Q1449139	Franz Stapelfeldt	1877.0	1954.0	deutscher Werftdirektor	1	
+28330	HB-75	Wiegand	Heinrich	Bremen	Generaldirektor des Nordd. Lloyd	male	moeglich	voll	feld	True	Q101207	Heinrich Wiegand (Reeder)	1855.0	1909.0	deutscher Anwalt, Direktor und Generaldirektor des Norddeutschen Lloyds	6	Wiegand-heinrich-reeder-1909-04-18-schwaebisches-bilderblatt-jg02-nr16-s02.jpg
+28372	B-145	Oehmke	Paul	Braunschweig	Hof- u. Kreistierarzt	male	belegt	voll	feld	True	Q18026686	Paul Oehmke	1867.0	1943.0	deutscher Tierarzt	1	
+28383	B-161	Jüdel	Max	Braunschweig	-	nicht_anwendbar	moeglich	voll	feld	False	Q1912795	Max Jüdel	1845.0	1910.0	deutscher Industrieller, Hersteller von Eisenbahn-Signaltechnik (1845–1910)	2	
+28452	B-6	Löbbecke	Alfred	Braunschweig	Kaufmann	male	belegt	voll	feld	True	Q55844655	Alfred Löbbecke	1855.0	1944.0	deutscher Bankier	1	
+28496	IZ-6593	Clouth	Franz	Köln	Fabrikant	male	belegt	voll	feld	True	Q1446489	Franz Clouth	1838.0	1910.0	deutscher Unternehmer und Pionier der Gummiverarbeitung	3	
+28520	IZ-6961	Joest	Karl	Haus Eichholz	Rittergutsbesitzer	male	belegt	voll	artikel	True	Q1039012	Carl Joest	1858.0	1942.0	deutscher Rittergutsbesitzer, Unternehmer und Politiker	1	Joest.jpg
+28538	IZ-7107	Lueg	H.	Düsseldorf	Geheimrat	unknown	moeglich	initial	feld	True	Q1598227	Heinrich Lueg	1840.0	1917.0	deutscher Industrieller und Stadtverordneter	2	Heinrich Lueg (1840-1917).jpg
+28545	IZ-7140	Gahlen	Hugo	Düsseldorf	Rentner	male	moeglich	voll	feld	False	Q19959521	Hugo von Gahlen (Unternehmer, 1860)	1860.0	1933.0	deutscher Unternehmer	1	
+28631	IZ-3403	Langen	Gottlieb	Köln	Fabrikbesitzer	male	moeglich	voll	feld	True	Q1694217	Johann Gottlieb von Langen	1858.0	1940.0	deutscher Industrieller	1	
+28654	IZ-3546	Galen	-	Bonn	Landrat	male	mehrdeutig	offen	feld	True	Q55682332	August von Galen	1866.0	1912.0	deutscher Landrat	1	
+28654	IZ-3546	Galen	-	Bonn	Landrat	male	mehrdeutig	offen	artikel	True	Q1461036	Friedrich Mathias von Galen	1865.0	1918.0	deutscher Gutsbesitzer und Politiker (Zentrum), MdR	4	Friedrich Mathias von Galen 1911.jpg
+28664	IZ-3619	Gerdes	Hermann	Waldbröl	Landrat	male	belegt	voll	artikel	True	Q94818388	Hermann Gerdes	1867.0	1957.0	deutscher Verwaltungsbeamter, Jurist und Landrat	1	
+28665	IZ-3620	Gerdes	Hermann	Waldbröl	Landrat	male	belegt	voll	artikel	True	Q94818388	Hermann Gerdes	1867.0	1957.0	deutscher Verwaltungsbeamter, Jurist und Landrat	1	
+28728	IZ-905	Schnitzler	-	Trier	Arzt	unknown	moeglich	offen	artikel	True	Q44331	Arthur Schnitzler	1862.0	1931.0	österreichischer Arzt, Erzähler und Dramatiker (1862–1931)	84	Arthur Schnitzler 1912.jpg
+28756	IZ-1198	Heusch	Hugo	Aachen	Kaufmann	male	belegt	voll	feld	True	Q1288366	Eduard Friedrich Hugo Heusch	1865.0	1937.0	deutscher Unternehmer	2	Eduard Heusch.jpg
+28800	IZ-1526	Fremery	Max	Oberbruch	Fabrikbesitzer	male	belegt	voll	artikel	True	Q15431204	Max Fremery	1859.0	1932.0	deutscher Chemiker und Unternehmer	4	
+28811	IZ-1627	Peill	Leopold	Düren	Geh. Kommerz.-Rat	male	belegt	voll	feld	True	Q1819787	Leopold Peill	1872.0	1941.0	deutscher Fabrikant	1	
+28889	IZ-2577	Osterroth	Artur	Oberwesel	Rittergutsbes.	male	belegt	voll	feld	True	Q102178948	Artur von Osterroth	1884.0	1953.0	deutscher Jurist, Landwirt und Rennrodler	2	Deutsche Rodelmeisterschaften 1912.jpg
+28928	IZ-4415	Gillhausen	Gisbert	Essen	Fabrikdirektor	male	belegt	voll	artikel	True	Q1731484	Gisbert Gillhausen	1856.0	1917.0	deutscher Bauingenieur, Industrie-Manager, Stadtverordneter	1	
+28965	IZ-5287	Röchling	-	Saarbrücken	Geh. Kommerzienrat	unknown	mehrdeutig	offen	feld	True	Q113469	Carl Röchling (Industrieller)	1827.0	1910.0	deutscher Industrieller	3	Röchling Carl.jpg
+28965	IZ-5287	Röchling	-	Saarbrücken	Geh. Kommerzienrat	unknown	mehrdeutig	offen	artikel	True	Q91364	Hermann Röchling	1872.0	1955.0	deutscher Industrieller, Wehrwirtschaftsführer des Dritten Reiches	8	Dr. Hermann Röchling 1872-1955.jpg
+28965	IZ-5287	Röchling	-	Saarbrücken	Geh. Kommerzienrat	unknown	mehrdeutig	offen	feld	True	Q55843315	Louis Röchling	1863.0	1926.0	deutscher Unternehmer in der Montanindustrie und Mitglied des Rheinischen Provinziallandtages	1	
+28965	IZ-5287	Röchling	-	Saarbrücken	Geh. Kommerzienrat	unknown	mehrdeutig	offen	feld	True	Q55859954	Paul Röchling	1854.0	1921.0	deutscher Unternehmer	1	
+28965	IZ-5287	Röchling	-	Saarbrücken	Geh. Kommerzienrat	unknown	mehrdeutig	offen	feld	True	Q55859959	Robert Röchling	1877.0	1948.0	1877 bis 1948 Beruf/Funktion Unternehmer Konfession evangelisch Namensvarianten Röchling, Robert	2	
+28966	IZ-5295	Miquel	-	Saarbrücken	Kgl. Landrat	unknown	moeglich	offen	artikel	True	Q2547540	Walther von Miquel	1869.0	1945.0	deutscher Verwaltungsjurist und preußischer Regierungspräsident (1869–1945)	3	
+28971	IZ-5349	Röchling	-	Saarbrücken	Hüttenbesitzer	nicht_anwendbar	mehrdeutig	offen	feld	True	Q113469	Carl Röchling (Industrieller)	1827.0	1910.0	deutscher Industrieller	3	Röchling Carl.jpg
+28971	IZ-5349	Röchling	-	Saarbrücken	Hüttenbesitzer	nicht_anwendbar	mehrdeutig	offen	artikel	True	Q91364	Hermann Röchling	1872.0	1955.0	deutscher Industrieller, Wehrwirtschaftsführer des Dritten Reiches	8	Dr. Hermann Röchling 1872-1955.jpg
+28971	IZ-5349	Röchling	-	Saarbrücken	Hüttenbesitzer	nicht_anwendbar	mehrdeutig	offen	feld	True	Q55843315	Louis Röchling	1863.0	1926.0	deutscher Unternehmer in der Montanindustrie und Mitglied des Rheinischen Provinziallandtages	1	
+28971	IZ-5349	Röchling	-	Saarbrücken	Hüttenbesitzer	nicht_anwendbar	mehrdeutig	offen	feld	True	Q55859954	Paul Röchling	1854.0	1921.0	deutscher Unternehmer	1	
+28971	IZ-5349	Röchling	-	Saarbrücken	Hüttenbesitzer	nicht_anwendbar	mehrdeutig	offen	feld	True	Q55859959	Robert Röchling	1877.0	1948.0	1877 bis 1948 Beruf/Funktion Unternehmer Konfession evangelisch Namensvarianten Röchling, Robert	2	
+29047	IZ-6506	Hagen	Louis	Köln	Kommerzienrat	male	moeglich	voll	feld	True	Q1871710	Louis Hagen	1855.0	1932.0	deutscher Bankier	2	
+29188	IZ-661	Duisberg	C.	Elberfeld	Professor	unknown	moeglich	initial	artikel	True	Q72175	Carl Duisberg	1861.0	1935.0	deutscher Chemiker und Industrieller	15	Carl duisberg.jpg
+29265	IVB-2002	Herder	Hermann	Freiburg	Verlagsbuchhdl.	male	belegt	voll	artikel	True	Q1121637	Hermann Herder (Verleger, 1864)	1864.0	1937.0	deutscher Verleger, Geschäftsleiter der Verlagsgruppe Herder (1888–1937)	1	
+29373	IVB-7106	Holfelder	Emil	Wiesloch	Kaufmann	male	belegt	voll	feld	True	Q1336228	Emil Holfelder	1877.0	1956.0	deutscher Fabrikant	1	
+29409	IIIT-301	Gunßer	Hermann	Schorndorf	Hotelbesitzer	male	belegt	voll	feld	True	Q1611311	Hermann Gunßer	1871.0	1934.0	deutscher Gastwirt und Politiker (FP, FVP), MdR	4	Gunsser-hermann-1912-s499.jpg
+29436	IIIY-19	Steiner	Mut	Laupheim	Schloßgutsbesitzer	unknown	moeglich	voll	feld	True	Q22694043	Mut Steiner	1876.0	1957.0	deutscher Landwirt	1	
+29450	IIIY-371	Burk	-	Weingarten	Stabsarzt	unknown	moeglich	offen	artikel	True	Q15453966	Rudolf von Burk	1841.0	1924.0	württembergischer Sanitätsoffizier, Generalarzt	2	Rudolf von Burk.JPG
+29460	IIIY-501	Mißmahl	-	Riedlingen	Oberamtsarzt	unknown	moeglich	offen	feld	True	Q2582073	Willy Mißmahl	1885.0	1964.0	deutscher Chirurg	1	
+29461	IIIY-502	Mißmahl	-	Riedlingen	Oberamtsarzt	unknown	moeglich	offen	feld	True	Q2582073	Willy Mißmahl	1885.0	1964.0	deutscher Chirurg	1	
+29506	IID-619	Maxon	Ernst	Landau	prakt. Arzt	male	belegt	voll	artikel	True	Q1246491	Ernst Maxon	1867.0	1952.0	deutscher Mediziner	2	Ernst Maxon 001.jpg
+29517	IID-665	Raschig	Friedrich	Ludwigshafen	Fabrikant	male	belegt	voll	feld	True	Q78061	Fritz Raschig	1863.0	1928.0	deutscher Industrieller, Chemiker und Politiker (DDP), MdR	11	Fritz Raschig ca. 1910.jpg
+29539	IIIA-59	Druckenmüller	Alfred	Stuttgart	Verlagsbuchhändler	male	belegt	voll	feld	True	Q15431064	Alfred Druckenmüller	1882.0	1967.0	deutscher Verleger	1	
+29687	IIIA-142	Hauff	Fritz	Stuttgart	Fabrikant	male	belegt	voll	feld	True	Q94844300	Friedrich Hauff	1863.0	1935.0	deutscher Chemiker und Industrieller	1	
+29693	IIIA-184	Otto	Heinrich	Stuttgart	Kommerzienrat	male	moeglich	voll	feld	True	Q94828205	Heinrich Otto (Kommerzienrat, Junior)	1856.0	1931.0	deutscher Fabrikant, Unternehmer und Numismatiker	1	
+29700	IIIA-250	Beisbarth	Paul	Stuttgart	Fabrikant	male	belegt	voll	artikel	True	Q89676945	Paul Beisbarth	1858.0		deutscher Unternehmer und Konsul	1	
+29703	IIIA-272	Bosch	Robert	Stuttgart	Fabrikant	male	belegt	voll	feld	True	Q71032	Robert Bosch	1861.0	1942.0	deutscher Industrieller	50	Robert Bosch, 1925.jpg
+29725	IIIA-554	Bosch	Robert	Stuttgart	-	male	moeglich	voll	feld	False	Q71032	Robert Bosch	1861.0	1942.0	deutscher Industrieller	50	Robert Bosch, 1925.jpg
+29775	VO-355	Klingspor	C.	Gießen	Fabrikant	unknown	moeglich	initial	feld	True	Q1731945	Karl Klingspor	1868.0	1950.0	Offenbacher Unternehmer und Typograf	2	Karl Klingspor - Schriftgestalter und Typograph.jpg
+29889	IIID-303	Franck	Robert	Ludwigsburg	Kommerzienrat	male	moeglich	voll	feld	True	Q20743399	Robert Franck	1857.0	1939.0	deutscher Industrieller	1	
+30044	IVB-2602	Seldeneck	W.	Karlsruhe	Oberschloßhptm.	unknown	moeglich	initial	artikel	True	Q55679870	Wilhelm von Seldeneck	1849.0	1925.0	Großherzoglich badischer Kammerherr, Bierbrauer, Oberschlosshauptmann und Oberjägermeister	1	
+30045	IVB-2609	Lorenz	Wilhelm	Karlsruhe	Kommerzienrat	male	moeglich	voll	feld	True	Q1694059	Wilhelm Lorenz	1842.0	1926.0	deutscher Munitions- und Maschinenfabrikant und Konstrukteur	1	Wilhelm Lorenz.jpg
+30086	IVB-3106	Fahr	J. G.	Gottmadingen	Fabrikant	unknown	moeglich	initial	feld	True	Q55842761	Johann Georg Fahr	1836.0	1916.0	1836 bis 1916 Geburtsort Gottmadingen (Kreis Konstanz) Sterbeort Gottmadingen Beruf/Funktion Maschinenkonstrukteur und -fabrikant Konfession katholisch Namensvarianten Fahr, Johann Georg	1	
+30098	IVB-3168	Dahme	Hans	Konstanz	Architekt	male	belegt	voll	feld	True	Q135335573	Hans Dahme	1875.0	1931.0	deutscher Architekt	2	
+30103	IVB-3195	Flesch	-	Reichenau	prakt. Arzt	unknown	moeglich	offen	feld	True	Q1730987	Karl Flesch (Dichter)	1874.0	1945.0	deutscher Lyriker und Übersetzer	1	
+30135	VS-1	Battenberg	Ludwig	Jugenheim	-	male	moeglich	voll	artikel	False	Q57468	Ludwig von Battenberg	1854.0	1921.0	britischer Admiral der Royal Navy, deutscher Herkunft	35	Ludwig Alexander von Battenberg.jpg
+30144	VS-108	Merck	Willy	Darmstadt	Fabrikant	male	belegt	voll	feld	True	Q2582063	Willy Merck	1860.0	1932.0	deutscher Unternehmer	3	Willy Merck 01.jpg
+30216	VS-676	Opel	Fritz	Rüsselsheim	Fabrikant	male	belegt	voll	artikel	True	Q1461364	Friedrich Opel	1875.0	1938.0	deutscher Ingenieur, Unternehmer und Radsportler	9	Fritz Opel before the 1914 French Grand Prix.jpg
+30234	VS-904	Weintraud	Robert	Offenbach	Fabrikant	male	belegt	voll	artikel	True	Q2159167	Robert Weintraud	1860.0	1927.0	deutscher Unternehmer	1	ROBERTWN.jpg
+30311	VIC-21	Haniel	John	Landonvillers	Gutsbes. u. Landr. a. D.	andy	belegt	voll	artikel	True	Q1700361	John Haniel	1849.0	1912.0	Landrat, Unternehmer, Abgeordneter	2	John und Helene von Haniel.jpg
+30503	IIIZ-142	Dürr	Ludwig	Friedrichshafen	Ingenieur	male	belegt	voll	feld	True	Q91686	Ludwig Dürr (Konstrukteur)	1878.0	1956.0	deutscher Luftschiff-Konstrukteur	9	Ludwig Dürr (cropped).jpg
+30524	IIIZ-265	Schwenk	C.	Ulm	Kommerzienrat	unknown	mehrdeutig	initial	feld	True	Q1040557	Carl Schwenk (1852)	1852.0	1942.0	deutscher Unternehmer	1	Schwenk-carl-schneider-fritz-u-a-hrsg-kunst-und-kultur-in-schwaben-stuttgart-senatus-verlag-1924-s224.jpg
+30524	IIIZ-265	Schwenk	C.	Ulm	Kommerzienrat	unknown	mehrdeutig	initial	feld	True	Q94860901	Carl Schwenk (1883)	1883.0	1978.0	deutscher Unternehmer (* 1883)	1	
+30541	IIIZ-403	Dentler	Max	Wangen	prakt. Arzt	male	belegt	voll	feld	True	Q124262094	Max Dentler	1841.0	2000.0	deutscher  Oberamtstierarzt und Ökonom, Politiker (Zentrum).	1	
+30775	IVB-4915	Fahrner	Theodor	Pforzheim	Fabrikant	male	belegt	voll	feld	True	Q2417568	Theodor Fahrner	1859.0	1919.0	deutscher Fabrikant, Schmuckhersteller des Jugendstil	4	
+30797	IIN-102	Müller	Heinrich	Nürnberg	Spielwarenfabrikant	male	moeglich	voll	feld	True	Q15437016	Heinrich Müller (Unternehmer)	1886.0	1958.0	deutscher Spielwarenfabrikant	1	
+30824	IIN-233	Landsberg	L.	Nürnberg	Fabrikbes.	unknown	moeglich	initial	feld	True	Q136707986	Ludwig Landsberg (Chemiker)	1858.0	1923.0	deutscher Chemiker und Mineralölunternehmer in Nürnberg	1	
+30875	IIA-639	Wolfmüller	Alois	München	Ingenieur	male	belegt	voll	artikel	True	Q110442	Alois Wolfmüller	1864.0	1948.0	deutscher Luftfahrtentwickler und Erfinder des ersten seriengefertigten Motorrades	6	
+30888	IIA-1011	Lange	Fritz	München	Professor	male	moeglich	voll	feld	True	Q1467259	Fritz Lange (Mediziner)	1864.0	1952.0	deutscher Arzt und Orthopäde	5	Fritz Lange (Orthopäde).jpg
+30897	IIA-1061	Heßelberger	Franz	München	Kaufmann	male	belegt	voll	feld	True	Q110262413	Franz Hesselberger	1876.0	1935.0	Deutscher Industrieller und Kommerzienrat	3	
+30919	IIA-1197	Bray-Steinburg	Hippolyt	München	erbl. Reichsrat, wirkl. Geheimer Rat, Kaiserl. Deutscher Ges. z. D.	male	belegt	voll	feld	True	Q1620001	Hippolyt von Bray-Steinburg	1842.0	1913.0	deutscher Diplomat	3	
+30920	IIA-1198	Bray-Steinburg	Hippolyt	München	erbl. Reichsrat, wirkl. Geheimer Rat, Kaiserl. Deutscher Ges. z. D.	male	belegt	voll	feld	True	Q1620001	Hippolyt von Bray-Steinburg	1842.0	1913.0	deutscher Diplomat	3	
+30927	IIA-1245	Aust	Hermann	München	Kommerzienrat	male	belegt	voll	artikel	True	Q1611309	Hermann Aust (Unternehmer)	1853.0	1944.0	deutscher Industrieller	1	
+31093	IIA-1431	Wrede	Karl Philipp	München	Königl. Kammerherr	male	moeglich	voll	feld	True	Q55828434	Karl Philipp von Wrede (Politiker)	1862.0	1928.0	deutscher Gutsbesitzer und Mitglied der Bayerischen Ständeversammlung	1	
+31224	MI-445	Moennich	Paul	Gehlsdorf	Professor	male	belegt	voll	artikel	True	Q20753176	Paul Moennich	1855.0	1943.0	deutscher Physiker, Maler und Fotograf	3	PaulMoennich.jpg
+31302	IZ-8178	Henkel	Fritz	Düsseldorf	Fabrikbesitzer	male	belegt	voll	artikel	True	Q1460223	Friedrich Karl Henkel	1848.0	1930.0	deutscher Unternehmer und Gründer des Henkel-Konzerns	4	Friedrich Karl Henkel (1848-1930).jpg
+31350	IZ-8660	Schöndorff	Hermann	Düsseldorf	Kaufmann	male	belegt	voll	artikel	True	Q55843333	Hermann Schöndorff	1868.0	1936.0	deutscher Unternehmer und Kommerzienrat	1	
+31351	IZ-8661	Schöndorff	Hermann	Düsseldorf	Kaufmann	male	belegt	voll	artikel	True	Q55843333	Hermann Schöndorff	1868.0	1936.0	deutscher Unternehmer und Kommerzienrat	1	
+31356	IZ-8686	Girardet	Paul	Düsseldorf	Kaufmann	male	belegt	voll	artikel	True	Q34804688	Paul Girardet (Verleger, 1878)	1878.0	1970.0	Medienunternehmer	1	
+31420	IZ-7753	Lindenberg	Richard	Remscheid	Fabrikant	male	belegt	voll	feld	True	Q2150092	Richard Lindenberg	1869.0	1925.0	deutscher Unternehmer, baute ersten Elektrostahlofen	1	
+31422	IZ-7766	Lindenberg	Richard	Remscheid	Kaufmann	male	belegt	voll	feld	True	Q2150092	Richard Lindenberg	1869.0	1925.0	deutscher Unternehmer, baute ersten Elektrostahlofen	1	
+31438	IZ-7881	Duisberg	-	Elberfeld	Professor	unknown	moeglich	offen	artikel	True	Q72175	Carl Duisberg	1861.0	1935.0	deutscher Chemiker und Industrieller	15	Carl duisberg.jpg
+31440	IZ-7888	Schmits	Julius	Elberfeld	Rentner	male	moeglich	voll	feld	False	Q19287252	Julius Schmits	1855.0	1916.0	deutscher Kunstsammler und Mäzen, Stadtverordneter und Stofffabrikant	2	Julius Schmits.png
+31469	IZ-8059	Gillhausen	Gisbert	Essen	Fabrikdirektor	male	belegt	voll	artikel	True	Q1731484	Gisbert Gillhausen	1856.0	1917.0	deutscher Bauingenieur, Industrie-Manager, Stadtverordneter	1	
+31569	IIA-1520	Schuricht	Walter	München	Ingenieur	male	belegt	voll	artikel	True	Q27609802	Walter Schuricht	1878.0	1925.0	deutscher Ingenieur und Automobilfabrikant	1	
+31594	IIA-1647	Bach	Isidor	München	Kommerzienrat	male	moeglich	voll	feld	True	Q18626060	Isidor Bach	1849.0	1946.0	deutscher Unternehmer	1	
+31603	IIA-1699	Kraus	Felix	München	K. Professor und K. K. Österr. Kammersänger	male	moeglich	voll	feld	True	Q5442389	Felix von Kraus (Sänger)	1870.0	1937.0	österreichischer Sänger und Hochschullehrer	5	Felix Kraus als Gurnemanz.jpg
+31760	HH-222	Raben	Friedrich	Hamburg	Kaufmann	male	belegt	voll	feld	True	Q61588467	Friedrich Raben	1854.0	1913.0	Kaufmann und Unternehmer	1	
+31767	HH-269	Lippert	Eduard	Hamburg	Landwirt	male	belegt	voll	feld	True	Q1289175	Eduard Lippert	1844.0	1925.0	Hamburger Kaufmann, MdHB	2	Eduard Lippert.jpg
+31768	HH-277	Meyer	Rudolf Otto	Hamburg	Fabrikant	male	moeglich	voll	feld	True	Q15784024	Arnold Otto Meyer	1825.0	1913.0	deutscher Unternehmer, Politiker, MdHB, und Kunstsammler	2	Arnold Otto Meyer 1905.jpg
+31772	HH-298	Matthaei	Friedrich	Hamburg	Arzt	male	belegt	voll	feld	True	Q17541094	Friedrich Matthaei (Mediziner)	1865.0	1930.0	deutscher Gynäkologe und Hochschullehrer	1	
+31786	HH-387	Blumenfeld	Bernhard	Hamburg	Kaufmann	male	belegt	voll	feld	True	Q23062075	Bernhard Blumenfeld	1846.0	1919.0	Kaufmann und Reeder	1	
+31842	HH-779	Sanne	Louis	Hamburg	Kaufmann	male	belegt	voll	artikel	True	Q20979914	Louis Sanne	1875.0	1940.0	Abgeordneter der Hamburgischen Bürgerschaft und Publizist	1	
+31847	HH-809	Ballin	A.	Hamburg	Generaldirektor	unknown	moeglich	initial	feld	True	Q66133	Albert Ballin	1857.0	1918.0	deutscher Reeder (1857-1918)	17	Albert Ballin 2.jpg
+31851	HH-840	Budge	Henry	Hamburg	Rentier	male	moeglich	voll	feld	False	Q20980046	Henry Budge	1840.0	1928.0	amerikanischer Geschäftsmann deutscher Herkunft	1	
+32005	IA-4497	Bleichröder	James	Berlin	-	male	moeglich	voll	feld	False	Q1681344	James von Bleichröder	1859.0	1937.0	deutscher Bankier, Jurist und Kunstsammler (1859-1937)	3	
+32061	IA-4809	Hohenstein	-	Berlin	-	male	moeglich	offen	artikel	True	Q76185	Adolfo Hohenstein	1854.0	1928.0	deutscher Grafiker	14	Adolf Hohenstein (1905) - Archivio Storico Ricordi FOTO000048 A.jpg
+32098	IA-1703	Siemens	Willy	Charlottenburg	Geh.-Rat	male	belegt	voll	artikel	True	Q77274	Georg Wilhelm von Siemens	1855.0	1919.0	deutscher Industrieller	14	Georg Wilhelm von Siemens.jpg
+32148	IA-2208	Frenkel	Hermann	Berlin	K. Kommerzienrat	male	belegt	voll	feld	True	Q5740655	Hermann Frenkel	1850.0	1932.0	Geheimer Kommerzienrat, Partner der Jacquier- und Securius-Bank	2	
+32172	IA-4962	Arnhold	Eduard	Berlin	Geh. Kommerzienrat	male	belegt	voll	artikel	True	Q105675	Eduard Arnhold	1849.0	1925.0	Berliner Unternehmer, Kunstmäzen und Philanthrop	6	Eduard Arnhold by Emil Orlik.jpg
+32175	IA-4985	Deutsch	Felix	Berlin	Kommerzienrat	male	belegt	voll	feld	True	Q105216	Felix Deutsch	1858.0	1928.0	deutscher Industrieller	3	Bundesarchiv Bild 102-05933, Felix Deutsch.jpg
+32181	IA-5022	Braganza	Franz Joseph	Berlin	-	male	moeglich	voll	artikel	False	Q1895713	Franz Joseph von Braganza	1879.0	1919.0	portugiesischer Militär	9	Francis Joseph of Braganza.jpg
+32183	IA-5032	Pintsch	Julius	Berlin	Geh. Kommerz.-Rat	male	belegt	voll	feld	True	Q1712734	Julius Karl Pintsch	1847.0	1912.0	deutscher Fabrikant und Ingenieur	1	
+32228	IA-5293	Flohr	Karl	Berlin	Kommerzienrat	male	belegt	voll	artikel	True	Q24068714	Carl Flohr	1850.0	1927.0	deutscher Maschinenbau-Ingenieur und Unternehmer	1	
+32240	IA-5367	Oliven	Oskar	Berlin	Direktor	male	belegt	voll	artikel	True	Q1303615	Oskar Oliven	1870.0	1939.0	deutscher Unternehmer	1	
+32279	IA-2682	Jaffé	-	Charlottenburg	Stadtrat	unknown	moeglich	offen	artikel	True	Q817940	Benno Jaffé	1840.0	1923.0	deutscher Chemiker, Industrieller und Kommunalpolitiker	1	Jaffé Benno 1869.JPG
+32307	IA-3066	Wertheim	Georg	Berlin	Kaufmann	male	belegt	voll	feld	True	Q98949	Georg Wertheim	1857.0	1939.0	deutscher Kaufmann	4	Georg Wertheim.jpg
+32318	IA-3193	Goldberger	L.	Berlin	Geh. Kommerz.-Rat	unknown	moeglich	initial	feld	True	Q55847547	Ludwig Max Goldberger	1848.0	1913.0	Bankier und Wirtschaftspolitiker; Konfession jüdisch	1	Ludwig Max Goldberger 1896.jpg
+32347	IA-5543	Jandorf	A.	Berlin	Kaufmann	unknown	moeglich	initial	feld	True	Q103492	Adolf Jandorf	1870.0	1932.0	deutscher Großkaufmann und Warenhaus-Unternehmer	7	Adolf Jandorf u Familie (BerlLeben 1908-04 RSiegert).jpg
+32506	IA-3750	Pintsch	Julius	Berlin	Kommerzienrat	male	belegt	voll	feld	True	Q1712734	Julius Karl Pintsch	1847.0	1912.0	deutscher Fabrikant und Ingenieur	1	
+32510	IA-3777	Salomonsohn	-	Berlin	Direktor	unknown	mehrdeutig	offen	feld	True	Q365498	Adolph Salomonsohn	1831.0	1919.0	Bankier (Disconto-Gesellschaft)	3	Partners of the Disconto-Gesellschaft (Die Disconto-Gesellschaft, Denkschrift, 1901), plate (Adolph Salomonsohn, cropped).jpg
+32510	IA-3777	Salomonsohn	-	Berlin	Direktor	unknown	mehrdeutig	offen	feld	True	Q711318	Arthur Salomonsohn	1859.0	1930.0	deutscher Bankier	2	
+32521	IA-3866	Tesch	Gottlieb	Berlin	-	male	moeglich	voll	feld	False	Q130320783	Gottlieb Tesch	1849.0	1912.0	deutscher Maurermeister und Bauunternehmer in Berlin	2	G Tesch.jpg
+32576	IA-108	Tornau	Otto	Berlin	-	male	moeglich	voll	artikel	False	Q2040802	Otto Tornau	1886.0	1982.0	deutscher Pflanzenbauwissenschaftler	1	
+32683	IC-28	Lexer	Erich	Königsberg	Med.-Rat	male	belegt	voll	artikel	True	Q95974	Erich Lexer	1867.0	1937.0	deutscher Chirurg und Hochschullehrer	7	Lexer-Erich.jpg
+32698	IA-609	Portman	Mary	Charlottenburg	-	andy	moeglich	voll	artikel	False	Q59267897	Mary Isabel Portman	1877.0	1931.0	englische Adlige, Violinistin und frühe Automobilistin	2	Portrait Mary Portman.jpg
+32700	IA-619	Jaffé	B.	Charlottenburg	Stadtrat	unknown	moeglich	initial	artikel	True	Q817940	Benno Jaffé	1840.0	1923.0	deutscher Chemiker, Industrieller und Kommunalpolitiker	1	Jaffé Benno 1869.JPG
+33008	IM-3014	Glatschke	Bruno	Falkenberg	-	male	moeglich	voll	artikel	False	Q993281	Bruno Glatschke	1869.0	1944.0	deutscher Mediziner	1	
+33202	IK-1076	Haase	Georg	Breslau	Brauereibesitzer und Kommerzienrat	male	moeglich	voll	feld	True	Q9267159	Georg Haase (Brauer)	1859.0	1931.0	deutscher Brauerei-Unternehmer	3	
+33255	IK-1535	Haase	Georg	Breslau	Brauereibesitzer und Kommerzienrat	male	moeglich	voll	feld	True	Q9267159	Georg Haase (Brauer)	1859.0	1931.0	deutscher Brauerei-Unternehmer	3	
+33271	IK-1612	Haase	Georg	Breslau	Brauereibesitzer und Kommerzienrat	male	moeglich	voll	feld	True	Q9267159	Georg Haase (Brauer)	1859.0	1931.0	deutscher Brauerei-Unternehmer	3	
+33308	IK-528	Pieler	Karl	Kattowitz	Ingenieur u. Stadtrat	male	belegt	voll	artikel	True	Q1732602	Karl Pieler	1871.0	1939.0	deutscher Ingenieur	1	Karl Pieler.jpg
+33405	IX-769	Bremer	Hugo	Neheim	Fabrikant	male	moeglich	voll	feld	True	Q1634895	Hugo Bremer	1869.0	1947.0	deutscher Unternehmer	1	
+33406	IX-774	Dassel	Georg	Allagen	Fabrikbesitzer	male	belegt	voll	feld	True	Q118108391	Georg Dassel	1852.0	1934.0	deutscher Unternehmer, Marmorfabrikant und Mäzen	3	Georg Dassel sen..png
+33410	IX-806	Bremer	Hugo	Neheim	Fabrikant	male	moeglich	voll	feld	True	Q1634895	Hugo Bremer	1869.0	1947.0	deutscher Unternehmer	1	
+33447	IX-1192	Lohmann	Karl	Bielefeld	-	male	moeglich	voll	artikel	False	Q1732184	Karl Lohmann (Theologe)	1878.0	1945.0	protestantischer Geistlicher	1	
+33473	IX-1584	Brügmann	Wilhelm	Dortmund	Kommerzienrat	male	belegt	voll	feld	True	Q60040318	Wilhelm Brügmann (Politiker, 1851)	1851.0	1926.0	deutscher Ingenieur, Unternehmer, Manager und Kommunalpolitiker	1	
+33474	IX-1585	Brügmann	Wilhelm	Dortmund	Kommerzienrat	male	belegt	voll	feld	True	Q60040318	Wilhelm Brügmann (Politiker, 1851)	1851.0	1926.0	deutscher Ingenieur, Unternehmer, Manager und Kommunalpolitiker	1	
+33475	IX-1586	Brügmann	Wilhelm	Dortmund	Kommerzienrat	male	belegt	voll	feld	True	Q60040318	Wilhelm Brügmann (Politiker, 1851)	1851.0	1926.0	deutscher Ingenieur, Unternehmer, Manager und Kommunalpolitiker	1	
+33552	IZ-41	Honigmann	Moritz	Aachen	Fabrikant	male	belegt	voll	feld	True	Q1947958	Moritz Honigmann	1844.0	1918.0	deutscher Chemiker, Erfinder, Bergmann	1	
+33749	IK-1007	Richthofen	-	Breslau	Rittmeister	male	moeglich	offen	artikel	True	Q50995829	Victor von Richthofen	1839.0	1909.0	preußischer Generalleutnant	1	
+33772	IL-42	Hohenzollern	Wilhelm	Sigmaringen	Hoheit	male	belegt	voll	feld	True	Q66424	Wilhelm von Hohenzollern	1864.0	1927.0	deutscher Adeliger, Fürst von Hohenzollern	21	William, Prince of Hohenzollern.jpg
+33847	IE-3059	Dernburg	Bernhard	Grunewald	Kolonialdirektor	male	belegt	voll	artikel	True	Q70071	Bernhard Dernburg	1865.0	1937.0	deutscher Politiker (DDP), MdR und Bankier	13	Bundesarchiv Bild 102-12088, Bernhard Dernburg (cropped).jpg
+33980	IE-3587	Polensky	Gustav	Driesen	Tiefbauunterneh.	male	belegt	voll	artikel	True	Q19284528	Gustav Polensky	1846.0	1908.0	deutscher Tiefbauunternehmer	1	
+34010	IH-64	Heyden	-	Demmin	Kgl. Landrat	unknown	mehrdeutig	offen	artikel	True	Q364789	Adolf von Heyden	1847.0	1920.0	Landrat in Beeskow-Storkow und Demmin	1	
+34010	IH-64	Heyden	-	Demmin	Kgl. Landrat	unknown	mehrdeutig	offen	artikel	True	Q1360842	Ernst von Heyden (Politiker, 1837)	1837.0	1917.0	Landschaftsdirektor von Vorpommern und Mitglied des preußischen Herrenhauses	1	
+34154	IE-1151	Dernburg	Bernhard	Grunewald	Kolonialdirekt.	male	belegt	voll	artikel	True	Q70071	Bernhard Dernburg	1865.0	1937.0	deutscher Politiker (DDP), MdR und Bankier	13	Bundesarchiv Bild 102-12088, Bernhard Dernburg (cropped).jpg
+34476	ID-79	Carlson	C. F.	Danzig	Ingenieur	unknown	moeglich	initial	artikel	True	Q5602857	Carl Fridolf Carlson	1870.0	1924.0	schwedisch-deutscher Schiffsbauingenieur	3	Carl Fridolf Carlson.png
+34551	IH-411	Stoewer	-	Stettin	Fabrikbesitzer	unknown	moeglich	offen	artikel	True	Q826006	Bernhard Stoewer	1834.0	1908.0	deutscher Mechaniker und Unternehmer (Stettin)	1	
+34627	IIU-888	Höpflinger	Wilhelm	Schweinfurt	Fabrikant	male	belegt	voll	feld	True	Q1399940	Wilhelm Höpflinger	1853.0	1928.0	deutscher Konstrukteur	2	
+34629	IIU-901	Höpflinger	Wilhelm	Schweinfurt	Direktor	male	belegt	voll	feld	True	Q1399940	Wilhelm Höpflinger	1853.0	1928.0	deutscher Konstrukteur	2	
+34669	IIU-486	Dapper	Karl	Bad Kissingen	Professor, Geh. Medizinalrat	male	belegt	voll	feld	True	Q1041322	Carl von Dapper	1863.0	1937.0	deutscher Mediziner, Internist, Balneologe und Kurarzt	1	
+34745	IIZ-435	Madlener	Ambros	Kempten	Architekt	male	belegt	voll	feld	True	Q16054333	Ambros Madlener	1869.0	1956.0	deutscher Architekt	2	
+34792	IIZ-1010	Riedinger	August	Augsburg	Fabrikbesitzer	male	belegt	voll	feld	True	Q122790	August Riedinger	1845.0	1919.0	deutscher Unternehmer	3	
+35027	IS-3251	Schwendy	Gottfried	Osterode a. H	Landrat	male	belegt	voll	feld	True	Q1539452	Gottfried Schwendy	1869.0	1958.0	deutscher Verwaltungsjurist	1	
+35145	IS-1011	Bade	Peter	Hannover	-	male	moeglich	voll	feld	False	Q57624088	Peter Bade	1872.0	1956.0	deutscher Orthopäde	1	
+35197	IS-1379	Gerlach	Otto	Ilfeld	Kgl. Kreisarzt	male	moeglich	voll	feld	True	Q1676229	Otto Gerlach (Mediziner)	1866.0	1914.0	deutscher Arzt	1	
+35207	IS-1508	Freudenthal	Fritz	Verden	Rentier	male	moeglich	voll	artikel	False	Q111212	Friedrich Freudenthal	1849.0	1929.0	deutscher Autor und Heimatschriftsteller in Niederdeutschland	3	
+35208	IS-1510	Vellguth	Leopold	Kirchtimke	prakt. Arzt	male	belegt	voll	artikel	True	Q22694411	Leopold Vellguth	1877.0	1946.0	deutscher Arzt und NS-„Rassenhygieniker“	1	
+35282	IS-136	Thofehrn	Georg	Hannover	Architekt	male	belegt	voll	feld	True	Q24644522	Georg Thoféhrn	1878.0	1963.0	Architekt aus Berlin	2	
+35286	IS-173	Kuhlemann	Max	Misburg	Fabrikdirektor	male	belegt	voll	artikel	True	Q22582893	Max Kuhlemann	1857.0	1929.0	deutscher Chemiker, Fabrikant, Industrieller, Aufsichtsratsvorsitzender und Kommerzienrat	2	
+35342	IS-380	Leeser	Max	Hildesheim	Bankdirektor	male	belegt	voll	feld	True	Q1912938	Max Leeser	1855.0	1935.0	deutscher Bankier sowie Wirtschafts- und Kulturförderer	1	
+35491	IP-401	Preußen	Heinrich	Kiel	Kgl. Hoheit	male	belegt	voll	artikel	True	Q57569	Heinrich von Preußen (1862–1929)	1862.0	1929.0	preußischer Prinz, Marineoffizier, Großadmiral	33	Prince Henry of Prussia (1862-1929).png
+35591	IP-1035	Preußen	Heinrich	Kiel	Kgl. Hoheit	male	belegt	voll	artikel	True	Q57569	Heinrich von Preußen (1862–1929)	1862.0	1929.0	preußischer Prinz, Marineoffizier, Großadmiral	33	Prince Henry of Prussia (1862-1929).png
+35640	II-1807	Nacke	Emil	Kötitz	Fabrikbesitzer	male	belegt	voll	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+35718	VIA-254	Nessel	Xaver	Hagenau	Rentner	male	moeglich	voll	feld	False	Q2597767	Xaver Joseph Nessel	1834.0	1918.0	Elsässischer Bürgermeister und Politiker, MdR	3	Xavier Nessel, vers 1875.jpg
+35719	VIA-255	Nessel	Xaver	Hagenau	Rentner	male	moeglich	voll	feld	False	Q2597767	Xaver Joseph Nessel	1834.0	1918.0	Elsässischer Bürgermeister und Politiker, MdR	3	Xavier Nessel, vers 1875.jpg
+35729	VIA-333	Bostetter	August	Brumath	prakt. Arzt	male	belegt	voll	feld	True	Q760978	August Bostetter	1850.0	1922.0	deutscher Arzt und Politiker, MdR	2	
+35748	VIC-99	Schatz	-	Saargemünd	Arzt	unknown	moeglich	offen	artikel	True	Q1372862	Eugen Schatz	1872.0	2000.0	deutscher Arzt und Politiker, MdR	2	
+35780	VIC-291	Jaunez	Max	Saargemünd	Fabrikant	male	belegt	voll	feld	True	Q102722	Max Jaunez	1873.0	1947.0	deutscher Unternehmer und Politiker, MdR	3	
+35796	VIC-352	Mayrisch	Emil	Düdelingen	Hüttendirektor	male	belegt	voll	artikel	True	Q463694	Emil Mayrisch	1862.0	1928.0	luxemburgischer Stahlindustrieller, Präsident des Direktoriums der Arbed	10	Théo van Rysselberghe - Portrait of Émile Mayrisch.jpg
+35893	II-1691	Wrba	Georg Peter	Dresden	Bildhauer	male	belegt	voll	feld	True	Q1506493	Georg Wrba	1872.0	1939.0	deutscher Bildhauer und Grafiker	3	Georg Wrba by Hugo Erfurth, 1917.jpg
+35917	I-656	Hiller	Gustav	Zittau	-	male	moeglich	voll	feld	False	Q1167384	Gustav Hiller	1863.0	1913.0	deutscher Erfinder und Industrieller	1	
+36038	II-21	Born	Rudolf	Dresden	Bildhauer	male	belegt	voll	feld	True	Q1315895	Rudolf Born	1882.0	1969.0	deutscher Bildhauer und Professor	2	
+36097	I-453	Preibisch	Oskar	Reichenau	Geh. Kommerzienrat und Fabrikbesitzer	male	belegt	voll	artikel	True	Q131606093	Oskar Preibisch	1842.0	1910.0	deutscher Politiker (NLP) und Unternehmer	1	
+36156	SM-224	Hausmann	-	Sinnershausen	General d. Kav. z. D.	unknown	moeglich	offen	feld	True	Q1748386	Konrad von Hausmann	1853.0	1923.0	preußischer Offizier, zuletzt General der Kavallerie im Ersten Weltkrieg	1	
+36195	I-74	Hiller	Gustav	Zittau	-	male	moeglich	voll	feld	False	Q1167384	Gustav Hiller	1863.0	1913.0	deutscher Erfinder und Industrieller	1	
+36387	IV-730	Müller	Johann Robert	Chemnitz	Automobilhdlr.	male	moeglich	voll	feld	True	Q114137092	Johann Carl Müller (Unternehmer)	1867.0	1944.0	deutscher Unternehmer	2	Johann Carl Müller im Juli 1930.jpg
+36390	IV-744	Müller	Karl Hermann	Chemnitz	Fahrradhdlr.	male	moeglich	voll	feld	True	Q114137092	Johann Carl Müller (Unternehmer)	1867.0	1944.0	deutscher Unternehmer	2	Johann Carl Müller im Juli 1930.jpg
+36403	IV-821	Reinecker	Johann Georg	Chemnitz	Fabrikant	male	belegt	voll	feld	True	Q55677866	Johannes Reinecker	1861.0	1931.0	Mitglied des Sächsischen Landtags, Fabrikant von Werkzeugmaschinen	1	
+36463	III-1765	Ariowitsch	Max	Leipzig	Kaufmann	male	belegt	voll	feld	True	Q1912173	Max Ariowitsch	1880.0	1969.0	jüdischer Rauchwaren-Händler und Stifter in Leipzig	2	
+36470	III-1793	Steyer	Eduard	Leipzig	Baumeister	male	belegt	voll	feld	True	Q132960271	Eduard Steyer	1850.0	1917.0	deutscher Maurermeister und Bauunternehmer in Leipzig	1	Eduard Steyer.jpg
+36491	III-1906	Mädler	Anton	Leipzig	Kaufmann	male	belegt	voll	feld	True	Q592009	Anton Mädler	1854.0	1925.0	deutscher Unternehmer und Mäzen	1	
+36503	III-1967	Weber	Siegfried	Leipzig	Verlagsbuchhdlr.	male	moeglich	voll	feld	True	Q95004778	Siegfried Weber (Verleger)	1881.0	1966.0	deutscher Verleger	1	
+36505	III-1974	Heine	Fritz	Leipzig	Dipl.-Ingenieur	male	moeglich	voll	feld	True	Q5503939	Friedrich Wilhelm Heine	1845.0	1921.0	deutscher Maler, Illustrator und Kriegsberichterstatter und -zeichner, US-amerikanischer Unternehmer und Lehrer	7	Friedrich Wilhelm Heine portrait-photograph.jpg
+36559	IV-1246	Pöge	Willy	Chemnitz	Fabrikdirektor	male	belegt	voll	artikel	True	Q111072	Willy Pöge	1869.0	1914.0	deutscher Unternehmer, Pferde-, Rad- und Motorsportler	8	Willy Pöge, vainqueur sur Mercedes de la Course de Westend à l'hippodrome de Berlin, en octobre 1903.jpg
+36587	V-36	Meinel	Edmund	Tannenbergsthal	Kommerzienrat	male	belegt	voll	feld	True	Q1286622	Edmund Meinel	1864.0	1943.0	deutscher Unternehmer und Abgeordneter im Sächsischen Landtag	1	
+36633	V-344	Fikentscher	Paul	Zwickau	Kaufmann	male	belegt	voll	feld	True	Q1461449	Friedrich Paul Fikentscher	1861.0	1924.0	deutscher Unternehmer sowie Handelsrichter und Stadtverordneter in Zwickau	2	Friedrich Paul Fikentscher.jpg
+36640	V-379	Tröger	Karl Richard	Neustädtel	Fabrikbes.	male	belegt	voll	artikel	True	Q94927337	Richard Tröger	1838.0	1917.0	deutscher Bergverwalter und Montanpraktiker	1	
+36692	V-665	Horch	August	Zwickau	Fabrikdirektor	male	belegt	voll	artikel	True	Q58035	August Horch	1868.0	1951.0	deutscher Maschinenbauingenieur und Gründer der Automobilbauunternehmen Horch und Audi	35	August Horch 1906.jpg
+36788	III-1409	Weber	Siegfried	Leipzig	Verlagsbuchhdlr.	male	moeglich	voll	feld	True	Q95004778	Siegfried Weber (Verleger)	1881.0	1966.0	deutscher Verleger	1	
+36829	III-1647	Bleichert	Paul	Leipzig	Konsul und Fabrikbesitzer	male	belegt	voll	feld	True	Q18629733	Paul von Bleichert	1877.0	1938.0	deutscher Großindustrieller und Kunstsammler (1877-1938)	1	
+36912	II-2094	Bilz	Alfred	Oberlößnitz	Direktor der Naturheilanstalt	male	belegt	voll	artikel	True	Q1300812	Alfred Bilz	1877.0	1939.0	deutscher Naturheilkundler und Verleger	1	
+36921	II-2159	Bilz	F. Eduard	Oberlößnitz	Naturheilanstalt	male	belegt	voll	artikel	True	Q101006	Friedrich Eduard Bilz	1842.0	1922.0	deutscher Naturheilkundler	7	Friedrich Eduard Bilz cropped2.png
+36923	II-2166	Nacke	E.	Kötitz	Fabrikbesitzer	unknown	moeglich	initial	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+36933	II-2215	Nacke	E.	Coswig	Fabrikbesitzer	unknown	moeglich	initial	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+36957	II-2300	Nacke	Emil Hermann	Kötitz	Maschinenfbkt.	male	belegt	voll	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+36963	II-2366	Galewsky	Eugen	Dresden	pr. Arzt	male	belegt	voll	feld	True	Q11697262	Eugen Galewsky	1864.0	1935.0	deutscher Dermatologe	2	
+37110	IT-2131	Lepsius	Bernhard	Griesheim	Professor	male	belegt	voll	artikel	True	Q825538	Bernhard Lepsius	1854.0	1934.0	deutscher Chemiker, Direktor der Chemischen Fabrik Griesheim	4	B. Lepsius ca.1924.jpg
+37135	IT-2351	Gaus	Friedrich Ludwig	Frankfurt am Main	Privatier	male	moeglich	voll	artikel	False	Q1459196	Friedrich Gaus	1881.0	1955.0	deutscher Jurist, Staatsbeamter und Diplomat	2	Friedrich Gaus, German diplomat and jurist.jpg
+37136	IT-2352	Gaus	Friedrich Ludwig	Frankfurt am Main	Privatier	male	moeglich	voll	artikel	False	Q1459196	Friedrich Gaus	1881.0	1955.0	deutscher Jurist, Staatsbeamter und Diplomat	2	Friedrich Gaus, German diplomat and jurist.jpg
+37138	IT-2371	Huck	August	Frankfurt am Main	Kaufmann	male	belegt	voll	artikel	True	Q32165100	August Huck	1849.0	1911.0	deutscher Verleger	1	
+37173	IT-1312	Massenez	Joseph	Wiesbaden	Ingenieur	male	belegt	voll	feld	True	Q16509169	Josef Massenez	1839.0	1923.0	deutscher Ingenieur und Industrieller	1	Josef Massenez a.jpg
+37175	IT-1326	Henkell	Otto	Wiesbaden	Fabrikant	male	belegt	voll	artikel	True	Q1554929	Otto Henkell	1869.0	1929.0	Mainzer Unternehmer und Inhaber der Sektfirma Henkell & Co	3	
+37214	IT-1566	Stempel	David	Frankfurt am Main	Kaufmann	male	belegt	voll	feld	True	Q28070906	David Stempel	1869.0	1927.0	Frankfurter Schriftgießer und Unternehmer	3	
+37248	IX-1656	Beukenberg	Wilhelm	Dortmund	Generaldirektor, Kgl. Baurat	male	belegt	voll	feld	True	Q55842654	Wilhelm Beukenberg	1858.0	1923.0	1858 bis 1923 Geburtsort Werne (Kreis Bochum) Sterbeort Dortmund Beruf/Funktion Eisenhüttenmann Konfession evangelisch Namensvarianten Beukenberg, Heinrich Wilhelm	1	
+37354	IT-738	Kalle	Wilhelm Ferdinand	Biebrich	Fabrikdirekt.	male	mehrdeutig	voll	feld	True	Q2572625	Wilhelm Ferdinand Kalle	1870.0	1954.0	deutscher Chemiker, Industrieller und Politiker (DVP), MdR	7	Wilhelm Ferdinand Kalle ca.1904.jpg
+37354	IT-738	Kalle	Wilhelm Ferdinand	Biebrich	Fabrikdirekt.	male	mehrdeutig	voll	feld	True	Q22582888	Wilhelm Kalle (Chemiker)	1838.0	1919.0	deutscher Chemiker und Unternehmer	2	Wilhelm Kalle (26. April 1838 - 24. Februar 1919).jpg
+37383	IT-981	Rothschild	Mathilde	Frankfurt	-	female	mehrdeutig	voll	feld	False	Q66817166	Mathilde de Rothschild	1872.0	1926.0	deutsch-französische Kunstsammlerin	2	Baronne Henri de Rothschild.jpg
+37383	IT-981	Rothschild	Mathilde	Frankfurt	-	female	mehrdeutig	voll	feld	False	Q97743	Mathilde von Rothschild	1832.0	1924.0	deutsche Mäzenin	6	
+37391	IT-1064	Latscha	Jakob	Frankfurt	Kaufmann	male	belegt	voll	feld	True	Q1679191	Jakob Latscha	1849.0	1912.0	deutscher Kaufmann und Mäzen	2	Jakob Latscha 02.jpg
+37402	IT-1118	Opel	Karl	Frankfurt	Kommerzienrat	male	belegt	voll	artikel	True	Q105418	Carl von Opel	1869.0	1927.0	deutscher Unternehmer	6	Carl von Opel (bef.1912).JPG
+37492	IX-502	Schorlemer	-	Warburg	Kgl. Landrat	male	moeglich	offen	artikel	True	Q30501733	Ferdinand von Schorlemer	1870.0	1935.0	deutscher Verwaltungsjurist, Landrat des Kreises Warburg	1	
+37537	IX-3501	Arenberg	Engelbert	Nordkirchen	-	male	belegt	voll	artikel	True	Q95591	Engelbert-Maria von Arenberg	1872.0	1949.0	deutscher Adeliger, letzter Herzog des Hauses Arenberg und Politiker, MdR	8	Engelbert-Maria von Arenberg.jpg
+37564	IIN-1017	Gradl	Hermann	Nürnberg	Kgl. Professor	male	belegt	voll	feld	True	Q1611243	Hermann Gradl	1883.0	1964.0	deutscher Maler, Zeichner und Illustrator	4	Hermann Gradl.jpg
+37569	IIN-1062	Petri	Oskar	Nürnberg	Generaldirektor, Geh. Kommerzienrat	male	belegt	voll	feld	True	Q2034157	Oskar von Petri	1860.0	1944.0	deutscher Bauingenieur und Manager	1	
+37747	IID-672	Raschig	Friedrich	Ludwigshafen	Fabrikant	male	belegt	voll	feld	True	Q78061	Fritz Raschig	1863.0	1928.0	deutscher Industrieller, Chemiker und Politiker (DDP), MdR	11	Fritz Raschig ca. 1910.jpg
+37752	IID-732	Abresch	Eugen	Neustadt a. Hdt	Rentner	male	moeglich	voll	artikel	False	Q1372371	Eugen Abresch	1867.0	1952.0	deutscher Unternehmer, Erfinder, Kunstsammler und Politiker	1	
+37771	IID-901	Adt	Eduard	Ensheim	K. Kommerzienrat	male	belegt	voll	feld	True	Q1287866	Eduard Adt	1850.0	1919.0	deutscher Fabrikant, Bürgermeister und Politiker, MdR	3	Eduard Adt.jpg
+37773	IID-910	Adt	Eduard	Ensheim	K. Kommerzienrat	male	belegt	voll	feld	True	Q1287866	Eduard Adt	1850.0	1919.0	deutscher Fabrikant, Bürgermeister und Politiker, MdR	3	Eduard Adt.jpg
+37790	IIE-59	Pittinger	Otto	Regensburg	prakt. Arzt	male	belegt	voll	artikel	True	Q18334006	Otto Pittinger	1878.0	1926.0	bayerischer Sanitätsrat, Politiker und Soldat	3	Otto Pittinger Sanitätsrat Wörth Donau.jpg
+37871	IIU-336	Castell-Rüdenhausen	-	Rüdenhausen	-	male	moeglich	offen	artikel	True	Q20758167	Casimir Friedrich zu Castell-Rüdenhausen	1861.0	1933.0	deutscher Fürst und Landtagsabgeordneter	3	Casimir Fürst zu Castell-Rüdenhausen.jpg
+37938	IIH-854	Goller	-	Rehau	Fabrikbesitzer	nicht_anwendbar	moeglich	offen	artikel	True	Q1362957	Erwin Goller	1864.0	1918.0	deutscher Unternehmer und Politiker (FVp), MdR	2	
+37943	IIH-912	Grandinger	Johann	Nordhalben	Pfarrer, Landtagsabgeordneter	male	belegt	voll	artikel	True	Q95007344	Johannes Grandinger	1869.0	1941.0	deutscher römisch-katholischer Geistlicher, Mitglied des Bayerischen Landtags (fraktionslos)	1	
+37961	IIN-65	Berneis	Louis	Nürnberg	Fabrikdirektor	male	belegt	voll	feld	True	Q66606143	Louis Berneis	1854.0	1930.0	deutscher Schuhfabrikant, Ehrenbürger von Herzogenaurach	1	
+38035	IIIA-786	Bleyle	Wilhelm	Stuttgart	Fabrikant	male	belegt	voll	artikel	True	Q55847414	Wilhelm Bleyle	1850.0	1915.0	deutscher Textilfabrikant	1	Bleyle-wilhelm-hie-gut-wuerttemberg-allewege-stuttgart-1916-s125.jpg
+38063	IIIC-509	Schäffler	Franz	Eßlingen	Architekt	male	belegt	voll	artikel	True	Q123786272	Franz Schäffler	1848.0	1919.0	deutscher Architekt	2	
+38088	IIID-64	Knorr	Karl	Heilbronn	Fabrikant	male	mehrdeutig	voll	feld	True	Q20748026	Carl Emanuel Knorr	1881.0	1952.0	deutscher Unternehmer	1	
+38088	IIID-64	Knorr	Karl	Heilbronn	Fabrikant	male	mehrdeutig	voll	feld	True	Q1038656	Carl Heinrich Eduard Knorr	1843.0	1921.0	deutscher Unternehmer, leitete das Nahrungsmittelunternehmen Knorr	2	Kommerzienrat Carl Heinrich Eduard Knorr. 1913.jpg
+38089	IIID-69	Schliz	Alfred	Heilbronn	-	male	moeglich	voll	feld	False	Q2645794	Alfred Schliz	1849.0	1915.0	deutscher Arzt und Anthropologe (1849-1915)	3	Alfred-schliz-1877.jpg
+38146	IIIA-58	Röhm	Karl	Stuttgart	Kaufmann	male	belegt	voll	artikel	True	Q1721386	Karl Rohm	1873.0	1948.0	deutscher Autor und Verleger	1	
+38154	IIIA-106	Ostertag-Siegle	Karl	Stuttgart	Privatier	male	moeglich	voll	artikel	False	Q85087220	Carl von Ostertag-Siegle	1860.0	1924.0	1860 bis 1924 Sterbeort Ludwigsburg-Hoheneck Beruf/Funktion Fabrikant Konfession - Namensvarianten Ostertag, Carl Ostertag-Siegle, Carl von (seit 1909) Ostertag, Carl von (seit 1909) ostertag, carl von Ostertag, Carl Ostertag-Siegle, Carl von (seit 1	1	
+38155	IIIA-107	Ostertag-Siegle	Karl	Stuttgart	Privatier	male	moeglich	voll	artikel	False	Q85087220	Carl von Ostertag-Siegle	1860.0	1924.0	1860 bis 1924 Sterbeort Ludwigsburg-Hoheneck Beruf/Funktion Fabrikant Konfession - Namensvarianten Ostertag, Carl Ostertag-Siegle, Carl von (seit 1909) Ostertag, Carl von (seit 1909) ostertag, carl von Ostertag, Carl Ostertag-Siegle, Carl von (seit 1	1	
+38171	IIIA-233	Otto	Heinrich	Stuttgart	Kommerzienrat	male	moeglich	voll	feld	True	Q94828205	Heinrich Otto (Kommerzienrat, Junior)	1856.0	1931.0	deutscher Fabrikant, Unternehmer und Numismatiker	1	
+38172	IIIA-239	Vollmöller	Robert	Stuttgart	Kommerzienrat	male	belegt	voll	feld	True	Q2159092	Robert Vollmöller	1849.0	1911.0	deutscher Unternehmer	2	Robert-vollmoeller.jpg
+38211	IVB-3952	Mayer	Emil	Mannheim	Fabrikant	male	moeglich	voll	feld	True	Q1336522	Emil Mayer (Fabrikant)	1848.0	1910.0	Fabrikant und Politiker	1	
+38268	IX-1693	Althoff	Theodor	Dortmund	Kaufmann	male	belegt	voll	artikel	True	Q2417305	Theodor Althoff	1858.0	1931.0	deutscher Kaufmann, Textil-Einzelhändler und Warenhaus-Unternehmer	2	
+38416	IT-1657	Hirsch	Robert	Frankfurt am Main	Kaufmann	male	moeglich	voll	feld	True	Q2159298	Robert von Hirsch	1883.0	1977.0	deutscher Industrieller und Kunstmäzen	2	
+38419	IT-1673	Opel	Karl	Frankfurt am Main	Fabrikant	male	belegt	voll	artikel	True	Q105418	Carl von Opel	1869.0	1927.0	deutscher Unternehmer	6	Carl von Opel (bef.1912).JPG
+38471	IT-2200	Spieß	Gustav	Schönberg	Professor	male	belegt	voll	artikel	True	Q61993487	Gustav Spiess	1862.0	1948.0	deutscher Mediziner	1	
+38474	IT-2241	Daniels	Julius	Biedenkopf	Landrat	male	belegt	voll	feld	True	Q19287229	Julius Daniels	1873.0	1919.0	deutscher Verwaltungsbeamter	1	
+38484	IT-2350	Flesch	Max	Frankfurt am Main	Professor, Arzt	male	belegt	voll	feld	True	Q1912502	Max Flesch	1852.0	1943.0	deutscher Anatom, Kriminalanthropologe, Gynäkologe, Sexual- und Sozialreformer	3	
+38566	IZ-1135	Frentzen	Georg	Aachen	Professor	male	belegt	voll	feld	True	Q1504258	Georg Frentzen	1854.0	1923.0	deutscher Architekt und Hochschullehrer	3	
+38570	IZ-1178	Honigmann	Moritz	Aachen	Fabrikant	male	belegt	voll	feld	True	Q1947958	Moritz Honigmann	1844.0	1918.0	deutscher Chemiker, Erfinder, Bergmann	1	
+38576	IZ-1216	Schoeller	Philipp	Düren	Fabrikant	male	belegt	voll	artikel	True	Q2087320	Philipp Wilhelm von Schoeller (Industrieller, 1845)	1845.0	1916.0	deutsch-österreichischer Unternehmer und Bankier sowie Kunstfotograf	4	Philipp Wilhelm v. Schoeller, d.J..jpg
+38648	IZ-353	Meirowsky	M.	Köln	Kaufmann	unknown	moeglich	initial	feld	True	Q1725631	Max Meirowsky	1866.0	1949.0	deutscher Industrieller und Kunstsammler	4	Dr. Max Meirowsky.jpg
+38680	IS-1852	Trüller	Harry	Celle	Fabrikant	male	belegt	voll	feld	True	Q41799637	Harry Trüller	1868.0	1934.0	Fabrikant in Celle	2	Harry Trüller 1900.jpg
+38765	IX-2549	Lamers	Gerhard	Münster	Kunstmaler	male	belegt	voll	artikel	True	Q15428397	Gerhard Lamers	1871.0	1964.0	deutscher Kirchenmaler	1	
+38809	IX-3335	Salm-Salm	Alfred	Anholt	-	male	belegt	voll	artikel	True	Q1342529	Alfred zu Salm-Salm	1846.0	1923.0	Fürst zu Salm-Salm (1846 bis 1923)	5	Alfred zu Salm-Salm.jpg
+39084	IY-749	Buresch	Walter	Hohensalza	Kgl. Landrat	male	belegt	voll	artikel	True	Q1269545	Walter Buresch	1860.0	1928.0	deutscher Verwaltungsjurist	1	
+39205	S-355	Appelius	-	Eisenach	Rechtsanwalt	unknown	moeglich	offen	feld	True	Q2644643	Alfred Appelius	1858.0	1932.0	deutscher Politiker, Landtagspräsident (SWE)	2	Alfred appelius.jpg
+39348	HH-657	Raben	Friedrich	Hamburg	Rentier	male	moeglich	voll	feld	False	Q61588467	Friedrich Raben	1854.0	1913.0	Kaufmann und Unternehmer	1	
+39350	HH-677	Lavy	Charles	Hamburg	Kaufmann	andy	belegt	voll	feld	True	Q1065290	Charles Lavy	1842.0	1928.0	Hamburger Kaufmann und Industrieller, MdHB	3	
+39353	HH-695	Warburg	Max	Hamburg	Kaufmann	male	belegt	voll	feld	True	Q67580	Max Warburg	1867.0	1946.0	deutscher Bankier und Politiker, MdHB	14	Max Warburg 1905.jpg
+39355	HH-713	Campe	Julius	Hamburg	Kaufmann	male	belegt	voll	feld	True	Q15430234	Julius Heinrich Wilhelm Campe	1846.0	1909.0	deutscher Kaufmann, Verleger und Politiker, MdHB	1	
+39370	HH-808	Thörl	Friedrich	Hamburg	Kommerzienrat	male	belegt	voll	feld	True	Q1462526	Friedrich Thörl	1857.0	1936.0	Ehrenbürger der Stadt Harburg, heute Stadtteil von Hamburg	1	
+39380	HH-872	Woermann	Adolf	Hamburg	Reeder	male	belegt	voll	feld	True	Q75083	Adolph Woermann	1847.0	1911.0	deutscher Kaufmann, Reeder und Politiker (NLP), MdHB, MdR	7	Adolph Woermann.jpg
+39390	HH-1031	Prüssing	C.	Hamburg	Fabrikdirektor	unknown	moeglich	initial	feld	True	Q1040122	Carl Prüssing	1859.0	1912.0	deutscher Chemiker und Unternehmer bzw. Industrie-Manager	1	
+39400	HH-1087	Ballin	A.	Hamburg	Generaldirektor	unknown	moeglich	initial	feld	True	Q66133	Albert Ballin	1857.0	1918.0	deutscher Reeder (1857-1918)	17	Albert Ballin 2.jpg
+39464	MI-485	Boldt	Karl	Rostock	Kaufmann	male	belegt	voll	feld	True	Q41528808	Karl Boldt	1884.0	1968.0	deutscher Buchdrucker und Verleger	1	Carl Emil Wilhelm Boldt (1884-1968).jpg
+39697	SM-216	Vaerst	-	Meiningen	Herzogl.Kreistierarzt	unknown	moeglich	offen	feld	True	Q1556668	Gustav von Vaerst (Tiermediziner)	1858.0	1922.0	deutscher Landestierarzt und Professor für Tierheilkunde	1	
+39699	SM-223	Krech	Theodor	Meiningen	Architekt	male	belegt	voll	feld	True	Q2417899	Theodor Krech	1877.0	1932.0	deutscher Architekt	2	
+39768	IA-527	Schmidt	Richard	Berlin	Händler	male	moeglich	voll	feld	True	Q2150532	Richard Schmidt (Politiker, 1871)	1871.0	1945.0	deutscher Politiker (SPD), MdR (1871–1945)	4	SchmidtRichard(Sachsen).jpg
+39824	IH-139	Stoewer	-	Stettin	Fabrikbesitzer	nicht_anwendbar	moeglich	offen	artikel	True	Q826006	Bernhard Stoewer	1834.0	1908.0	deutscher Mechaniker und Unternehmer (Stettin)	1	
+39825	IH-140	Stoewer	-	Stettin	Fabrikbesitzer	nicht_anwendbar	moeglich	offen	artikel	True	Q826006	Bernhard Stoewer	1834.0	1908.0	deutscher Mechaniker und Unternehmer (Stettin)	1	
+39826	IH-141	Stoewer	-	Stettin	Fabrikbesitzer	nicht_anwendbar	moeglich	offen	artikel	True	Q826006	Bernhard Stoewer	1834.0	1908.0	deutscher Mechaniker und Unternehmer (Stettin)	1	
+39827	IH-142	Stoewer	-	Stettin	Fabrikbesitzer	nicht_anwendbar	moeglich	offen	artikel	True	Q826006	Bernhard Stoewer	1834.0	1908.0	deutscher Mechaniker und Unternehmer (Stettin)	1	
+39828	IH-143	Stoewer	-	Stettin	Fabrikbesitzer	nicht_anwendbar	moeglich	offen	artikel	True	Q826006	Bernhard Stoewer	1834.0	1908.0	deutscher Mechaniker und Unternehmer (Stettin)	1	
+39829	IH-144	Stoewer	-	Stettin	Fabrikbesitzer	nicht_anwendbar	moeglich	offen	artikel	True	Q826006	Bernhard Stoewer	1834.0	1908.0	deutscher Mechaniker und Unternehmer (Stettin)	1	
+39847	IH-280	Kühlo	Ernst	Stettin	Direktor	male	belegt	voll	feld	True	Q1359091	Ernst Kuhlo	1843.0	1923.0	deutscher Elektrotechniker, Gründer der „Stettiner Electricitäts-Werke“ und Erfinder des Kuhlokabel	2	
+39849	IH-288	Quistorp	Martin	Stettin	Kaufmann	male	belegt	voll	feld	True	Q1904769	Martin Quistorp	1861.0	1929.0	deutscher Unternehmer	2	
+39934	IK-1099	Schottländer	Julius	Breslau	Rittergutsbes.	male	belegt	voll	feld	True	Q124968	Julius Schottländer	1835.0	1911.0	deutscher Gutsbesitzer	3	Julius Schottländer (1835-1911) circa 1900.jpg
+39977	IK-1521	Ladenburg	-	Breslau	Professor	unknown	moeglich	offen	feld	True	Q64989	Albert Ladenburg	1842.0	1911.0	deutscher Chemiker	21	Albert Ladenburg.jpg
+40078	IV-952	Reinecker	Johann Georg	Chemnitz	Ingenieur	male	belegt	voll	feld	True	Q55677866	Johannes Reinecker	1861.0	1931.0	Mitglied des Sächsischen Landtags, Fabrikant von Werkzeugmaschinen	1	
+40197	III-1863	Münchhausen	Freiherr Börries	Sahlis bei Kohren	-	unknown	moeglich	voll	artikel	False	Q315746	Börries von Münchhausen (Schriftsteller)	1874.0	1945.0	deutscher Schriftsteller, Lyriker und Jurist (1874-1945)	11	Börries von Münchhausen, c. 1913.jpg
+40339	III-60	Ruppe	Hugo	Markranstädt	Oberingenieur	male	belegt	voll	artikel	True	Q1635617	Hugo Ruppe	1879.0	1949.0	deutscher Motorenkonstrukteur	3	
+40399	III-699	Brachmann	Raymund	Leipzig	Architekt	male	belegt	voll	feld	True	Q15456928	Raymund Brachmann	1872.0	1953.0	deutscher Architekt	3	
+40488	IE-1063	Preußen	Friedrich Leopold	Klein Glienicke	-	male	belegt	voll	artikel	True	Q215902	Friedrich Leopold von Preußen	1865.0	1931.0	preußischer Prinz und Offizier, zuletzt Generaloberst	21	Prince Friedrich Leopold of Prussia, ca 1904.jpg
+40719	IE-3008	Arnhold	Eduard	Wannsee	Geh. Kommerzienrat	male	belegt	voll	artikel	True	Q105675	Eduard Arnhold	1849.0	1925.0	Berliner Unternehmer, Kunstmäzen und Philanthrop	6	Eduard Arnhold by Emil Orlik.jpg
+40725	IE-3078	Krause	Max	Steglitz	Kommerzienrat	male	moeglich	voll	feld	True	Q15446138	Max Krause (Unternehmer)	1838.0	1913.0	deutscher Unternehmer, Industrieller, Investor und Mäzen	1	
+40780	IE-4022	Koppel	-	Spandau	Fabrikbesitzer	unknown	moeglich	offen	artikel	True	Q710186	Arthur Koppel	1851.0	1908.0	deutscher Industrieller	3	Arthur Koppel.jpg
+40964	IH-1135	Müller	Adolf	Berlin	Kaufmann	male	moeglich	voll	feld	True	Q365468	Adolph Müller	1852.0	1928.0	deutscher Unternehmer	1	
+41027	IZ-3437	Langen	Fritz	Köln	Kaufmann	male	moeglich	voll	feld	True	Q55844574	Fritz von Langen	1860.0	1929.0	deutscher Unternehmer und Gutsbesitzer	1	
+41034	IZ-3482	Schnitzler	-	Köln	Rechtsanwalt	unknown	mehrdeutig	offen	feld	True	Q110052	Georg von Schnitzler	1884.0	1962.0	deutscher Industrieller	4	Georg Schnitzler.jpg
+41034	IZ-3482	Schnitzler	-	Köln	Rechtsanwalt	unknown	mehrdeutig	offen	feld	True	Q15447402	Paul von Schnitzler	1856.0	1932.0	deutscher Jurist, Gutsbesitzer und Industrieller	1	
+41034	IZ-3482	Schnitzler	-	Köln	Rechtsanwalt	unknown	mehrdeutig	offen	artikel	True	Q2524225	Viktor Schnitzler	1862.0	1934.0	Rechtsanwalt und Mitglied des Preußischen Abgeordnetenhauses	2	
+41055	IZ-5098	Brügman	Karl	Saarburg	Landrat	male	belegt	voll	artikel	True	Q94845752	Karl Brügman	1866.0	1946.0	preußischer Verwaltungsbeamter und von 1901 bis 1920 Landrat des Kreises Saarburg	1	
+41247	IIIX-106	Mohn	Joseph	Schelklingen	Flaschnermeister	male	belegt	voll	feld	True	Q15454680	Josef Mohn	1866.0	1931.0	deutscher Flaschnermeister und Erfinder	1	Josef Mohn (1866-1931).jpg
+41358	IZ-5676	Burggraef	-	Prüm	Landrat	unknown	moeglich	offen	artikel	True	Q55682297	Joseph Burggraef	1876.0	1942.0	deutscher Landrat	1	
+41378	IZ-6121	Zanders	Hans	B.-Gladbach	Fabrikbesitzer	male	belegt	voll	feld	True	Q1583113	Hans Wilhelm Zanders	1861.0	1915.0	deutscher Unternehmer	1	Hans Wilhelm Zanders.jpg
+41477	IZ-7177	Tigler	Hermann	Duisburg	Fabrikdirektor	male	belegt	voll	artikel	True	Q19819050	Hermann Tigler	1881.0	1960.0	deutscher Unternehmer und Springreiter	2	
+41511	IZ-7524	Stinnes	Hugo	Mülheim an der Ruhr	Kaufmann	male	belegt	voll	feld	True	Q66864	Hugo Stinnes	1870.0	1924.0	deutscher Unternehmer und Politiker (DVP), MdR	18	Hugo Stinnes ca1890.jpg
+41533	IZ-7722	Koppers	Heinrich	Essen	Ingenieur	male	belegt	voll	feld	True	Q109783	Heinrich Koppers	1872.0	1941.0	deutscher Ingenieur und Industrieller	5	Heinrich Koppers.jpg
+41574	IZ-4442	Reismann-Grone	Theodor	Essen	Zeitungsverleger	male	belegt	voll	feld	True	Q2418161	Theodor Reismann-Grone	1863.0	1949.0	Verleger und nationalsozialistischer Bürgermeister von Essen	1	Reismann Grone.png
+41614	IZ-3975	Soennecken	F.	Bonn	Kommerzienrat	unknown	moeglich	initial	feld	True	Q872278	Friedrich Soennecken	1848.0	1919.0	deutscher Erfinder und Unternehmer	12	Friedrich Soennecken 1848-1919.jpg
+41625	IZ-4051	Hoffmann	Gustav	Cleve	Fabrikbesitzer	male	moeglich	voll	feld	True	Q1555997	Gustav Hoffmann (Unternehmer)	1872.0	1935.0	deutscher Kinderschuhfabrikant	1	
+41659	IZ-4269	Leiffmann	Moritz	Düsseldorf	Kommerzienrat	male	belegt	voll	feld	True	Q19960293	Moritz Leiffmann	1853.0	1921.0	deutscher Privatbankier, Kommunalpolitiker und Schriftsteller	2	Kommerzienrat Moritz Leiffmann, Mitglied des Vorstandes der Kunststellung im Kunstpalast Düsseldorf, 1904.jpg
+41660	IZ-4279	Zapp	Adolf	Düsseldorf	Ingenieur	male	belegt	voll	artikel	True	Q15781751	Adolf Zapp	1869.0	1941.0	deutscher Unternehmer	1	
+41733	VR-255	Gastell	Otto	Mainz	Fabrikant	male	belegt	voll	feld	True	Q2038848	Otto Gastell	1855.0	1924.0	Landtagsabgeordneter Großherzogtum Hessen	1	
+41744	VR-331	Raupp	Heinrich	Mainz	Ingenieur	male	belegt	voll	artikel	True	Q974255	Heinrich Raupp	1836.0	1914.0	deutscher Ingenieur	2	
+41752	VR-504	Reinhart	N. L.	Worms	Fabrikant	unknown	moeglich	initial	feld	True	Q24026698	Nikolaus Andreas Reinhart (Unternehmer, 1841)	1841.0	1910.0	Unternehmer und Landtagsabgeordneter Großherzogtum Hessen	1	Nikolaus Andreas Reinhart (1841).jpg
+41777	VS-154	Merck	Louis	Darmstadt	Fabrikant	male	belegt	voll	feld	True	Q1871860	Louis Merck	1854.0	1913.0	deutscher Unternehmer	5	Louis Merck 01.jpg
+41797	VS-250	Battenberg	Franz Joseph	Darmstadt	-	male	moeglich	voll	artikel	False	Q61246	Franz Joseph von Battenberg	1861.0	1924.0	Mitglied des Hauses Battenberg, einer Nebenlinie des hessischen Herrscherhauses	20	Franz Joseph von Battenberg.jpg
+41810	VS-506	Veith	Friedrich	Sandbach	Generaldirektor	male	belegt	voll	feld	True	Q1462629	Friedrich Veith	1860.0	1908.0	deutscher Erfinder und Unternehmer	1	
+41874	IVB-1221	Mall	Georg	Donaueschingen	Architekt	male	belegt	voll	feld	True	Q1318817	Georg Mall	1878.0	1956.0	deutscher Architekt und Politiker (DDP, DStP, DemP, FDP)	1	
+41904	IVB-2062	Mez	Karl	Freiburg	-	male	moeglich	voll	artikel	False	Q65095	Carl Christian Mez	1866.0	1944.0	deutscher Botaniker und Universitätsprofessor (1866-1944)	14	Carl Christian Mez (1866 - 1944).jpg
+41935	VS-967	Weintraud	Robert	Offenbach	Fabrikant	male	belegt	voll	artikel	True	Q2159167	Robert Weintraud	1860.0	1927.0	deutscher Unternehmer	1	ROBERTWN.jpg
+42068	IIIZ-338	Waldburg-Wolfegg-Waldsee	Maximilian	Wolfegg	-	male	belegt	voll	artikel	True	Q1674265	Maximilian von Waldburg-Wolfegg-Waldsee	1863.0	1950.0	deutscher Adliger	3	
+42083	IZ-3534	Wartensleben	-	Bonn	Rittmeister	male	moeglich	offen	artikel	True	Q104393	Hermann Ludwig von Wartensleben	1826.0	1921.0	preußischer General der Kavallerie	8	Graf von Wartensleben.jpg
+42138	IZ-6505	Clouth	Franz	Köln	Fabrikbesitzer	male	belegt	voll	feld	True	Q1446489	Franz Clouth	1838.0	1910.0	deutscher Unternehmer und Pionier der Gummiverarbeitung	3	
+42139	IZ-6515	Guilleaume	Max	Köln	Kommerz.-Rat	male	belegt	voll	feld	True	Q55850994	Max von Guilleaume	1866.0	1932.0	1866 bis 1932 Beruf/Funktion Fabrikant ; Industrieller ; Geheimer Kommerzienrat Konfession katholischer Vater Namensvarianten Guilleaume, Max von	3	
+42140	IZ-6516	Guilleaume	Max	Köln	Kommerz.-Rat	male	belegt	voll	feld	True	Q55850994	Max von Guilleaume	1866.0	1932.0	1866 bis 1932 Beruf/Funktion Fabrikant ; Industrieller ; Geheimer Kommerzienrat Konfession katholischer Vater Namensvarianten Guilleaume, Max von	3	
+42151	IZ-6599	Vorster	Fritz	Köln	Fabrikbesitzer	male	belegt	voll	feld	True	Q55896728	Fritz Vorster	1850.0	1912.0	1850 bis 1912 Beruf/Funktion Chemiefabrikant Konfession keine Angabe Namensvarianten Vorster, Fritz	1	
+42198	IZ-7144	Grillo	Julius	Düsseldorf	Kommerzienrat	male	belegt	voll	feld	True	Q1471587	Julius Grillo	1849.0	1911.0	deutscher Industrieller und Vorstand der Grillo-Werke	1	
+42213	IZ-2194	Oswald	Wilhelm	Koblenz	Kommerzienrat	male	belegt	voll	artikel	True	Q94757642	Wilhelm von Oswald (Unternehmer, 1859)	1859.0	1936.0	deutscher Industrieller	2	
+42268	IZ-3003	Schnitzler	Richard	Köln	Kommerzienrat	male	belegt	voll	feld	True	Q2151031	Richard von Schnitzler	1855.0	1938.0	deutscher Bankier, Industrieller und Mäzen	1	
+42318	IZ-8041	Ehrensberger	Emil	Essen	Fabrikdirektor	male	belegt	voll	feld	True	Q1336009	Emil Ehrensberger	1858.0	1940.0	deutscher Ingenieur	2	
+42383	IZ-5005	Baltz	-	Trier	Reg.-Präsident	unknown	moeglich	offen	feld	True	Q15439255	Constanz von Baltz	1854.0	1918.0	preußischer Beamter, Landrat und Regierungspräsident	1	
+42397	VR-106	Hoepke	Hermann	Bingen	Direktor	male	belegt	voll	artikel	True	Q116737837	Hermann Hoepke (Bauingenieur)	1865.0	1928.0	deutscher Bauingenieur	2	Hermann Hoepke.jpg
+42410	IVB-4806	Fahrner	Theodor	Pforzheim	Fabrikant	male	belegt	voll	feld	True	Q2417568	Theodor Fahrner	1859.0	1919.0	deutscher Fabrikant, Schmuckhersteller des Jugendstil	4	
+42570	IVB-2078	Hoek	Henry	Freiburg	-	male	moeglich	voll	artikel	False	Q1606865	Henry Hoek	1878.0	1951.0	deutscher Geologe, Bergsteiger, Skiläufer und Autor	2	Henry Hoek.jpg
+42638	IVB-2790	Blos	Edwin	Karlsruhe	prakt. Arzt	male	belegt	voll	feld	True	Q15432641	Edwin Blos	1873.0	1943.0	deutscher Arzt, Homöopath, Buddhist	1	
+42689	IVB-3710	Lanz	Julia	Mannheim	Wwe., Fabrikbesitz.	female	belegt	voll	feld	True	Q20742684	Julia Lanz	1843.0	1926.0	deutsche Mäzenin	1	
+42720	IVB-3997	Lanz	Julia	Mannheim	Kommerzienrats Wwe.	female	belegt	voll	feld	True	Q20742684	Julia Lanz	1843.0	1926.0	deutsche Mäzenin	1	
+42728	IVB-4038	Reuther	Karl	Mannheim	Fabrikant	male	belegt	voll	feld	True	Q33083329	Carl Reuther (Unternehmer, 1846)	1846.0	1908.0	deutscher Unternehmer (1846–1908)	1	
+42876	IT-620	Euler	August	Frankfurt am Main	Kaufmann	male	belegt	voll	artikel	True	Q95810	August Euler	1868.0	1957.0	deutscher Flugpionier	9	August Euler (c. 1917).png
+43012	IS-348	Wolter-Pecksen	Otto	Moringen (Solling)	-	male	moeglich	voll	feld	False	Q2041058	Otto Wolter-Pecksen	1882.0	1954.0	deutscher KZ-Arzt und SS-Sturmbannführer	1	
+43013	IS-355	Stölting	Gustav	Göttingen	-	male	moeglich	voll	artikel	False	Q98436360	Gustav Stölting	1854.0	1934.0	deutscher Verwaltungsjurist, Gutsbesitzer und Parlamentarier (1854-1934)	2	
+43032	IS-1137	Schmidt	Karl	Hannover	Ingenieur	male	moeglich	voll	feld	True	Q20733862	Karl Schmidt (Physiker)	1862.0	1946.0	deutscher Physiker	2	Karl Schmidt (1862–1946).jpg
+43038	IS-1136	Sichel	Ferdinand	Hannover	Fabrikant	male	belegt	voll	feld	True	Q1405796	Ferdinand Sichel	1859.0	1930.0	deutscher Unternehmer und Erfinder u. a. des Tapezierleims	2	
+43173	IS-914	Buchholz	Karl	Hannover	Fabrikant	male	moeglich	voll	feld	True	Q1037611	Carl Emil Buchholz	1865.0	1932.0	deutscher Schießpulver- und Sprengstoff-Fabrikant	1	
+43180	IS-947	Rheinhold	Otto	Hannover	Fabrikant	male	belegt	voll	feld	True	Q60658155	Otto Rheinhold	1855.0	1937.0	deutscher Fabrikant, Stifter und Mäzen	2	
+43221	IT-39	Kircher	R.	Fulda	Kraftfahrzeughdlg.	unknown	moeglich	initial	feld	True	Q131764389	Robert Kircher	1852.0	1911.0	deutscher Kaufmann und Mitglied des Preußischen Abgeordnetenhauses	1	
+43257	IT-277	Henschel	Karl	Kassel	Kommerzienrat	male	belegt	voll	feld	True	Q94845097	Karl Henschel	1873.0	1924.0	deutscher Unternehmer, Inhaber der Maschinenfabrik Henschel & Sohn in Kassel	1	
+43258	IT-278	Gobiet	Anatole	Kassel	Ingenieur	andy	belegt	voll	feld	True	Q125405420	Anatole Gobiet	1875.0	1958.0	deutscher Unternehmer	1	
+43431	IP-1032	Preußen	Heinrich	Kiel	Kgl. Hoheit	male	belegt	voll	artikel	True	Q57569	Heinrich von Preußen (1862–1929)	1862.0	1929.0	preußischer Prinz, Marineoffizier, Großadmiral	33	Prince Henry of Prussia (1862-1929).png
+43586	IP-1479	Lassen	Hans Peter	Flensburg	Privatier	male	moeglich	voll	artikel	False	Q112316417	Hans Lassen (Architekt)	1868.0	1941.0	deutscher Architekt (1868-1941)	1	
+43670	IIA-81	Stubenrauch	Ludwig	München	Kgl. Univers.-Prof. und prakt. Arzt	male	belegt	voll	feld	True	Q94890156	Ludwig von Stubenrauch	1865.0	1940.0	deutscher Chirurg und Hochschullehrer	1	
+43855	IID-557	Maxon	Ernst	Landau	prakt. Arzt	male	belegt	voll	artikel	True	Q1246491	Ernst Maxon	1867.0	1952.0	deutscher Mediziner	2	Ernst Maxon 001.jpg
+43876	IID-629	Raschig	Friedrich	Ludwigshafen	Fabrikant	male	belegt	voll	feld	True	Q78061	Fritz Raschig	1863.0	1928.0	deutscher Industrieller, Chemiker und Politiker (DDP), MdR	11	Fritz Raschig ca. 1910.jpg
+43877	IID-630	Raschig	Friedrich	Ludwigshafen	Fabrikant	male	belegt	voll	feld	True	Q78061	Fritz Raschig	1863.0	1928.0	deutscher Industrieller, Chemiker und Politiker (DDP), MdR	11	Fritz Raschig ca. 1910.jpg
+43950	IIA-1038	Arco-Zinneberg	Joseph	München	erb­lich. Reichsr., Gutsbes. a. Schloß Maxlrain	male	belegt	voll	feld	True	Q75365043	Joseph Maria von Arco-Zinneberg	1881.0	1924.0	deutscher Gutsbesitzer und Reichsrat (1881-1924)	1	
+43968	IIA-1382	Bruckmann	Hugo	München	Direktor der Verlagsanstalt Bruckmann	male	belegt	voll	feld	True	Q85575	Hugo Bruckmann	1863.0	1941.0	deutscher Verleger und Politiker (NSDAP), MdR, Vorstand des Deutschen Museums, Förderer von Adolf Hitler	6	Hugo Bruckmann.jpg
+43988	IIA-1482	Bayern	Heinrich	München	Leutn. im 1. schw. Reiter-Regiment	male	belegt	voll	feld	True	Q69465	Heinrich von Bayern (1884–1916)	1884.0	1916.0	Prinz von Bayern (1884–1916)	13	Prinz Heinrich von Bayern JS.jpg
+43990	IIA-1507	Schillings	Max	München	Kgl. Professor	male	belegt	voll	artikel	True	Q704926	Max von Schillings	1868.0	1933.0	deutscher Komponist, Dirigent und Theaterintendant (1868–1933)	19	Max von Schillings by Nicola Perscheid.jpg
+44000	IIA-1543	Pschorr	Georg	München	-	nicht_anwendbar	moeglich	voll	feld	False	Q15430414	Georg Theodor Pschorr	1865.0	1949.0	deutscher Brauereibesitzer und Gutsbesitzer	2	
+44021	IIA-1678	Moll	Leonhard	München	Baumeister	male	belegt	voll	feld	True	Q55843237	Leonhard Moll (Bauunternehmer)	1870.0	1945.0	1870 bis 1945 Geburtsort Külsheim (Mittelfranken) Beruf/Funktion Bauunternehmer Konfession evangelisch Namensvarianten Moll, Leonhard	1	
+44095	IIB-140	Kmunke	Rudolf	Wien	Architekt	male	belegt	voll	feld	True	Q55676516	Rudolf Kmunke	1866.0	1918.0	österreichischer Architekt und Forschungsreisender	4	
+44121	IIB-342	Holzhey	Karl	Freising	Professor	male	belegt	voll	artikel	True	Q51157527	Karl Holzhey	1863.0	1943.0	deutscher römisch-katholischer Geistlicher, Theologe, Alttestamentler, Hochschullehrer	2	
+44259	IIA-1196	Knorr	Thomas	München	Verleger	male	moeglich	voll	feld	True	Q94853740	Thomas Knorr (Verleger)	1851.0	1911.0	deutscher Verleger und Kunstsammler	2	
+44321	VIC-56	Röchling	Robert	Diedenhofen	Ingenieur	male	belegt	voll	artikel	True	Q55859959	Robert Röchling	1877.0	1948.0	1877 bis 1948 Beruf/Funktion Unternehmer Konfession evangelisch Namensvarianten Röchling, Robert	2	
+44357	VIC-295	Jaunez	Max	Saargemünd	Fabrikant	male	belegt	voll	feld	True	Q102722	Max Jaunez	1873.0	1947.0	deutscher Unternehmer und Politiker, MdR	3	
+44408	VIC-588	Lévêque	Eloy	Saarburg, Kreis Saarburg	Kreistierarzt	andy	belegt	voll	artikel	True	Q1333236	Eloy Leveque	1856.0	2000.0	deutsch-französischer Tierarzt und Politiker, MdR	3	Leveque-eloy-1912-s488.jpg
+44418	VIC-677	Adt	-	Forbach	Kommerzienrat, Fabrikbesitz.	unknown	moeglich	offen	feld	True	Q114977318	Johann-Baptist Adt	1825.0	1913.0	deutscher Unternehmer	1	
+44524	VIB-593	Krayer	Max	Basel	Kaufmann	male	belegt	voll	feld	True	Q61997364	Max Krayer	1875.0	1944.0	Schweizer Unternehmer	1	
+44728	VIA-253	Nessel	Xaver	Hagenau	Rentner	male	moeglich	voll	feld	False	Q2597767	Xaver Joseph Nessel	1834.0	1918.0	Elsässischer Bürgermeister und Politiker, MdR	3	Xavier Nessel, vers 1875.jpg
+44882	HB--	Koopmann	Eduard	Bremen	Kaufmann	male	belegt	voll	artikel	True	Q28023328	Eduard Koopmann	1863.0	1926.0	deutscher Kaufmann, Textil- und Seiden-Unternehmer, Handelsgerichtsrat und türkischer Konsul	1	1900 circa Eduard Koopmann, Konsul, Handelsgerichtsrat.jpg
+44885	HB-234	Wiegand	Heinrich	Bremen	Generaldirektor des Nordd. Lloyd	male	moeglich	voll	feld	True	Q101207	Heinrich Wiegand (Reeder)	1855.0	1909.0	deutscher Anwalt, Direktor und Generaldirektor des Norddeutschen Lloyds	6	Wiegand-heinrich-reeder-1909-04-18-schwaebisches-bilderblatt-jg02-nr16-s02.jpg
+44957	HB-418	Koopmann	Eduard	Bremen	Kaufmann	male	belegt	voll	artikel	True	Q28023328	Eduard Koopmann	1863.0	1926.0	deutscher Kaufmann, Textil- und Seiden-Unternehmer, Handelsgerichtsrat und türkischer Konsul	1	1900 circa Eduard Koopmann, Konsul, Handelsgerichtsrat.jpg
+44959	HB-407	Leisewitz	Lambert	Bremen	Kaufmann	male	belegt	voll	feld	True	Q1384285	Lambert Leisewitz	1846.0	1909.0	deutscher Kaufmann und Politiker, MdBB	2	
+44974	IA-2155	Borsig	-	Berlin	Kommerzienrat	unknown	mehrdeutig	offen	feld	True	Q993711	Conrad von Borsig	1873.0	1945.0	Großindustrieller	3	Bundesarchiv Bild 102-12817, Conrad von Borsig.jpg
+44974	IA-2155	Borsig	-	Berlin	Kommerzienrat	unknown	mehrdeutig	offen	feld	True	Q1357611	Ernst Borsig	1869.0	1933.0	Unternehmer	3	
+45463	IK-2421	Limburg-Stirum	-	Groß-Peterwitz	Wirkl. Geh.-Rat, Rittergutsbesitzer	male	mehrdeutig	offen	artikel	True	Q832932	Friedrich zu Limburg-Stirum	1835.0	1912.0	deutscher Politiker, MdR, Staatssekretär des Deutschen Reiches	9	Friedrich zu Limburg-Stirum, German diplomat (1835-1912).jpg
+45463	IK-2421	Limburg-Stirum	-	Groß-Peterwitz	Wirkl. Geh.-Rat, Rittergutsbesitzer	male	mehrdeutig	offen	artikel	True	Q17325909	Richard zu Limburg-Stirum	1874.0	1931.0	deutscher Rittergutsbesitzer und Verwaltungsbeamter	1	
+45616	II-2414	Mayenburg	Ottomar Heinsius	Dresden	Apotheker	male	belegt	voll	feld	True	Q2041470	Ottomar von Mayenburg	1865.0	1932.0	deutscher Apotheker	4	"Fotothek df dat 0005177-58b 4 Porträts von Mitgliedern der naturwissenschaftlichen Vereinigung ""Isis"" in Dresden 04.jpg"
+45799	II-1944	Bilz	Max Alfred	Oberlößnitz	Kuranstaltsdirekt.	male	belegt	voll	artikel	True	Q1300812	Alfred Bilz	1877.0	1939.0	deutscher Naturheilkundler und Verleger	1	
+45819	II-2044	Nacke	E.	Kötitz	Fabrikbesitzer	unknown	moeglich	initial	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+45846	II-2181	Nacke	E.	Kötitz	Fabrikbesitzer	unknown	moeglich	initial	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+45858	II-1496	Dambrowski	Kurt	Dresden	Hauptmann	male	belegt	voll	artikel	True	Q115411001	Kurt von Dambrowski	1869.0	1944.0	sächsischer Offizier, Flügeladjutant und enger Vertrauter des sächsischen Königs	1	
+45910	I-670	Förster	Karl Hermann	Oppach	Fahrradhändler und Werkmeister	male	moeglich	voll	feld	True	Q1036667	Carl Adalbert Förster	1853.0	1925.0	deutscher Textilfabrikant und Politiker, MdR	1	
+45942	I-843	Hiller	Gustav	Zittau	Fabrikbesitzer	male	belegt	voll	feld	True	Q1167384	Gustav Hiller	1863.0	1913.0	deutscher Erfinder und Industrieller	1	
+45981	II-1903	Nacke	E.	Kötitz	Automobilfabrikant	unknown	moeglich	initial	artikel	True	Q1336584	Emil Nacke	1843.0	1933.0	deutscher Industrieller, Automobilbauer und Weingutsbesitzer	1	
+46034	I-573	Hiller	Gustav	Zittau	-	male	moeglich	voll	feld	False	Q1167384	Gustav Hiller	1863.0	1913.0	deutscher Erfinder und Industrieller	1	
+46065	IA-4905	Harlander	-	Berlin	Major	unknown	moeglich	offen	artikel	True	Q18628062	Karl Harlander	1861.0	1936.0	bayerischer Generalleutnant	1	
+46069	IA-4930	Bleichröder	James	Berlin	-	male	moeglich	voll	feld	False	Q1681344	James von Bleichröder	1859.0	1937.0	deutscher Bankier, Jurist und Kunstsammler (1859-1937)	3	
+46101	IA-5137	Spindler	Wilhelm	Berlin	-	male	moeglich	voll	feld	False	Q1753396	Wilhelm Spindler (Politiker, 1861)	1861.0	1927.0	deutscher Politiker (Zentrum), MdR	2	Wilhelm Spindler 1905.jpg
+46102	IA-5143	Leibnitz	R.	Berlin	Reg.-Baumstr. a. D.	unknown	moeglich	initial	artikel	True	Q2158010	Robert Leibnitz	1863.0	1929.0	deutscher Architekt	2	Bundesarchiv Bild 183-2008-0212-500, Robert Leibnitz.jpg
+46103	IA-5144	Leibnitz	R.	Berlin	Reg.-Baumstr. a. D.	unknown	moeglich	initial	artikel	True	Q2158010	Robert Leibnitz	1863.0	1929.0	deutscher Architekt	2	Bundesarchiv Bild 183-2008-0212-500, Robert Leibnitz.jpg
+46113	IA-5208	Simon	Heinrich	Berlin	Kaufmann	male	moeglich	voll	feld	True	Q1523769	Heinrich Simon (Verleger)	1880.0	1941.0	deutscher Journalist und Verleger	2	Hilsdorf, Jacob - Heinrich Simon (Zeno Fotografie).jpg
+46120	IA-5264	Simon	Eduard	Berlin	Geheimer Kommerzienrat	male	moeglich	voll	feld	True	Q1288450	Eduard Georg Simon	1864.0	1929.0	deutscher Unternehmer, Kunstsammler und Kunstmäzen (1864-1929)	2	
+46137	IA-3952	Caro	-	Berlin	Geh. Kommerzienrat	unknown	mehrdeutig	offen	artikel	True	Q1506569	Georg von Caro	1849.0	1913.0	deutscher Großindustrieller	1	Georg von Caro.jpg
+46137	IA-3952	Caro	-	Berlin	Geh. Kommerzienrat	unknown	mehrdeutig	offen	artikel	True	Q642432	Nikodem Caro	1871.0	1935.0	deutscher Chemiker und Unternehmer (1871-1935)	18	Portrait caro-nikodem.jpg
+46137	IA-3952	Caro	-	Berlin	Geh. Kommerzienrat	unknown	mehrdeutig	offen	artikel	True	Q55842690	Oscar Caro	1852.0	1931.0	deutscher Industrieller	2	
+46137	IA-3952	Caro	-	Berlin	Geh. Kommerzienrat	unknown	mehrdeutig	offen	artikel	True	Q15842662	Robert Emil Caro	1885.0	1974.0	deutscher Metallindustrieller	1	
+46176	IA-4287	Aschrott	S	Berlin	Geh. Komm.-Rat	unknown	moeglich	initial	feld	True	Q2284934	Sigmund Aschrott	1826.0	1915.0	Industrieller und Immobilieninvestor	2	Sigmund Aschrott Stadtmuseum Kassel.jpg
+46202	IA-4568	Netter	Karl Leopold	Berlin	-	male	moeglich	voll	artikel	False	Q1039433	Carl Leopold Netter	1864.0	1922.0	deutscher Unternehmer und Mäzen (1864-1922)	3	NetterCL2.jpg
+46236	IA-3631	Caro	Georg	Berlin	-	male	moeglich	voll	artikel	False	Q1506569	Georg von Caro	1849.0	1913.0	deutscher Großindustrieller	1	Georg von Caro.jpg
+46240	IA-3666	Eulenburg	-	Berlin	Oberleutnant	male	mehrdeutig	offen	feld	True	Q100463	August zu Eulenburg	1838.0	1921.0	preußischer Offizier, zuletzt General der Infanterie sowie Minister	7	August Graf zu Eulenburg.jpg
+46240	IA-3666	Eulenburg	-	Berlin	Oberleutnant	male	mehrdeutig	offen	artikel	True	Q15729560	Friedrich Wend zu Eulenburg	1881.0	1963.0	deutscher Adliger, Landwirt und Großgrundbesitzer	2	Friedrich-Wend Fürst zu Eulenburg und Hertefeld - Prielerhaus, Hinterstoder 1924.jpg
+46240	IA-3666	Eulenburg	-	Berlin	Oberleutnant	male	mehrdeutig	offen	artikel	True	Q14617486	Karl Botho zu Eulenburg	1843.0	1919.0	preußischer Offizier, zuletzt General der Kavallerie	4	
+46240	IA-3666	Eulenburg	-	Berlin	Oberleutnant	male	mehrdeutig	offen	artikel	True	Q213964	Philipp zu Eulenburg	1847.0	1921.0	deutscher Diplomat	20	Philipp zu Eulenburg.jpg
+46250	IA-3736	Tesch	Gottlieb	Berlin	-	male	moeglich	voll	feld	False	Q130320783	Gottlieb Tesch	1849.0	1912.0	deutscher Maurermeister und Bauunternehmer in Berlin	2	G Tesch.jpg
+46265	HH-484	Thörl	Friedrich	Hamburg	Kommerzienrat	male	belegt	voll	feld	True	Q1462526	Friedrich Thörl	1857.0	1936.0	Ehrenbürger der Stadt Harburg, heute Stadtteil von Hamburg	1	
+46283	HH-617	Woermann	Adolf	Hamburg	Reeder	male	belegt	voll	feld	True	Q75083	Adolph Woermann	1847.0	1911.0	deutscher Kaufmann, Reeder und Politiker (NLP), MdHB, MdR	7	Adolph Woermann.jpg
+46348	B-119	Büssing	H.	Braunschweig	Motoromnibus- und Lastkraftwagenfabrik	unknown	moeglich	initial	feld	True	Q326500	Heinrich Büssing	1843.0	1929.0	deutscher Konstrukteur und Unternehmensgründer	7	Heinrich Büssing (1843-1929).jpg
+46356	B-166	Büssing	Heinrich	Braunschweig	Fabrikbesitzer	male	belegt	voll	feld	True	Q326500	Heinrich Büssing	1843.0	1929.0	deutscher Konstrukteur und Unternehmensgründer	7	Heinrich Büssing (1843-1929).jpg
+46404	A-74	Polysius	Max	Dessau	Fabrikbesitzer	male	belegt	voll	feld	True	Q1567140	Max Polysius	1870.0	1932.0	deutscher Industrieller	1	
+46489	IA-3463	Hollitscher	Karl	Berlin	-	male	moeglich	voll	artikel	False	Q23713832	Carl von Hollitscher	1845.0	1925.0	österreichischer Unternehmer, Kunstsammler und Mäzen	1	
+46493	IA-3509	Joseph	Martin	Berlin	-	male	moeglich	voll	feld	False	Q1904160	Martin Joseph	1879.0	1943.0	deutscher Rabbiner	1	
+46502	IA-3861	Schwabach	Felix	Berlin	-	male	moeglich	voll	feld	False	Q1403807	Felix Schwabach	1855.0	1928.0	deutscher Beamter und Politiker (NLP), MdR	4	Schwabach-felix-1912-s495.jpg
+46545	IA-1556	Schumann	Albert	Berlin	Zirkusdirektor	male	moeglich	voll	feld	True	Q28934922	Albert Schumann (Zirkusdirektor)	1858.0	1939.0	deutscher Dressurreiter und Zirkusunternehmer	2	
+46606	HB-8	Blanke	Wilhelm	Bremen	Architekt	male	belegt	voll	feld	True	Q47007995	Wilhelm Blanke (Architekt)	1859.0	1945.0	deutscher Bauunternehmer und Architekt	1	
+46608	HB-32	Dubbers	August	Bremen	Kaufmann	male	belegt	voll	feld	True	Q761143	August Dubbers	1873.0	1959.0	deutscher Kaufmann, Unternehmer und Honorarkonsul	1	
+46614	IA-2370	Kaskel	Karl	Berlin	Rentier	male	moeglich	voll	feld	False	Q1733621	Karl von Kaskel	1866.0	1943.0	deutscher Komponist	2	
+46617	IA-2404	Netter	Karl Leopold	Berlin	Fabrikbesitz.	male	belegt	voll	artikel	True	Q1039433	Carl Leopold Netter	1864.0	1922.0	deutscher Unternehmer und Mäzen (1864-1922)	3	NetterCL2.jpg
+46641	IA-2663	Gebauer	Julius	Charlottenburg	Kommerzienrat	male	belegt	voll	feld	True	Q1503676	Julius Gebauer	1861.0	1955.0	deutscher Unternehmer	1	
+46697	IA-5378	Kaskel	Karl	Berlin	-	male	moeglich	voll	feld	False	Q1733621	Karl von Kaskel	1866.0	1943.0	deutscher Komponist	2	
+46761	IA-6051	Heyer	Georg	Schöneberg	Baumeister	male	belegt	voll	artikel	True	Q28864413	Georg Heyer	1880.0	1949.0	deutscher Architekt und Bauunternehmer	1	
+46830	IC-341	Dönhoff	-	Skandau	Landrat a. D.	male	mehrdeutig	offen	artikel	True	Q58398952	Bogislav von Dönhoff	1881.0	1961.0	deutscher Diplomat und Politiker (NSDAP), MdPl	1	
+46830	IC-341	Dönhoff	-	Skandau	Landrat a. D.	male	mehrdeutig	offen	artikel	True	Q17326378	Stanislaus von Dönhoff	1862.0	1929.0	deutscher Standesherr, Verwaltungs- und Hofbeamter	1	
