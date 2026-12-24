@@ -6,7 +6,11 @@
 
 ### Automobiles Adressbuch 1909
 
-https://codingdavinci.de/de/daten/autobesitzer-1909
+Das Buch „Die deutschen Kraftfahrzeug-Besitzer in der Reihenfolge der polizeilichen Kennzeichen“ (Stuttgart 1909) liegt als [Scan der Digitalen Bibliothek Braunschweig](http://www.digibib.tu-bs.de/?docid=00056298) vor. Freiwillige des [Vereins für Computergenealogie](https://www.compgen.de/2019/03/deutsche-autokennzeichen-1909-und-ihre-besitzer/) haben es im März 2019 erfasst, die [Datenbank](https://des.genealogy.net/autos1909/search/index) ist öffentlich durchsuchbar.
+
+Das Buch ist nicht vollständig: Es verzeichnet rund 47.000 von knapp 50.000 amtlich gezählten Fahrzeugen, und Erfurt steht nirgends als Wohnort darin. Diese Lücke ist schon gedruckt und kein Fehler der Erfassung oder Bereinigung.
+
+Die Daten stammen laut früherer Angabe von Coding da Vinci (https://codingdavinci.de/de/daten/autobesitzer-1909). Dieser Link ist inzwischen nicht mehr erreichbar.
 
 ### Verzeichnis der Einwohner anhand der Volkszählung 1910
 
@@ -37,14 +41,16 @@ Die zugehörige Datei findet sich `Gemeindeverzeichnis1910 mit EW.xlsx` im Ordne
 
 ### Fahrzeugtypen im Datensatz
 
-| Kürzel | Bedeutung | Beschreibung |
-|--------|-----------|--------------|
-| Lxw. | Luxuswagen | Personenkraftwagen der gehobenen Klasse |
-| KrR. | Kraftrad | Motorrad |
-| KrW. | Kraftwagen | Allgemeiner Kraftwagen/Automobil |
-| GW. | Geschäftswagen | Nutzfahrzeug für gewerbliche Zwecke |
-| LW. | Lastwagen | Lastkraftwagen |
-| ? | ? | *weitere Typen zu dokumentieren* |
+| Kürzel | Bedeutung laut Buch |
+|--------|---------------------|
+| KrR. | Kraftrad (beliebiger Zweck) |
+| Lxw. | Wagen für Luxus-, Vergnügungs- und Sportszwecke |
+| GW. | Wagen zu Geschäftszwecken |
+| BW. | Wagen zu Berufszwecken (z. B. eines Arztes) |
+| KrW. | Kraftwagen |
+| PW. | Wagen der Fabriken und Händler für Probefahrten |
+| LW. | Lastwagen |
+| TW. | Taxameterdroschken und alle sonstigen im öffentlichen Fuhrverkehr verwendeten Wagen |
 
 ### Top 5 Städte nach Fahrzeuganzahl
 
@@ -96,6 +102,11 @@ Automobile1909/
 │   ├── haltertyp.py                # Person, Firma, Gemeinschaft oder Institution (erklärt in A02)
 │   ├── namen.py                    # Vornamen mit Konfidenz, Familiennamen (erklärt in A02)
 │   ├── geschlecht.py               # Geschlecht aus Titel, Familienstand, Beruf, Vorname (erklärt in A02)
+│   ├── berufe.py                   # Berufe bereinigen und gruppieren (erklärt in A04)
+│   ├── frauenanteil.py             # Zählweisen und Dunkelziffer (Kapitel 7, C07)
+│   ├── hochburgen.py               # Dichte je Einwohner, Abgleich mit der amtlichen Zählung (Kapitel 8, C08)
+│   ├── persoenlichkeiten.py        # Abgleich der Halter mit Wikipedia und Wikidata (Kapitel 9, C09)
+│   ├── foto.py                     # Suche nach Kennzeichen und was ein Treffer beweist (Kapitel 10, C10)
 │   ├── orte.py                     # Pipeline-Schritt Orte (erklärt in A03a)
 │   ├── gov.py                      # Abgleich mit dem Geschichtlichen Ortsverzeichnis GOV (erklärt in A03b)
 │   ├── heute.py                    # Heutige Gemeinde per Punkt-in-Fläche: VG250, GISCO LAU, OSM (erklärt in A03c)
@@ -118,7 +129,6 @@ Automobile1909/
 │   │   ├── AAB_cleaned.csv
 │   │   ├── AAB_haltertyp_preprocessed.csv
 │   │   ├── AAB_vornamen_preprocessed.csv
-│   │   ├── AAB_geschlecht_preprocessed.csv
 │   │   ├── AAB_familiennamen_preprocessed.csv
 │   │   ├── AAB_orte_preprocessed.csv
 │   │   ├── AAB_gov.csv             # Orte mit GOV-ID, Gemeinde 1910, Koordinaten, Wikidata
@@ -128,13 +138,18 @@ Automobile1909/
 ├── kurs/                           # LiaScript-Kurs, Einstieg: kurs/README.md
 ├── notebooks/
 │   ├── A_PreprocessData/           # Datenbereinigung
+│   │   ├── A00_Die_Quelle.ipynb
 │   │   ├── A01_Zeile_und_Fahrzeug.ipynb
 │   │   ├── A02_Wer_war_der_Halter.ipynb
 │   │   ├── A03a_Ortsnamen_zuordnen.ipynb, A03b_Orte_im_GOV.ipynb, A03c_Heutige_Gemeinde.ipynb
-│   │   ├── A09_preprocess_Berufe.ipynb
-│   │   └── A10_aggregate_AlleDaten.ipynb
+│   │   ├── A04_Was_machte_der_Halter.ipynb
+│   │   └── A05_Alles_zusammenfuehren.ipynb
 │   ├── B_AggregateFeatures/        # Geschlecht, Wikidata
 │   └── C_Analyse/                  # Analysen
+│       ├── C07_Frauenanteil.ipynb  # Kapitel 7, C01 und C02 werden abgelöst
+│       ├── C08_Hochburgen.ipynb    # Kapitel 8
+│       ├── C09_Persoenlichkeiten.ipynb # Kapitel 9
+│       └── C10_Foto.ipynb          # Kapitel 10
 └── README.md
 ```
 
@@ -151,7 +166,7 @@ Automobile1909/
 ### Phase 2: Ergänzung der Daten
 
 - [x] Vereinheitlichung der Namensgebung der Fahrzeughalter, insb. Eliminierung von Abkürzungen
-- [ ] Vereinheitlichung der Berufsbezeichnungen
+- [x] Vereinheitlichung der Berufsbezeichnungen (`src/berufe.py`)
 - [x] Ergänzung der heutigen Gemeinde für alle Orte mit Koordinaten, auch in Polen, Frankreich, Russland, Litauen, Dänemark (`src/heute.py`)
 - [x] Evaluation des Geschlechtes des Fahrzeughalters (python paket `gender_guesser`)
 - [ ] Ergänzung von Wikipedialinks sofern vorhanden
@@ -200,11 +215,12 @@ Automobile1909/
 ### 3. Abkürzungen in Berufsbezeichnungen
 
 **Beispiele:**
-- "pr. Arzt" → "praktischer Arzt"
-- "Molk.-Techniker" → "Molkerei-Techniker"
+- "pr. Arzt" → "prakt. Arzt"
+- "Klempnermstr." → "Klempnermeister"
 - "Kfm." → "Kaufmann"
 
-**TODO:** Abkürzungswörterbuch erstellen und anwenden
+**Erledigt:** `src/berufe.py` schreibt `Beruf_Bereinigt` und `Berufsgruppe`, `Beruf_Stand` bleibt der Text aus dem Buch.
+Offen sind seltene Abkürzungen mitten im Text wie "Molk.-Techniker".
 
 ### 4. Fehlende Vornamen
 
@@ -247,8 +263,9 @@ Einige Einträge sind Firmen ohne Personennamen.
 |---------|-----------|--------------|
 | **Geokoordinaten ergänzen** | erledigt | Über GOV (`src/gov.py`, Schritt 6): Koordinaten, GOV-ID und Gemeinde 1910 für alle Wohnorte. Gemittelte GOV-Lagen (Ulm lag bei Lonsee) werden durch die gleichnamige Siedlung ersetzt, Einzelfälle über `positionen_korrektur.csv`. Spalten `Lat`, `Lon`, `Ort_Wikidata` in AAB_final ersetzen das frühere Geocoding über Wikidata/Nominatim (B02, stillgelegt, siehe Git-Historie) |
 | **Heutige Ortsnamen** | erledigt | Punkt-in-Fläche (`src/heute.py`, Schritt 7): Deutschland mit VG250 (BKG), übriges Europa mit LAU 2024 (Eurostat/GISCO, © EuroGeographics), Gebiet Kaliningrad mit OpenStreetMap (ODbL). Spalten `Gemeinde_heute`, `ARS_heute`, `LAU_ID`, `Kreis_heute`, `Land_heute`, `Staat_heute` |
-| **Wikidata-IDs** | teilweise | Aus den externen Verweisen im GOV, soweit dort vorhanden |
-| **Berufsklassifikation** | Mittel | Berufe in Kategorien einteilen (Handwerk, Handel, Medizin, Adel, ...) |
+| **Wikidata-IDs** | teilweise | Orte aus den externen Verweisen im GOV, soweit dort vorhanden; Personen über `src/persoenlichkeiten.py` (Schritt 10, Qualität gemessen in C09) |
+| **Überblick der Ergänzungen** | erledigt | Was gegenüber dem Buch neu ist, mit Quellen und Zahlen: [docs/ergaenzungen.md](docs/ergaenzungen.md) |
+| **Berufsklassifikation** | erledigt | Spalte `Berufsgruppe` (`src/berufe.py`, Schritt 8), alle Bezeichnungen je Gruppe in [docs/berufsgruppen.md](docs/berufsgruppen.md) |
 | **Adelstitel extrahieren** | Niedrig | "v.", "von", "Freiherr", "Graf" etc. als eigenes Feld |
 
 ### Analysen
@@ -310,10 +327,9 @@ Einige Einträge sind Firmen ohne Personennamen.
 | 5 | `src/orte.py` (erklärt in A03a) | AAB_orte_preprocessed.csv |
 | 6 | `src/gov.py` (erklärt in A03b) | AAB_gov.csv |
 | 7 | `src/heute.py` (erklärt in A03c) | AAB_heute.csv |
-| 8 | `A09_preprocess_Berufe.ipynb` | Berufe_Korrekturen.csv |
-| 9 | `A10_aggregate_AlleDaten.ipynb` | AAB_final.csv |
-| 10 | `src/geschlecht.py` (erklärt in A02) | ergänzt AAB_final.csv |
-| 11 | `B03_wikidata_halter_abgleich.ipynb` | AAB_wikidata_matches.csv |
+| 8 | `src/berufe.py` (erklärt in A04) | AAB_berufe.csv |
+| 9 | `src/zusammenfuehren.py`, `src/geschlecht.py` (erklärt in A05, A02) | AAB_final.csv, docs/spalten.md |
+| 10 | `src/persoenlichkeiten.py` (erklärt in C09) | AAB_persoenlichkeiten.csv |
 
 **Pipeline ausführen:** `pipenv run python run_pipeline.py`
 
@@ -321,7 +337,7 @@ Einige Einträge sind Firmen ohne Personennamen.
 
 #### Ortsnamen-Sequenzer
 
-Der Sequenzer findet ähnliche Ortsnamen innerhalb desselben Kreises, die möglicherweise Schreibfehler oder OCR-Fehler sind. Diese Analyse ist **nicht Teil der regulären Pipeline** und muss bei Bedarf separat ausgeführt werden.
+Der Sequenzer findet ähnliche Ortsnamen innerhalb desselben Kreises, die möglicherweise Schreibfehler oder Lesefehler sind. Diese Analyse ist **nicht Teil der regulären Pipeline** und muss bei Bedarf separat ausgeführt werden.
 
 ```bash
 # Sequenzer-Analyse ausführen
@@ -373,7 +389,7 @@ python src/orte_sequencer.py --dry-run
 | Schritt | Beschreibung | Status |
 |---------|--------------|--------|
 | 8 | Ergänzung Geokoordinaten | TODO |
-| 9 | Berufsbezeichnungen standardisieren | TODO |
+| 9 | Berufsbezeichnungen standardisieren | erledigt (`src/berufe.py`) |
 | 10 | Export für Website (JSON/GeoJSON) | TODO |
 
 ------------------------------
