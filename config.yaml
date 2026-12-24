@@ -17,6 +17,7 @@ paths:
     gv1910_gov: "data/reference/gov/gv1910_gov.csv"
     gov_positionen: "data/reference/gov/positionen_korrektur.csv"
     orte_heute: "data/reference/heute/orte_heute.csv"
+    wikidata_personen: "data/reference/wikidata/personen.tsv"
 
   # Prozessdaten (Zwischen-Ergebnisse)
   processed:
@@ -27,12 +28,14 @@ paths:
     aab_titel: "data/processed/AAB_titel_preprocessed.csv"
     aab_haltertyp: "data/processed/AAB_haltertyp_preprocessed.csv"
     aab_vornamen: "data/processed/AAB_vornamen_preprocessed.csv"
-    aab_geschlecht: "data/processed/AAB_geschlecht_preprocessed.csv"
     aab_familiennamen: "data/processed/AAB_familiennamen_preprocessed.csv"
     aab_orte: "data/processed/AAB_orte_preprocessed.csv"
     aab_gov: "data/processed/AAB_gov.csv"
     aab_heute: "data/processed/AAB_heute.csv"
+    aab_berufe: "data/processed/AAB_berufe.csv"
+    aab_berufsgruppen: "data/processed/AAB_berufsgruppen.csv"
     aab_halter_info: "data/processed/AAB_halter_info.csv"
+    aab_persoenlichkeiten: "data/processed/AAB_persoenlichkeiten.csv"
 
   # Finale Ausgabe
   final:
@@ -72,9 +75,6 @@ pipeline:
     - name: "09_preprocess_Berufe"
       input: "aab_reindexed"
       output: "aab_berufe"
-    - name: "10_aggregate_AlleDaten"
-      input: ["aab_reindexed", "aab_titel", "aab_haltertyp", "aab_vornamen", "aab_familiennamen", "aab_orte", "aab_gov", "aab_heute"]
-      output: "aab_final"
-    - name: "10_geschlecht"
-      input: "aab_final"
+    - name: "10_zusammenfuehren"
+      input: ["aab_reindexed", "aab_titel", "aab_haltertyp", "aab_vornamen", "aab_familiennamen", "aab_orte", "aab_gov", "aab_heute", "aab_berufe"]
       output: "aab_final"

@@ -83,30 +83,27 @@ PIPELINE_STEPS = [
     },
     {
         "step": 8,
-        "notebook": "A_PreprocessData/A09_preprocess_Berufe.ipynb",
-        "description": "Berufsbezeichnungen bereinigen (Schreibfehler, Varianten)",
-        "output": "Berufe_Korrekturen.csv"
+        "function": "berufe.run",
+        "notebook": "A_PreprocessData/A04_Was_machte_der_Halter.ipynb",
+        "description": "Berufe bereinigen und zu Gruppen zusammenfassen",
+        "output": "AAB_berufe.csv, AAB_berufsgruppen.csv, docs/berufsgruppen.md"
     },
     {
         "step": 9,
-        "notebook": "A_PreprocessData/A10_aggregate_AlleDaten.ipynb",
-        "description": "Alle Daten zusammenführen",
-        "output": "AAB_final.csv"
+        "function": "zusammenfuehren.run",
+        "notebook": "A_PreprocessData/A05_Alles_zusammenfuehren.ipynb",
+        "description": "Alle Daten zusammenführen, Geschlecht ableiten, Endtabelle prüfen",
+        "output": "AAB_final.csv, docs/spalten.md"
     },
-    # B_AggregateFeatures (B-Serie)
+    # C_Analyse
+    # B02 (Geocoding über Wikidata/Nominatim) ist stillgelegt: Koordinaten kommen aus dem GOV (Schritt 6)
+    # B03 (Einzelabfragen je Name bei Wikidata) ist durch diesen Schritt ersetzt
     {
         "step": 10,
-        "function": "geschlecht.run",
-        "notebook": "A_PreprocessData/A02_Wer_war_der_Halter.ipynb",
-        "description": "Geschlecht aus Vornamen ableiten",
-        "output": "AAB_geschlecht_aggregated.csv"
-    },
-    # B02 (Geocoding über Wikidata/Nominatim) ist stillgelegt: Koordinaten kommen aus dem GOV (Schritt 6)
-    {
-        "step": 11,
-        "notebook": "B_AggregateFeatures/B03_wikidata_halter_abgleich.ipynb",
-        "description": "Wikidata-Abgleich für Halter",
-        "output": "AAB_wikidata_aggregated.csv"
+        "function": "persoenlichkeiten.run",
+        "notebook": "C_Analyse/C09_Persoenlichkeiten.ipynb",
+        "description": "Halter mit Artikeln der deutschen Wikipedia abgleichen",
+        "output": "AAB_persoenlichkeiten.csv"
     },
 ]
 
