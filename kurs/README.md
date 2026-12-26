@@ -55,6 +55,10 @@ siehst du das Problem in den Daten und probierst die Lösung aus, die in `src/` 
 9. [Welche berühmten Persönlichkeiten tauchen auf?](https://liascript.github.io/course/?https://raw.githubusercontent.com/SebastianZug/AutomobilAdressbuch1909/main/kurs/09_persoenlichkeiten.md)
 10. [Was verrät ein Kennzeichen auf einem alten Foto?](https://liascript.github.io/course/?https://raw.githubusercontent.com/SebastianZug/AutomobilAdressbuch1909/main/kurs/10_foto.md)
 
+## Selbst nachschlagen
+
+Auf der [öffentlichen Seite](https://sebastianzug.github.io/AutomobilAdressbuch1909/) schlägst du ein Kennzeichen nach, auch wenn du nur einen Teil lesen kannst, und siehst den Eintrag im Scan des Buchs. Darunter stehen alle Einträge als durchsuchbare Tabelle.
+
 ## Selbst mitmachen
 
 Du brauchst das Repository und Python 3.12:

@@ -174,6 +174,8 @@ Im Notebook durchsuchst du das Buch selbst, misst die Verlesungen und veränders
 
 **Code:** [src/foto.py](https://github.com/SebastianZug/AutomobilAdressbuch1909/blob/main/src/foto.py)
 
+Ohne Python geht es auf der [öffentlichen Seite](https://sebastianzug.github.io/AutomobilAdressbuch1909/): Sie sucht genauso wie `src/foto.py`, ein Test bindet beide aneinander.
+
 Das Wichtigste aus diesem Kapitel:
 
 - [ ] Ich kann ein Kennzeichen von 1909 grob verorten.

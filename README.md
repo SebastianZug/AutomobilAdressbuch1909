@@ -1,5 +1,7 @@
 # Automobile Adressbuch 1909 - Datenbereinigung und Analyse
 
+**Kennzeichen nachschlagen:** [https://sebastianzug.github.io/AutomobilAdressbuch1909/](https://sebastianzug.github.io/AutomobilAdressbuch1909/) · **Kurs:** [Das Automobil-Adressbuch von 1909](https://liascript.github.io/course/?https://raw.githubusercontent.com/SebastianZug/AutomobilAdressbuch1909/main/kurs/README.md)
+
 ------------------------------
 
 ## Ausgangspunkt
@@ -278,6 +280,8 @@ Einige Einträge sind Firmen ohne Personennamen.
 | **Wirtschaftskorrelation** | Zusammenhang Fahrzeugdichte ↔ Industrialisierungsgrad |
 
 ### Für die GitHub Pages Website
+
+Umgesetzt ist die [Kennzeichensuche mit Tabelle aller Einträge](https://sebastianzug.github.io/AutomobilAdressbuch1909/) (Tabulator statt DataTables, Entwurf in `docs/superpowers/specs/2026-12-24-oeffentliche-seite-design.md`). Karte und Statistik bleiben im Kurs. Die Tabelle unten war die ursprüngliche Ideensammlung.
 
 | Feature | Technologie | Beschreibung |
 |---------|-------------|--------------|
