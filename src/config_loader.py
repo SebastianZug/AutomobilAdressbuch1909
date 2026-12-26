@@ -41,7 +41,7 @@ def load_config(config_path: Path = None) -> dict:
         config = yaml.safe_load(f)
 
     # Projektroot zur Config hinzufügen
-    config["_project_root"] = find_project_root()
+    config["_project_root"] = Path(config_path).resolve().parent
 
     return config
 

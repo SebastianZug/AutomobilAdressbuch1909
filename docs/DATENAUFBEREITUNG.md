@@ -4,7 +4,7 @@ Diese Dokumentation beschreibt die Herausforderungen bei der Verarbeitung des hi
 
 ## Warum ist das mehr als "nur eine CSV parsen"?
 
-Der Datensatz aus dem Jahr 1909 wurde durch OCR digitalisiert und enthält historische Schreibweisen, Abkürzungen und komplexe Strukturen, die eine einfache tabellarische Verarbeitung unmöglich machen. Die folgenden fünf Beispiele zeigen exemplarisch die Komplexität:
+Der Datensatz aus dem Jahr 1909 wurde 2019 von Freiwilligen des Vereins für Computergenealogie erfasst und enthält historische Schreibweisen, Abkürzungen und komplexe Strukturen, die eine einfache tabellarische Verarbeitung unmöglich machen. Die folgenden fünf Beispiele zeigen exemplarisch die Komplexität:
 
 ---
 
@@ -59,7 +59,7 @@ Ein Rohdatensatz wird zu 4 Einträgen mit identischen Halterdaten aber unterschi
 
 ---
 
-### Beispiel 3: Akademischer Titel im Nachnamen + Vorname mit OCR-Fehler
+### Beispiel 3: Akademischer Titel im Nachnamen + Vorname mit Lesefehler
 
 **Rohdaten:**
 ```
@@ -109,7 +109,7 @@ Kennzeichen:  II Z 1117
 
 ---
 
-### Beispiel 5: Gemeinschaftlicher Halter mit OCR-Schreibfehler im Ort
+### Beispiel 5: Gemeinschaftlicher Halter mit Lesefehler im Ort
 
 **Rohdaten:**
 ```
@@ -122,7 +122,7 @@ Kennzeichen:  IV 4059
 **Herausforderungen:**
 - Der Vorname enthält **zwei Personen**: "Heinrich und Christian"
 - Dies ist ein gemeinschaftlicher Halter (Haltertyp: `gemeinschaftlich`)
-- Der Ortsname `Chremnitz` ist ein OCR-Fehler → muss zu `Chemnitz` korrigiert werden
+- Der Ortsname `Chremnitz` ist ein Lesefehler → muss zu `Chemnitz` korrigiert werden
 - Bei der Geschlechtsbestimmung sind beide Vornamen relevant
 
 **Erforderliche Verarbeitung:**
@@ -143,5 +143,5 @@ Kennzeichen:  IV 4059
 
 ## Überblick
 
-Der Datensatz basiert auf dem digitalisierten **Automobil-Adressbuch von 1909** und enthält ca. 47.000 Einträge von Kraftfahrzeughaltern im Deutschen Reich. Die Digitalisierung erfolgte mittels OCR (Optical Character Recognition), was zu verschiedenen Datenqualitätsproblemen führt.
+Der Datensatz basiert auf dem digitalisierten **Automobil-Adressbuch von 1909** und enthält ca. 47.000 Einträge von Kraftfahrzeughaltern im Deutschen Reich. Die Erfassung lief über das Daten-Eingabe-System DES des Vereins für Computergenealogie. Lesefehler sind dabei unvermeidlich.
 

@@ -4,7 +4,7 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-pandas = "*"
+pandas = "<3"
 jupyter = "*"
 jupyterlab = "*"
 gender-guesser = "*"
@@ -15,6 +15,7 @@ papermill = "*"
 black = "*"
 folium = "*"
 matplotlib = "*"
+geopandas = "*"
 
 [dev-packages]
 ipykernel = "*"

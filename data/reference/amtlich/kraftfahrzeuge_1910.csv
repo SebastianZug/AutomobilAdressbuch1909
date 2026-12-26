@@ -1,0 +1,39 @@
+gebiet	staat	bezirke	personen	personen_kraftrad	lasten	lasten_kraftrad	gesamt
+Ostpreußen	Königreich Preußen	IC	478	241	10	0	488
+Westpreußen	Königreich Preußen	ID	632	320	15	0	647
+Berlin und Brandenburg	Königreich Preußen	IA IE	6547	1868	965	28	7512
+Pommern	Königreich Preußen	IH	630	368	24	0	654
+Posen	Königreich Preußen	IY	655	374	21	3	676
+Schlesien	Königreich Preußen	IK	2141	1129	74	18	2215
+Provinz Sachsen	Königreich Preußen	IM	1962	1070	59	7	2021
+Schleswig-Holstein	Königreich Preußen	IP	1210	700	57	2	1267
+Hannover	Königreich Preußen	IS	2284	1375	32	3	2316
+Westfalen	Königreich Preußen	IX	2003	1030	95	4	2098
+Hessen-Nassau	Königreich Preußen	IT	1616	617	137	12	1753
+Rheinland	Königreich Preußen	IZ	4532	2111	293	31	4825
+Hohenzollern	Königreich Preußen	IL	47	32	0	0	47
+Bayern	Königreich Bayern	IIA IIB IIC IID IIE IIH IIN IIS IIU IIZ Droschke	5607	3227	410	20	6017
+Königreich Sachsen	Königreich Sachsen	I II III IV V	4969	2537	198	33	5167
+Württemberg	Königreich Württemberg	IIIA IIIC IIID IIIE IIIH IIIK IIIM IIIP IIIS IIIT IIIX IIIY IIIZ	2150	1168	155	2	2305
+Baden	Großherzogtum Baden	IVB	2033	995	109	5	2142
+Hessen	Großherzogtum Hessen	VO VR VS	872	452	39	1	911
+Mecklenburg-Schwerin	Großherzogtum Mecklenburg-Schwerin	MI	419	251	3	0	422
+Großherzogtum Sachsen	Großherzogtum Sachsen	S	347	117	6	0	353
+Mecklenburg-Strelitz	Großherzogtum Mecklenburg-Strelitz	MII	60	44	0	0	60
+Oldenburg	Großherzogtum Oldenburg	OI OII OIII	349	221	1	0	350
+Braunschweig	Herzogtum Braunschweig	B	400	150	33	0	433
+Sachsen-Meiningen	Herzogtum Sachsen-Meiningen	SM	137	54	1	0	138
+Sachsen-Altenburg	Herzogtum Sachsen-Altenburg	SA	159	80	2	0	161
+Sachsen-Coburg-Gotha	Herzogtum Sachsen-Coburg-Gotha	CG	173	63	5	0	178
+Anhalt	Herzogtum Anhalt	A	232	129	9	0	241
+Schwarzburg-Sondershausen	Fürstentum Schwarzburg-Sondershausen	SS	57	23	2	0	59
+Schwarzburg-Rudolstadt	Fürstentum Schwarzburg-Rudolstadt	SR	39	17	1	0	40
+Waldeck	Fürstentum Waldeck und Pyrmont	W	41	24	2	0	43
+Reuß ältere Linie	Fürstentum Reuß älterer Linie	RA	36	14	2	1	38
+Reuß jüngere Linie	Fürstentum Reuß jüngerer Linie	RJ	108	41	3	0	111
+Schaumburg-Lippe	Fürstentum Schaumburg-Lippe	SL	19	10	0	0	19
+Lippe	Fürstentum Lippe	L	60	27	1	0	61
+Lübeck	Freie und Hansestadt Lübeck	HL	63	28	3	0	66
+Bremen	Freie Hansestadt Bremen	HB	230	76	36	0	266
+Hamburg	Freie und Hansestadt Hamburg	HH	858	236	122	24	980
+Elsaß-Lothringen	Reichsland Elsaß-Lothringen	VIA VIB VIC	2767	1064	94	2	2861

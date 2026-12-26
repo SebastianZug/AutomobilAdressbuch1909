@@ -40,3 +40,9 @@ Thumbs.db
 
 # Pipenv
 # Keep Pipfile and Pipfile.lock for reproducibility
+
+# Große Grenzdaten (VG250, GISCO), werden bei Bedarf geladen
+data/cache/grenzen/
+
+# Rohantworten von Wikipedia und Wikidata, das Ergebnis steht in data/reference/wikidata/
+data/cache/wikidata/
