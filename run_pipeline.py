@@ -105,6 +105,13 @@ PIPELINE_STEPS = [
         "description": "Halter mit Artikeln der deutschen Wikipedia abgleichen",
         "output": "AAB_persoenlichkeiten.csv"
     },
+    {
+        "step": 11,
+        "function": "seite.run",
+        "notebook": "C_Analyse/C10_Foto.ipynb",
+        "description": "Daten für die öffentliche Seite schreiben",
+        "output": "docs/daten/*.json"
+    },
 ]
 
 
