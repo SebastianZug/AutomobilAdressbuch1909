@@ -140,6 +140,15 @@ Probe an echten Fotos: Lesungen in `data/reference/fotos/fotos.tsv`, von einem K
 über Nummer und Bildtext zu Prinz Heinrich, `*E 268` über Nummer und Bildtext zu den Brennaborwerken (Lesung des Nutzers), `IT` (1910) über den Namen zu `IT-1473`. Sieben Fotos sind keine Messung. Die Bilder liegen
 nicht im Repository, der Kurs verlinkt Commons. Die Lizenzangaben sind übernommen, nicht geprüft.
 
+## Öffentliche Seite *(erledigt 26.12.2026)*
+
+Die Seite unter https://sebastianzug.github.io/AutomobilAdressbuch1909/ sucht Kennzeichen weich mit `?` und `*`, verlinkt jeden Treffer
+auf die Buchseite im Scan und zeigt alle Einträge als Tabelle (Tabulator). Entwurf und Entscheidungen stehen in
+`docs/superpowers/specs/2026-12-24-oeffentliche-seite-design.md`. Die Pipeline hat dafür einen elften Schritt, `src/seite.py`: Er schreibt
+die Daten nach `docs/daten/` und Prüffälle, an denen ein Node-Test die JavaScript-Suche (`docs/suche.js`) mit `src/foto.py` vergleicht.
+Analysen wie Karte und Frauenanteil bleiben im Kurs. Fotos von Partnern sind noch nicht da; die Seite zeigt nur die verlinkten Fotos aus
+`fotos.tsv`.
+
 ## Offen
 
 - **Einträge von Hand prüfen:** Mehrfache Kennzeichen (299 Kennzeichen in 622 Zeilen), Zeilen ohne Nummer (374) und Nummern,

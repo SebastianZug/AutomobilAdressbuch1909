@@ -13,6 +13,9 @@
   const HINWEIS_LUECKEN = "Kein Eintrag gefunden. Das heißt nicht, dass es das Fahrzeug nicht gab: Dem Buch fehlen ganze Gebiete, " +
     "darunter Erfurt, Halle, Potsdam, Teile des Regierungsbezirks Arnsberg und in Brandenburg (I E) die Nummern 4183 bis 7540. " +
     "374 Einträge stehen ohne Nummer im Buch und sind über das Kennzeichen nicht zu finden.";
+  const HINWEIS_WIKIPEDIA = "Die Wikipedia-Links sind automatisch zugeordnet: Vorname, Ort und Beruf stimmen mit dem Artikel überein, " +
+    "der Name ist selten. In einer Stichprobe waren 24 von 30 solcher Zuordnungen richtig und 2 falsch. ";
+  const KAPITEL_9 = "https://liascript.github.io/course/?https://raw.githubusercontent.com/SebastianZug/AutomobilAdressbuch1909/main/kurs/09_persoenlichkeiten.md";
   const HINWEIS_BEZIRK = "Diesen Bezirk nennt die Übersicht des Buchs nicht. Schilder auf Fotos sind manchmal Startnummern " +
     "oder ausländische Kennzeichen.";
 
@@ -89,8 +92,12 @@
 
     const treffer = antwort.treffer;
     const halter = new Set(treffer.filter(t => t.artPasst !== false).map(t => t.zeile.halter)).size;
-    const zaehlung = antwort.urteil === Suche.URTEILE.UNBEKANNTER_BEZIRK ? ""
-      : ` (${zahl(treffer.length)} Treffer, ${zahl(halter)} Halter)`;
+    const widerspricht = treffer.filter(t => t.artPasst === false).length;
+    const zaehlung = antwort.urteil === Suche.URTEILE.UNBEKANNTER_BEZIRK || treffer.length === 0 ? "" : " (" + [
+      `${zahl(treffer.length)} Treffer`,
+      widerspricht ? `davon ${zahl(widerspricht)} ${widerspricht === 1 ? "passt" : "passen"} nicht zur Fahrzeugart` : null,
+      halter ? `${zahl(halter)} Halter` : null,
+    ].filter(Boolean).join(", ") + ")";
     inhalt.push(el("p", { klasse: "urteil" }, "Urteil: ", el("strong", { text: antwort.urteil }), zaehlung));
 
     if (antwort.urteil === Suche.URTEILE.UNBEKANNTER_BEZIRK) {
@@ -104,9 +111,13 @@
           text: `${zahl(treffer.length)} Treffer, gezeigt werden die ersten ${HOECHSTENS}. Bitte genauer eingeben.` }));
       }
       const geordnet = treffer.filter(t => t.artPasst !== false).concat(treffer.filter(t => t.artPasst === false));
-      inhalt.push(el("ul", { klasse: "trefferliste" }, ...geordnet.slice(0, HOECHSTENS).map(t =>
+      const gezeigt = geordnet.slice(0, HOECHSTENS);
+      inhalt.push(el("ul", { klasse: "trefferliste" }, ...gezeigt.map(t =>
         t.artPasst === false ? zeileBeschreiben(t.zeile, "treffer widerspricht", "passt nicht zur Fahrzeugart")
           : zeileBeschreiben(t.zeile, "treffer"))));
+      if (gezeigt.some(t => gesetzt(t.zeile.artikel))) {
+        inhalt.push(el("p", { klasse: "hinweis" }, HINWEIS_WIKIPEDIA, link("Mehr in Kapitel 9 ↗", KAPITEL_9)));
+      }
     }
 
     const aehnlich = nachIdx(antwort.aehnlich);
@@ -146,7 +157,10 @@
   }
 
   function tabelleBauen() {
-    const auswahl = { headerFilter: "list", headerFilterParams: { valuesLookup: true, clearable: true, sort: "asc" } };
+    // itemFormatter: Tabulator setzt die Einträge der Auswahl sonst per innerHTML ein
+    const alsText = label => Object.assign(document.createElement("span"), { textContent: label });
+    const auswahl = { headerFilter: "list",
+      headerFilterParams: { valuesLookup: true, clearable: true, sort: "asc", itemFormatter: alsText } };
     const text = { headerFilter: "input", headerFilterPlaceholder: "filtern …" };
     for (const zeile of eintraege) {
       zeile._suchtext = [zeile.kennzeichen, zeile.familienname, zeile.vorname, zeile.titel, zeile.beruf, zeile.berufsgruppe,

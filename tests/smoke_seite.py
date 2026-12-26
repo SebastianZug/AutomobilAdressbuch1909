@@ -18,8 +18,8 @@ from urllib.parse import quote
 CHROME = next((p for p in ("google-chrome", "chromium", "chromium-browser") if shutil.which(p)), None)
 
 
-def seite(basis: str, k: str = None) -> str:
-    url = basis + (f"?k={quote(k)}" if k is not None else "")
+def seite(basis: str, k: str = None, art: str = None) -> str:
+    url = basis + (f"?k={quote(k)}" if k is not None else "") + (f"&art={quote(art)}" if art else "")
     lauf = subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--no-first-run", "--virtual-time-budget=20000",
                            "--window-size=390,844", "--dump-dom", url], capture_output=True, text=True, timeout=120)
     return lauf.stdout
@@ -39,13 +39,19 @@ def pruefen(basis: str) -> list:
     soll("de.wikipedia.org/wiki/" in html, "IP 1035: Wikipedia-Link")
     soll("Ein Treffer ist kein Beleg." in html, "IP 1035: Hinweis zum Beleg")
     soll("Prinz Heinrich repariert sein Auto" in html, "IP 1035: Foto mit dieser Lesung")
+    soll("automatisch zugeordnet" in html, "IP 1035: Hinweis, wie der Wikipedia-Link entsteht")
+    soll("Fahrzeugart egal" in html, "Auswahl der Fahrzeugart ist beschriftet")
+
+    html = seite(basis, "IP 1035", "Kraftrad")
+    soll('value="Kraftrad" selected' in html or "passt nicht zur Fahrzeugart" in html, "IP 1035 + Kraftrad: Direktlink mit art")
+    soll("davon 1 passt nicht zur Fahrzeugart" in html and "0 Halter" not in html,
+         "IP 1035 + Kraftrad: Urteilszeile widerspricht sich nicht")
 
     html = seite(basis, "IT *")
     soll("Bitte genauer eingeben" in html, "IT *: Hinweis bei zu vielen Treffern")
     zeilen = len(re.findall(r'class="treffer[ "]', html))
     soll(0 < zeilen <= 200, f"IT *: höchstens 200 Trefferzeilen ({zeilen})")
-    dauer = re.search(r'data-suchdauer="(\d+)"', html)
-    soll(dauer is not None and int(dauer.group(1)) < 2000, f"IT *: Suche unter 2 s ({dauer and dauer.group(1)} ms)")
+    # Die Dauer misst tests/suche.test.mjs: Chrome läuft hier mit simulierter Zeit, performance.now() steht still
 
     soll("Kein Kennzeichen erkannt" in seite(basis, "IA"), "IA: Kein Kennzeichen erkannt")
     soll("unbekannter Bezirk" in seite(basis, "HK 42"), "HK 42: unbekannter Bezirk")

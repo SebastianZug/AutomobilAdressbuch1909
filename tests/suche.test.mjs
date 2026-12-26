@@ -17,6 +17,14 @@ const ids = zeilen => [...new Set(zeilen.map(z => z.idx))].sort((a, b) => a - b)
 
 test("Prüffälle vorhanden", () => assert.ok(pruefaelle.length >= 230));
 
+test("breite Suche bleibt schnell", () => {
+  const beginn = performance.now();
+  const a = Suche.auskunft(eintraege, bezirke, "I? *", null);
+  const dauer = performance.now() - beginn;
+  assert.ok(a.treffer.length > 30000, `${a.treffer.length} Treffer`);
+  assert.ok(dauer < 500, `${Math.round(dauer)} ms`);
+});
+
 for (const fall of pruefaelle) {
   test(`${JSON.stringify(fall.eingabe)} / ${fall.fahrzeugart}`, () => {
     if (fall.fehler) return assert.throws(() => Suche.lesen(fall.eingabe), /Kein Kennzeichen/);
